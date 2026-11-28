@@ -143,7 +143,7 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .btn.block{width:100%}
 .btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
 .btn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold-2);background:var(--bg3)}
-.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-soft);background:var(--bg2);color:var(--ink);transition:border-color var(--t-fast),transform var(--t-fast) var(--e-in)}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-soft);background:var(--bg2);color:var(--ink);transition:border-color var(--t-fast),transform var(--t-fast) var(--e-in)}
 .icon-btn:hover{border-color:var(--gold)}
 .icon-btn[disabled]{opacity:.35;cursor:default}
 .link{color:var(--gold-2);background:none;border:0;padding:0;font-size:14px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
@@ -162,12 +162,12 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .brand-sub{font-size:12px;color:var(--ink3);height:16px;line-height:16px}
 .nav{position:relative;display:flex;gap:4px;flex:1;justify-content:center;overflow-x:auto;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
-.nav a{padding:0 15px;height:38px;line-height:36px;border-radius:999px;color:var(--ink2);font-size:15px;white-space:nowrap;border:1px solid transparent;transition:color var(--t-fast),border-color var(--t-mid) var(--e-x)}
+.nav a{padding:0 15px;height:44px;line-height:42px;box-sizing:border-box;border-radius:999px;color:var(--ink2);font-size:15px;white-space:nowrap;border:1px solid transparent;transition:color var(--t-fast),border-color var(--t-mid) var(--e-x)}
 .nav a:hover{color:var(--ink)}
 .nav a.on{color:var(--ink);border-color:var(--line)}
 .tools{display:flex;align-items:center;gap:10px;flex:none}
 .seg{position:relative;display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg2)}
-.seg button{position:relative;z-index:1;border:0;background:none;padding:5px 13px;border-radius:999px;font-size:14px;color:var(--ink2);min-width:74px;min-height:32px;transition:color var(--t-fast),transform var(--t-fast)}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:5px 13px;border-radius:999px;font-size:14px;color:var(--ink2);min-width:74px;min-height:38px;box-sizing:border-box;transition:color var(--t-fast),transform var(--t-fast)}
 .seg button[aria-pressed="true"]{color:var(--brand-ink)}
 .seg .thumb{position:absolute;top:3px;bottom:3px;right:3px;width:calc(50% - 3px);border-radius:999px;background:var(--brand);transition:transform 250ms var(--e-x)}
 .seg[data-on="en"] .thumb{transform:translateX(-100%)}
@@ -276,6 +276,14 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .star-btn[aria-pressed="true"] svg{fill:currentColor}
 .star-btn.lg{position:static;width:40px;height:40px;background:var(--bg2);border:1px solid var(--line-soft);color:var(--ink)}
 .star-btn.lg[aria-pressed="true"]{color:var(--gold-2);border-color:var(--gold)}
+/* Feldman #8 (Fitts): the 34px save star and the 34/38px round buttons
+   keep their look but take a 44px hit area, so the most-tapped small
+   controls are as easy to hit as the 44px primary buttons. */
+.star-btn::after{content:"";position:absolute;inset:-5px}
+.star-btn.lg{position:relative}
+.star-btn.lg::after{content:"";position:absolute;inset:-2px}
+.rec .icon-btn::after{content:"";position:absolute;inset:-5px}
+.lacts .icon-btn::after{content:"";position:absolute;inset:-3px}
 .spark{position:fixed;z-index:200;width:8px;height:8px;margin:-4px 0 0 -4px;pointer-events:none;background:#E8C96A;border-radius:1px;transform:rotate(45deg)}
 .lbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .lbody .eyebrow{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -462,7 +470,12 @@ dialog{border:1.5px solid color-mix(in srgb,var(--gold) 44%,transparent);border-
 dialog::before{content:"";position:absolute;inset:6px;border:.75px solid color-mix(in srgb,var(--gold) 24%,transparent);border-radius:calc(var(--r) - 5px);pointer-events:none}
 dialog[open]{animation:dlgIn 260ms var(--e-in)}
 @keyframes dlgIn{from{opacity:0;transform:translateY(10px) scale(.98)}}
-dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(3px) saturate(.9)}
+/* Feldman #6 (stage the focus): the dim behind the modal was already
+   there; it now fades in with the dialog instead of cutting in hard, so
+   the background visibly steps back when the modal opens. */
+@keyframes backdropIn{from{opacity:0}}
+dialog[open]::backdrop{animation:backdropIn 200ms var(--e-in)}
 .dlg-kh use{stroke-dasharray:100;animation:drawOn 1.4s var(--e-in) both}
 .dlg-kh{position:absolute;top:-17px;left:50%;margin-left:-16px;width:32px;height:32px;background:var(--bg2);border-radius:50%}
 .dlg-h{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 20px 14px;border-bottom:1px solid var(--line)}
@@ -550,6 +563,11 @@ a.card:hover{transform:translateY(-3px);border-color:var(--line);box-shadow:var(
 .pillar h3{font-size:22px}
 .sheikh-photo{width:180px;height:180px;margin:0 auto 18px;position:relative}
 .sheikh-photo img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);display:block}
+/* Feldman #5 (reveal with masks): the Sheikh portrait opens from a point
+   instead of fading in. Calm/reduced-motion collapses it to the final
+   frame via the global motion rules. */
+@keyframes maskReveal{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(71% at 50% 50%)}}
+.sheikh-photo img{animation:maskReveal 600ms var(--e-in) both}
 .sheikh-mono{width:180px;height:180px;margin:0 auto 18px;position:relative;display:grid;place-items:center}
 .sheikh-mono .kh{position:absolute;inset:0;width:180px;height:180px;opacity:.5;animation:spin 60s linear infinite}
 .sheikh-mono span{position:relative;width:118px;height:118px;border-radius:50%;background:var(--bg);border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--font-kufi);font-size:38px;color:var(--gold-2);line-height:1.4}
@@ -568,6 +586,13 @@ a.card:hover{transform:translateY(-3px);border-color:var(--line);box-shadow:var(
 .rec-ctl[hidden]{display:none}
 .rec .icon-btn{width:34px;height:34px}
 .rec input[type=range]{width:90px;accent-color:var(--gold)}
+/* Feldman #3 (crossfade icons with blur): the recitation play/pause and
+   mute/unmute icons swap innerHTML, so the new icon is born from a
+   scale+blur crossfade instead of a hard cut. The JS only rewrites the
+   icon when it actually changes, so this runs on real swaps, not on
+   every UI repaint. */
+@keyframes iconSwap{from{opacity:0;transform:scale(.7);filter:blur(3px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+.rec-ctl .icon-btn svg{animation:iconSwap 180ms var(--e-in)}
 .rec-status{font-size:13px;color:var(--ink3)}
 
 /* ===== Opening: The Illuminated Page ===== */
@@ -882,6 +907,10 @@ html.calm .tx-bar{transition:none}
 .side a.side-books{border-top:1px solid var(--line-soft)}
 .bk-cover{width:180px;margin:0 auto 16px}
 .bk-cover img{width:100%;display:block;border-radius:6px;border:1px solid var(--gold);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+/* Feldman #5 (reveal with masks): a book cover wipes down from the top
+   instead of fading in. */
+@keyframes maskWipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0% 0)}}
+.bk-cover img{animation:maskWipe 500ms var(--e-in) both}
 /* Designed book cover for books with no cover image: the Q&A cover in
    miniature (assessment §3-§5) - dark green #123526 panel, double gold
    frame with a star at each corner, gold Ruqaa title, cream author line.
