@@ -1426,7 +1426,7 @@
         { threshold: 0.15 },
       );
     els.forEach((el) => {
-      el.dataset.ecap = capN(cap || 8);
+      el.dataset.ecap = capN(cap == null ? 8 : cap);
       el.classList.add("pend");
       enterIO.observe(el);
     });
@@ -1498,7 +1498,7 @@
     enterEach($$(".rail > *", root), 8);
   }
   // FLIP: things that stay glide to their new place; newcomers fade and rise (stagger capped at 12)
-  function flip(box, mutate) {
+  function flip(box, mutate, quiet) {
     const before = new Map();
     if (!calm())
       $$("[data-k]", box).forEach((el) =>
@@ -1525,18 +1525,18 @@
             ],
             { duration: 280, easing: "cubic-bezier(.4,0,.2,1)" },
           );
-      } else if (n < capN(10)) {
+      } else if (!quiet && n < capN(10)) {
         el.style.setProperty("--i", n++);
         el.classList.add("rise");
       }
     });
-    enterEach(later, 8);
+    enterEach(later, quiet ? 0 : 8);
   }
   // Long lists render through the shared chunked renderer (render/
   // chunked-render.js, inlined by build.py): the first paint is capped and
   // the rest loads behind an accessible "Show more" button with a live
   // status. The 1,500-card soft cap (brief item 10) is the default cap.
-  function mountList(box, list, card, cap = 1500) {
+  function mountList(box, list, card, cap = 1500, quiet = false) {
     if (box._stop) box._stop();
     let dispose = null;
     flip(box, () => {
@@ -1556,7 +1556,7 @@
             }),
         },
       });
-    });
+    }, quiet);
     box._stop = () => {
       if (dispose) dispose();
       box._stop = null;
@@ -2435,7 +2435,7 @@
         : "") +
       '<div id="libRes"></div></div></div>';
     const input = $("#libSearch input");
-    const paint = () => {
+    const paint = (quiet) => {
       const qq = norm(input.value);
       const res = $("#libRes");
       if (isSeries) {
@@ -2517,11 +2517,11 @@
                 );
               })
               .join("");
-        flip(res, () => (res.innerHTML = head + body));
+        flip(res, () => (res.innerHTML = head + body), quiet);
         if (list.length) {
           let budget = 100;
           $$(".pgroup .grid", res).forEach((grid, gi) => {
-            mountList(grid, groupData[gi].ls, (p) => seriesCard(p), budget);
+            mountList(grid, groupData[gi].ls, (p) => seriesCard(p), budget, quiet);
             budget = Math.max(0, budget - grid.children.length);
           });
         }
@@ -2547,7 +2547,7 @@
               "search",
             ) +
             "</div>";
-        } else mountList(grid, list, (v) => lessonCard(v));
+        } else mountList(grid, list, (v) => lessonCard(v), 1500, quiet);
       }
     };
     paint();
@@ -2572,9 +2572,12 @@
       history.replaceState(null, "", "#/library?" + p.toString());
       route.q = p;
     };
+    // Feldman #7 + #10: typing repaints the list at once with no entrance
+    // stagger; only the URL sync still waits 200ms.
     input.addEventListener("input", () => {
+      paint(true);
       clearTimeout(timer);
-      timer = setTimeout(commit, 200);
+      timer = setTimeout(sync, 200);
     });
     $("#libSearch").addEventListener("submit", (e) => {
       e.preventDefault();
@@ -2617,14 +2620,17 @@
     if (!p) return go("#/library");
     const items = plItems.get(p.id);
     const firstResume = items.find((v) => canResume(v));
-    const sorts = ["order", "new", "old", "long", "short", "az"];
+    // Feldman #9 (Hick): one series is read in teaching order, newest, or
+    // oldest. Long/short/A-Z sorting inside a single series was the
+    // rarely-used tail; the Library lessons surface keeps all five.
+    const sorts = ["order", "new", "old"];
     let sort = pickSort("playlist", sorts, q);
     let inSeries = q.get("in") === "1";
     const first = earliest(p);
     $("#v-playlist").innerHTML =
       `<div class="wrap${opts.keepPage ? "" : " intro"}"><div class="pl-band" aria-hidden="true"></div>` +
       `<nav class="crumb"${L()}><a href="#/library">${esc(t("back_lib"))}</a>${icon("i-chev", "arrow fwd")}<span${dLang(p)}>${esc(dTitle(p))}</span></nav>` +
-      `<header class="ph"><div class="cover framed scard" id="phCover"><span class="corner a">${kh()}</span><span class="corner b">${kh()}</span><span class="arch">${p.cover ? imgTag(p.cover) : `<span class="bkart"><span class="bkart-t">${esc(dTitle(p))}</span><span class="bkart-a">${esc(scholarOfPl(p.id))}</span></span>`}</span></div>` +
+      `<header class="ph"><div class="cover framed scard" id="phCover"><span class="corner a">${kh()}</span><span class="corner b">${kh()}</span><span class="arch" style="view-transition-name:series-hero">${p.cover ? imgTag(p.cover) : `<span class="bkart"><span class="bkart-t">${esc(dTitle(p))}</span><span class="bkart-a">${esc(scholarOfPl(p.id))}</span></span>`}</span></div>` +
       `<div>${kh("ph-kh")}<span class="eyebrow"${L()}>${esc(notSheikh(p.id) ? scholarOfPl(p.id) : t("sheikh_full"))}</span><h1${dLang(p)}>${esc(dTitle(p))}</h1>${arSub(p)}` +
       `<div class="facts"${L()}><span class="pill">${esc(t("p_" + pillarOf(p.id)))}</span>${lvlPill(p.id)}<span class="pill">${esc(lessonsN(items.length))}</span><span class="pill">${esc(t("pl_hours", { h: hours(plDur.get(p.id)) }))}</span></div>` +
       `<div class="acts"${L()}>` +
@@ -2652,12 +2658,12 @@
         input.focus();
       });
     };
-    const paint = () => {
+    const paint = (quiet) => {
       const qq = inSeries ? norm(input.value) : "";
       const hit = items.filter((v) => !qq || vNorm.get(v.id).includes(qq));
       const list = sort === "order" ? hit : sortVideos(hit, sort);
       const grid = $("#plGrid");
-      if (list.length) mountList(grid, list, (v) => lessonCard(v, p.id));
+      if (list.length) mountList(grid, list, (v) => lessonCard(v, p.id), 1500, quiet);
       else {
         if (grid._stop) grid._stop();
         grid.innerHTML =
@@ -2673,11 +2679,10 @@
     };
     scopeLine();
     paint();
-    let timer;
+    // Feldman #7 + #10: typing repaints at once, no 200ms wait, no entrance stagger.
     input.addEventListener("input", () => {
       if (!inSeries) return;
-      clearTimeout(timer);
-      timer = setTimeout(paint, 200);
+      paint(true);
     });
     $("#plSearch").addEventListener("submit", (e) => {
       e.preventDefault();
@@ -3010,6 +3015,20 @@
     $$('[data-done="' + CSS.escape(id) + '"]').forEach(
       (b) => (b.outerHTML = doneBtn(id)),
     );
+    // Feldman #1 (pulse to confirm success): the button swaps its label
+    // to "Marked as done" and pulses once, so the success lands as a
+    // beat instead of a silent text swap. Calm mode keeps the label only.
+    if (on && !calm())
+      $$('[data-done="' + CSS.escape(id) + '"]').forEach((b) =>
+        b.animate(
+          [
+            { transform: "scale(1)" },
+            { transform: "scale(1.07)" },
+            { transform: "scale(1)" },
+          ],
+          { duration: 300, easing: "cubic-bezier(0,0,.2,1)" },
+        ),
+      );
     const rb = $("#lsResume");
     if (on && rb) rb.remove();
   }
@@ -4062,13 +4081,17 @@
     function ui() {
       // never offer what does not exist: the controls appear only when a recording is present
       $("#recCtl").hidden = !avail;
-      $("#recPlay").innerHTML = icon(a.paused ? "i-play" : "i-pause");
+      // Feldman #3: only rewrite the icon when it actually changes, so
+      // the CSS scale+blur crossfade runs on real swaps, not repaints.
+      const playWant = icon(a.paused ? "i-play" : "i-pause");
+      if ($("#recPlay").innerHTML !== playWant) $("#recPlay").innerHTML = playWant;
       $("#recPlay").setAttribute(
         "aria-label",
         t(a.paused ? "rec_play" : "rec_pause"),
       );
       $("#recReplay").setAttribute("aria-label", t("rec_replay"));
-      $("#recMute").innerHTML = icon(a.muted ? "i-mute" : "i-vol");
+      const muteWant = icon(a.muted ? "i-mute" : "i-vol");
+      if ($("#recMute").innerHTML !== muteWant) $("#recMute").innerHTML = muteWant;
       $("#recMute").setAttribute(
         "aria-label",
         t(a.muted ? "rec_unmute" : "rec_mute"),
@@ -4216,6 +4239,13 @@
       $("#main").focus();
       return;
     }
+    // Feldman #2 (expand the same element): a series card's cover morphs
+    // into the series header cover. The click lands before the hash
+    // change, so the name is on the old snapshot when navigate() opens
+    // the View Transition; the header carries the same name. Calm mode
+    // and browsers without View Transitions ignore the name entirely.
+    const sc = e.target.closest('a.arch[href^="#/playlist/"]');
+    if (sc) sc.style.viewTransitionName = "series-hero";
     const fav = e.target.closest("[data-fav]");
     if (fav) {
       const id = fav.dataset.fav;
@@ -4286,6 +4316,40 @@
         u.previousElementSibling.setAttribute("aria-expanded", "false");
       });
   });
+  // Feldman #4 (rubber band past the edge): a horizontal rail at its end
+  // gives a small spring-back nudge when a trackpad keeps scrolling past
+  // it, instead of stopping dead. Wheel only: touch devices already
+  // rubber-band natively, and scroll-snap owns the rail's resting place.
+  // The nudge is a transform, never a scroll move; calm mode skips it.
+  document.addEventListener(
+    "wheel",
+    (e) => {
+      if (
+        calm() ||
+        !e.target ||
+        !e.target.closest ||
+        Math.abs(e.deltaX) <= Math.abs(e.deltaY)
+      )
+        return;
+      const rail = e.target.closest(".rail");
+      if (!rail || rail._banding) return;
+      const max = rail.scrollWidth - rail.clientWidth;
+      if (max <= 0) return;
+      const atStart = Math.abs(rail.scrollLeft) < 1;
+      const atEnd = Math.abs(rail.scrollLeft) >= max - 1;
+      if ((e.deltaX < 0 && !atStart) || (e.deltaX > 0 && !atEnd)) return;
+      rail._banding = true;
+      rail.animate(
+        [
+          { transform: "translateX(0)" },
+          { transform: "translateX(" + (e.deltaX < 0 ? 8 : -8) + "px)" },
+          { transform: "translateX(0)" },
+        ],
+        { duration: 320, easing: "cubic-bezier(.34,1.25,.5,1)" },
+      ).onfinish = () => (rail._banding = false);
+    },
+    { passive: true },
+  );
   document.addEventListener("change", (e) => {
     if (e.target.matches("[data-day]")) onDayTick(e.target);
   });
