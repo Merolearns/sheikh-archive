@@ -153,7 +153,7 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .btn.block{width:100%}
 .btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
 .btn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold-2);background:var(--bg3)}
-.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-soft);background:var(--bg2);color:var(--ink);transition:border-color var(--t-fast),transform var(--t-fast) var(--e-in)}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-soft);background:var(--bg2);color:var(--ink);transition:border-color var(--t-fast),transform var(--t-fast) var(--e-in)}
 .icon-btn:hover{border-color:var(--gold)}
 .icon-btn[disabled]{opacity:.35;cursor:default}
 .link{color:var(--gold-2);background:none;border:0;padding:0;font-size:14px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
@@ -172,12 +172,12 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .brand-sub{font-size:12px;color:var(--ink3);height:16px;line-height:16px}
 .nav{position:relative;display:flex;gap:4px;flex:1;justify-content:center;overflow-x:auto;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
-.nav a{padding:0 15px;height:38px;line-height:36px;border-radius:999px;color:var(--ink2);font-size:15px;white-space:nowrap;border:1px solid transparent;transition:color var(--t-fast),border-color var(--t-mid) var(--e-x)}
+.nav a{padding:0 15px;height:44px;line-height:42px;box-sizing:border-box;border-radius:999px;color:var(--ink2);font-size:15px;white-space:nowrap;border:1px solid transparent;transition:color var(--t-fast),border-color var(--t-mid) var(--e-x)}
 .nav a:hover{color:var(--ink)}
 .nav a.on{color:var(--ink);border-color:var(--line)}
 .tools{display:flex;align-items:center;gap:10px;flex:none}
 .seg{position:relative;display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg2)}
-.seg button{position:relative;z-index:1;border:0;background:none;padding:5px 13px;border-radius:999px;font-size:14px;color:var(--ink2);min-width:74px;min-height:32px;transition:color var(--t-fast),transform var(--t-fast)}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:5px 13px;border-radius:999px;font-size:14px;color:var(--ink2);min-width:74px;min-height:38px;box-sizing:border-box;transition:color var(--t-fast),transform var(--t-fast)}
 .seg button[aria-pressed="true"]{color:var(--brand-ink)}
 .seg .thumb{position:absolute;top:3px;bottom:3px;right:3px;width:calc(50% - 3px);border-radius:999px;background:var(--brand);transition:transform 250ms var(--e-x)}
 .seg[data-on="en"] .thumb{transform:translateX(-100%)}
@@ -286,6 +286,14 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .star-btn[aria-pressed="true"] svg{fill:currentColor}
 .star-btn.lg{position:static;width:40px;height:40px;background:var(--bg2);border:1px solid var(--line-soft);color:var(--ink)}
 .star-btn.lg[aria-pressed="true"]{color:var(--gold-2);border-color:var(--gold)}
+/* Feldman #8 (Fitts): the 34px save star and the 34/38px round buttons
+   keep their look but take a 44px hit area, so the most-tapped small
+   controls are as easy to hit as the 44px primary buttons. */
+.star-btn::after{content:"";position:absolute;inset:-5px}
+.star-btn.lg{position:relative}
+.star-btn.lg::after{content:"";position:absolute;inset:-2px}
+.rec .icon-btn::after{content:"";position:absolute;inset:-5px}
+.lacts .icon-btn::after{content:"";position:absolute;inset:-3px}
 .spark{position:fixed;z-index:200;width:8px;height:8px;margin:-4px 0 0 -4px;pointer-events:none;background:#E8C96A;border-radius:1px;transform:rotate(45deg)}
 .lbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .lbody .eyebrow{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -472,7 +480,12 @@ dialog{border:1.5px solid color-mix(in srgb,var(--gold) 44%,transparent);border-
 dialog::before{content:"";position:absolute;inset:6px;border:.75px solid color-mix(in srgb,var(--gold) 24%,transparent);border-radius:calc(var(--r) - 5px);pointer-events:none}
 dialog[open]{animation:dlgIn 260ms var(--e-in)}
 @keyframes dlgIn{from{opacity:0;transform:translateY(10px) scale(.98)}}
-dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(3px) saturate(.9)}
+/* Feldman #6 (stage the focus): the dim behind the modal was already
+   there; it now fades in with the dialog instead of cutting in hard, so
+   the background visibly steps back when the modal opens. */
+@keyframes backdropIn{from{opacity:0}}
+dialog[open]::backdrop{animation:backdropIn 200ms var(--e-in)}
 .dlg-kh use{stroke-dasharray:100;animation:drawOn 1.4s var(--e-in) both}
 .dlg-kh{position:absolute;top:-17px;left:50%;margin-left:-16px;width:32px;height:32px;background:var(--bg2);border-radius:50%}
 .dlg-h{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 20px 14px;border-bottom:1px solid var(--line)}
@@ -560,6 +573,11 @@ a.card:hover{transform:translateY(-3px);border-color:var(--line);box-shadow:var(
 .pillar h3{font-size:22px}
 .sheikh-photo{width:180px;height:180px;margin:0 auto 18px;position:relative}
 .sheikh-photo img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);display:block}
+/* Feldman #5 (reveal with masks): the Sheikh portrait opens from a point
+   instead of fading in. Calm/reduced-motion collapses it to the final
+   frame via the global motion rules. */
+@keyframes maskReveal{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(71% at 50% 50%)}}
+.sheikh-photo img{animation:maskReveal 600ms var(--e-in) both}
 .sheikh-mono{width:180px;height:180px;margin:0 auto 18px;position:relative;display:grid;place-items:center}
 .sheikh-mono .kh{position:absolute;inset:0;width:180px;height:180px;opacity:.5;animation:spin 60s linear infinite}
 .sheikh-mono span{position:relative;width:118px;height:118px;border-radius:50%;background:var(--bg);border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--font-kufi);font-size:38px;color:var(--gold-2);line-height:1.4}
@@ -578,6 +596,13 @@ a.card:hover{transform:translateY(-3px);border-color:var(--line);box-shadow:var(
 .rec-ctl[hidden]{display:none}
 .rec .icon-btn{width:34px;height:34px}
 .rec input[type=range]{width:90px;accent-color:var(--gold)}
+/* Feldman #3 (crossfade icons with blur): the recitation play/pause and
+   mute/unmute icons swap innerHTML, so the new icon is born from a
+   scale+blur crossfade instead of a hard cut. The JS only rewrites the
+   icon when it actually changes, so this runs on real swaps, not on
+   every UI repaint. */
+@keyframes iconSwap{from{opacity:0;transform:scale(.7);filter:blur(3px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+.rec-ctl .icon-btn svg{animation:iconSwap 180ms var(--e-in)}
 .rec-status{font-size:13px;color:var(--ink3)}
 
 /* ===== Opening: The Illuminated Page ===== */
@@ -892,6 +917,10 @@ html.calm .tx-bar{transition:none}
 .side a.side-books{border-top:1px solid var(--line-soft)}
 .bk-cover{width:180px;margin:0 auto 16px}
 .bk-cover img{width:100%;display:block;border-radius:6px;border:1px solid var(--gold);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+/* Feldman #5 (reveal with masks): a book cover wipes down from the top
+   instead of fading in. */
+@keyframes maskWipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0% 0)}}
+.bk-cover img{animation:maskWipe 500ms var(--e-in) both}
 /* Designed book cover for books with no cover image: the Q&A cover in
    miniature (assessment §3-§5) - dark green #123526 panel, double gold
    frame with a star at each corner, gold Ruqaa title, cream author line.
@@ -2054,7 +2083,9 @@ html.calm .tx-bar{transition:none}
   function copyStaged(btn) {
     var el = $("#adm-staged-json");
     var text = el ? el.textContent : "";
-    function done() { if (btn) { btn.textContent = t("adm_copied"); setTimeout(function () { btn.textContent = t("adm_copy"); }, 1500); } }
+    // Feldman #1 (pulse to confirm success): the copy button swaps its
+    // label to "Copied" and pulses once, instead of a silent text swap.
+    function done() { if (btn) { btn.textContent = t("adm_copied"); if (!window.matchMedia || !matchMedia("(prefers-reduced-motion: reduce)").matches) btn.animate([{ transform: "scale(1)" }, { transform: "scale(1.07)" }, { transform: "scale(1)" }], { duration: 300, easing: "cubic-bezier(0,0,.2,1)" }); setTimeout(function () { btn.textContent = t("adm_copy"); }, 1500); } }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
     } else fallbackCopy(text, done);
@@ -3602,7 +3633,7 @@ html.calm .tx-bar{transition:none}
         { threshold: 0.15 },
       );
     els.forEach((el) => {
-      el.dataset.ecap = capN(cap || 8);
+      el.dataset.ecap = capN(cap == null ? 8 : cap);
       el.classList.add("pend");
       enterIO.observe(el);
     });
@@ -3674,7 +3705,7 @@ html.calm .tx-bar{transition:none}
     enterEach($$(".rail > *", root), 8);
   }
   // FLIP: things that stay glide to their new place; newcomers fade and rise (stagger capped at 12)
-  function flip(box, mutate) {
+  function flip(box, mutate, quiet) {
     const before = new Map();
     if (!calm())
       $$("[data-k]", box).forEach((el) =>
@@ -3701,18 +3732,18 @@ html.calm .tx-bar{transition:none}
             ],
             { duration: 280, easing: "cubic-bezier(.4,0,.2,1)" },
           );
-      } else if (n < capN(10)) {
+      } else if (!quiet && n < capN(10)) {
         el.style.setProperty("--i", n++);
         el.classList.add("rise");
       }
     });
-    enterEach(later, 8);
+    enterEach(later, quiet ? 0 : 8);
   }
   // Long lists render through the shared chunked renderer (render/
   // chunked-render.js, inlined by build.py): the first paint is capped and
   // the rest loads behind an accessible "Show more" button with a live
   // status. The 1,500-card soft cap (brief item 10) is the default cap.
-  function mountList(box, list, card, cap = 1500) {
+  function mountList(box, list, card, cap = 1500, quiet = false) {
     if (box._stop) box._stop();
     let dispose = null;
     flip(box, () => {
@@ -3732,7 +3763,7 @@ html.calm .tx-bar{transition:none}
             }),
         },
       });
-    });
+    }, quiet);
     box._stop = () => {
       if (dispose) dispose();
       box._stop = null;
@@ -4611,7 +4642,7 @@ html.calm .tx-bar{transition:none}
         : "") +
       '<div id="libRes"></div></div></div>';
     const input = $("#libSearch input");
-    const paint = () => {
+    const paint = (quiet) => {
       const qq = norm(input.value);
       const res = $("#libRes");
       if (isSeries) {
@@ -4693,11 +4724,11 @@ html.calm .tx-bar{transition:none}
                 );
               })
               .join("");
-        flip(res, () => (res.innerHTML = head + body));
+        flip(res, () => (res.innerHTML = head + body), quiet);
         if (list.length) {
           let budget = 100;
           $$(".pgroup .grid", res).forEach((grid, gi) => {
-            mountList(grid, groupData[gi].ls, (p) => seriesCard(p), budget);
+            mountList(grid, groupData[gi].ls, (p) => seriesCard(p), budget, quiet);
             budget = Math.max(0, budget - grid.children.length);
           });
         }
@@ -4723,7 +4754,7 @@ html.calm .tx-bar{transition:none}
               "search",
             ) +
             "</div>";
-        } else mountList(grid, list, (v) => lessonCard(v));
+        } else mountList(grid, list, (v) => lessonCard(v), 1500, quiet);
       }
     };
     paint();
@@ -4748,9 +4779,12 @@ html.calm .tx-bar{transition:none}
       history.replaceState(null, "", "#/library?" + p.toString());
       route.q = p;
     };
+    // Feldman #7 + #10: typing repaints the list at once with no entrance
+    // stagger; only the URL sync still waits 200ms.
     input.addEventListener("input", () => {
+      paint(true);
       clearTimeout(timer);
-      timer = setTimeout(commit, 200);
+      timer = setTimeout(sync, 200);
     });
     $("#libSearch").addEventListener("submit", (e) => {
       e.preventDefault();
@@ -4793,14 +4827,17 @@ html.calm .tx-bar{transition:none}
     if (!p) return go("#/library");
     const items = plItems.get(p.id);
     const firstResume = items.find((v) => canResume(v));
-    const sorts = ["order", "new", "old", "long", "short", "az"];
+    // Feldman #9 (Hick): one series is read in teaching order, newest, or
+    // oldest. Long/short/A-Z sorting inside a single series was the
+    // rarely-used tail; the Library lessons surface keeps all five.
+    const sorts = ["order", "new", "old"];
     let sort = pickSort("playlist", sorts, q);
     let inSeries = q.get("in") === "1";
     const first = earliest(p);
     $("#v-playlist").innerHTML =
       `<div class="wrap${opts.keepPage ? "" : " intro"}"><div class="pl-band" aria-hidden="true"></div>` +
       `<nav class="crumb"${L()}><a href="#/library">${esc(t("back_lib"))}</a>${icon("i-chev", "arrow fwd")}<span${dLang(p)}>${esc(dTitle(p))}</span></nav>` +
-      `<header class="ph"><div class="cover framed scard" id="phCover"><span class="corner a">${kh()}</span><span class="corner b">${kh()}</span><span class="arch">${p.cover ? imgTag(p.cover) : `<span class="bkart"><span class="bkart-t">${esc(dTitle(p))}</span><span class="bkart-a">${esc(scholarOfPl(p.id))}</span></span>`}</span></div>` +
+      `<header class="ph"><div class="cover framed scard" id="phCover"><span class="corner a">${kh()}</span><span class="corner b">${kh()}</span><span class="arch" style="view-transition-name:series-hero">${p.cover ? imgTag(p.cover) : `<span class="bkart"><span class="bkart-t">${esc(dTitle(p))}</span><span class="bkart-a">${esc(scholarOfPl(p.id))}</span></span>`}</span></div>` +
       `<div>${kh("ph-kh")}<span class="eyebrow"${L()}>${esc(notSheikh(p.id) ? scholarOfPl(p.id) : t("sheikh_full"))}</span><h1${dLang(p)}>${esc(dTitle(p))}</h1>${arSub(p)}` +
       `<div class="facts"${L()}><span class="pill">${esc(t("p_" + pillarOf(p.id)))}</span>${lvlPill(p.id)}<span class="pill">${esc(lessonsN(items.length))}</span><span class="pill">${esc(t("pl_hours", { h: hours(plDur.get(p.id)) }))}</span></div>` +
       `<div class="acts"${L()}>` +
@@ -4828,12 +4865,12 @@ html.calm .tx-bar{transition:none}
         input.focus();
       });
     };
-    const paint = () => {
+    const paint = (quiet) => {
       const qq = inSeries ? norm(input.value) : "";
       const hit = items.filter((v) => !qq || vNorm.get(v.id).includes(qq));
       const list = sort === "order" ? hit : sortVideos(hit, sort);
       const grid = $("#plGrid");
-      if (list.length) mountList(grid, list, (v) => lessonCard(v, p.id));
+      if (list.length) mountList(grid, list, (v) => lessonCard(v, p.id), 1500, quiet);
       else {
         if (grid._stop) grid._stop();
         grid.innerHTML =
@@ -4849,11 +4886,10 @@ html.calm .tx-bar{transition:none}
     };
     scopeLine();
     paint();
-    let timer;
+    // Feldman #7 + #10: typing repaints at once, no 200ms wait, no entrance stagger.
     input.addEventListener("input", () => {
       if (!inSeries) return;
-      clearTimeout(timer);
-      timer = setTimeout(paint, 200);
+      paint(true);
     });
     $("#plSearch").addEventListener("submit", (e) => {
       e.preventDefault();
@@ -5186,6 +5222,20 @@ html.calm .tx-bar{transition:none}
     $$('[data-done="' + CSS.escape(id) + '"]').forEach(
       (b) => (b.outerHTML = doneBtn(id)),
     );
+    // Feldman #1 (pulse to confirm success): the button swaps its label
+    // to "Marked as done" and pulses once, so the success lands as a
+    // beat instead of a silent text swap. Calm mode keeps the label only.
+    if (on && !calm())
+      $$('[data-done="' + CSS.escape(id) + '"]').forEach((b) =>
+        b.animate(
+          [
+            { transform: "scale(1)" },
+            { transform: "scale(1.07)" },
+            { transform: "scale(1)" },
+          ],
+          { duration: 300, easing: "cubic-bezier(0,0,.2,1)" },
+        ),
+      );
     const rb = $("#lsResume");
     if (on && rb) rb.remove();
   }
@@ -6238,13 +6288,17 @@ html.calm .tx-bar{transition:none}
     function ui() {
       // never offer what does not exist: the controls appear only when a recording is present
       $("#recCtl").hidden = !avail;
-      $("#recPlay").innerHTML = icon(a.paused ? "i-play" : "i-pause");
+      // Feldman #3: only rewrite the icon when it actually changes, so
+      // the CSS scale+blur crossfade runs on real swaps, not repaints.
+      const playWant = icon(a.paused ? "i-play" : "i-pause");
+      if ($("#recPlay").innerHTML !== playWant) $("#recPlay").innerHTML = playWant;
       $("#recPlay").setAttribute(
         "aria-label",
         t(a.paused ? "rec_play" : "rec_pause"),
       );
       $("#recReplay").setAttribute("aria-label", t("rec_replay"));
-      $("#recMute").innerHTML = icon(a.muted ? "i-mute" : "i-vol");
+      const muteWant = icon(a.muted ? "i-mute" : "i-vol");
+      if ($("#recMute").innerHTML !== muteWant) $("#recMute").innerHTML = muteWant;
       $("#recMute").setAttribute(
         "aria-label",
         t(a.muted ? "rec_unmute" : "rec_mute"),
@@ -6389,6 +6443,13 @@ html.calm .tx-bar{transition:none}
       $("#main").focus();
       return;
     }
+    // Feldman #2 (expand the same element): a series card's cover morphs
+    // into the series header cover. The click lands before the hash
+    // change, so the name is on the old snapshot when navigate() opens
+    // the View Transition; the header carries the same name. Calm mode
+    // and browsers without View Transitions ignore the name entirely.
+    const sc = e.target.closest('a.arch[href^="#/playlist/"]');
+    if (sc) sc.style.viewTransitionName = "series-hero";
     const fav = e.target.closest("[data-fav]");
     if (fav) {
       const id = fav.dataset.fav;
@@ -6459,6 +6520,40 @@ html.calm .tx-bar{transition:none}
         u.previousElementSibling.setAttribute("aria-expanded", "false");
       });
   });
+  // Feldman #4 (rubber band past the edge): a horizontal rail at its end
+  // gives a small spring-back nudge when a trackpad keeps scrolling past
+  // it, instead of stopping dead. Wheel only: touch devices already
+  // rubber-band natively, and scroll-snap owns the rail's resting place.
+  // The nudge is a transform, never a scroll move; calm mode skips it.
+  document.addEventListener(
+    "wheel",
+    (e) => {
+      if (
+        calm() ||
+        !e.target ||
+        !e.target.closest ||
+        Math.abs(e.deltaX) <= Math.abs(e.deltaY)
+      )
+        return;
+      const rail = e.target.closest(".rail");
+      if (!rail || rail._banding) return;
+      const max = rail.scrollWidth - rail.clientWidth;
+      if (max <= 0) return;
+      const atStart = Math.abs(rail.scrollLeft) < 1;
+      const atEnd = Math.abs(rail.scrollLeft) >= max - 1;
+      if ((e.deltaX < 0 && !atStart) || (e.deltaX > 0 && !atEnd)) return;
+      rail._banding = true;
+      rail.animate(
+        [
+          { transform: "translateX(0)" },
+          { transform: "translateX(" + (e.deltaX < 0 ? 8 : -8) + "px)" },
+          { transform: "translateX(0)" },
+        ],
+        { duration: 320, easing: "cubic-bezier(.34,1.25,.5,1)" },
+      ).onfinish = () => (rail._banding = false);
+    },
+    { passive: true },
+  );
   document.addEventListener("change", (e) => {
     if (e.target.matches("[data-day]")) onDayTick(e.target);
   });
