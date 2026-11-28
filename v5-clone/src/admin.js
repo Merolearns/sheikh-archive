@@ -769,7 +769,9 @@
   function copyStaged(btn) {
     var el = $("#adm-staged-json");
     var text = el ? el.textContent : "";
-    function done() { if (btn) { btn.textContent = t("adm_copied"); setTimeout(function () { btn.textContent = t("adm_copy"); }, 1500); } }
+    // Feldman #1 (pulse to confirm success): the copy button swaps its
+    // label to "Copied" and pulses once, instead of a silent text swap.
+    function done() { if (btn) { btn.textContent = t("adm_copied"); if (!window.matchMedia || !matchMedia("(prefers-reduced-motion: reduce)").matches) btn.animate([{ transform: "scale(1)" }, { transform: "scale(1.07)" }, { transform: "scale(1)" }], { duration: 300, easing: "cubic-bezier(0,0,.2,1)" }); setTimeout(function () { btn.textContent = t("adm_copy"); }, 1500); } }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
     } else fallbackCopy(text, done);
