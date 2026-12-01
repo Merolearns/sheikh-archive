@@ -140,19 +140,25 @@ check(
     j.get("recitation") is True,
     f"recitation={j.get('recitation')!r}",
 )
-mp3 = (TR / "Preview/assets/recitation.mp3").read_bytes()
-s, h, b = req("/Preview/assets/recitation.mp3")
-check(
-    "GET recitation.mp3 audio/mpeg, exact bytes",
-    s == 200 and h["Content-Type"].startswith("audio/mpeg") and b == mp3,
-    f"{s} {h.get('Content-Type')} {len(b)} bytes (file {len(mp3)})",
-)
-s, h, b = req("/Preview/assets/recitation.mp3", headers={"Range": "bytes=1000-1999"})
-check(
-    "Range on recitation.mp3 -> 206",
-    s == 206 and b == mp3[1000:2000],
-    f"{s} {h.get('Content-Range')} {len(b)} bytes",
-)
+for name in (
+    "recitation-minshawi.mp3",
+    "recitation-abdulbasit.mp3",
+    "recitation-husary.mp3",
+    "recitation-mustafa.mp3",
+):
+    mp3 = (TR / "Preview/assets" / name).read_bytes()
+    s, h, b = req("/Preview/assets/" + name)
+    check(
+        f"GET {name} audio/mpeg, exact bytes",
+        s == 200 and h["Content-Type"].startswith("audio/mpeg") and b == mp3,
+        f"{s} {h.get('Content-Type')} {len(b)} bytes (file {len(mp3)})",
+    )
+    s, h, b = req("/Preview/assets/" + name, headers={"Range": "bytes=1000-1999"})
+    check(
+        f"Range on {name} -> 206",
+        s == 206 and b == mp3[1000:2000],
+        f"{s} {h.get('Content-Range')} {len(b)} bytes",
+    )
 s, h, b = req("/")
 check(
     "page carries the v4 edition and CATALOG_VERSION",
@@ -205,7 +211,7 @@ files = [x["file"] for b in books for x in b["parts"]]
 bad = []
 for f in files:
     if f.startswith("http"):
-        r = urllib.request.Request(f, method="HEAD")
+        r = urllib.request.Request(urllib.parse.quote(f, safe=":/%@"), method="HEAD")
         # The CDN drops some connections when ~100 HEADs arrive in a burst
         # (Nov 25 2026); a dropped connection is retried, an HTTP error is not.
         for attempt in range(3):

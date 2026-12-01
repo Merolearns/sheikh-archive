@@ -256,9 +256,9 @@ const G = "http://archive.test";
     src: document.querySelector("#recAudio").getAttribute("src"),
   }));
   check(
-    "recitation: controls shown, ready status, silent by default",
+    "recitation: controls shown, ready status names Minshawi, silent by default",
     !rec.ctlHidden &&
-      rec.status === "تلاوة الآية جاهزة." &&
+      rec.status === "جاهزة: سورة طه، الآية ١١٤، محمد صديق المنشاوي." &&
       rec.paused &&
       !rec.src,
     JSON.stringify(rec),
@@ -384,12 +384,12 @@ const G = "http://archive.test";
   await pg.waitForTimeout(2500);
   const r1 = await audio(pg);
   check(
-    "Enter plays the recitation",
+    "Enter plays the recitation (first visit: Minshawi)",
     !r1.paused &&
       r1.t > 0.5 &&
-      r1.src === "Preview/assets/recitation.mp3" &&
-      r1.dur > 20 &&
-      r1.dur < 22,
+      r1.src === "Preview/assets/recitation-minshawi.mp3" &&
+      r1.dur > 18 &&
+      r1.dur < 20,
     JSON.stringify(r1),
   );
   await pg.evaluate(
@@ -906,6 +906,14 @@ const G = "http://archive.test";
   pg = await page(browser);
   await pg.goto(G + "/?splash=0#/books");
   await pg.waitForTimeout(1500);
+  // The grid paints the first 100 cards; the rest load behind "Show more"
+  // (chunked renderer). 193 works now, so click through before counting.
+  await pg.evaluate(() => {
+    let btn;
+    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
+      btn.click();
+  });
+  await pg.waitForTimeout(300);
   const bl = await pg.evaluate(() => ({
     cards: document.querySelectorAll("#bkGrid .scard").length,
     // A card is identified by its displayed title + page count: the
@@ -920,18 +928,26 @@ const G = "http://archive.test";
     side: null,
   }));
   check(
-    "books: 98 works listed, no title+pages twice",
-    bl.cards === 98 && new Set(bl.titles).size === bl.titles.length,
+    "books: 193 works listed, no title+pages twice",
+    bl.cards === 193 && new Set(bl.titles).size === bl.titles.length,
     `cards=${bl.cards} unique=${new Set(bl.titles).size}`,
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
   await pg.waitForTimeout(800);
+  // Same chunked first paint as above: 133 English cards now, so click
+  // through before counting.
+  await pg.evaluate(() => {
+    let btn;
+    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
+      btn.click();
+  });
+  await pg.waitForTimeout(300);
   const en = await pg.evaluate(
     () => document.querySelectorAll("#bkGrid .scard").length,
   );
-  // English tab: 11 English books + 46 bilingual (ar-en) editions + b03,
-  // the Arabic Q and A book that carries an English title in the data.
-  check("books: language filter English", en === 58, "cards=" + en);
+  // English tab: 55 English books + 78 bilingual (ar-en) editions.
+  // (Nov 29, 2026: +38 English and +26 bilingual from the daily fetch.)
+  check("books: language filter English", en === 133, "cards=" + en);
   await pg.goto(G + "/?splash=0#/book/b01");
   await pg.waitForTimeout(1500);
   const d1 = await pg.evaluate(() =>
@@ -1097,6 +1113,13 @@ const G = "http://archive.test";
   // its detail page, and the English tab lists it.
   await pg.goto(G + "/?splash=0#/books");
   await pg.waitForTimeout(1000);
+  // Same chunked first paint as above: b85 sits past the first 100 cards.
+  await pg.evaluate(() => {
+    let btn;
+    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
+      btn.click();
+  });
+  await pg.waitForTimeout(300);
   const enBk = await pg.evaluate(() => ({
     b85: document.querySelector('[data-k="b85"] .stitle')?.textContent,
     b84: document.querySelector('[data-k="b84"] .stitle')?.textContent,
@@ -1122,12 +1145,19 @@ const G = "http://archive.test";
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
   await pg.waitForTimeout(1000);
+  // Same chunked first paint: 133 English cards now, click through first.
+  await pg.evaluate(() => {
+    let btn;
+    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
+      btn.click();
+  });
+  await pg.waitForTimeout(300);
   const enBkTab = await pg.evaluate(
     () => document.querySelectorAll("#bkGrid .scard").length,
   );
   check(
     "EN books: English tab lists the bilingual books",
-    enBkTab === 58,
+    enBkTab === 133,
     "cards=" + enBkTab,
   );
   await pg.context().close();
@@ -2609,6 +2639,297 @@ const G = "http://archive.test";
       before: tx6Before && tx6Before.slice(0, 60),
       after: tx6After && tx6After.slice(0, 80),
     }),
+  );
+  await pg.context().close();
+
+  // ---------- Reciter rotation (Dec 1 2026) ----------
+  // Ta Ha 20:114 rotates Minshawi, Abdul Basit, Husary, Mustafa across
+  // document opens. Selection advances once per open (stored next index
+  // in localStorage); Enter and sign-in consume it without double steps.
+  const REC_FILES = [
+    "Preview/assets/recitation-minshawi.mp3",
+    "Preview/assets/recitation-abdulbasit.mp3",
+    "Preview/assets/recitation-husary.mp3",
+    "Preview/assets/recitation-mustafa.mp3",
+  ];
+  const REC_DUR = [
+    [18, 20],
+    [21, 23],
+    [29, 31],
+    [15, 18],
+  ];
+  const recState = (p) =>
+    p.evaluate(() => {
+      const a = document.querySelector("#recAudio");
+      return {
+        src: a.getAttribute("src"),
+        paused: a.paused,
+        t: +a.currentTime.toFixed(2),
+        dur: +(a.duration || 0).toFixed(1),
+        status: document.querySelector("#recStatus").textContent,
+        next: localStorage.getItem("archive-v5-reciter"),
+        splashHidden: document.querySelector("#splash").hidden,
+      };
+    });
+  const recOk = (s, i) =>
+    s.src === REC_FILES[i] &&
+    !s.paused &&
+    s.t > 0.3 &&
+    s.dur > REC_DUR[i][0] &&
+    s.dur < REC_DUR[i][1];
+
+  // Five real opens in one persistent context cycle all four, then wrap.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(2500);
+  const rc1 = await recState(pg);
+  check(
+    "[rec] first open enters with Minshawi, stored next is 1",
+    recOk(rc1, 0) && rc1.next === "1" && rc1.status.includes("المنشاوي"),
+    JSON.stringify(rc1),
+  );
+  // Replay, end, and language switches keep the selected reciter.
+  await pg.click("#recReplay");
+  await pg.waitForTimeout(900);
+  const rc1b = await recState(pg);
+  await pg.evaluate(() => {
+    const a = document.querySelector("#recAudio");
+    a.currentTime = a.duration - 0.3;
+  });
+  await pg.waitForTimeout(1500);
+  const rc1c = await recState(pg);
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=en]").click(),
+  );
+  await pg.waitForTimeout(600);
+  const rc1d = await recState(pg);
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=ar]").click(),
+  );
+  await pg.waitForTimeout(600);
+  const rc1e = await recState(pg);
+  check(
+    "[rec] replay and track end keep Minshawi; status names him in EN then AR",
+    rc1b.src === REC_FILES[0] &&
+      rc1c.src === REC_FILES[0] &&
+      rc1c.paused &&
+      rc1d.status.includes("Mohamed Siddiq El-Minshawi") &&
+      rc1d.status.includes("Ta Ha 20:114") &&
+      rc1e.status.includes("محمد صديق المنشاوي"),
+    JSON.stringify({ rc1b, rc1c, rc1d, rc1e }),
+  );
+  // Same-session revisit (a ?splash=1 reload would replay the opening):
+  // opening skipped, selection advanced, play works.
+  await pg.goto(G + "/#/home");
+  await pg.waitForTimeout(1200);
+  const rc2pre = await recState(pg);
+  await pg.click("#recPlay");
+  await pg.waitForTimeout(1800);
+  const rc2 = await recState(pg);
+  check(
+    "[rec] same-session reload advances to Abdul Basit (ready status names him, play plays him)",
+    rc2pre.splashHidden &&
+      rc2pre.status.includes("عبد الباسط عبد الصمد") &&
+      recOk(rc2, 1) &&
+      rc2.next === "2",
+    JSON.stringify({ rc2pre, rc2 }),
+  );
+  // A new tab is a fresh visit: opening shows, Enter plays Husary.
+  const rtab = await pg.context().newPage();
+  await rtab.goto(G + "/");
+  await rtab.waitForTimeout(1200);
+  await rtab.click("#enterBtn");
+  await rtab.waitForTimeout(2500);
+  const rc3 = await recState(rtab);
+  check(
+    "[rec] new tab open advances to Husary",
+    recOk(rc3, 2) && rc3.next === "3" && rc3.status.includes("الحصري"),
+    JSON.stringify(rc3),
+  );
+  await rtab.reload();
+  await rtab.waitForTimeout(1200);
+  await rtab.click("#recPlay");
+  await rtab.waitForTimeout(1800);
+  const rc4 = await recState(rtab);
+  await rtab.reload();
+  await rtab.waitForTimeout(1200);
+  await rtab.click("#recPlay");
+  await rtab.waitForTimeout(1800);
+  const rc5 = await recState(rtab);
+  check(
+    "[rec] rotation continues to Mustafa, then wraps to Minshawi",
+    recOk(rc4, 3) &&
+      rc4.next === "0" &&
+      rc4.status.includes("مصطفى إسماعيل") &&
+      recOk(rc5, 0) &&
+      rc5.next === "1",
+    JSON.stringify({ rc4, rc5 }),
+  );
+  await pg.context().close();
+
+  // Escape enters silently and does not consume an extra step.
+  pg = await page(browser);
+  await pg.goto(G + "/");
+  await pg.waitForTimeout(900);
+  await pg.keyboard.press("Escape");
+  await pg.waitForTimeout(700);
+  const rcEsc = await recState(pg);
+  check(
+    "[rec] Escape enters silently (no playback, selection still Minshawi)",
+    rcEsc.splashHidden && rcEsc.paused && rcEsc.next === "1",
+    JSON.stringify(rcEsc),
+  );
+  await pg.context().close();
+
+  // Sign-in consumes the open's selection once; sign-out reload advances once.
+  pg = await page(browser);
+  await fakeAuth(pg, 200, {
+    access_token: "rec-token",
+    refresh_token: "rec-refresh",
+    expires_in: 3600,
+    user: { id: "u-rec" },
+  });
+  await pg.goto(G + "/");
+  await pg.click("#signinBtn");
+  await pg.fill("#lgEmail", "reader@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.click("#lgSubmit");
+  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, {
+    timeout: 5000,
+  });
+  await pg.waitForTimeout(2000);
+  const rcSi = await recState(pg);
+  await Promise.all([pg.waitForNavigation(), pg.click(".acct-chip button")]);
+  await pg.waitForTimeout(900);
+  await pg.click("#signinBtn");
+  await pg.fill("#lgEmail", "reader@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.click("#lgSubmit");
+  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, {
+    timeout: 5000,
+  });
+  await pg.waitForTimeout(2000);
+  const rcSi2 = await recState(pg);
+  check(
+    "[rec] sign-in consumes one selection (Minshawi); sign-out + sign-in lands on Abdul Basit, no double step",
+    recOk(rcSi, 0) && rcSi.next === "1" && recOk(rcSi2, 1) && rcSi2.next === "2",
+    JSON.stringify({ rcSi, rcSi2 }),
+  );
+  await pg.context().close();
+
+  // A failed sign-in advances nothing.
+  pg = await page(browser);
+  await fakeAuth(pg, 400, { error: "invalid_grant" });
+  await pg.goto(G + "/");
+  await pg.click("#signinBtn");
+  await pg.fill("#lgEmail", "reader@example.com");
+  await pg.fill("#lgPass", "wrong-pass");
+  await pg.click("#lgSubmit");
+  await pg.waitForTimeout(1200);
+  const rcFail = await recState(pg);
+  await pg.click("#lgBack");
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(2000);
+  const rcFail2 = await recState(pg);
+  check(
+    "[rec] failed sign-in advances nothing; guest entry still plays Minshawi",
+    !rcFail.splashHidden &&
+      rcFail.next === "1" &&
+      recOk(rcFail2, 0),
+    JSON.stringify({ rcFail, rcFail2 }),
+  );
+  await pg.context().close();
+
+  // A silent token refresh advances nothing beyond the open itself.
+  pg = await page(browser);
+  const rcCalls = await fakeAuth(pg, 200, {
+    access_token: "rec-token-2",
+    refresh_token: "rec-refresh-2",
+    expires_in: 3600,
+    token_type: "bearer",
+  });
+  await pg.goto(G + "/?splash=0#/home");
+  await seed(pg, {
+    "archive-v5-account": ACC({ expires_at: 1000 }),
+    "archive-v5-reciter": 2,
+  });
+  await seedSession(pg, ENTERED);
+  await pg.goto(G + "/#/home");
+  await pg.waitForTimeout(1500);
+  await pg.click("#recPlay");
+  await pg.waitForTimeout(1800);
+  const rcRef = await recState(pg);
+  check(
+    "[rec] silent refresh adds no step: open consumed stored 2 (Husary), stored next stays 3",
+    rcCalls.some((c) => /grant_type=refresh_token$/.test(c.url)) &&
+      recOk(rcRef, 2) &&
+      rcRef.next === "3",
+    JSON.stringify({ rcRef, calls: rcCalls.map((c) => c.url) }),
+  );
+  await pg.context().close();
+
+  // Invalid stored index and denied storage both fall back to Minshawi.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0#/home");
+  await seed(pg, { "archive-v5-reciter": "junk" });
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(2000);
+  const rcInv = await recState(pg);
+  check(
+    "[rec] invalid stored reciter index falls back to Minshawi without crashing",
+    recOk(rcInv, 0),
+    JSON.stringify(rcInv),
+  );
+  await pg.context().close();
+  pg = await page(browser);
+  await pg.addInitScript(() => {
+    const orig = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (k, v) {
+      if (k === "archive-v5-reciter") throw new Error("denied");
+      return orig.call(this, k, v);
+    };
+  });
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(2000);
+  const rcDen = await recState(pg);
+  check(
+    "[rec] denied reciter storage still plays Minshawi (persistence best-effort)",
+    recOk(rcDen, 0),
+    JSON.stringify(rcDen),
+  );
+  await pg.context().close();
+
+  // A blocked play attempt shows the blocked note; the next click plays.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0#/home");
+  await pg.waitForTimeout(900);
+  await pg.evaluate(() => {
+    window.__origPlay = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      return Promise.reject(new Error("blocked"));
+    };
+  });
+  await pg.click("#recPlay");
+  await pg.waitForTimeout(500);
+  const rcBlk = await recState(pg);
+  await pg.evaluate(() => {
+    HTMLMediaElement.prototype.play = window.__origPlay;
+  });
+  await pg.click("#recPlay");
+  await pg.waitForTimeout(1800);
+  const rcBlk2 = await recState(pg);
+  check(
+    "[rec] blocked play shows the blocked note; explicit play then plays Minshawi",
+    rcBlk.paused &&
+      rcBlk.status === "لم يبدأ التشغيل. اضغط تشغيل مرة أخرى." &&
+      recOk(rcBlk2, 0),
+    JSON.stringify({ rcBlk, rcBlk2 }),
   );
   await pg.context().close();
 

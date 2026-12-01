@@ -33,13 +33,36 @@ V5P = pathlib.Path(__file__).resolve().parent
 V4 = V5P.parent / "v4" / "build"
 SRC = V5P / "src"
 OUT = V5P / "build"
-RECITATION = (
-    pathlib.Path.home()
-    / "workspace/research_notes/islamic-archive-v4-improvements-20261029-0426/recitation.mp3"
+# The entry recitation (Ta Ha 20:114) rotates among four reciters.
+# Files live in src/assets/ so a clean clone builds from the repo alone.
+# Provenance and derivation notes: src/assets/RECITERS.md.
+# (file, sha256, seconds, tolerance)
+RECITERS = (
+    (
+        "recitation-minshawi.mp3",
+        "528850082b1d61bc088dc44fc65d6d9dc6048e94b10e22cfb42d694b5186c003",
+        18.94,
+        0.6,
+    ),
+    (
+        "recitation-abdulbasit.mp3",
+        "80aedff3a3a603b78aa8e3afdcd5cb30ce972580b7605ff8d49b7c97165c3a72",
+        22.07,
+        0.6,
+    ),
+    (
+        "recitation-husary.mp3",
+        "6e64627fdee182d7baa201448a18486e73c1e893715fab785ef722dfcec4f33f",
+        29.91,
+        0.6,
+    ),
+    (
+        "recitation-mustafa.mp3",
+        "4bc88d5154260984a583262cf412e7d12bc31b97ae56791e8883bc5b5046a9e9",
+        16.55,
+        0.6,
+    ),
 )
-if not RECITATION.exists():
-    # A clean clone has no home research folder; the repo holds a byte-identical copy.
-    RECITATION = V4 / "Preview" / "assets" / "recitation.mp3"
 PV = OUT / "Preview"
 LAUNCHERS = ("Start Archive - Windows.bat", "Start_Archive_-_macOS.command")
 # The single external host the prototype may reference: the YouTube
@@ -74,19 +97,57 @@ PLACEHOLDERS = (
 )
 
 
-def mp3_frames(b):
-    """Count MPEG-1 Layer III frames by walking frame headers, so a truncated or non-audio file fails."""
-    i = 10 + int.from_bytes(bytes(c & 0x7F for c in b[6:10]), "big") if b[:3] == b"ID3" else 0
+def _mp3_walk(b):
+    """Walk MPEG-1 Layer III frames. Returns (frame count, seconds).
+
+    Skips an ID3v2 tag (synchsafe size) and any padding before the first
+    frame, then requires consecutive frames: a truncated or non-audio
+    file stops the walk early and fails the caller's checks.
+    """
+    i = 0
+    if b[:3] == b"ID3" and len(b) >= 10:
+        i = 10 + (
+            ((b[6] & 0x7F) << 21)
+            | ((b[7] & 0x7F) << 14)
+            | ((b[8] & 0x7F) << 7)
+            | (b[9] & 0x7F)
+        )
+        if b[5] & 0x10:  # ID3v2 footer present
+            i += 10
     rates = (0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320)
     srs = (44100, 48000, 32000)
+
+    def header_at(j):
+        if j + 4 > len(b) or b[j] != 0xFF or (b[j + 1] & 0xFE) != 0xFA:
+            return None
+        br_i, sr_i = b[j + 2] >> 4, (b[j + 2] >> 2) & 3
+        if br_i == 0 or br_i == 15 or sr_i == 3:
+            return None
+        return rates[br_i], srs[sr_i], (b[j + 2] >> 1) & 1
+
+    while i + 4 <= len(b) and header_at(i) is None:
+        i += 1
     n = 0
-    while i + 4 <= len(b):
-        if b[i] != 0xFF or (b[i + 1] & 0xFE) != 0xFA:
+    seconds = 0.0
+    while True:
+        h = header_at(i)
+        if h is None:
             break
-        br, sr = rates[b[i + 2] >> 4], srs[(b[i + 2] >> 2) & 3]
-        i += 144000 * br // sr + ((b[i + 2] >> 1) & 1)
+        br, sr, pad = h
+        i += 144000 * br // sr + pad
         n += 1
-    return n
+        seconds += 1152 / sr
+    return n, seconds
+
+
+def mp3_frames(b):
+    """Count MPEG-1 Layer III frames by walking frame headers, so a truncated or non-audio file fails."""
+    return _mp3_walk(b)[0]
+
+
+def mp3_seconds(b):
+    """Duration from the frame walk: 1152 samples per MPEG-1 Layer III frame at each frame's own sample rate."""
+    return _mp3_walk(b)
 
 
 def data_literal(html):
@@ -304,6 +365,8 @@ def preview_bundle(pv, out):
         assert by_name[n].stat().st_size > 0, f"preview: book {n} empty"
     for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js)", html)):
         assert (new / ref).stat().st_size > 0, f"preview: {ref} missing or empty"
+    for name, _sha, _s, _tol in RECITERS:
+        assert (new / "assets" / name).stat().st_size > 0, f"preview: reciter file {name} missing or empty"
     if out.exists():
         shutil.rmtree(out)
     os.rename(new, out)
@@ -509,9 +572,27 @@ def main():
     (PV / "docs").mkdir(parents=True)
     shutil.copytree(SRC / "assets", PV / "assets")
     shutil.copy2(V4 / "Preview/archive_server.py", PV / "archive_server.py")
+    # The v4 server enables the Listen control when recitation.mp3 is
+    # present; the four rotating reciter files take its place.
+    server_py = (PV / "archive_server.py").read_text(encoding="utf-8")
+    old_status = (
+        '        payload["recitation"] = (\n'
+        '            ROOT / "Preview" / "assets" / "recitation.mp3"\n'
+        "        ).is_file()"
+    )
+    names = ", ".join(f'"{name}"' for name, _s, _sec, _t in RECITERS)
+    new_status = (
+        '        payload["recitation"] = all(\n'
+        '            (ROOT / "Preview" / "assets" / name).is_file()\n'
+        f"            for name in ({names})\n"
+        "        )"
+    )
+    assert server_py.count(old_status) == 1, "archive_server recitation check not found"
+    (PV / "archive_server.py").write_text(
+        server_py.replace(old_status, new_status), encoding="utf-8"
+    )
     for f in LAUNCHERS:
         shutil.copy2(V4 / f, OUT / f)
-    shutil.copy2(RECITATION, PV / "assets/recitation.mp3")
     shutil.copy2(V5P / "server-contract.md", PV / "docs/server-contract.md")
 
     catalog = (
@@ -603,10 +684,12 @@ def main():
 
     for f in LAUNCHERS:
         assert (OUT / f).read_bytes() == (V4 / f).read_bytes(), f"launcher differs: {f}"
-    assert (PV / "archive_server.py").read_bytes() == (
-        V4 / "Preview/archive_server.py"
-    ).read_bytes()
-    print("launchers and server byte-identical to v4")
+    assert (PV / "archive_server.py").read_text(encoding="utf-8") == (
+        (V4 / "Preview/archive_server.py").read_text(encoding="utf-8").replace(
+            old_status, new_status
+        )
+    )
+    print("launchers byte-identical to v4; server identical except the reciter status check")
 
     cfg_path = PV / "assets" / "supabase-config.json"
     if not cfg_path.exists():
@@ -638,12 +721,14 @@ def main():
         f"sheikh portrait present: {len(portrait)} bytes JPEG; supabase-config.json {cfg_state}"
     )
 
-    mp3 = (PV / "assets/recitation.mp3").read_bytes()
-    assert mp3 == RECITATION.read_bytes(), "recitation.mp3 differs from the licensed file"
-    frames = mp3_frames(mp3)
-    seconds = frames * 1152 / 44100
-    assert frames > 100 and 19 < seconds < 23, f"recitation.mp3: {frames} frames, {seconds:.1f}s"
-    print(f"recitation.mp3 present: {len(mp3)} bytes, {frames} MPEG frames, about {seconds:.1f}s")
+    for name, sha, want_s, tol in RECITERS:
+        mp3 = (PV / "assets" / name).read_bytes()
+        assert hashlib.sha256(mp3).hexdigest() == sha, f"{name} differs from the manifest file"
+        frames, seconds = mp3_seconds(mp3)
+        assert frames > 100 and abs(seconds - want_s) <= tol, (
+            f"{name}: {frames} frames, {seconds:.1f}s, want {want_s}s"
+        )
+        print(f"{name} present: {len(mp3)} bytes, {frames} MPEG frames, about {seconds:.1f}s")
 
     r = subprocess.run(
         ["node", "--check", str(SRC / "app.js")], capture_output=True, text=True

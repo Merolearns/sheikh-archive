@@ -227,8 +227,8 @@
       rec_unmute: "إلغاء الكتم",
       rec_vol: "مستوى الصوت",
       rec_none: "لا توجد تلاوة مرفقة في هذه النسخة.",
-      rec_ready: "تلاوة الآية جاهزة.",
-      rec_playing: "تُتلى الآن: سورة طه، الآية ١١٤",
+      rec_ready: "جاهزة: سورة طه، الآية ١١٤، {reciter}.",
+      rec_playing: "تُتلى الآن: سورة طه، الآية ١١٤، {reciter}",
       rec_blocked: "لم يبدأ التشغيل. اضغط تشغيل مرة أخرى.",
       foot_note: "كل شيء هنا يعمل من هذا الجهاز، بلا إنترنت وبلا تتبع.",
       hero_title: "مكتبة فضيلة الشيخ الدكتور مصطفى كامل",
@@ -444,7 +444,7 @@
         "تعمل المكتبة من مجلد على جهازك. لا حساب، ولا إعلانات، ولا تتبع. تقدمك ومحفوظاتك تبقى في هذا المتصفح على هذا الجهاز فقط.",
       ab_credit_t: "شكر وإسناد",
       ab_credit_p:
-        "الخطوط المستخدمة مفتوحة الترخيص (SIL Open Font License 1.1): Amiri Quran وAmiri للآية والعناوين، وNoto Sans Arabic للنصوص، وReem Kufi للشعار. تلاوة الآية ١١٤ من سورة طه بصوت القارئ عاقب عزيز (Aaqib Azeez)، عن ويكيميديا كومنز، وقد أهداها صاحبها إلى الملك العام بترخيص CC0 1.0.",
+        "الخطوط المستخدمة مفتوحة الترخيص (SIL Open Font License 1.1): Amiri Quran وAmiri للآية والعناوين، وNoto Sans Arabic للنصوص، وReem Kufi للشعار. تلاوة الآية ١١٤ من سورة طه تتناوب بين محمد صديق المنشاوي وعبد الباسط عبد الصمد ومحمود خليل الحصري ومصطفى إسماعيل، وتتغير مع كل زيارة. التسجيلات عن EveryAyah وmp3quran.net، وتفاصيل مصادرها في ملف RECITERS.md مع ملفات الموقع.",
       ab_details: "تفاصيل المكتبة",
       det_lessons: "الدروس في الفهرس",
       det_folder: "مجلد «videos»",
@@ -563,8 +563,8 @@
       rec_unmute: "Unmute",
       rec_vol: "Volume",
       rec_none: "Recitation is not included in this edition.",
-      rec_ready: "The verse recitation is ready.",
-      rec_playing: "Now reciting: Ta Ha 20:114",
+      rec_ready: "Ready: Ta Ha 20:114, {reciter}.",
+      rec_playing: "Now reciting: Ta Ha 20:114, {reciter}",
       rec_blocked: "Playback did not start. Press play again.",
       foot_note:
         "Everything here runs from this computer, with no internet and no tracking.",
@@ -789,7 +789,7 @@
         "The library runs from a folder on your computer. No account, no adverts, no tracking. Your progress and saved lessons stay in this browser on this computer only.",
       ab_credit_t: "Credits",
       ab_credit_p:
-        "All fonts are openly licensed (SIL Open Font License 1.1): Amiri Quran and Amiri for the verse and headings, Noto Sans Arabic for text, Reem Kufi for the emblem. Qur'an recitation by Aaqib Azeez, via Wikimedia Commons, dedicated to the public domain under CC0 1.0.",
+        "All fonts are openly licensed (SIL Open Font License 1.1): Amiri Quran and Amiri for the verse and headings, Noto Sans Arabic for text, Reem Kufi for the emblem. The recitation of Ta Ha 20:114 rotates among Mohamed Siddiq El-Minshawi, Abdul Basit Abdus-Samad, Mahmoud Khalil Al-Husary, and Mustafa Ismail, changing with each visit. Recordings via EveryAyah and mp3quran.net; source details are in RECITERS.md with the site files.",
       ab_details: "Library details",
       det_lessons: "Lessons in the catalogue",
       det_folder: "The “videos” folder",
@@ -1007,6 +1007,7 @@
     tx: "archive-v2-text-cache",
     vol: "archive-v2-rec-vol",
     mute: "archive-v2-rec-mute",
+    reciter: "archive-v5-reciter",
     calm: "archive-v3-calm",
     sort: "archive-v3-sort",
     days: "archive-v3-days",
@@ -4071,7 +4072,45 @@
   /* ---------- Recitation slot: silent by default, one audio manager ---------- */
   const Rec = (() => {
     const a = $("#recAudio");
-    const SRC = "Preview/assets/recitation.mp3";
+    // Four reciters of the same verse (Ta Ha 20:114), in the owner's
+    // order. Each fresh open selects the stored next reciter and stores
+    // the one after it, so visits rotate Minshawi, Abdul Basit, Husary,
+    // Mustafa, then wrap. Recording sources: src/assets/RECITERS.md.
+    const RECITERS = [
+      {
+        src: "Preview/assets/recitation-minshawi.mp3",
+        ar: "محمد صديق المنشاوي",
+        en: "Mohamed Siddiq El-Minshawi",
+      },
+      {
+        src: "Preview/assets/recitation-abdulbasit.mp3",
+        ar: "عبد الباسط عبد الصمد",
+        en: "Abdul Basit Abdus-Samad",
+      },
+      {
+        src: "Preview/assets/recitation-husary.mp3",
+        ar: "محمود خليل الحصري",
+        en: "Mahmoud Khalil Al-Husary",
+      },
+      {
+        src: "Preview/assets/recitation-mustafa.mp3",
+        ar: "مصطفى إسماعيل",
+        en: "Mustafa Ismail",
+      },
+    ];
+    const normIdx = (v) => {
+      const n = Math.floor(+v);
+      return Number.isFinite(n)
+        ? ((n % RECITERS.length) + RECITERS.length) % RECITERS.length
+        : 0;
+    };
+    // Selection happens once per document open, even when the opening is
+    // skipped on a same-session reload. Denied storage keeps Minshawi.
+    let sel = normIdx(load(K.reciter, 0));
+    store(K.reciter, (sel + 1) % RECITERS.length);
+    let consumed = false;
+    const recName = () =>
+      st.lang === "ar" ? RECITERS[sel].ar : RECITERS[sel].en;
     let avail = false,
       known = false,
       wanted = false,
@@ -4099,7 +4138,12 @@
       $("#recVol").setAttribute("aria-label", t("rec_vol"));
       $("#recVol").value = a.volume;
       const s = $("#recStatus");
-      s.textContent = t(avail && !a.paused ? "rec_playing" : statusKey);
+      s.textContent =
+        avail && !a.paused
+          ? t("rec_playing", { reciter: recName() })
+          : statusKey === "rec_ready"
+            ? t("rec_ready", { reciter: recName() })
+            : t(statusKey);
       s.setAttribute("lang", st.lang);
       s.setAttribute("dir", st.lang === "ar" ? "rtl" : "ltr");
     }
@@ -4108,7 +4152,8 @@
       if (!known) wanted = true;
       if (!avail) return;
       if (cur && cur.video) cur.video.pause(); // never overlap lesson audio
-      if (!a.getAttribute("src")) a.src = SRC;
+      const want = RECITERS[sel].src;
+      if (a.getAttribute("src") !== want) a.src = want;
       if (fromStart) a.currentTime = 0;
       const pr = a.play();
       if (pr && pr.catch)
@@ -4124,6 +4169,28 @@
         a.currentTime = 0;
       } catch (_) {}
       ui();
+    }
+    function enterPlay() {
+      consumed = true;
+      play(true);
+    }
+    function advance() {
+      const wasPlaying = !a.paused;
+      sel = normIdx(load(K.reciter, sel + 1));
+      store(K.reciter, (sel + 1) % RECITERS.length);
+      if (wasPlaying) a.pause();
+      a.src = RECITERS[sel].src;
+      try {
+        a.currentTime = 0;
+      } catch (_) {}
+      ui();
+      if (wasPlaying) play(true);
+    }
+    function onSignIn() {
+      // The opening-page sign-in consumes this document's selection
+      // once; a later sign-in in an entered document rotates once.
+      if (consumed) advance();
+      else consumed = true;
     }
     a.addEventListener("play", ui);
     a.addEventListener("pause", ui);
@@ -4159,7 +4226,7 @@
         ui();
         paintBanner();
       });
-    return { play, stop, ui };
+    return { play, stop, ui, enterPlay, onSignIn };
   })();
 
   /* ---------- Chrome: language, theme, calm motion ---------- */
@@ -4534,7 +4601,7 @@
         },
         calm() ? 0 : 520,
       );
-      if (withVerse) Rec.play(true);
+      if (withVerse) Rec.enterPlay();
       else Rec.stop();
       $("#main").focus({ preventScroll: true });
     };
@@ -4799,6 +4866,7 @@
               expires_at: Math.floor(Date.now() / 1000) + (d.expires_in || 0),
             });
             recordProfile(cfg, d, email);
+            Rec.onSignIn();
             enter(true);
             return;
           }
@@ -4920,6 +4988,7 @@
               expires_at: Math.floor(Date.now() / 1000) + (d.expires_in || 0),
             });
             recordProfile(cfg, d, email);
+            Rec.onSignIn();
             enter(true);
             return;
           }
