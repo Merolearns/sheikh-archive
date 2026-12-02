@@ -1092,7 +1092,7 @@ html.calm .tx-bar{transition:none}
         <button class="icon-btn" type="button" id="recPlay"><svg class="i"><use href="#i-play"/></svg></button>
         <button class="icon-btn" type="button" id="recReplay"><svg class="i"><use href="#i-replay"/></svg></button>
         <button class="icon-btn" type="button" id="recMute"><svg class="i"><use href="#i-vol"/></svg></button>
-        <input type="range" id="recVol" min="0" max="1" step="0.05" value="0.8">
+        <input type="range" id="recVol" min="0" max="1" step="0.05" value="0.2">
       </span>
       <span class="rec-status" id="recStatus" role="status"></span>
     </div>
@@ -3212,7 +3212,7 @@ html.calm .tx-bar{transition:none}
     theme: "archive-v2-theme",
     path: "archive-v2-path",
     tx: "archive-v2-text-cache",
-    vol: "archive-v2-rec-vol",
+    vol: "archive-v5-rec-vol",
     mute: "archive-v2-rec-mute",
     reciter: "archive-v5-reciter",
     calm: "archive-v3-calm",
@@ -6322,7 +6322,14 @@ html.calm .tx-bar{transition:none}
       known = false,
       wanted = false,
       statusKey = "rec_none";
-    a.volume = +load(K.vol, 0.8);
+    // The recitation opens quiet (20%) so a shared link never starts
+    // loud; the listener raises it with the slider, and that choice
+    // persists under the v5 key. A stored value that is not a finite
+    // number falls back to 0.2: assigning NaN or an out-of-range
+    // number to a.volume throws and would kill the player.
+    const vol0 = load(K.vol, 0.2);
+    a.volume =
+      typeof vol0 === "number" && vol0 >= 0 && vol0 <= 1 ? vol0 : 0.2;
     a.muted = !!load(K.mute, false);
     function ui() {
       // never offer what does not exist: the controls appear only when a recording is present
