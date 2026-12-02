@@ -1005,7 +1005,7 @@
     theme: "archive-v2-theme",
     path: "archive-v2-path",
     tx: "archive-v2-text-cache",
-    vol: "archive-v2-rec-vol",
+    vol: "archive-v5-rec-vol",
     mute: "archive-v2-rec-mute",
     reciter: "archive-v5-reciter",
     calm: "archive-v3-calm",
@@ -4115,7 +4115,14 @@
       known = false,
       wanted = false,
       statusKey = "rec_none";
-    a.volume = +load(K.vol, 0.8);
+    // The recitation opens quiet (20%) so a shared link never starts
+    // loud; the listener raises it with the slider, and that choice
+    // persists under the v5 key. A stored value that is not a finite
+    // number falls back to 0.2: assigning NaN or an out-of-range
+    // number to a.volume throws and would kill the player.
+    const vol0 = load(K.vol, 0.2);
+    a.volume =
+      typeof vol0 === "number" && vol0 >= 0 && vol0 <= 1 ? vol0 : 0.2;
     a.muted = !!load(K.mute, false);
     function ui() {
       // never offer what does not exist: the controls appear only when a recording is present

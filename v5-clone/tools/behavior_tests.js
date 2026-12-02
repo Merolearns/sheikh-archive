@@ -2933,6 +2933,156 @@ const G = "http://archive.test";
   );
   await pg.context().close();
 
+  // ---------- Recitation volume (Dec 1 2026) ----------
+  // The recitation opens quiet at 20% so a shared link never starts
+  // loud. The slider raises it and that choice persists under the v5
+  // key; loud-era values under the old v2 key are ignored; a stored
+  // value that is not a number in [0,1] falls back to 0.2 (assigning
+  // NaN or an out-of-range number to a.volume throws). Mute persists
+  // under its own untouched key.
+  const volState = (p) =>
+    p.evaluate(() => {
+      const a = document.querySelector("#recAudio");
+      return {
+        vol: a.volume,
+        muted: a.muted,
+        paused: a.paused,
+        t: +a.currentTime.toFixed(2),
+        slider: document.querySelector("#recVol").value,
+        stored: localStorage.getItem("archive-v5-rec-vol"),
+        storedMute: localStorage.getItem("archive-v2-rec-mute"),
+      };
+    });
+  const volOk = (s, v) =>
+    Math.abs(s.vol - v) < 0.001 &&
+    Math.abs(parseFloat(s.slider) - v) < 0.001 &&
+    !s.paused &&
+    s.t > 0.3;
+  // Poll for the expected player state instead of assuming a fixed
+  // wait is enough: under VM load playback can start seconds late,
+  // and a single early read flakes. The assertions stay the same;
+  // a state that never arrives still fails, with the last read as
+  // the detail.
+  const volWait = async (p, pred, ms = 20000) => {
+    const t0 = Date.now();
+    let s = await volState(p);
+    while (!pred(s) && Date.now() - t0 < ms) {
+      await p.waitForTimeout(250);
+      s = await volState(p);
+    }
+    return s;
+  };
+
+  // A fresh open plays at 20% with the slider showing 0.2.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  const vl1 = await volWait(pg, (s) => volOk(s, 0.2));
+  check(
+    "[vol] fresh open plays at 20% volume, slider at 0.2",
+    volOk(vl1, 0.2) && !vl1.muted,
+    JSON.stringify(vl1),
+  );
+  // Raising the slider stores the choice; the next open keeps it.
+  // A real drag fires many input events; re-dispatch a bounded
+  // number of times while polling, so a dispatch lost to a busy
+  // renderer under load does not flake the check. If the app truly
+  // never stored, every dispatch misses and the check still fails.
+  let vl2 = null;
+  for (let i = 0; i < 4 && !(vl2 && vl2.stored === "0.65"); i++) {
+    await pg.evaluate(() => {
+      const el = document.querySelector("#recVol");
+      el.value = "0.65";
+      el.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    vl2 = await volWait(
+      pg,
+      (s) => s.stored === "0.65" && volOk(s, 0.65),
+      4000,
+    );
+  }
+  await pg.goto(G + "/?splash=0#/home");
+  await pg.waitForTimeout(1200);
+  await pg.click("#recPlay");
+  const vl3 = await volWait(pg, (s) => volOk(s, 0.65));
+  check(
+    "[vol] raising the slider to 65% sticks across opens",
+    volOk(vl2, 0.65) && vl2.stored === "0.65" && volOk(vl3, 0.65),
+    JSON.stringify({ vl2, vl3 }),
+  );
+  await pg.context().close();
+
+  // Seed tests write storage before the first navigation (an init
+  // script), modelling a returning visitor whose storage already
+  // holds the value. Seeding between two gotos races the second
+  // document's init under load; the init script cannot race.
+  const seedFirst = (p, items) =>
+    p.addInitScript((o) => {
+      for (const [k, v] of Object.entries(o))
+        localStorage.setItem(k, JSON.stringify(v));
+    }, items);
+
+  // A loud-era volume under the old v2 key no longer applies.
+  pg = await page(browser);
+  await seedFirst(pg, { "archive-v2-rec-vol": 0.9 });
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  const vl4 = await volWait(pg, (s) => volOk(s, 0.2));
+  check(
+    "[vol] loud-era stored volume (old key 0.9) is ignored; opens at 20%",
+    volOk(vl4, 0.2),
+    JSON.stringify(vl4),
+  );
+  await pg.context().close();
+
+  // Invalid stored volumes fall back to 20% without breaking playback.
+  pg = await page(browser);
+  await seedFirst(pg, { "archive-v5-rec-vol": "junk" });
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  const vl5 = await volWait(pg, (s) => volOk(s, 0.2));
+  check(
+    "[vol] junk stored volume falls back to 20% and still plays",
+    volOk(vl5, 0.2),
+    JSON.stringify(vl5),
+  );
+  await pg.context().close();
+  pg = await page(browser);
+  await seedFirst(pg, { "archive-v5-rec-vol": 2 });
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  const vl6 = await volWait(pg, (s) => volOk(s, 0.2));
+  check(
+    "[vol] out-of-range stored volume (2) falls back to 20%, not full volume",
+    volOk(vl6, 0.2),
+    JSON.stringify(vl6),
+  );
+  await pg.context().close();
+
+  // A stored mute still applies, over the quiet 20% level.
+  pg = await page(browser);
+  await seedFirst(pg, { "archive-v2-rec-mute": true });
+  await pg.goto(G + "/?splash=1");
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  const vl7 = await volWait(pg, (s) => s.muted && volOk(s, 0.2));
+  await pg.click("#recMute");
+  const vl8 = await volWait(
+    pg,
+    (s) => !s.muted && s.storedMute === "false" && volOk(s, 0.2),
+  );
+  check(
+    "[vol] stored mute still applies at 20%; unmute keeps 20% and stores false",
+    volOk(vl7, 0.2) && vl7.muted && volOk(vl8, 0.2) && !vl8.muted &&
+      vl8.storedMute === "false",
+    JSON.stringify({ vl7, vl8 }),
+  );
+  await pg.context().close();
+
   await browser.close();
   console.log("FAILURES:", fails);
   process.exit(fails ? 1 : 0);
