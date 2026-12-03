@@ -145,6 +145,7 @@ for name in (
     "recitation-abdulbasit.mp3",
     "recitation-husary.mp3",
     "recitation-mustafa.mp3",
+    "recitation-hassansaleh.mp3",
 ):
     mp3 = (TR / "Preview/assets" / name).read_bytes()
     s, h, b = req("/Preview/assets/" + name)

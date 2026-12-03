@@ -33,7 +33,7 @@ V5P = pathlib.Path(__file__).resolve().parent
 V4 = V5P.parent / "v4" / "build"
 SRC = V5P / "src"
 OUT = V5P / "build"
-# The entry recitation (Ta Ha 20:114) rotates among four reciters.
+# The entry recitation (Ta Ha 20:114) rotates among five reciters.
 # Files live in src/assets/ so a clean clone builds from the repo alone.
 # Provenance and derivation notes: src/assets/RECITERS.md.
 # (file, sha256, seconds, tolerance)
@@ -60,6 +60,12 @@ RECITERS = (
         "recitation-mustafa.mp3",
         "4bc88d5154260984a583262cf412e7d12bc31b97ae56791e8883bc5b5046a9e9",
         16.55,
+        0.6,
+    ),
+    (
+        "recitation-hassansaleh.mp3",
+        "4cf86c8156528b5d5bc5bf7c17edbe4e5cf5fb696174c87ba31c855335ce59b0",
+        19.82,
         0.6,
     ),
 )

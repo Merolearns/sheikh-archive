@@ -444,7 +444,7 @@
         "تعمل المكتبة من مجلد على جهازك. لا حساب، ولا إعلانات، ولا تتبع. تقدمك ومحفوظاتك تبقى في هذا المتصفح على هذا الجهاز فقط.",
       ab_credit_t: "شكر وإسناد",
       ab_credit_p:
-        "الخطوط المستخدمة مفتوحة الترخيص (SIL Open Font License 1.1): Amiri Quran وAmiri للآية والعناوين، وNoto Sans Arabic للنصوص، وReem Kufi للشعار. تلاوة الآية ١١٤ من سورة طه تتناوب بين محمد صديق المنشاوي وعبد الباسط عبد الصمد ومحمود خليل الحصري ومصطفى إسماعيل، وتتغير مع كل زيارة. التسجيلات عن EveryAyah وmp3quran.net، وتفاصيل مصادرها في ملف RECITERS.md مع ملفات الموقع.",
+        "الخطوط المستخدمة مفتوحة الترخيص (SIL Open Font License 1.1): Amiri Quran وAmiri للآية والعناوين، وNoto Sans Arabic للنصوص، وReem Kufi للشعار. تلاوة الآية ١١٤ من سورة طه تتناوب بين محمد صديق المنشاوي وعبد الباسط عبد الصمد ومحمود خليل الحصري ومصطفى إسماعيل وحسن صالح، وتتغير مع كل زيارة. التسجيلات عن EveryAyah وmp3quran.net، وتفاصيل مصادرها في ملف RECITERS.md مع ملفات الموقع.",
       ab_details: "تفاصيل المكتبة",
       det_lessons: "الدروس في الفهرس",
       det_folder: "مجلد «videos»",
@@ -789,7 +789,7 @@
         "The library runs from a folder on your computer. No account, no adverts, no tracking. Your progress and saved lessons stay in this browser on this computer only.",
       ab_credit_t: "Credits",
       ab_credit_p:
-        "All fonts are openly licensed (SIL Open Font License 1.1): Amiri Quran and Amiri for the verse and headings, Noto Sans Arabic for text, Reem Kufi for the emblem. The recitation of Ta Ha 20:114 rotates among Mohamed Siddiq El-Minshawi, Abdul Basit Abdus-Samad, Mahmoud Khalil Al-Husary, and Mustafa Ismail, changing with each visit. Recordings via EveryAyah and mp3quran.net; source details are in RECITERS.md with the site files.",
+        "All fonts are openly licensed (SIL Open Font License 1.1): Amiri Quran and Amiri for the verse and headings, Noto Sans Arabic for text, Reem Kufi for the emblem. The recitation of Ta Ha 20:114 rotates among Mohamed Siddiq El-Minshawi, Abdul Basit Abdus-Samad, Mahmoud Khalil Al-Husary, Mustafa Ismail, and Hassan Saleh, changing with each visit. Recordings via EveryAyah and mp3quran.net; source details are in RECITERS.md with the site files.",
       ab_details: "Library details",
       det_lessons: "Lessons in the catalogue",
       det_folder: "The “videos” folder",
@@ -4072,10 +4072,10 @@
   /* ---------- Recitation slot: silent by default, one audio manager ---------- */
   const Rec = (() => {
     const a = $("#recAudio");
-    // Four reciters of the same verse (Ta Ha 20:114), in the owner's
+    // Five reciters of the same verse (Ta Ha 20:114), in the owner's
     // order. Each fresh open selects the stored next reciter and stores
     // the one after it, so visits rotate Minshawi, Abdul Basit, Husary,
-    // Mustafa, then wrap. Recording sources: src/assets/RECITERS.md.
+    // Mustafa, Hassan Saleh, then wrap. Recording sources: src/assets/RECITERS.md.
     const RECITERS = [
       {
         src: "Preview/assets/recitation-minshawi.mp3",
@@ -4096,6 +4096,11 @@
         src: "Preview/assets/recitation-mustafa.mp3",
         ar: "مصطفى إسماعيل",
         en: "Mustafa Ismail",
+      },
+      {
+        src: "Preview/assets/recitation-hassansaleh.mp3",
+        ar: "حسن صالح",
+        en: "Hassan Saleh",
       },
     ];
     const normIdx = (v) => {

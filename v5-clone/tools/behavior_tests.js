@@ -2642,21 +2642,24 @@ const G = "http://archive.test";
   );
   await pg.context().close();
 
-  // ---------- Reciter rotation (Dec 1 2026) ----------
-  // Ta Ha 20:114 rotates Minshawi, Abdul Basit, Husary, Mustafa across
-  // document opens. Selection advances once per open (stored next index
-  // in localStorage); Enter and sign-in consume it without double steps.
+  // ---------- Reciter rotation (Dec 1 2026; Hassan Saleh added Dec 2) ----------
+  // Ta Ha 20:114 rotates Minshawi, Abdul Basit, Husary, Mustafa,
+  // Hassan Saleh across document opens. Selection advances once per
+  // open (stored next index in localStorage); Enter and sign-in
+  // consume it without double steps.
   const REC_FILES = [
     "Preview/assets/recitation-minshawi.mp3",
     "Preview/assets/recitation-abdulbasit.mp3",
     "Preview/assets/recitation-husary.mp3",
     "Preview/assets/recitation-mustafa.mp3",
+    "Preview/assets/recitation-hassansaleh.mp3",
   ];
   const REC_DUR = [
     [18, 20],
     [21, 23],
     [29, 31],
     [15, 18],
+    [19, 21],
   ];
   const recState = (p) =>
     p.evaluate(() => {
@@ -2678,7 +2681,8 @@ const G = "http://archive.test";
     s.dur > REC_DUR[i][0] &&
     s.dur < REC_DUR[i][1];
 
-  // Five real opens in one persistent context cycle all four, then wrap.
+  // Five real opens in one persistent context cycle the first four;
+  // the sequence below continues through Hassan Saleh and wraps.
   pg = await page(browser);
   await pg.goto(G + "/?splash=1");
   await pg.waitForTimeout(1200);
@@ -2758,14 +2762,22 @@ const G = "http://archive.test";
   await rtab.click("#recPlay");
   await rtab.waitForTimeout(1800);
   const rc5 = await recState(rtab);
+  await rtab.reload();
+  await rtab.waitForTimeout(1200);
+  await rtab.click("#recPlay");
+  await rtab.waitForTimeout(1800);
+  const rc6 = await recState(rtab);
   check(
-    "[rec] rotation continues to Mustafa, then wraps to Minshawi",
+    "[rec] rotation continues to Mustafa, then Hassan Saleh, then wraps to Minshawi",
     recOk(rc4, 3) &&
-      rc4.next === "0" &&
+      rc4.next === "4" &&
       rc4.status.includes("مصطفى إسماعيل") &&
-      recOk(rc5, 0) &&
-      rc5.next === "1",
-    JSON.stringify({ rc4, rc5 }),
+      recOk(rc5, 4) &&
+      rc5.next === "0" &&
+      rc5.status.includes("حسن صالح") &&
+      recOk(rc6, 0) &&
+      rc6.next === "1",
+    JSON.stringify({ rc4, rc5, rc6 }),
   );
   await pg.context().close();
 

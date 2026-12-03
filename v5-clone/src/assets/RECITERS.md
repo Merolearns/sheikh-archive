@@ -1,13 +1,15 @@
 # Entry recitation recordings: Ta Ha 20:114
 
-The site plays one verse, Ta Ha 20:114, when a visitor enters. Four
+The site plays one verse, Ta Ha 20:114, when a visitor enters. Five
 recordings rotate visit to visit, in this order: Mohamed Siddiq
 El-Minshawi, Abdul Basit Abdus-Samad, Mahmoud Khalil Al-Husary,
-Mustafa Ismail. All four are murattal recitations of the complete
-ayah, verified by transcription (faster-whisper, Arabic) on
-2026-12-01: each file contains the full ayah and nothing else.
+Mustafa Ismail, Hassan Saleh. All five are murattal recitations of
+the complete ayah, verified by transcription (faster-whisper,
+Arabic): each file contains the full ayah and nothing else. The
+first four were verified on 2026-12-01; Hassan Saleh on 2026-12-02.
 
-Retrieved 2026-12-01. Loudness matched with two-pass ffmpeg loudnorm
+The first four retrieved 2026-12-01; Hassan Saleh retrieved
+2026-12-02. Loudness matched with two-pass ffmpeg loudnorm
 (I=-16 LUFS, TP=-1.5 dB, LRA=11, linear) and re-encoded; durations
 below are the shipped files.
 
@@ -50,6 +52,20 @@ below are the shipped files.
   loudness-matched and re-encoded as above.
 - Shipped: 266013 bytes, 16.55 s, 128 kbps
 - SHA-256: 4bc88d5154260984a583262cf412e7d12bc31b97ae56791e8883bc5b5046a9e9
+
+## recitation-hassansaleh.mp3
+
+- Reciter: Hassan Saleh (murattal)
+- Source: https://cdn.mp3quran.net/audio/hassan-saleh/r1/020.mp3
+  (full surah 20, mp3quran.net reciter 286, murattal moshaf 299)
+- Derivation: ayah 114 segment cut at 970.80 s to 990.62 s of the
+  surah file. Boundaries from the mp3quran ayat_timing for read 299
+  (ayah 114 at 966.88 s to 990.02 s) refined with whisper word
+  alignment (ayah 114 words at 970.54 s to 990.52 s) and a waveform
+  energy profile (pause midpoints 970.80 s and 990.62 s), then
+  loudness-matched and re-encoded as above. Retrieved 2026-12-02.
+- Shipped: 318327 bytes, 19.82 s, 128 kbps
+- SHA-256: 4cf86c8156528b5d5bc5bf7c17edbe4e5cf5fb696174c87ba31c855335ce59b0
 
 ## Licensing note
 
