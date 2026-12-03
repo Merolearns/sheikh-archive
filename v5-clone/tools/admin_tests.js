@@ -57,7 +57,7 @@ async function page(browser, email, rewrite) {
     });
     let body = r.method() === "HEAD" ? "" : Buffer.from(await res.arrayBuffer());
     const headers = Object.fromEntries(res.headers);
-    if (rewrite && /text\/html/.test(headers["content-type"] || "")) {
+    if (rewrite && res.status === 200 && /text\/html/.test(headers["content-type"] || "")) {
       body = rewrite(body.toString("utf8"));
       delete headers["content-length"];
     }
@@ -115,7 +115,7 @@ const G = "http://archive.test";
   );
   await pg.context().close();
 
-  // 3. Admin: link appears, page renders, 98 books, book-06 at 32 pages,
+  // 3. Admin: link appears, page renders, 193 books, book-06 at 32 pages,
   // book-38 held with no author shown
   pg = await page(browser, ADMIN);
   await pg.goto(G + "/?splash=0#/admin");
@@ -138,8 +138,8 @@ const G = "http://archive.test";
     };
   });
   check(
-    "admin: link present, page renders, 98 books listed",
-    a1.link && a1.adminOn && a1.books === 98,
+    "admin: link present, page renders, 193 books listed",
+    a1.link && a1.adminOn && a1.books === 193,
     `link=${a1.link} books=${a1.books}`,
   );
   // The page-count cell, not the whole row: the row also shows the committed

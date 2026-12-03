@@ -100,12 +100,12 @@
     "source": "catalog-reconciled.json DATA.playlists IDs"
   },
   "reconciled_video_ids": {
-    "value": 3977,
+    "value": 4008,
     "unit": "unique video IDs",
     "source": "catalog-reconciled.json DATA.videos IDs"
   },
   "reconciled_entries": {
-    "value": 4320,
+    "value": 4376,
     "unit": "playlist occurrences",
     "source": "catalog-reconciled.json DATA.playlists item lists and count fields"
   }

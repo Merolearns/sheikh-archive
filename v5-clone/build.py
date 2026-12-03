@@ -177,6 +177,47 @@ def strip_title_en(obj):
     return obj
 
 
+def catalog_minus_ledger(base, ledger):
+    """The catalog with every YouTube-sync addition removed.
+
+    The sync (tools/yt_sync.py, standing rule Dec 2, 2026) grows the
+    catalog as the Sheikh uploads; audit/yt-sync-ledger.json records
+    each addition. Removing them must reproduce the v4-era core
+    exactly, so the catalog can only ever grow by recorded additions
+    and never drift silently.
+    """
+    led_videos = set(ledger.get("videos", {}))
+    led_playlists = set(ledger.get("playlists", {}))
+    led_memberships = {
+        vid: set(pids) for vid, pids in ledger.get("memberships", {}).items()
+    }
+    out = {"playlists": [], "videos": []}
+    for p in base["playlists"]:
+        if p["id"] in led_playlists:
+            continue
+        q = dict(p)
+        q["items"] = [
+            it
+            for it in p["items"]
+            if it["id"] not in led_videos
+            and p["id"] not in led_memberships.get(it["id"], set())
+        ]
+        q["count"] = len(q["items"])
+        out["playlists"].append(q)
+    for v in base["videos"]:
+        if v["id"] in led_videos:
+            continue
+        w = dict(v)
+        w["playlistIds"] = [
+            pid
+            for pid in v["playlistIds"]
+            if pid not in led_playlists
+            and pid not in led_memberships.get(v["id"], set())
+        ]
+        out["videos"].append(w)
+    return out
+
+
 def admin_overrides():
     """The admin page's committed overrides (src/admin-overrides.json)."""
     ov = json.loads((SRC / "admin-overrides.json").read_text(encoding="utf-8"))
@@ -556,10 +597,33 @@ def main():
     base, literal = data_literal(rec_text)
     v4_html = (V4 / "Preview/archive.html").read_text(encoding="utf-8")
     v4_base, _ = data_literal(v4_html)
-    assert strip_title_en(base) == strip_title_en(v4_base), (
-        "reconciled DATA differs from v4 DATA outside titleEn"
+    ledger_path = V5P / "audit" / "yt-sync-ledger.json"
+    ledger = (
+        json.loads(ledger_path.read_text(encoding="utf-8"))
+        if ledger_path.exists()
+        else {"videos": {}, "playlists": {}, "memberships": {}}
     )
+    cat_video_ids = {v["id"] for v in base["videos"]}
+    cat_playlist_ids = {p["id"] for p in base["playlists"]}
+    assert set(ledger.get("videos", {})) <= cat_video_ids, (
+        "yt-sync ledger names videos missing from the catalog"
+    )
+    assert set(ledger.get("playlists", {})) <= cat_playlist_ids, (
+        "yt-sync ledger names playlists missing from the catalog"
+    )
+    assert strip_title_en(catalog_minus_ledger(base, ledger)) == strip_title_en(
+        v4_base
+    ), "reconciled DATA differs from v4 DATA outside titleEn and recorded sync additions"
     counts = json.loads((V5P / "audit" / "counts.json").read_text(encoding="utf-8"))
+    assert counts["reconciled_video_ids"]["value"] == len(base["videos"]), (
+        "counts.json reconciled_video_ids is stale against the catalog"
+    )
+    assert counts["reconciled_playlists"]["value"] == len(base["playlists"]), (
+        "counts.json reconciled_playlists is stale against the catalog"
+    )
+    assert counts["reconciled_entries"]["value"] == sum(
+        len(p["items"]) for p in base["playlists"]
+    ), "counts.json reconciled_entries is stale against the catalog"
     n_videos = counts["reconciled_video_ids"]["value"]
     n_playlists = counts["reconciled_playlists"]["value"]
     n_entries = counts["reconciled_entries"]["value"]
@@ -632,13 +696,13 @@ def main():
         assert len(built["videos"]) == n_videos and len(built["playlists"]) == n_playlists
         assert sum(len(p["items"]) for p in built["playlists"]) == n_entries
     print(
-        f"catalog from audit/catalog-reconciled.js (deep-equal to v4 except titleEn, version {version}): {n_videos} media entries, {n_playlists} playlists, {n_entries} memberships"
+        f"catalog from audit/catalog-reconciled.js (v4 core deep-equal except titleEn, plus {len(ledger.get('videos', {}))} sync-added videos, version {version}): {n_videos} media entries, {n_playlists} playlists, {n_entries} memberships"
     )
 
     ids = {v["id"] for v in base["videos"]}
     pls = {p["id"] for p in base["playlists"]}
     cur = json.loads((SRC / "content.json").read_text(encoding="utf-8"))
-    assert set(cur["pillars"]) == pls, "pillar map must cover exactly the 71 playlists"
+    assert set(cur["pillars"]) == pls, "pillar map must cover exactly the catalog playlists"
     assert len(cur["days"]) == 40 and all(
         i in ids for d in cur["days"] for i in d["ids"]
     )

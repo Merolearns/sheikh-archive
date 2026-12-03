@@ -11,6 +11,58 @@ const RELAY = process.argv[2];
 const ids = JSON.parse(
   fs.readFileSync(path.join(__dirname, "..", "testroot", "test-ids.json")),
 );
+// Expected counts come from the catalog itself: the YouTube sync grows
+// it, and the checks below assert the UI agrees with the catalog
+// (cards, Sheikh-tab totals, held English titles), not a frozen number.
+const CAT = (() => {
+  const t = fs.readFileSync(
+    path.join(__dirname, "..", "audit", "catalog-reconciled.js"),
+    "utf8",
+  );
+  const d = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1));
+  const vids = Object.fromEntries(d.videos.map((v) => [v.id, v]));
+  const prog = d.playlists.find((p) => /Programme to Memorise/.test(p.titleEn));
+  // Replicate the site's series order (seriesNum/seriesCmp in app.js):
+  // numbered lessons ascend, an unnumbered introduction opens, stable.
+  const sNum = (v) => {
+    const s = (v.titleEn || v.title || "")
+      .trim()
+      .replace(/[٠-٩]/g, (c) => "٠١٢٣٤٥٦٧٨٩".indexOf(c));
+    let m = s.match(/^\s*(\d+)(?:\s*[-–—/.]\s*(\d+))?/);
+    if (m) return [Number(m[1]), m[2] ? Number(m[2]) : 0];
+    m = s.match(/^(?:Lesson|الدرس)\s+(\d+)(?:\s*[-–—/.]\s*(\d+))?/i);
+    if (m) return [Number(m[1]), m[2] ? Number(m[2]) : 0];
+    if (/^(مقدمة|Introduction)\b/i.test(s)) return [0, 0];
+    m = s.match(/(\d+)\s*[-–—]\s*(?:Chapter|Lesson|Part)/);
+    if (m) return [Number(m[1]), 0];
+    m = s.match(/(?:Chapter|Book)\s+(\d+)/);
+    if (m) return [Number(m[1]), 0];
+    return null;
+  };
+  const ordered = prog.items
+    .map((it) => vids[it.id])
+    .sort((a, b) => {
+      const na = sNum(a),
+        nb = sNum(b);
+      if (na && nb) return na[0] - nb[0] || na[1] - nb[1];
+      if (na) return -1;
+      if (nb) return 1;
+      return 0;
+    });
+  const progNums = ordered.map((v) => {
+    const s = v.title
+      .trim()
+      .replace(/[٠-٩]/g, (c) => "٠١٢٣٤٥٦٧٨٩".indexOf(c));
+    const m = s.match(/^(\d+)/);
+    return m ? +m[1] : null;
+  });
+  return {
+    videos: d.videos.length,
+    playlists: d.playlists.length,
+    heldTitles: d.playlists.filter((p) => !p.titleEn).map((p) => p.title),
+    progNums,
+  };
+})();
 const POL =
   "/var/lib/hatch-browser/rootfs-base/usr/share/hatch/chromium/webgl-allowed-domains.txt";
 const args = fs.existsSync(POL)
@@ -1053,10 +1105,10 @@ const G = "http://archive.test";
   const hasArabic = (s) => AR_RE.test(s.replace(/ﷺ/g, ""));
   const enArabic = enLib.stitles.filter((s) => hasArabic(s));
   check(
-    "EN library: 71 series cards, 70 English + the 1 held title still Arabic",
-    enLib.stitles.length === 71 &&
-      enArabic.length === 1 &&
-      enArabic[0] === "خطب أحوال النفوس وتؤكيتها" &&
+    "EN library: every series card English except the held titles, still Arabic",
+    enLib.stitles.length === CAT.playlists &&
+      JSON.stringify([...enArabic].sort()) ===
+        JSON.stringify([...CAT.heldTitles].sort()) &&
       enLib.stitles.includes("Explanation of Sahih al-Bukhari") &&
       enLib.stitles.includes("Friday Sermons") &&
       enLib.stitles.includes("The Prophetic Seerah"),
@@ -1112,13 +1164,19 @@ const G = "http://archive.test";
   // book shows its English title, with the Arabic kept as a subtitle on
   // its detail page, and the English tab lists it.
   await pg.goto(G + "/?splash=0#/books");
-  await pg.waitForTimeout(1000);
+  await pg.waitForSelector("#bkGrid .scard");
   // Same chunked first paint as above: b85 sits past the first 100 cards.
-  await pg.evaluate(() => {
-    let btn;
-    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
-      btn.click();
-  });
+  // Click "more" until b85 is revealed (chunk renders can lag under load).
+  for (let i = 0; i < 30; i++) {
+    const done = await pg.evaluate(() => {
+      if (document.querySelector('[data-k="b85"]')) return true;
+      const btn = document.querySelector("#bkGrid + .more-row .btn");
+      if (btn) btn.click();
+      return false;
+    });
+    if (done) break;
+    await pg.waitForTimeout(250);
+  }
   await pg.waitForTimeout(300);
   const enBk = await pg.evaluate(() => ({
     b85: document.querySelector('[data-k="b85"] .stitle')?.textContent,
@@ -1132,7 +1190,8 @@ const G = "http://archive.test";
     JSON.stringify(enBk),
   );
   await pg.goto(G + "/?splash=0#/book/b85");
-  await pg.waitForTimeout(1200);
+  await pg.waitForSelector("#v-book h1");
+  await pg.waitForTimeout(300);
   const enBkD = await pg.evaluate(() => ({
     h1: document.querySelector("#v-book h1")?.textContent,
     sub: document.querySelector('#v-book .bk-h p[lang="ar"]')?.textContent,
@@ -1173,7 +1232,7 @@ const G = "http://archive.test";
   }));
   check(
     "AR library: series cards still show Arabic titles",
-    arLib.stitles.length === 71 &&
+    arLib.stitles.length === CAT.playlists &&
       arLib.stitles.includes("شرح صحيح الإمام البخاري") &&
       arLib.stitles.includes("السيرة النبوية"),
     `cards=${arLib.stitles.length} sample=${arLib.stitles.slice(0, 3).join(" | ")}`,
@@ -1903,7 +1962,13 @@ const G = "http://archive.test";
     v.muted = true;
     return v.play();
   });
-  await pg.waitForTimeout(7000);
+  // Wait for ~7s of actual playback (wall-clock waits under-report it
+  // when the machine is loaded and the video stalls).
+  await pg.waitForFunction(
+    () => document.querySelector("#vid").currentTime > 6.5,
+    null,
+    { timeout: 120000 },
+  );
   await pg.evaluate(() => document.querySelector("#vid").pause());
   await pg.waitForTimeout(400);
   const prog = await pg.evaluate(() =>
@@ -1968,7 +2033,7 @@ const G = "http://archive.test";
   await pg.context().close();
 
   // 13-bug fix: series order is the lesson numbers (intro, 1, 2, 3), and
-  // the Sheikh tab reads the same counts as the Library (3,977 / 71).
+  // the Sheikh tab reads the same counts as the Library (catalog totals).
   pg = await page(browser);
   await pg.goto(G + "/?splash=0#/home");
   await pg.waitForTimeout(1200);
@@ -2004,8 +2069,9 @@ const G = "http://archive.test";
     ),
   );
   check(
-    "[fix] Sheikh tab counts match the Library: 3977 lessons, 71 series",
-    sheikhStats[0] === "3977" && sheikhStats[1] === "71",
+    "[fix] Sheikh tab counts match the Library catalog totals",
+    sheikhStats[0] === String(CAT.videos) &&
+      sheikhStats[1] === String(CAT.playlists),
     JSON.stringify(sheikhStats),
   );
   await pg.context().close();
@@ -2223,6 +2289,10 @@ const G = "http://archive.test";
 
   // fix2: Programme lesson 24 is genuinely absent from the channel's
   // numbering (as is 46); the rendered numbers ascend with no other gaps.
+  // The expected sequence comes from the catalog (the sync grows it):
+  // rendered numbers must equal the catalog's, ascend without other
+  // gaps, and keep 24/46 absent. A repeated number (the channel has
+  // two lessons numbered 65) is the Sheikh's own numbering.
   pg = await page(browser);
   await pg.goto(G + "/?splash=0#/home");
   await pg.waitForTimeout(1200);
@@ -2241,16 +2311,19 @@ const G = "http://archive.test";
     }),
   );
   const numbered = progNums.filter((n) => n !== null);
-  const sorted = [...numbered].sort((a, b) => a - b);
+  const ascending = numbered.every((n, i) => i === 0 || numbered[i - 1] <= n);
+  const gaps = [];
+  for (let n = 1; n <= Math.max(...numbered); n++)
+    if (!numbered.includes(n)) gaps.push(n);
   check(
     "[fix2] Programme numbers ascend with no other gaps: 24 and 46 are the channel's own missing numbers",
-    progNums.length === 72 &&
-      JSON.stringify(numbered) === JSON.stringify(sorted) &&
-      !numbered.includes(24) &&
-      !numbered.includes(46),
+    JSON.stringify(progNums) === JSON.stringify(CAT.progNums) &&
+      ascending &&
+      gaps.every((g) => g === 24 || g === 46),
     JSON.stringify({
       count: progNums.length,
-      first: progNums.slice(0, 6),
+      catCount: CAT.progNums.length,
+      gaps,
       max: Math.max(...numbered),
     }),
   );

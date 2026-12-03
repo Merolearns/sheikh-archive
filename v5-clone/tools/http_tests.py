@@ -112,14 +112,17 @@ check(
     f"{s} {h['Content-Type']}",
 )
 cat = (TR / "Preview/catalog.js").read_bytes()
+_cat_j = cat.find(b"{", cat.find(b"const DATA ="))
+_cat_data, _ = json.JSONDecoder().raw_decode(cat[_cat_j:].decode("utf-8"))
+CAT_VIDEOS = len(_cat_data["videos"])
 s, h, b = req("/Preview/catalog.js")
 check(
     "GET catalog.js",
     s == 200
     and h["Content-Type"] == "text/javascript; charset=utf-8"
     and b == cat
-    and b.count(b'"media":') == 3977,
-    f"{s} {h['Content-Type']} {len(b)} bytes, {b.count(b'"media":')} media entries",
+    and b.count(b'"media":') == CAT_VIDEOS,
+    f"{s} {h['Content-Type']} {len(b)} bytes, {b.count(b'\"media\":')} media entries (catalog has {CAT_VIDEOS})",
 )
 hosted = (TR / "Preview/archive-hosted.html").read_bytes()
 ver = hosted.split(b'name="catalog-version" content="')[1].split(b'"')[0]
