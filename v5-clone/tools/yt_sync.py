@@ -192,14 +192,18 @@ def discover(args):
     channel_pls = [tuple(x) for x in channel_pls]
     new_playlists = [(pid, t) for pid, t in channel_pls if pid not in cat_pls]
 
-    # Membership: routine runs read each playlist's RSS feed (its latest
-    # ~15 items, where a newly uploaded video lands); --membership flat
-    # lists every playlist in full (baseline + monthly reconciliation,
-    # catches deep backfills RSS cannot see).
+    # Membership: routine runs read each playlist's RSS feed; --membership
+    # flat lists every playlist in full (baseline + monthly reconciliation,
+    # catches deep backfills RSS cannot see). Playlist RSS returns only the
+    # first ~15 items in playlist order (proven Dec 3, 2026: episodes
+    # 24-29 appended to a 21-item playlist were invisible to RSS), so a
+    # full 15-item RSS window is truncated and that playlist is listed
+    # flat instead. Cache keys carry the mode so a flat run never reuses
+    # RSS-window data.
     membership = {}  # video id -> [playlist ids in channel order]
     pl_items = {}
     missing_pls = [pid for pid, _t in channel_pls
-                   if _cache_load(cache_dir, f"pl-{pid}.json") is None]
+                   if _cache_load(cache_dir, f"pl-{args.membership}-{pid}.json") is None]
     if missing_pls:
         from concurrent.futures import ThreadPoolExecutor
 
@@ -208,13 +212,15 @@ def discover(args):
                 items = [i for i, _ in ytdlp_flat(f"https://www.youtube.com/playlist?list={pid}")]
             else:
                 items = playlist_rss_items(pid)
-            _cache_store(cache_dir, f"pl-{pid}.json", items)
+                if len(items) >= 15:
+                    items = [i for i, _ in ytdlp_flat(f"https://www.youtube.com/playlist?list={pid}")]
+            _cache_store(cache_dir, f"pl-{args.membership}-{pid}.json", items)
             return pid
 
         with ThreadPoolExecutor(max_workers=6) as ex:
             list(ex.map(_fetch_pl, missing_pls))
     for pid, _t in channel_pls:
-        items = _cache_load(cache_dir, f"pl-{pid}.json")
+        items = _cache_load(cache_dir, f"pl-{args.membership}-{pid}.json")
         pl_items[pid] = items
         for vid in items:
             membership.setdefault(vid, []).append(pid)
