@@ -317,6 +317,13 @@ def shell(head_extra, data_script):
         '<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         '<meta name="color-scheme" content="dark light">\n'
         "<title>مكتبة فضيلة الشيخ الدكتور مصطفى كامل</title>\n"
+        '<link rel="icon" href="Preview/assets/favicon.svg" type="image/svg+xml">\n'
+        '<link rel="icon" href="Preview/assets/favicon.ico" sizes="16x16 32x32 48x48">\n'
+        '<link rel="icon" type="image/png" sizes="32x32" href="Preview/assets/favicon-32x32.png">\n'
+        '<link rel="icon" type="image/png" sizes="16x16" href="Preview/assets/favicon-16x16.png">\n'
+        '<link rel="apple-touch-icon" href="Preview/assets/apple-touch-icon.png">\n'
+        '<link rel="manifest" href="Preview/assets/site.webmanifest">\n'
+        '<meta name="theme-color" content="#151236">\n'
         + head_extra
         + "<style>\n"
         + css
@@ -390,7 +397,7 @@ def preview_bundle(pv, out):
     html = html.replace("Preview/assets/", "assets/")
     left = re.findall(r"Preview/[^\s\"')]*", html)
     assert not left, f"preview: unrewritten paths {left[:5]}"
-    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js)", html)):
+    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js|ico|png|webmanifest)", html)):
         assert (pv / ref.replace("assets/catalog.js", "catalog.js").replace("assets/", "assets/", 1)).exists() or (
             pv / ref
         ).exists(), f"preview: {ref} has no file"
@@ -400,6 +407,11 @@ def preview_bundle(pv, out):
     shutil.copytree(pv / "assets", new / "assets")
     shutil.copy2(pv / "catalog.js", new / "assets/catalog.js")
     (new / "index.html").write_text(html, encoding="utf-8")
+    # Favicon + custom 404 (launch readiness): the bundle root carries
+    # favicon.ico (browsers ask for it by name) and 404.html (the host
+    # serves it for unknown paths). Both are asserted non-empty below.
+    shutil.copy2(pv / "404.html", new / "404.html")
+    shutil.copy2(pv / "favicon.ico", new / "favicon.ico")
     # Books (item 4): the public bundle NEVER ships book PDFs — the share
     # review blocks them as personal details (Nov 21 2026). Book files live
     # on R2 when r2-books-base.txt is set, else in books/ beside the local
@@ -417,8 +429,10 @@ def preview_bundle(pv, out):
     assert not missing, f"preview: book PDFs missing {missing[:5]}"
     for n in want:
         assert by_name[n].stat().st_size > 0, f"preview: book {n} empty"
-    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js)", html)):
+    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js|ico|png|webmanifest)", html)):
         assert (new / ref).stat().st_size > 0, f"preview: {ref} missing or empty"
+    for root_name in ("404.html", "favicon.ico"):
+        assert (new / root_name).stat().st_size > 0, f"preview: {root_name} missing or empty"
     for name, _sha, _s, _tol in RECITERS:
         assert (new / "assets" / name).stat().st_size > 0, f"preview: reciter file {name} missing or empty"
     if out.exists():
@@ -690,6 +704,10 @@ def main():
     )
     (PV / "archive.html").write_text(single, encoding="utf-8")
     (PV / "archive-hosted.html").write_text(hosted, encoding="utf-8")
+    # Favicon + custom 404 (launch readiness): root copies so the local
+    # build and the deploy bundle serve the same root files.
+    shutil.copy2(SRC / "404.html", PV / "404.html")
+    shutil.copy2(SRC / "assets" / "favicon.ico", PV / "favicon.ico")
 
     # ---- verify ----
     for name in ("archive.html", "catalog.js"):
