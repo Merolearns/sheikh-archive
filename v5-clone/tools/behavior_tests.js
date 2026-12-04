@@ -59,6 +59,11 @@ const CAT = (() => {
   return {
     videos: d.videos.length,
     playlists: d.playlists.length,
+    // Library-wide hours the About stats must show: catalog durations
+    // summed over unique videos, rounded to whole hours (STATS.hours).
+    hours: Math.round(
+      d.videos.reduce((a, v) => a + (v.duration || 0), 0) / 3600,
+    ),
     heldTitles: d.playlists.filter((p) => !p.titleEn).map((p) => p.title),
     progNums,
   };
@@ -83,6 +88,24 @@ async function page(browser, opts) {
     ...(opts || {}),
   });
   const pg = await ctx.newPage();
+  // The opening probes Supabase provider settings on every visit.
+  // Answer it here (Google off) so no test reaches the real project;
+  // the Google checks register their own page route over this one.
+  await ctx.route(/supabase\.co\/auth\/v1\/settings/, async (route) => {
+    const r = route.request();
+    const cors = {
+      "access-control-allow-origin": "*",
+      "access-control-allow-headers": "*",
+      "access-control-allow-methods": "GET, POST, PUT, OPTIONS",
+    };
+    if (r.method() === "OPTIONS")
+      return route.fulfill({ status: 204, headers: cors });
+    await route.fulfill({
+      status: 200,
+      headers: { ...cors, "content-type": "application/json" },
+      body: JSON.stringify({ external: { google: false } }),
+    });
+  });
   // on the context, so a second tab in the same browser is served too
   await ctx.route("http://archive.test/**", async (route) => {
     const r = route.request(),
@@ -147,9 +170,10 @@ const G = "http://archive.test";
   check("nav has exactly 5 items", s1.nav === 5, s1.navText);
   await pg.context().close();
 
-  // 2. opening: verse + two options (guest first, email sign-in; V5 item 15
-  // supersedes the v4 one-button opening); the sign-in form stays hidden
-  // until chosen. Enter mid-sequence jumps to the end and enters
+  // 2. opening: verse + one main option (Continue as a guest) with a
+  // small Create account link beside it (Dec 3 2026 opening order);
+  // the sign-in panel stays hidden until the link is chosen. Enter
+  // mid-sequence jumps to the end and enters
   pg = await page(browser);
   await pg.goto(G + "/?splash=1");
   await pg.waitForTimeout(900);
@@ -166,8 +190,8 @@ const G = "http://archive.test";
       .length,
   }));
   check(
-    "opening has exactly five controls (English + Arabic, then sign in + sign up + guest), form hidden",
-    op.controls === 5 && op.formHidden,
+    "opening has exactly four controls (English + Arabic, then guest main + create account link), panel hidden",
+    op.controls === 4 && op.formHidden,
     JSON.stringify(op),
   );
   check(
@@ -1077,11 +1101,46 @@ const G = "http://archive.test";
       document.querySelector("#v-about").textContent,
     ),
     stats: document.querySelectorAll("#v-about .stat").length,
+    cells: [...document.querySelectorAll("#v-about .stat")].map((s) => ({
+      n: s.querySelector("b").textContent,
+      k: s.querySelector("span").textContent,
+    })),
   }));
+  const abHours = ab.cells[1]
+    ? Number(
+        ab.cells[1].n
+          .replace(/[٠-٩]/g, (c) => "٠١٢٣٤٥٦٧٨٩".indexOf(c))
+          .replace(/[^0-9]/g, ""),
+      )
+    : NaN;
   check(
-    "about: Books link present, years-of-publishing dropped, 2 verified stats",
-    ab.link && !ab.years && ab.stats === 2,
-    JSON.stringify(ab),
+    "about: Books link present, years-of-publishing dropped, 3 verified stats (lessons, catalog hours, series)",
+    ab.link &&
+      !ab.years &&
+      ab.stats === 3 &&
+      abHours === CAT.hours &&
+      /ساعة|ساعات/.test(ab.cells[1].k),
+    JSON.stringify({ ...ab, abHours, wantHours: CAT.hours }),
+  );
+  await pg.goto(G + "/?splash=0#/about");
+  await pg.waitForTimeout(800);
+  const ab2 = await pg.evaluate(() =>
+    [...document.querySelectorAll("#v-about .stat")].map((s) => ({
+      n: s.querySelector("b").textContent,
+      k: s.querySelector("span").textContent,
+    })),
+  );
+  const ab2Hours = ab2[1]
+    ? Number(
+        ab2[1].n
+          .replace(/[٠-٩]/g, (c) => "٠١٢٣٤٥٦٧٨٩".indexOf(c))
+          .replace(/[^0-9]/g, ""),
+      )
+    : NaN;
+  check(
+    "about tab: same 3 verified stats with the catalog hours total",
+    ab2.length === 3 && ab2Hours === CAT.hours && /ساعة|ساعات/.test(ab2[1].k),
+    JSON.stringify({ ab2, ab2Hours, wantHours: CAT.hours }),
   );
   await pg.context().close();
 
@@ -1240,15 +1299,20 @@ const G = "http://archive.test";
   await pg.context().close();
 
   // [new] Opening order (Nov 25 2026): the opening is painted first, the
-  // library never shows behind or before it, no button shows ahead of the
-  // others, and Sign In takes focus only after its entrance has finished.
-  // A per-frame sampler records what every painted frame showed.
+  // library never shows behind or before it, no control shows ahead of
+  // the others, and the guest button takes focus only after its
+  // entrance has finished. A per-frame sampler records what every
+  // painted frame showed.
   const SAMPLER = () => {
     window.__frames = [];
     const t0 = performance.now();
     const op = (el) => (el ? +getComputedStyle(el).opacity : -1);
-    const BTN = ["signinBtn", "signupBtn", "enterBtn"];
-    const tick = () => {
+    const BTN = ["enterBtn"];
+    // Interval sampling, not rAF: headless rAF throttles and can stall
+    // entirely under load (a starved run sampled 18 frames in 5s and
+    // missed the focus it was waiting for). A 25ms interval reads the
+    // same painted state densely at any load.
+    const iv = setInterval(() => {
       const sp = document.getElementById("splash"),
         main = document.getElementById("main");
       if (sp && main) {
@@ -1263,49 +1327,97 @@ const G = "http://archive.test";
           stageVis: stage ? getComputedStyle(stage).visibility : "none",
           lbl: BTN.map((id) => op(document.querySelector(`#${id} .sp-lbl`))),
           fill: BTN.map((id) => op(document.querySelector(`#${id} .sp-fill`))),
+          side: op(document.getElementById("spSide")),
           lang: op(document.getElementById("spLang")),
           verse: op(document.getElementById("spVerse")),
           focus: document.activeElement && document.activeElement.id,
         });
       }
       // The entrance starts when splash() runs, which under load can be
-      // seconds after this init script: sample 9s so the ~3.4s entrance
-      // and the focus that follows it are inside the window.
-      if (performance.now() - t0 < 9000) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
+      // seconds after this init script: sample up to 25s; frames()
+      // stops early once the entrance terminal state is observed.
+      if (performance.now() - t0 >= 25000) clearInterval(iv);
+    }, 25);
   };
-  const frames = async (opts, url) => {
+  const frames = async (opts, url, mode) => {
     const p = await page(browser, opts);
     await p.addInitScript(SAMPLER);
     await p.goto(G + url);
-    await p.waitForTimeout(9400);
+    // Event-anchored wait, not a fixed window: under load the entrance
+    // can start seconds late and rAF can be throttled, so a fixed
+    // 9.4s window misses the focus frame entirely. Wait until the
+    // entrance terminal state is actually sampled (guest button
+    // focused at full opacity), capped at 25s.
+    const until =
+      mode === "plain"
+        ? () => {
+            const f = window.__frames || [];
+            return (
+              f.length >= 10 && f[f.length - 1].t - f[0].t >= 2500
+            );
+          }
+        : () => {
+            const f = window.__frames || [];
+            const last = f[f.length - 1];
+            // Terminal state AND the assertion floors (8 frames over
+            // 2s): in calm mode the terminal state is instant, so
+            // stopping on it alone can end sampling before the floors
+            // the checks require.
+            return (
+              !!last &&
+              last.focus === "enterBtn" &&
+              last.lbl.every((x) => x === 1) &&
+              last.fill.every((x) => x === 1) &&
+              last.side === 1 &&
+              f.length >= 8 &&
+              last.t - f[0].t >= 2000
+            );
+          };
+    await p
+      .waitForFunction(until, null, { timeout: 25000, polling: 100 })
+      .catch(() => {});
     const f = await p.evaluate(() => window.__frames);
     await p.context().close();
     return f;
   };
   const spread = (a) => Math.max(...a) - Math.min(...a);
+  const span = (f) => (f.length ? f[f.length - 1].t - f[0].t : 0);
   const fa = await frames({}, "/?splash=1");
   const covered = fa.filter((f) => f.splash && f.mainVis === "hidden");
   check(
     "[new] splash first: every painted frame shows the opening, the library behind it stays hidden",
-    fa.length > 20 && covered.length === fa.length,
-    `frames=${fa.length} covered=${covered.length} first=${JSON.stringify(fa[0])}`,
+    fa.length >= 8 &&
+      span(fa) >= 2000 &&
+      covered.length === fa.length &&
+      fa.some((f) => f.stageVis === "visible"),
+    `frames=${fa.length} covered=${covered.length} span=${span(fa)} first=${JSON.stringify(fa[0])}`,
   );
   const shown = fa.filter((f) => f.stageVis === "visible");
   const lockstep = shown.every(
-    (f) => spread(f.lbl) < 0.02 && spread(f.fill) < 0.02,
+    (f) =>
+      spread(f.lbl) < 0.02 &&
+      spread(f.fill) < 0.02 &&
+      Math.abs(f.side - f.lbl[0]) < 0.02,
   );
-  const focused = fa.filter((f) => f.focus === "signinBtn");
+  const focused = fa.filter((f) => f.focus === "enterBtn");
   const focusLate = focused.every(
     (f) =>
       f.stageVis === "visible" &&
       f.lbl.every((x) => x === 1) &&
-      f.fill.every((x) => x === 1),
+      f.fill.every((x) => x === 1) &&
+      f.side === 1,
   );
   check(
-    "[new] no early button: the three buttons enter together, Sign In is focused only after its entrance finished",
-    lockstep && focused.length > 0 && focusLate && !!shown.length && shown[0].lbl[0] === 0,
+    "[new] no early button: the guest button and the create account link enter together, the guest button is focused only after its entrance finished",
+    // The entrance must be caught in progress (first shown frame below
+    // full opacity), every shown frame in lockstep, and focus only at
+    // full opacity. Requiring the first sampled frame to be exactly 0
+    // made the check depend on rAF density under load.
+    lockstep &&
+      focused.length > 0 &&
+      focusLate &&
+      !!shown.length &&
+      shown[0].lbl[0] < 1,
     `shown=${shown.length} lockstep=${lockstep} focusedFrames=${focused.length} firstFocusAt=${focused[0] && focused[0].t}ms lastEntrance=${(shown.find((f) => f.fill.every((x) => x === 1)) || {}).t}ms firstShown=${JSON.stringify(shown[0])}`,
   );
   for (const [mode, opts, url] of [
@@ -1319,23 +1431,27 @@ const G = "http://archive.test";
         f.verse === 1 &&
         f.lang === 1 &&
         f.lbl.every((x) => x === 1) &&
-        f.fill.every((x) => x === 1),
+        f.fill.every((x) => x === 1) &&
+        f.side === 1,
     );
     check(
-      `[new] ${mode}: the opening is one instant final frame (no early button), library hidden, Sign In focused`,
-      fc.length > 20 &&
+      `[new] ${mode}: the opening is one instant final frame (no early button), library hidden, guest button focused`,
+      fc.length >= 8 &&
+        span(fc) >= 2000 &&
         fc.every((f) => f.splash && f.mainVis === "hidden") &&
         vis.length > 0 &&
         whole &&
-        fc.some((f) => f.focus === "signinBtn"),
-      `frames=${fc.length} visible=${vis.length} whole=${whole} first=${JSON.stringify(vis[0])}`,
+        fc.some((f) => f.focus === "enterBtn"),
+      `frames=${fc.length} visible=${vis.length} whole=${whole} span=${span(fc)} first=${JSON.stringify(vis[0])}`,
     );
   }
-  const fd = await frames({}, "/?splash=0#/home");
+  const fd = await frames({}, "/?splash=0#/home", "plain");
   check(
     "[new] ?splash=0 deep link: the opening is never painted",
-    fd.length > 20 && fd.every((f) => !f.splash && f.mainVis === "visible"),
-    `frames=${fd.length} first=${JSON.stringify(fd[0])}`,
+    fd.length >= 8 &&
+      span(fd) >= 2000 &&
+      fd.every((f) => !f.splash && f.mainVis === "visible"),
+    `frames=${fd.length} span=${span(fd)} first=${JSON.stringify(fd[0])}`,
   );
 
   // [new] Language first: English / Arabic on the opening switches the opening and the whole site.
@@ -1350,8 +1466,8 @@ const G = "http://archive.test";
     lang: document.querySelector("#splash").lang,
   }));
   check(
-    "[new] language choice comes first on the opening, before the three choices; Arabic by default",
-    lp0.order.join(",") === "en,ar,signinBtn,signupBtn,enterBtn" &&
+    "[new] language choice comes first on the opening, before the guest button and the create account link; Arabic by default",
+    lp0.order.join(",") === "en,ar,enterBtn,signupLink" &&
       lp0.dir === "rtl" &&
       lp0.lang === "ar",
     JSON.stringify(lp0),
@@ -1361,7 +1477,7 @@ const G = "http://archive.test";
   const lp1 = await pg.evaluate(() => ({
     dir: document.querySelector("#splash").dir,
     lang: document.querySelector("#splash").lang,
-    signin: document.querySelector("#signinBtn .sp-lbl").textContent,
+    signup: document.querySelector("#signupLink").textContent,
     guest: document.querySelector("#enterBtn .sp-lbl").textContent,
     pressed: document
       .querySelector('#spLang button[data-lang="en"]')
@@ -1373,8 +1489,8 @@ const G = "http://archive.test";
     "[new] picking English on the opening: opening turns LTR English, choice stored",
     lp1.dir === "ltr" &&
       lp1.lang === "en" &&
-      lp1.signin === "Sign In" &&
-      /^[\x20-\x7E]+$/.test(lp1.guest) &&
+      lp1.signup === "Create account" &&
+      lp1.guest === "Continue as a guest" &&
       lp1.pressed === "true" &&
       lp1.stored === '"en"',
     JSON.stringify(lp1),
@@ -1405,14 +1521,16 @@ const G = "http://archive.test";
   const lp3 = await pg.evaluate(() => ({
     dir: document.querySelector("#splash").dir,
     lang: document.querySelector("#splash").lang,
-    signin: document.querySelector("#signinBtn .sp-lbl").textContent,
+    signup: document.querySelector("#signupLink").textContent,
+    guest: document.querySelector("#enterBtn .sp-lbl").textContent,
     stored: localStorage.getItem("archive-v2-lang"),
   }));
   check(
     "[new] picking Arabic switches back: opening RTL Arabic, choice stored",
     lp3.dir === "rtl" &&
       lp3.lang === "ar" &&
-      lp3.signin === "تسجيل الدخول" &&
+      lp3.signup === "إنشاء حساب" &&
+      lp3.guest === "المتابعة كضيف" &&
       lp3.stored === '"ar"',
     JSON.stringify(lp3),
   );
@@ -1422,14 +1540,23 @@ const G = "http://archive.test";
   const CORS = {
     "access-control-allow-origin": "*",
     "access-control-allow-headers": "*",
-    "access-control-allow-methods": "POST, OPTIONS",
+    "access-control-allow-methods": "GET, POST, PUT, OPTIONS",
   };
   // Every Supabase call is intercepted: the tests never reach the real project.
+  // The provider settings probe is answered (Google off) but not
+  // recorded: it is background gating on every opening, not an auth
+  // action, and the checks below count auth actions only.
   const fakeAuth = async (p, status, body) => {
     const calls = [];
     await p.route(SB, async (route) => {
       const r = route.request();
       if (r.method() === "OPTIONS") return route.fulfill({ status: 204, headers: CORS });
+      if (new URL(r.url()).pathname === "/auth/v1/settings")
+        return route.fulfill({
+          status: 200,
+          headers: { ...CORS, "content-type": "application/json" },
+          body: JSON.stringify({ external: { google: false } }),
+        });
       calls.push({ url: r.url(), body: r.postData(), apikey: !!r.headers().apikey });
       await route.fulfill({
         status,
@@ -1459,7 +1586,7 @@ const G = "http://archive.test";
   });
 
   // Item 1: the opening holds still across a language switch (measured, 1px tolerance)
-  const SP_ROWS = ["#spVerse", "#spCite", "#spName", "#spLang", "#signinBtn", "#signupBtn", "#enterBtn"];
+  const SP_ROWS = ["#spVerse", "#spCite", "#spName", "#spLang", "#enterBtn", "#signupLink"];
   const spRects = (p) =>
     p.evaluate(
       (S) =>
@@ -1521,53 +1648,147 @@ const G = "http://archive.test";
 
   // (b) a fresh visit plays the entrance in sequence: verse, then name and buttons, then the sheen
   pg = await page(browser);
+  // Dense in-page sampling anchored to observed animation state, not
+  // fixed wall-clock offsets: under load the whole entrance shifts
+  // seconds later, so fixed 0.9/1.5/2.6/4.2s samples land at the
+  // wrong phases, and round-trip sampling is too sparse to catch the
+  // verse low. A per-frame sampler records the entrance; invariants
+  // are evaluated from the first frame with animations running
+  // (splash() has run, WAAPI fill holds the verse at 0). The
+  // invariants fail on a wrong sequence at any speed: the verse fade
+  // itself is observed (a jump straight to full opacity fails), the
+  // verse is caught low after its fade began while name/buttons wait,
+  // name starts only once the verse is well underway, buttons never
+  // lead the name, fill never leads the labels, and the sheen
+  // appears only once verse, name, labels and fill have all finished
+  // (WAAPI timeline: verse 1800-2550, name 2300-2800, labels
+  // 2850-3200, fill 3150-3400, sheen after all finished).
+  await pg.addInitScript(() => {
+    window.__seq = [];
+    const op = (s) => {
+      const el = document.querySelector(s);
+      return el ? +getComputedStyle(el).opacity : -1;
+    };
+    // Interval sampling, not rAF: headless rAF throttles to a few
+    // frames per second under load, too sparse to catch the verse
+    // low. A 25ms interval stays dense enough at any load.
+    const iv = setInterval(() => {
+      const sp = document.querySelector("#splash");
+      const gold = document.querySelector("#splash .sp-gold");
+      if (sp && gold) {
+        window.__seq.push({
+          t: Math.round(performance.now()),
+          running: document
+            .getAnimations()
+            .filter((x) => x.playState === "running").length,
+          verse: +op("#spVerse").toFixed(2),
+          name: +op("#spName").toFixed(2),
+          btn: +op("#enterBtn .sp-lbl").toFixed(2),
+          fill: +op("#enterBtn .sp-fill").toFixed(2),
+          sheen: gold.classList.contains("sheen"),
+          hidden: sp.hidden,
+        });
+      }
+      const s = window.__seq[window.__seq.length - 1];
+      const done =
+        s &&
+        s.verse === 1 &&
+        s.name === 1 &&
+        s.btn === 1 &&
+        s.fill === 1 &&
+        s.sheen;
+      if (done || performance.now() >= 25000) clearInterval(iv);
+    }, 25);
+  });
   await pg.goto(G + "/");
-  const spSample = () =>
-    pg.evaluate(() => {
-      const op = (s) => +getComputedStyle(document.querySelector(s)).opacity;
-      return {
-        t: Math.round(performance.now()),
-        running: document.getAnimations().filter((x) => x.playState === "running")
-          .length,
-        verse: +op("#spVerse").toFixed(2),
-        name: +op("#spName").toFixed(2),
-        btn: +op("#enterBtn .sp-lbl").toFixed(2),
-        sheen: document
-          .querySelector("#splash .sp-gold")
-          .classList.contains("sheen"),
-        hidden: document.querySelector("#splash").hidden,
-      };
-    });
-  await pg.waitForTimeout(900);
-  const s09 = await spSample();
-  await pg.waitForTimeout(600);
-  const s15 = await spSample();
-  await pg.waitForTimeout(1100);
-  const s26 = await spSample();
-  await pg.waitForTimeout(1600);
-  const s42 = await spSample();
+  await pg
+    .waitForFunction(
+      () => {
+        const s = (window.__seq || [])[window.__seq.length - 1];
+        return (
+          s &&
+          s.verse === 1 &&
+          s.name === 1 &&
+          s.btn === 1 &&
+          s.fill === 1 &&
+          s.sheen
+        );
+      },
+      null,
+      { timeout: 25000, polling: 100 },
+    )
+    .catch(() => {});
+  const seqAll = await pg.evaluate(() => window.__seq);
+  const startIdx = seqAll.findIndex((s) => s.running > 0);
+  const seq = startIdx >= 0 ? seqAll.slice(startIdx) : [];
+  const lastS = seq[seq.length - 1] || {};
+  // The verse is the first to move: at the first sample where the
+  // verse has left 0, the name and buttons are still at 0. Anchored
+  // to the observed first movement, not a fixed opacity window that
+  // load-stretched sampling can step over.
+  const firstMove = seq.find((s) => s.verse > 0);
+  const early =
+    firstMove && firstMove.name === 0 && firstMove.btn === 0
+      ? firstMove
+      : undefined;
+  const fadeSeen = seq.some((s) => s.verse > 0.05 && s.verse < 0.95);
+  // The fade takes its designed time (750ms WAAPI duration, real-time
+  // animation clock): first verse>0 to first verse==1 spans >= 400ms.
+  // A jump or near-jump fails even if a sample lands mid-fade.
+  const firstFull = seq.find((s) => s.verse === 1);
+  const fadeMs =
+    firstMove && firstFull ? firstFull.t - firstMove.t : 0;
+  const mono = seq.every(
+    (s, i) => i === 0 || s.verse >= seq[i - 1].verse - 0.02,
+  );
+  const nameAfterVerse = seq.every((s) => s.name === 0 || s.verse > 0.5);
+  const btnNotBeforeName = seq.every((s) => s.btn === 0 || s.name > 0);
+  const fillAfterBtn = seq.every((s) => s.fill === 0 || s.btn > 0);
+  const sheenOnlyFull = seq.every(
+    (s) =>
+      !s.sheen || (s.verse === 1 && s.name === 1 && s.btn === 1 && s.fill === 1),
+  );
   check(
-    "[fresh] fresh visit plays the entrance in sequence (running at 0.9s, verse low at 1.5s and rising, name/buttons later, verse 1 + sheen at the end)",
-    !s09.hidden &&
-      s09.running > 0 &&
-      s15.verse < 0.2 &&
-      s15.name === 0 &&
-      s15.btn === 0 &&
-      s26.verse > s15.verse &&
-      s42.verse === 1 &&
-      s42.name === 1 &&
-      s42.btn === 1 &&
-      s42.sheen,
-    JSON.stringify({ s09, s15, s26, s42 }),
+    "[fresh] fresh visit plays the entrance in sequence (verse fade observed low first while name/buttons wait, verse rising, name/buttons/fill later in order, sheen only at the end)",
+    seq.length >= 8 &&
+      seq.every((s) => !s.hidden) &&
+      !!early &&
+      fadeSeen &&
+      fadeMs >= 400 &&
+      mono &&
+      nameAfterVerse &&
+      btnNotBeforeName &&
+      fillAfterBtn &&
+      sheenOnlyFull &&
+      lastS.verse === 1 &&
+      lastS.name === 1 &&
+      lastS.btn === 1 &&
+      lastS.fill === 1 &&
+      lastS.sheen,
+    JSON.stringify({
+      n: seq.length,
+      startIdx,
+      early,
+      fadeSeen,
+      fadeMs,
+      mono,
+      nameAfterVerse,
+      btnNotBeforeName,
+      fillAfterBtn,
+      sheenOnlyFull,
+      last: lastS,
+    }),
   );
   await pg.context().close();
 
   // (c) ?splash=0 and ?splash=1 together: one decision (first value wins), so the opening is never painted
-  const fdup = await frames({}, "/?splash=0&splash=1#/home");
+  const fdup = await frames({}, "/?splash=0&splash=1#/home", "plain");
   check(
     "[fresh] ?splash=0&splash=1: the opening is never painted and the library shows (first value wins)",
-    fdup.length > 20 && fdup.every((f) => !f.splash && f.mainVis === "visible"),
-    `frames=${fdup.length} first=${JSON.stringify(fdup[0])}`,
+    fdup.length >= 8 &&
+      span(fdup) >= 2000 &&
+      fdup.every((f) => !f.splash && f.mainVis === "visible"),
+    `frames=${fdup.length} span=${span(fdup)} first=${JSON.stringify(fdup[0])}`,
   );
 
   // (d) signed in, fresh visit: the opening shows; entering keeps the session and shows the chip
@@ -1627,7 +1848,8 @@ const G = "http://archive.test";
     user: { id: "u-form" },
   });
   await pg.goto(G + "/");
-  await pg.click("#signinBtn");
+  await pg.click("#signupLink");
+  await pg.click("#lgModeToggle");
   await pg.fill("#lgEmail", "reader@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.click("#lgSubmit");
@@ -2069,9 +2291,11 @@ const G = "http://archive.test";
     ),
   );
   check(
-    "[fix] Sheikh tab counts match the Library catalog totals",
-    sheikhStats[0] === String(CAT.videos) &&
-      sheikhStats[1] === String(CAT.playlists),
+    "[fix] Sheikh tab counts match the Library catalog totals (lessons, hours, series)",
+    sheikhStats.length === 3 &&
+      sheikhStats[0] === String(CAT.videos) &&
+      sheikhStats[1] === String(CAT.hours) &&
+      sheikhStats[2] === String(CAT.playlists),
     JSON.stringify(sheikhStats),
   );
   await pg.context().close();
@@ -2877,7 +3101,8 @@ const G = "http://archive.test";
     user: { id: "u-rec" },
   });
   await pg.goto(G + "/");
-  await pg.click("#signinBtn");
+  await pg.click("#signupLink");
+  await pg.click("#lgModeToggle");
   await pg.fill("#lgEmail", "reader@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.click("#lgSubmit");
@@ -2888,7 +3113,8 @@ const G = "http://archive.test";
   const rcSi = await recState(pg);
   await Promise.all([pg.waitForNavigation(), pg.click(".acct-chip button")]);
   await pg.waitForTimeout(900);
-  await pg.click("#signinBtn");
+  await pg.click("#signupLink");
+  await pg.click("#lgModeToggle");
   await pg.fill("#lgEmail", "reader@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.click("#lgSubmit");
@@ -2908,7 +3134,8 @@ const G = "http://archive.test";
   pg = await page(browser);
   await fakeAuth(pg, 400, { error: "invalid_grant" });
   await pg.goto(G + "/");
-  await pg.click("#signinBtn");
+  await pg.click("#signupLink");
+  await pg.click("#lgModeToggle");
   await pg.fill("#lgEmail", "reader@example.com");
   await pg.fill("#lgPass", "wrong-pass");
   await pg.click("#lgSubmit");
@@ -4368,6 +4595,1084 @@ const G = "http://archive.test";
     JSON.stringify({ shMobLs, shMobDlg }),
   );
   await pg.context().close();
+
+  // ---------- Opening: guest first + Google sign-in (Dec 3 2026) ----------
+  // Continue as a guest is the one main action; a small Create
+  // account link opens the panel in sign-up mode, and the panel
+  // switch is the sign-in path. Google is offered only when the
+  // Supabase settings probe says the provider is on. Every Supabase
+  // call below is stubbed per path; the tests never reach the real
+  // project and never leave the test origin (the authorize
+  // navigation is recorded and answered with 204, which keeps the
+  // test document alive).
+  const OAUTH_HASH =
+    "#access_token=g-access&refresh_token=g-refresh&expires_in=3600&expires_at=9999999999&token_type=bearer";
+  const oauthCtx = (hash, mode, ageMs) => ({
+    "archive-v5-oauth-return": {
+      hash,
+      mode,
+      at: new Date(Date.now() - (ageMs || 0)).toISOString(),
+    },
+  });
+  // One-shot seed: init scripts also run in the lesson view's
+  // same-origin about:blank player frame, which would re-seed the
+  // OAuth context after the app consumed it. The guard key makes
+  // every later frame a no-op.
+  const seedSessionFirst = (p, items) =>
+    p.addInitScript((o) => {
+      try {
+        if (sessionStorage.getItem("archive-v5-test-seeded")) return;
+        sessionStorage.setItem("archive-v5-test-seeded", "1");
+        for (const [k, v] of Object.entries(o))
+          sessionStorage.setItem(k, JSON.stringify(v));
+      } catch (_) {}
+    }, items);
+  const fakeGoogle = async (p, opts) => {
+    const state = {
+      google: true,
+      settingsFail: false,
+      userFail: false,
+      userDelay: 0,
+      // holdUser parks the /auth/v1/user response until releaseUser()
+      // is called, so a check can observe the page deterministically
+      // while Google completion is still pending (no timer races).
+      holdUser: false,
+      profileStatus: 201,
+      ...(opts || {}),
+    };
+    const calls = [];
+    const navs = [];
+    let settingsCalls = 0;
+    let releaseHold = null;
+    const userHold = state.holdUser
+      ? new Promise((res) => {
+          releaseHold = res;
+        })
+      : null;
+    let markUserHeld = null;
+    const userHeldP = new Promise((res) => {
+      markUserHeld = res;
+    });
+    let userHeldFlag = false;
+    await p.route(SB, async (route) => {
+      const r = route.request();
+      const u = new URL(r.url());
+      if (r.method() === "OPTIONS")
+        return route.fulfill({ status: 204, headers: CORS });
+      const json = (status, body) =>
+        route.fulfill({
+          status,
+          headers: { ...CORS, "content-type": "application/json" },
+          body: JSON.stringify(body),
+        });
+      if (u.pathname === "/auth/v1/settings") {
+        settingsCalls++;
+        if (state.settingsFail) return route.abort();
+        return json(200, { external: { google: state.google } });
+      }
+      if (u.pathname === "/auth/v1/authorize") {
+        navs.push(r.url());
+        // 204 keeps the current document: the navigation target is
+        // recorded, the test page (and its saved return context)
+        // stays alive for the assertions. An abort would commit a
+        // browser error page and destroy the document.
+        return route.fulfill({ status: 204, headers: CORS, body: "" });
+      }
+      calls.push({
+        url: r.url(),
+        method: r.method(),
+        body: r.postData(),
+        apikey: !!r.headers().apikey,
+        auth: r.headers().authorization || "",
+      });
+      if (u.pathname === "/auth/v1/user") {
+        userHeldFlag = true;
+        markUserHeld();
+        if (userHold) await userHold;
+        else if (state.userDelay)
+          await new Promise((res) => setTimeout(res, state.userDelay));
+        if (state.userFail) return json(500, {});
+        return json(200, { id: "u-google", email: "reader@example.com" });
+      }
+      if (u.pathname === "/rest/v1/profiles")
+        return json(state.profileStatus, {});
+      if (u.pathname === "/auth/v1/token")
+        return json(200, {
+          access_token: "g-fresh",
+          refresh_token: "g-fresh-refresh",
+          expires_in: 3600,
+          token_type: "bearer",
+        });
+      if (u.pathname === "/auth/v1/signup")
+        return json(200, {
+          access_token: "su-token",
+          refresh_token: "su-refresh",
+          expires_in: 3600,
+          user: { id: "u-su" },
+        });
+      return json(500, {});
+    });
+    return {
+      calls,
+      navs,
+      state,
+      settings: () => settingsCalls,
+      // Resolves once the user request has arrived (and is parked
+      // when holdUser is set); releaseUser() lets it complete.
+      waitUserHeld: () => userHeldP,
+      userHeld: () => userHeldFlag,
+      releaseUser: () => {
+        if (releaseHold) releaseHold();
+      },
+    };
+  };
+  const panelState = (p) =>
+    p.evaluate(() => ({
+      splashHidden: document.querySelector("#splash").hidden,
+      lgOpen: document.querySelector("#splash").classList.contains("lg-open"),
+      formHidden: document.querySelector("#lgForm").hidden,
+      resetHidden: document.querySelector("#lgResetForm").hidden,
+      title: document.querySelector("#lgTitle").textContent,
+      confirmHidden: document.querySelector("#lgConfirm").hidden,
+      forgotHidden: document.querySelector("#lgForgot").hidden,
+      submit: document.querySelector("#lgSubmit .sp-lbl").textContent,
+      toggle: document.querySelector("#lgModeToggle").textContent,
+      googleHidden: document.querySelector("#lgGoogle").hidden,
+      orHidden: document.querySelector("#lgOr").hidden,
+      googleDisabled: document.querySelector("#lgGoogle").disabled,
+      notice: document.querySelector("#lgNotice").textContent,
+      noticeHidden: document.querySelector("#lgNotice").hidden,
+      resetNotice: document.querySelector("#lgResetNotice").textContent,
+      focus: document.activeElement && document.activeElement.id,
+      guestHidden: document.querySelector("#enterBtn").hidden,
+      linkHidden: document.querySelector("#signupLink").hidden,
+      hash: location.hash,
+      acct: JSON.parse(localStorage.getItem("archive-v5-account") || "null"),
+      entered: JSON.parse(sessionStorage.getItem("archive-v5-entered") || "null"),
+      oauthCtx: (() => {
+        try {
+          return sessionStorage.getItem("archive-v5-oauth-return");
+        } catch (_) {
+          return "denied";
+        }
+      })(),
+      chip: !!document.querySelector(".acct-chip"),
+      homeOn: document.querySelector("#v-home").classList.contains("on"),
+      lessonOn: document.querySelector("#v-lesson").classList.contains("on"),
+    }));
+  const waitGuestFocus = (p) =>
+    p.waitForFunction(
+      () => document.activeElement && document.activeElement.id === "enterBtn",
+      null,
+      { timeout: 15000 },
+    );
+  const waitSplashHidden = (p) =>
+    p.waitForFunction(() => document.querySelector("#splash").hidden, null, {
+      timeout: 12000,
+    });
+  const waitGoogleShown = (p) =>
+    p.waitForFunction(() => !document.querySelector("#lgGoogle").hidden, null, {
+      timeout: 12000,
+    });
+  const recPoll = async (p, i) => {
+    const t0 = Date.now();
+    let s = await recState(p);
+    while (!recOk(s, i) && Date.now() - t0 < 15000) {
+      await p.waitForTimeout(250);
+      s = await recState(p);
+    }
+    return s;
+  };
+
+  // Guest is the main action: primary size, focused after the
+  // entrance, entry plays the recitation and sets the guest flag.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  const og1 = await pg.evaluate(() => {
+    const g = document.querySelector("#enterBtn").getBoundingClientRect();
+    const l = document.querySelector("#signupLink").getBoundingClientRect();
+    return {
+      guestLabel: document.querySelector("#enterBtn .sp-lbl").textContent,
+      linkLabel: document.querySelector("#signupLink").textContent,
+      guestH: Math.round(g.height),
+      guestW: Math.round(g.width),
+      linkH: Math.round(l.height),
+      linkW: Math.round(l.width),
+      oldButtons:
+        !!document.querySelector("#signinBtn") ||
+        !!document.querySelector("#signupBtn"),
+      focus: document.activeElement.id,
+      formHidden: document.querySelector("#lgForm").hidden,
+    };
+  });
+  await pg.click("#enterBtn");
+  await waitSplashHidden(pg);
+  const og1r = await recPoll(pg, 0);
+  const og1e = await panelState(pg);
+  check(
+    "[opening] guest is the main action (primary size, focused after the entrance, no old buttons); guest entry plays the recitation and sets the guest flag",
+    og1.guestLabel === "المتابعة كضيف" &&
+      og1.linkLabel === "إنشاء حساب" &&
+      og1.guestH >= 56 &&
+      og1.guestW > og1.linkW &&
+      og1.linkH >= 44 &&
+      !og1.oldButtons &&
+      og1.focus === "enterBtn" &&
+      og1.formHidden &&
+      og1e.entered &&
+      og1e.entered.mode === "guest" &&
+      recOk(og1r, 0),
+    JSON.stringify({ og1, og1e, og1r }),
+  );
+  await pg.context().close();
+
+  // The create account link opens the panel in sign-up mode; the
+  // switch flips to sign-in and back; Back returns focus to the link.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await pg.waitForTimeout(400);
+  const og2 = await panelState(pg);
+  await pg.click("#lgModeToggle");
+  await pg.waitForTimeout(300);
+  const og2b = await panelState(pg);
+  await pg.click("#lgModeToggle");
+  await pg.waitForTimeout(300);
+  const og2c = await panelState(pg);
+  await pg.click("#lgBack");
+  await pg.waitForTimeout(300);
+  const og2d = await panelState(pg);
+  check(
+    "[opening] create account link opens sign-up mode (confirm shown, email focused); the switch flips to sign-in and back; Back restores the choices and focuses the link",
+    !og2.formHidden &&
+      og2.lgOpen &&
+      og2.title === "إنشاء حساب جديد" &&
+      !og2.confirmHidden &&
+      og2.forgotHidden &&
+      og2.submit === "إنشاء الحساب" &&
+      og2.toggle === "لديك حساب؟ سجّل الدخول" &&
+      og2.focus === "lgEmail" &&
+      og2.guestHidden &&
+      og2.linkHidden &&
+      og2.googleHidden &&
+      og2.orHidden &&
+      og2b.title === "تسجيل الدخول" &&
+      og2b.confirmHidden &&
+      !og2b.forgotHidden &&
+      og2b.submit === "تسجيل الدخول" &&
+      og2b.toggle === "ليس لديك حساب؟ أنشئ حسابًا" &&
+      og2c.title === "إنشاء حساب جديد" &&
+      !og2c.confirmHidden &&
+      og2d.formHidden &&
+      !og2d.lgOpen &&
+      !og2d.guestHidden &&
+      !og2d.linkHidden &&
+      og2d.focus === "signupLink",
+    JSON.stringify({ og2, og2b, og2c, og2d }),
+  );
+  await pg.context().close();
+
+  // Google stays hidden when the settings probe says off, and when
+  // the probe itself fails. Email stays usable either way.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: false });
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await pg.waitForTimeout(1200);
+  const og3 = await panelState(pg);
+  await pg.fill("#lgEmail", "reader@example.com");
+  const og3b = await pg.evaluate(
+    () => document.querySelector("#lgEmail").value,
+  );
+  check(
+    "[opening] Google button and divider stay hidden when settings report google=false; email fields stay usable",
+    og3.googleHidden && og3.orHidden && og3b === "reader@example.com",
+    JSON.stringify({ og3, og3b }),
+  );
+  await pg.context().close();
+  pg = await page(browser);
+  await fakeGoogle(pg, { settingsFail: true });
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await pg.waitForTimeout(1200);
+  const og4 = await panelState(pg);
+  check(
+    "[opening] Google button stays hidden when the settings probe fails",
+    og4.googleHidden && og4.orHidden && !og4.formHidden,
+    JSON.stringify(og4),
+  );
+  await pg.context().close();
+
+  // Google shown when on: the click saves the return context and
+  // builds the authorize URL with account choice and a clean
+  // redirect target. The navigation itself is aborted by the stub.
+  pg = await page(browser);
+  const og5f = await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/?splash=1" + lsHash);
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await waitGoogleShown(pg);
+  await pg.click("#lgGoogle");
+  await pg.waitForFunction(
+    () => sessionStorage.getItem("archive-v5-oauth-return") !== null,
+    null,
+    { timeout: 8000 },
+  );
+  await pg.waitForTimeout(600);
+  const og5 = await panelState(pg);
+  const og5ctx = JSON.parse(og5.oauthCtx || "null");
+  const og5nav = og5f.navs[0] || "";
+  check(
+    "[opening] Google shown when settings report true; the click saves the lesson route and builds the authorize URL (provider, account choice, clean redirect)",
+    og5f.navs.length === 1 &&
+      og5nav.includes("/auth/v1/authorize?provider=google") &&
+      og5nav.includes("prompt=select_account") &&
+      og5nav.includes(
+        "redirect_to=" + encodeURIComponent("http://archive.test/"),
+      ) &&
+      og5ctx &&
+      og5ctx.hash === lsHash &&
+      og5ctx.mode === "signup" &&
+      og5.googleDisabled &&
+      og5.notice === "جارٍ فتح الدخول باستخدام Google...",
+    JSON.stringify({ og5, og5ctx, og5nav }),
+  );
+  await pg.context().close();
+
+  // The provider flips off between panel open and click: no
+  // navigation, the button hides, the plain off message shows.
+  pg = await page(browser);
+  const og6f = await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await waitGoogleShown(pg);
+  og6f.state.google = false;
+  await pg.click("#lgGoogle");
+  await pg.waitForTimeout(1500);
+  const og6 = await panelState(pg);
+  check(
+    "[opening] provider flips off mid-click: no navigation, button hides, off message shows, panel stays",
+    og6f.navs.length === 0 &&
+      og6.googleHidden &&
+      og6.orHidden &&
+      !og6.formHidden &&
+      og6.notice ===
+        "الدخول باستخدام Google غير متاح الآن. استخدم بريدك الإلكتروني، أو تابع كضيف.",
+    JSON.stringify({ og6, navs: og6f.navs }),
+  );
+  await pg.context().close();
+
+  // Settings cache: one probe per five minutes across panel opens;
+  // the Google click always re-probes fresh.
+  pg = await page(browser);
+  const og7f = await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await waitGoogleShown(pg);
+  await pg.click("#lgBack");
+  await pg.waitForTimeout(300);
+  await pg.click("#signupLink");
+  await waitGoogleShown(pg);
+  const og7a = og7f.settings();
+  await pg.click("#lgGoogle");
+  await pg.waitForTimeout(800);
+  check(
+    "[opening] settings probe is cached across panel opens and re-probed fresh on the Google click",
+    og7a === 1 && og7f.settings() === 2 && og7f.navs.length === 1,
+    `settingsAtSecondOpen=${og7a} settingsAfterClick=${og7f.settings()} navs=${og7f.navs.length}`,
+  );
+  await pg.context().close();
+
+  // OAuth return success: session in the email shape plus provider,
+  // profile written, tokens removed from the URL and the saved
+  // OAuth context consumed, chip shown, verse plays. (URL/context
+  // cleanup only; no analytics-isolation claim is made or tested.)
+  pg = await page(browser);
+  const og8f = await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx("", "signin"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og8 = await panelState(pg);
+  const og8r = await recPoll(pg, 0);
+  const og8p = og8f.calls.find((c) => c.url.includes("/rest/v1/profiles"));
+  const og8u = og8f.calls.find((c) => c.url.includes("/auth/v1/user"));
+  check(
+    "[opening] OAuth return signs in (email shape + provider google), writes the profile, removes the tokens from the URL and consumes the saved OAuth context, shows the chip, plays the verse",
+    og8.acct &&
+      og8.acct.mode === "email" &&
+      og8.acct.provider === "google" &&
+      og8.acct.email === "reader@example.com" &&
+      og8.acct.access_token === "g-access" &&
+      og8.acct.refresh_token === "g-refresh" &&
+      og8.entered &&
+      og8.entered.mode === "email" &&
+      og8.chip &&
+      og8.hash === "" &&
+      og8.oauthCtx === null &&
+      og8u &&
+      og8u.auth === "Bearer g-access" &&
+      og8p &&
+      og8p.method === "POST" &&
+      JSON.parse(og8p.body).id === "u-google" &&
+      JSON.parse(og8p.body).email === "reader@example.com" &&
+      recOk(og8r, 0) &&
+      og8r.next === "1",
+    JSON.stringify({ og8, og8r, calls: og8f.calls.map((c) => c.url) }),
+  );
+  await pg.context().close();
+
+  // OAuth return with ?splash=0 and a saved context still signs in.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx("", "signin"));
+  await pg.goto(G + "/?splash=0" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og9 = await panelState(pg);
+  check(
+    "[opening] OAuth return with splash=0 still signs in and lands signed in",
+    og9.acct &&
+      og9.acct.provider === "google" &&
+      og9.chip &&
+      og9.homeOn &&
+      og9.hash === "",
+    JSON.stringify(og9),
+  );
+  await pg.context().close();
+
+  // The saved lesson route, query included, is the landing view.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx(lsHash, "signup"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og10 = await panelState(pg);
+  check(
+    "[opening] OAuth return restores the saved lesson route with its query and lands on that lesson signed in",
+    og10.acct &&
+      og10.chip &&
+      og10.lessonOn &&
+      og10.hash === lsHash &&
+      og10.oauthCtx === null &&
+      !og10.hash.includes("access_token"),
+    JSON.stringify(og10),
+  );
+  await pg.context().close();
+
+  // A return opened without a saved context (new tab) still signs
+  // in and lands home; a stale context restores nothing.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og11 = await panelState(pg);
+  check(
+    "[opening] OAuth return with no saved context (new tab) still signs in and lands home with a clean URL",
+    og11.acct &&
+      og11.acct.provider === "google" &&
+      og11.chip &&
+      og11.homeOn &&
+      og11.hash === "",
+    JSON.stringify(og11),
+  );
+  await pg.context().close();
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx(lsHash, "signup", 60 * 60 * 1000));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og12 = await panelState(pg);
+  check(
+    "[opening] stale saved context restores no route: sign-in completes and lands home",
+    og12.acct && og12.chip && og12.homeOn && !og12.lessonOn && og12.hash === "",
+    JSON.stringify(og12),
+  );
+  await pg.context().close();
+
+  // A saved route with a query but no argument segment (a library
+  // link with context) is still a route on re-validation and is
+  // restored, query included.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx("#/library?from=share", "signin"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og12b = await panelState(pg);
+  const og12bLib = await pg.evaluate(() =>
+    document.querySelector("#v-library").classList.contains("on"),
+  );
+  check(
+    "[opening] OAuth return restores a saved query route with no argument segment",
+    og12b.acct &&
+      og12b.chip &&
+      og12bLib &&
+      og12b.hash === "#/library?from=share",
+    JSON.stringify({ og12b, og12bLib }),
+  );
+  await pg.context().close();
+
+  // splash=0 with no saved context: the pre-paint script hides the
+  // opening, splash() still completes the return, and a failed user
+  // read brings the opening back with the panel and the fail
+  // message instead of leaving the visitor on a silent library.
+  pg = await page(browser);
+  await fakeGoogle(pg, { userFail: true });
+  await pg.goto(G + "/?splash=0" + OAUTH_HASH);
+  await pg.waitForFunction(
+    () =>
+      !document.querySelector("#splash").hidden &&
+      !document.querySelector("#lgForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og12c = await panelState(pg);
+  check(
+    "[opening] splash=0 return with no saved context and a failed user read reopens the opening with the fail message",
+    !og12c.splashHidden &&
+      !og12c.formHidden &&
+      !og12c.acct &&
+      og12c.notice ===
+        "لم ينجح الدخول باستخدام Google. تحقق من اتصالك وحاول مرة أخرى، أو استخدم بريدك الإلكتروني." &&
+      og12c.hash === "",
+    JSON.stringify(og12c),
+  );
+  await pg.context().close();
+
+  // Cancel and other error returns reopen the panel in the saved
+  // mode with plain words; nothing is stored.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx(lsHash, "signup"));
+  await pg.goto(G + "/#error=access_denied&error_description=User+cancelled");
+  await pg.waitForFunction(
+    () => !document.querySelector("#lgForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og13 = await panelState(pg);
+  check(
+    "[opening] cancelled Google sign-in reopens sign-up mode with the cancel message, stores nothing, keeps the lesson route",
+    og13.title === "إنشاء حساب جديد" &&
+      og13.notice ===
+        "أُلغي الدخول باستخدام Google. يمكنك المحاولة مرة أخرى، أو استخدام بريدك الإلكتروني." &&
+      !og13.acct &&
+      !og13.entered &&
+      !og13.splashHidden &&
+      og13.hash === lsHash &&
+      og13.oauthCtx === null,
+    JSON.stringify(og13),
+  );
+  await pg.context().close();
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx("", "signin"));
+  await pg.goto(G + "/#error=server_error&error_description=Boom");
+  await pg.waitForFunction(
+    () => !document.querySelector("#lgForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og14 = await panelState(pg);
+  check(
+    "[opening] failed Google sign-in reopens sign-in mode with the fail message and stores nothing",
+    og14.title === "تسجيل الدخول" &&
+      og14.notice ===
+        "لم ينجح الدخول باستخدام Google. تحقق من اتصالك وحاول مرة أخرى، أو استخدم بريدك الإلكتروني." &&
+      !og14.acct &&
+      !og14.splashHidden &&
+      og14.hash === "",
+    JSON.stringify(og14),
+  );
+  await pg.context().close();
+
+  // A stray error hash with no saved context is ignored; a
+  // malformed token hash stores nothing. Guest entry works after both.
+  pg = await page(browser);
+  await pg.goto(G + "/#error=access_denied");
+  await pg.waitForTimeout(1800);
+  const og15 = await panelState(pg);
+  await pg.click("#enterBtn");
+  await waitSplashHidden(pg);
+  const og15b = await panelState(pg);
+  check(
+    "[opening] stray error hash without a saved context is ignored; guest entry still works",
+    og15.formHidden &&
+      og15.noticeHidden &&
+      !og15.splashHidden &&
+      !og15.acct &&
+      og15b.entered &&
+      og15b.entered.mode === "guest",
+    JSON.stringify({ og15, og15b }),
+  );
+  await pg.context().close();
+  pg = await page(browser);
+  await pg.goto(G + "/#access_token=only-one-token");
+  await pg.waitForTimeout(1800);
+  const og16 = await panelState(pg);
+  await pg.click("#enterBtn");
+  await waitSplashHidden(pg);
+  const og16b = await panelState(pg);
+  check(
+    "[opening] malformed token hash (no refresh token) stores nothing; guest entry and routing still work",
+    !og16.acct &&
+      og16.formHidden &&
+      !og16.splashHidden &&
+      og16b.entered &&
+      og16b.entered.mode === "guest" &&
+      og16b.homeOn,
+    JSON.stringify({ og16, og16b }),
+  );
+  await pg.context().close();
+
+  // The user read fails after the callback: no half session, the
+  // panel reopens with the fail message, guest entry still works.
+  pg = await page(browser);
+  await fakeGoogle(pg, { userFail: true });
+  await seedSessionFirst(pg, oauthCtx("", "signup"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await pg.waitForFunction(
+    () => !document.querySelector("#lgForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og17 = await panelState(pg);
+  await pg.click("#lgBack");
+  await pg.click("#enterBtn");
+  await waitSplashHidden(pg);
+  const og17b = await panelState(pg);
+  check(
+    "[opening] user read failure after the callback stores no session, shows the fail message in the saved mode, guest entry still works",
+    !og17.acct &&
+      !og17.entered &&
+      og17.title === "إنشاء حساب جديد" &&
+      og17.notice ===
+        "لم ينجح الدخول باستخدام Google. تحقق من اتصالك وحاول مرة أخرى، أو استخدم بريدك الإلكتروني." &&
+      og17.hash === "" &&
+      og17b.entered &&
+      og17b.entered.mode === "guest",
+    JSON.stringify({ og17, og17b }),
+  );
+  await pg.context().close();
+
+  // Scope: one rejected profile write (403, modeling the
+  // insert-only policy rejecting a duplicate row). This proves a
+  // rejected profile write is non-blocking; it does not model a
+  // repeated login against a real existing profiles row.
+  pg = await page(browser);
+  const og18f = await fakeGoogle(pg, { profileStatus: 403 });
+  await seedSessionFirst(pg, oauthCtx("", "signin"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og18 = await panelState(pg);
+  check(
+    "[opening] a rejected profile write (403, modeling a duplicate-row policy rejection) is non-blocking: Google sign-in completes",
+    og18.acct &&
+      og18.acct.provider === "google" &&
+      og18.chip &&
+      og18f.calls.some((c) => c.url.includes("/rest/v1/profiles")),
+    JSON.stringify({ og18, calls: og18f.calls.map((c) => c.url) }),
+  );
+  await pg.context().close();
+
+  // Scope: storage denial limited to the OAuth/provider keys
+  // (archive-v5-oauth-return, archive-v5-providers) only; the
+  // account and entered keys stay writable in this check. The
+  // callback still signs in and falls back home, with no crash.
+  pg = await page(browser);
+  await pg.addInitScript(() => {
+    const denied = (k) =>
+      k === "archive-v5-oauth-return" || k === "archive-v5-providers";
+    const gi = Storage.prototype.getItem;
+    const si = Storage.prototype.setItem;
+    const ri = Storage.prototype.removeItem;
+    Storage.prototype.getItem = function (k) {
+      if (denied(k)) throw new Error("denied");
+      return gi.call(this, k);
+    };
+    Storage.prototype.setItem = function (k, v) {
+      if (denied(k)) throw new Error("denied");
+      return si.call(this, k, v);
+    };
+    Storage.prototype.removeItem = function (k) {
+      if (denied(k)) throw new Error("denied");
+      return ri.call(this, k);
+    };
+  });
+  await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  const og19 = await panelState(pg);
+  check(
+    "[opening] storage denial limited to the OAuth/provider keys still signs in and lands home (account/entered keys remain writable here)",
+    og19.acct &&
+      og19.acct.provider === "google" &&
+      og19.chip &&
+      og19.homeOn &&
+      og19.hash === "",
+    JSON.stringify(og19),
+  );
+  await pg.context().close();
+
+  // Escape during the user lookup: guest entry happens first, then
+  // the completion lands as a signed-in entry with the verse. The
+  // user response is held (not timed), so the guest-first state is
+  // asserted while completion is provably still pending, then the
+  // response is released and completion is asserted.
+  pg = await page(browser);
+  const og20f = await fakeGoogle(pg, { holdUser: true });
+  await seedSessionFirst(pg, oauthCtx("", "signin"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await og20f.waitUserHeld();
+  await pg.keyboard.press("Escape");
+  await waitSplashHidden(pg);
+  // While the user response is still held: Escape entered as a
+  // guest (guest flag set, splash gone) and no account or chip
+  // exists yet, because the sign-in has not completed.
+  const og20mid = await panelState(pg);
+  og20f.releaseUser();
+  await pg.waitForFunction(() => !!document.querySelector(".acct-chip"), null, {
+    timeout: 30000,
+  });
+  const og20 = await panelState(pg);
+  const og20r = await recPoll(pg, 0);
+  check(
+    "[opening] Escape during Google completion enters as guest first (guest flag, no account/chip while the user response is held), then the released sign-in lands (chip, email flag, verse)",
+    og20f.userHeld() &&
+      og20mid.splashHidden &&
+      og20mid.entered &&
+      og20mid.entered.mode === "guest" &&
+      !og20mid.acct &&
+      !og20mid.chip &&
+      og20.acct &&
+      og20.acct.provider === "google" &&
+      og20.entered &&
+      og20.entered.mode === "email" &&
+      og20.chip &&
+      recOk(og20r, 0),
+    JSON.stringify({ og20mid, og20, og20r }),
+  );
+  await pg.context().close();
+
+  // Panel open and Back during the user lookup: Back restores the
+  // choices while completion is still pending, then the released
+  // completion still signs in and enters. The user response is
+  // held (not timed), so Back is always exercised against a live
+  // opening; the restored-choices state is asserted before the
+  // response is released, and the check fails if Back never ran.
+  pg = await page(browser);
+  const og21f = await fakeGoogle(pg, { holdUser: true });
+  await seedSessionFirst(pg, oauthCtx("", "signup"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await og21f.waitUserHeld();
+  await pg.click("#signupLink");
+  await pg.waitForFunction(
+    () => !document.querySelector("#lgForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og21open = await panelState(pg);
+  await pg.waitForFunction(
+    () => {
+      const b = document.querySelector("#lgBack");
+      return b && b.offsetParent !== null;
+    },
+    null,
+    { timeout: 12000 },
+  );
+  await pg.click("#lgBack");
+  // Before releasing the held response: Back closed the panel,
+  // restored the choices, and focused the link, with the opening
+  // still up and no session stored yet.
+  const og21back = await panelState(pg);
+  og21f.releaseUser();
+  await waitSplashHidden(pg);
+  const og21 = await panelState(pg);
+  check(
+    "[opening] Back during Google completion restores the choices and focuses the link while the user response is held, then the released sign-in lands",
+    og21f.userHeld() &&
+      !og21open.formHidden &&
+      og21open.lgOpen &&
+      og21open.guestHidden &&
+      og21open.linkHidden &&
+      og21open.focus === "lgEmail" &&
+      !og21open.acct &&
+      og21back.formHidden &&
+      !og21back.lgOpen &&
+      !og21back.guestHidden &&
+      !og21back.linkHidden &&
+      og21back.focus === "signupLink" &&
+      !og21back.splashHidden &&
+      !og21back.acct &&
+      !og21back.chip &&
+      !og21back.entered &&
+      og21.acct &&
+      og21.acct.provider === "google" &&
+      og21.chip &&
+      og21.entered &&
+      og21.entered.mode === "email",
+    JSON.stringify({ og21open, og21back, og21 }),
+  );
+  await pg.context().close();
+
+  // An expired Google session renews silently and keeps its
+  // provider mark.
+  pg = await page(browser);
+  const og22f = await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/?splash=0#/home");
+  await seed(pg, {
+    "archive-v5-account": {
+      mode: "email",
+      provider: "google",
+      email: "reader@example.com",
+      access_token: "g-old",
+      refresh_token: "g-refresh",
+      expires_at: 1000,
+    },
+  });
+  await seedSession(pg, ENTERED);
+  await pg.goto(G + "/#/home");
+  await pg.waitForFunction(() => !!document.querySelector(".acct-chip"), null, {
+    timeout: 12000,
+  });
+  const og22 = await panelState(pg);
+  check(
+    "[opening] expired Google session renews silently on reload and keeps the provider mark",
+    og22.splashHidden &&
+      og22.acct &&
+      og22.acct.access_token === "g-fresh" &&
+      og22.acct.provider === "google" &&
+      og22f.calls.some((c) => /grant_type=refresh_token$/.test(c.url)),
+    JSON.stringify({ og22, calls: og22f.calls.map((c) => c.url) }),
+  );
+  await pg.context().close();
+
+  // A fresh shared-link visitor keeps the lesson through the panel
+  // and guest entry.
+  pg = await page(browser);
+  await pg.goto(G + "/" + lsHash);
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await pg.waitForTimeout(400);
+  await pg.click("#lgBack");
+  await pg.click("#enterBtn");
+  await waitSplashHidden(pg);
+  const og23 = await panelState(pg);
+  check(
+    "[opening] fresh shared-link visitor keeps the lesson through the panel and guest entry",
+    og23.lessonOn && og23.hash === lsHash && og23.entered.mode === "guest",
+    JSON.stringify(og23),
+  );
+  await pg.context().close();
+
+  // Sign-out after a Google sign-in returns to the opening and
+  // clears the account and the entered flag.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await seedSessionFirst(pg, oauthCtx("", "signin"));
+  await pg.goto(G + "/" + OAUTH_HASH);
+  await waitSplashHidden(pg);
+  await Promise.all([pg.waitForNavigation(), pg.click(".acct-chip button")]);
+  await pg.waitForTimeout(1200);
+  const og24 = await panelState(pg);
+  check(
+    "[opening] sign-out after Google sign-in returns to the opening with the account and entered flag cleared",
+    !og24.splashHidden && !og24.acct && !og24.entered && !og24.guestHidden,
+    JSON.stringify(og24),
+  );
+  await pg.context().close();
+
+  // The password-reset landing still owns its hash, end to end.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: true });
+  await pg.goto(G + "/#access_token=rec-tok&type=recovery");
+  await pg.waitForFunction(
+    () => !document.querySelector("#lgResetForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og25 = await panelState(pg);
+  await pg.fill("#lgNewPass", "new-secret");
+  await pg.fill("#lgNewConfirm", "new-secret");
+  await pg.click("#lgResetSubmit");
+  await pg.waitForFunction(
+    () => !document.querySelector("#lgForm").hidden,
+    null,
+    { timeout: 12000 },
+  );
+  const og25b = await panelState(pg);
+  check(
+    "[opening] password-reset link still opens the reset form (OAuth path does not consume it) and the new password returns to sign-in",
+    !og25.resetHidden &&
+      og25.formHidden &&
+      !og25.acct &&
+      og25.hash === "" &&
+      !og25b.formHidden &&
+      og25b.resetHidden &&
+      og25b.title === "تسجيل الدخول" &&
+      og25b.notice === "تم تحديث كلمة المرور. يمكنك الآن تسجيل الدخول.",
+    JSON.stringify({ og25, og25b }),
+  );
+  await pg.context().close();
+
+  // Email sign-up through the new panel still signs straight in.
+  pg = await page(browser);
+  await fakeGoogle(pg, { google: false });
+  await pg.goto(G + "/?splash=1");
+  await waitGuestFocus(pg);
+  await pg.click("#signupLink");
+  await pg.fill("#lgEmail", "reader@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.fill("#lgConfirm", "secret-pass");
+  await pg.click("#lgSubmit");
+  await waitSplashHidden(pg);
+  const og26 = await panelState(pg);
+  check(
+    "[opening] email sign-up through the new panel signs straight in",
+    og26.acct &&
+      og26.acct.access_token === "su-token" &&
+      og26.acct.mode === "email" &&
+      og26.chip &&
+      og26.entered.mode === "email",
+    JSON.stringify(og26),
+  );
+  await pg.context().close();
+
+  // Layout: 390px and short landscape, Arabic and English, panel
+  // open with Google on. The verse never clips, nothing overflows
+  // sideways, and the panel scrolls its own fields into reach.
+  const layoutState = (p) =>
+    p.evaluate(() => {
+      const verse = document.querySelector("#spVerse");
+      const vr = verse.getBoundingClientRect();
+      const form = document.querySelector("#lgForm");
+      const gb = document.querySelector("#lgGoogle");
+      const guest = document.querySelector("#enterBtn");
+      const gl = guest.querySelector(".sp-lbl").getBoundingClientRect();
+      return {
+        docOverflow: document.documentElement.scrollWidth,
+        innerW: innerWidth,
+        verseLeft: Math.round(vr.left),
+        verseRight: Math.round(vr.right),
+        verseTop: Math.round(vr.top),
+        verseSW: verse.scrollWidth,
+        verseCW: verse.clientWidth,
+        formSH: form.scrollHeight,
+        formCH: form.clientHeight,
+        gSW: gb.scrollWidth,
+        gCW: gb.clientWidth,
+        gH: Math.round(gb.getBoundingClientRect().height),
+        gLabel: gb.querySelector("span").textContent,
+        guestSW: guest.scrollWidth,
+        guestCW: guest.clientWidth,
+        guestLabelH: Math.round(gl.height),
+        guestLabel: guest.querySelector(".sp-lbl").textContent,
+        guestBottom: Math.round(guest.getBoundingClientRect().bottom),
+        linkBottom: Math.round(
+          document.querySelector("#signupLink").getBoundingClientRect().bottom,
+        ),
+        sideAlign: getComputedStyle(document.querySelector(".sp-side"))
+          .textAlign,
+        linkH: Math.round(
+          document.querySelector("#signupLink").getBoundingClientRect().height,
+        ),
+      };
+    });
+  const backReachable = async (p) => {
+    await p.evaluate(() => {
+      const f = document.querySelector("#lgForm");
+      f.scrollTop = f.scrollHeight;
+    });
+    await p.waitForTimeout(300);
+    const r = await p.evaluate(() => {
+      const b = document.querySelector("#lgBack").getBoundingClientRect();
+      return {
+        top: Math.round(b.top),
+        bottom: Math.round(b.bottom),
+        innerH: innerHeight,
+      };
+    });
+    await p.click("#lgBack");
+    await p.waitForTimeout(300);
+    const s = await panelState(p);
+    return { r, backWorked: s.formHidden && !s.guestHidden };
+  };
+  for (const [tag, vp, url, gLabel, guestLabel] of [
+    ["390px Arabic", { width: 390, height: 844 }, "/?splash=1", "المتابعة باستخدام Google", "المتابعة كضيف"],
+    ["390px English", { width: 390, height: 844 }, "/?splash=1&lang=en", "Continue with Google", "Continue as a guest"],
+    ["short landscape Arabic", { width: 844, height: 390 }, "/?splash=1", "المتابعة باستخدام Google", "المتابعة كضيف"],
+    ["short landscape English", { width: 844, height: 390 }, "/?splash=1&lang=en", "Continue with Google", "Continue as a guest"],
+  ]) {
+    pg = await page(browser, { viewport: vp });
+    await fakeGoogle(pg, { google: true });
+    await pg.goto(G + url);
+    await waitGuestFocus(pg);
+    const ogL0 = await layoutState(pg);
+    await pg.click("#signupLink");
+    await waitGoogleShown(pg);
+    await pg.waitForTimeout(400);
+    const ogL = await layoutState(pg);
+    const ogB = await backReachable(pg);
+    check(
+      `[opening] ${tag}: verse unclipped, no sideways overflow, guest button and link inside the viewport, Google and guest labels fit, panel scrolls to Back`,
+      ogL0.docOverflow <= vp.width + 1 &&
+        ogL0.guestBottom <= vp.height &&
+        ogL0.linkBottom <= vp.height &&
+        ogL.docOverflow <= vp.width + 1 &&
+        ogL.verseLeft >= 0 &&
+        ogL.verseRight <= vp.width &&
+        ogL.verseTop >= 0 &&
+        ogL.verseSW <= ogL.verseCW + 1 &&
+        ogL.gLabel === gLabel &&
+        ogL.gSW <= ogL.gCW + 1 &&
+        ogL.gH >= 48 &&
+        ogL0.guestLabel === guestLabel &&
+        ogL0.guestSW <= ogL0.guestCW + 1 &&
+        ogL0.guestLabelH < 40 &&
+        ogL0.linkH >= 44 &&
+        (vp.width > 600 || ogL.sideAlign === "center") &&
+        ogB.r.top >= 0 &&
+        ogB.r.bottom <= ogB.r.innerH &&
+        ogB.backWorked,
+      JSON.stringify({ ogL0, ogL, ogB }),
+    );
+    await pg.context().close();
+  }
+
+  // Desktop: the create account link sits at the inline-end side
+  // of the guest button row (right in English, left in Arabic).
+  const sidePos = async (url) => {
+    const p = await page(browser, { viewport: { width: 1280, height: 800 } });
+    await p.goto(G + url);
+    await waitGuestFocus(p);
+    const r = await p.evaluate(() => {
+      const g = document.querySelector("#enterBtn").getBoundingClientRect();
+      const l = document.querySelector("#signupLink").getBoundingClientRect();
+      return {
+        guestLeft: Math.round(g.left),
+        guestRight: Math.round(g.right),
+        guestCenter: Math.round(g.left + g.width / 2),
+        linkLeft: Math.round(l.left),
+        linkRight: Math.round(l.right),
+      };
+    });
+    await p.context().close();
+    return r;
+  };
+  const ogEn = await sidePos("/?splash=1&lang=en");
+  const ogAr = await sidePos("/?splash=1");
+  check(
+    "[opening] desktop create account link sits at the inline-end side (right in English, left in Arabic)",
+    ogEn.linkRight > ogEn.guestCenter &&
+      ogEn.linkRight <= ogEn.guestRight + 1 &&
+      ogAr.linkLeft < ogAr.guestCenter &&
+      ogAr.linkLeft >= ogAr.guestLeft - 1,
+    JSON.stringify({ ogEn, ogAr }),
+  );
 
   await browser.close();
   console.log("FAILURES:", fails);

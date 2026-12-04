@@ -488,6 +488,14 @@
       sh_bio:
         "الشيخ الدكتور مصطفى سليمان كامل، حاصل على إجازة في حفظ القرآن الكريم وتجويده برواية حفص عن عاصم، ورواية قالون عن نافع، وإجازة في الحديث رواية ودراية. تخرج في كلية الشريعة والقانون بقسم القانون من جامعة الأزهر الشريف عام ١٩٩٢م، وقد أتم حفظ كتاب الله وهو في الحادية عشرة من عمره. حصل على درجة الماجستير في الفقه المقارن في الزواج برؤية مقاصدية عام ٢٠١٣م، ثم نال درجة الدكتوراه في الفقه المقارن بأطروحة عنوانها «الفرقة بين الزوجين في الشريعة الإسلامية وقانون الأسرة الأمريكي في ولاية كاليفورنيا». خطب ودرّس في المساجد قبل تخرجه، وعمل محاميًا في مصر من عام ١٩٩٢م إلى عام ١٩٩٤م، ثم إمامًا وخطيبًا بوزارة الأوقاف المصرية من عام ١٩٩٤م إلى عام ١٩٩٩م، ثم أُحيل إلى عمل إداري هناك، وعمل بتدريس اللغة العربية والعلوم الشرعية. جاء إلى الولايات المتحدة الأمريكية عام ٢٠٠٣م، وعمل بمسجد الأنصار في كاليفورنيا، وهو إلى يومنا هذا إمام المركز الإسلامي.",
       lg_guest: "دخول كضيف",
+      lg_guest_main: "المتابعة كضيف",
+      lg_signup_link: "إنشاء حساب",
+      lg_google: "المتابعة باستخدام Google",
+      lg_or: "أو",
+      lg_google_off: "الدخول باستخدام Google غير متاح الآن. استخدم بريدك الإلكتروني، أو تابع كضيف.",
+      lg_google_cancel: "أُلغي الدخول باستخدام Google. يمكنك المحاولة مرة أخرى، أو استخدام بريدك الإلكتروني.",
+      lg_google_fail: "لم ينجح الدخول باستخدام Google. تحقق من اتصالك وحاول مرة أخرى، أو استخدم بريدك الإلكتروني.",
+      lg_google_wait: "جارٍ فتح الدخول باستخدام Google...",
       lg_signin_btn: "تسجيل الدخول",
       lg_signup_btn: "إنشاء حساب",
       lg_signin_title: "تسجيل الدخول",
@@ -851,6 +859,14 @@
       sh_bio:
         "Sheikh Dr. Moustafa Suleiman Kamel holds ijazas in Quran memorization and tajweed according to the riwaya of Hafs an Asim and Qalun an Nafi, as well as an ijaza in hadith narration and understanding. He graduated from Al-Azhar University in 1992 with a degree in Sharia and Law, having completed his memorization of the Quran at the age of eleven. In 2013, he earned a Master's degree in comparative fiqh on marriage from a maqasid perspective, followed by a PhD in comparative fiqh with a dissertation entitled \"Dissolution of Marriage between Spouses in Islamic Sharia and American Family Law in California\". Before his graduation he preached and taught in mosques. He worked as a lawyer in Egypt from 1992 to 1994, then served as an Imam and Khatib for the Egyptian Ministry of Awqaf from 1994 to 1999, before being moved to administrative work there, and he taught Arabic language and the Islamic sciences. He came to the United States in 2003 and worked at Masjid Al-Ansar in California, where he remains to this day the Imam of the Islamic Center.",
       lg_guest: "Enter as Guest",
+      lg_guest_main: "Continue as a guest",
+      lg_signup_link: "Create account",
+      lg_google: "Continue with Google",
+      lg_or: "or",
+      lg_google_off: "Google sign-in is not available right now. Use your email, or continue as a guest.",
+      lg_google_cancel: "Google sign-in was cancelled. You can try again, or use your email.",
+      lg_google_fail: "Google sign-in did not work. Check your connection and try again, or use your email.",
+      lg_google_wait: "Opening Google sign-in...",
       lg_signin_btn: "Sign In",
       lg_signup_btn: "Sign Up",
       lg_signin_title: "Sign In",
@@ -1043,6 +1059,8 @@
     days: "archive-v3-days",
     acct: "archive-v5-account",
     entered: "archive-v5-entered",
+    oauthReturn: "archive-v5-oauth-return",
+    providers: "archive-v5-providers",
     watch: "archive-v5-watch-sec",
     quiz: "archive-v5-quiz",
     rem: "archive-v5-reminders",
@@ -1065,6 +1083,14 @@
     try {
       sessionStorage.setItem(k, JSON.stringify(v));
     } catch (_) {}
+  }
+  function loadSession(k, d) {
+    try {
+      const v = JSON.parse(sessionStorage.getItem(k));
+      return v == null ? d : v;
+    } catch (_) {
+      return d;
+    }
   }
   const st = {
     lang: load(K.lang, "ar") === "en" ? "en" : "ar",
@@ -1255,11 +1281,13 @@
       lesson: ["درس", "درسان", "دروس", "درسًا", "درس"],
       series: ["سلسلة", "سلسلتان", "سلاسل", "سلسلة", "سلسلة"],
       minute: ["دقيقة", "دقيقتان", "دقائق", "دقيقة", "دقيقة"],
+      hour: ["ساعة", "ساعتان", "ساعات", "ساعة", "ساعة"],
     },
     en: {
       lesson: ["lesson", "lessons"],
       series: ["series", "series"],
       minute: ["minute", "minutes"],
+      hour: ["hour", "hours"],
     },
   };
   const PR = { ar: new Intl.PluralRules("ar"), en: new Intl.PluralRules("en") };
@@ -1374,6 +1402,10 @@
   const STATS = {
     videos: VIDEOS.length,
     series: PLAYLISTS.length,
+    // Library-wide listening time: the catalog's own durations summed
+    // over unique videos, rounded to whole hours. Computed at runtime
+    // like every other count, so the sync keeps it current.
+    hours: Math.round(VIDEOS.reduce((a, v) => a + (v.duration || 0), 0) / 3600),
   };
   const catCount = (c) =>
     VIDEOS.filter((v) => (v.categories || []).includes(c)).length;
@@ -4133,9 +4165,12 @@
         `<header class="page-h">${kh()}<h1${L()}>${esc(t("ab_title"))}</h1><p${L()}>${esc(t("ab_lede"))}</p></header>` +
         statsRow([
           [nf(STATS.videos), word("lesson", STATS.videos)],
+          [nf(STATS.hours), word("hour", STATS.hours)],
           [nf(STATS.series), word("series", STATS.series)],
         ]) +
-        // Brief item 5: hours and years of publishing stay off until verified with a source.
+        // Brief item 5: the hours total is verified from the catalog's
+        // own durations (STATS.hours); years of publishing stays off
+        // until verified with a source.
         `<div class="prose"${L()}>` +
         ["is", "why", "order", "src", "off", "credit"]
           .map(
@@ -4168,6 +4203,7 @@
         // Sheikh-only counts used to read 3,954 lessons / 69 series.)
         statsRow([
           [nf(STATS.videos), word("lesson", STATS.videos)],
+          [nf(STATS.hours), word("hour", STATS.hours)],
           [nf(STATS.series), word("series", STATS.series)],
         ]) +
         `<div class="prose"${L()}><h2>${esc(t("sh_bio_t"))}</h2><p>${esc(t("sh_bio"))}</p>` +
@@ -4634,9 +4670,16 @@
     // once so it never lingers in the address bar or history. A recovery
     // landing always shows the set-new-password form, even with ?splash=0.
     const isRecovery = checkRecoveryHash();
+    // A Google sign-in return lands here with tokens or an error in the
+    // hash. checkOAuthHash() reads it, cleans the tokens out of the URL
+    // at once, and restores the saved route. It runs before the skip
+    // return below, so a return that the pre-paint script could not
+    // prove (no saved context, for example a new tab, or ?splash=0)
+    // still completes here instead of reaching the router unparsed.
+    const oauth = checkOAuthHash();
     // Show or skip was already decided before the first paint by the inline
     // script in body.html (fresh visit shows it, same-session reload skips).
-    if (sp.hidden && !isRecovery) {
+    if (sp.hidden && !isRecovery && !oauth) {
       sp.hidden = true;
       resumeSession();
       return;
@@ -4717,6 +4760,7 @@
       A("#spLang", fade, 2700, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-bf .d", draw, 2700, 500);
       A(".sp-lbl", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
+      A(".sp-fade-late", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-fill", fade, 3150, 250, "cubic-bezier(0,0,.2,1)");
       birds.forEach((el) => el.classList.add("go"));
       Promise.all(anims.map((a) => a.finished))
@@ -4726,6 +4770,10 @@
     // Every entrance now holds its first frame (or, in calm mode, the page is
     // its final frame), so the contents can show without an early button.
     sp.classList.remove("pre");
+    // Ask once, in the background, whether Google sign-in is on. The
+    // button lives inside the hidden panel, so a slow answer changes
+    // nothing the visitor sees until the panel opens.
+    refreshGoogleBtn();
     // Language first: English / Arabic switches the opening and the whole site.
     const syncSplashLang = () => {
       sp.lang = st.lang;
@@ -4741,7 +4789,13 @@
         syncSplashLang();
       }),
     );
+    // Set once enter() has run. A Google sign-in that finishes after
+    // the visitor already entered (Escape during the user lookup)
+    // reads it and completes as a signed-in entry instead of entering
+    // twice.
+    let entered = false;
     const enter = (withVerse) => {
+      entered = true;
       // Remember the entry for this session only: a same-session reload skips
       // the opening, a fresh visit shows it again.
       const a = acctSession();
@@ -4778,13 +4832,15 @@
     };
     document.addEventListener("keydown", onKey);
     $("#enterBtn").addEventListener("click", () => enter(true));
-    // Three explicit choices on the opening page: Sign In, Sign Up, Guest.
-    // Each account button opens the form in ITS mode, set fresh on every
-    // click, so the form can never reopen stuck in the other mode.
+    // One main choice on the opening page, Continue as a guest, with a
+    // small Create account link beside it. The link opens the panel in
+    // sign-up mode, set fresh on every click, so the panel can never
+    // reopen stuck in the other mode; the panel switch is the sign-in
+    // path for returning readers.
     const setChoiceBtns = (hidden) => {
       $("#enterBtn").hidden = hidden;
-      $("#signinBtn").hidden = hidden;
-      $("#signupBtn").hidden = hidden;
+      $("#spSide").hidden = hidden;
+      $("#signupLink").hidden = hidden;
     };
     const openLgForm = (mode) => {
       setLgMode(mode);
@@ -4792,16 +4848,17 @@
       setChoiceBtns(true);
       $("#lgForm").hidden = false;
       $("#lgEmail").focus({ preventScroll: true });
+      refreshGoogleBtn();
     };
-    $("#signinBtn").addEventListener("click", () => openLgForm("signin"));
-    $("#signupBtn").addEventListener("click", () => openLgForm("signup"));
+    $("#signupLink").addEventListener("click", () => openLgForm("signup"));
     $("#lgBack").addEventListener("click", () => {
       sp.classList.remove("lg-open");
       setChoiceBtns(false);
       $("#lgForm").hidden = true;
-      $("#signinBtn").focus({ preventScroll: true });
+      $("#signupLink").focus({ preventScroll: true });
     });
     $("#lgSubmit").addEventListener("click", onLgSubmit);
+    $("#lgGoogle").addEventListener("click", startGoogle);
     const lgEnter = (e) => {
       if (e.key === "Enter") onLgSubmit();
     };
@@ -4829,6 +4886,80 @@
         history.replaceState(null, "", location.pathname + location.search);
       } catch (_) {}
       return true;
+    }
+    // A saved route counts only if it still looks like one of this
+    // site's routes on read: a hash route with an optional argument
+    // and query (a shared lesson link keeps its ?pl= context), never
+    // a token hash. Anything else falls back to no saved route.
+    function validReturnHash(h) {
+      return (
+        typeof h === "string" &&
+        h.length <= 512 &&
+        /^#\/[a-z0-9-]+([/?][^\s#]*)?$/i.test(h) &&
+        h.indexOf("access_token") < 0 &&
+        h.indexOf("refresh_token") < 0
+      );
+    }
+    // Google sign-in landing (see the checkOAuthHash call at the top
+    // of splash()). Success needs both tokens and is honoured even
+    // without a saved context (a return opened in a new tab, or
+    // session storage denied): the tokens are the credential, and
+    // the route simply falls back to home. An error hash is honoured
+    // only with a fresh saved context, so a stray or pasted error
+    // link on a normal visit is ignored. A context older than ten
+    // minutes is stale: its route and mode are not restored, so a
+    // leftover from an abandoned attempt cannot hijack a later load.
+    // Tokens leave the URL at once, the saved route is restored,
+    // and render() runs again because replaceState fires no
+    // hashchange. Returns null when this load is no Google return.
+    function checkOAuthHash() {
+      let hash = "";
+      try {
+        hash = location.hash.slice(1);
+      } catch (_) {}
+      if (!hash || location.hash.startsWith("#/")) return null;
+      const p = new URLSearchParams(hash);
+      if (p.get("type") === "recovery") return null;
+      const saved = loadSession(K.oauthReturn, null);
+      const at = p.get("access_token");
+      const rt = p.get("refresh_token");
+      const err = p.get("error");
+      const savedAt = saved ? Date.parse(saved.at || "") : NaN;
+      const fresh =
+        !!saved &&
+        Number.isFinite(savedAt) &&
+        Date.now() - savedAt >= -60000 &&
+        Date.now() - savedAt < 10 * 60 * 1000;
+      if (!((at && rt) || (err && fresh))) return null;
+      const savedHash =
+        fresh && validReturnHash(saved.hash) ? saved.hash : "";
+      const mode =
+        fresh && saved.mode === "signup" ? "signup" : "signin";
+      try {
+        sessionStorage.removeItem(K.oauthReturn);
+      } catch (_) {}
+      try {
+        history.replaceState(
+          null,
+          "",
+          location.pathname + location.search + savedHash,
+        );
+      } catch (_) {}
+      render();
+      if (err) return { ok: false, error: err, mode };
+      const expAt = Number(p.get("expires_at"));
+      const expIn = Number(p.get("expires_in"));
+      return {
+        ok: true,
+        access_token: at,
+        refresh_token: rt,
+        mode,
+        expires_at:
+          Number.isFinite(expAt) && expAt > 0
+            ? expAt
+            : Math.floor(Date.now() / 1000) +
+              (Number.isFinite(expIn) ? expIn : 0),
+      };
     }
     function lgResetShow(msgKey) {
       const n = $("#lgResetNotice");
@@ -4940,6 +5071,21 @@
       if (lgMode === "signup") signUpEmail();
       else signInEmail();
     }
+    // Google return landing: checkOAuthHash() already cleaned the
+    // URL and restored the saved route at the top of splash(). An
+    // error return reopens the panel in the saved mode with a plain
+    // message and stores nothing. A success return finishes in
+    // finishGoogle() below; the entrance keeps playing meanwhile,
+    // and enter() jumps it to the final frame on success.
+    if (oauth && !oauth.ok) {
+      openLgForm(oauth.mode);
+      lgShow(
+        oauth.error === "access_denied"
+          ? "lg_google_cancel"
+          : "lg_google_fail",
+      );
+    }
+    if (oauth && oauth.ok) finishGoogle(oauth);
     // showFn lets the reset form report a missing config in its own
     // notice instead of the (hidden) sign-in notice; defaults to lgShow.
     // The settings file ships in the published build at
@@ -4967,6 +5113,45 @@
       }
       (showFn || lgShow)("lg_noconfig");
       return null;
+    }
+    // The Google button shows only when Supabase says the provider
+    // is on. One tiny settings GET, cached in this tab for five
+    // minutes; the panel re-checks when the cache is older, and a
+    // Google click always re-checks fresh before leaving, so the
+    // visitor never leaves for a dead provider page. Any failure
+    // means not enabled: the button stays hidden and email and
+    // guest paths are untouched.
+    async function googleEnabled(force) {
+      const cached = loadSession(K.providers, null);
+      if (
+        !force &&
+        cached &&
+        Date.now() - cached.at < 5 * 60 * 1000
+      )
+        return !!cached.google;
+      let on = false;
+      try {
+        const cfg = await supaCfg(() => {});
+        if (cfg) {
+          const res = await fetch(
+            String(cfg.url).replace(/\/$/, "") + "/auth/v1/settings",
+            { headers: { apikey: cfg.anonKey } },
+          );
+          if (res.ok) {
+            const d = await res.json();
+            on = !!(d && d.external && d.external.google === true);
+          }
+        }
+      } catch (_) {}
+      storeSession(K.providers, { google: on, at: Date.now() });
+      return on;
+    }
+    function paintGoogleBtn(on) {
+      $("#lgGoogle").hidden = !on;
+      $("#lgOr").hidden = !on;
+    }
+    async function refreshGoogleBtn() {
+      paintGoogleBtn(await googleEnabled(false));
     }
     // Admin Users list (see src/admin-profiles.sql): the anon key can
     // never list Auth users, so each sign-up and sign-in writes one
@@ -5193,6 +5378,95 @@
       $("#lgPass").value = "";
       $("#lgPass").focus({ preventScroll: true });
     }
+    // Google sign-in, start: re-check the provider fresh, save the
+    // current route and panel mode for the return, then leave for
+    // Supabase, which sends the visitor to Google. The redirect
+    // target carries no hash: Supabase appends its own token hash,
+    // and the saved route is restored on return. prompt asks Google
+    // to show the account chooser, so signing out here and clicking
+    // Google again never silently re-picks the same account.
+    async function startGoogle() {
+      const cfg = await supaCfg();
+      if (!cfg) return;
+      if (!(await googleEnabled(true))) {
+        paintGoogleBtn(false);
+        lgShow("lg_google_off");
+        return;
+      }
+      storeSession(K.oauthReturn, {
+        hash: validReturnHash(location.hash) ? location.hash : "",
+        mode: lgMode,
+        at: new Date().toISOString(),
+      });
+      lgShow("lg_google_wait");
+      $("#lgGoogle").disabled = true;
+      location.assign(
+        String(cfg.url).replace(/\/$/, "") +
+          "/auth/v1/authorize?provider=google&prompt=select_account&redirect_to=" +
+          encodeURIComponent(location.origin + location.pathname),
+      );
+    }
+    // Google sign-in, finish: the return hash carries tokens but no
+    // user, so read the user first. A session without a known email
+    // would break the account chip and the admin gate, so a failed
+    // user read stores nothing and reopens the panel with a plain
+    // message. On success the session is stored in the same shape
+    // the email flow stores (mode email, plus inert provider
+    // metadata), so the chip, the account page, silent refresh, and
+    // the admin gate all work unchanged. The profile write stays
+    // best effort inside recordProfile(): a duplicate row can fail
+    // under the insert-only policy and must never break sign-in.
+    async function finishGoogle(oauth) {
+      const cfg = await supaCfg(() => {});
+      let user = null;
+      if (cfg) {
+        try {
+          const res = await fetch(
+            String(cfg.url).replace(/\/$/, "") + "/auth/v1/user",
+            {
+              headers: {
+                Authorization: "Bearer " + oauth.access_token,
+                apikey: cfg.anonKey,
+              },
+            },
+          );
+          if (res.ok) user = await res.json();
+        } catch (_) {}
+      }
+      if (!cfg || !user || !user.id || !user.email) {
+        if (!entered) {
+          openLgForm(oauth.mode);
+          lgShow("lg_google_fail");
+        }
+        return;
+      }
+      store(K.acct, {
+        mode: "email",
+        provider: "google",
+        email: user.email,
+        access_token: oauth.access_token,
+        refresh_token: oauth.refresh_token,
+        expires_at: oauth.expires_at,
+      });
+      recordProfile(
+        cfg,
+        { user, access_token: oauth.access_token },
+        user.email,
+      );
+      Rec.onSignIn();
+      if (entered) {
+        // The visitor already entered while the lookup ran (Escape):
+        // keep that entry, now as a signed-in one, and play the verse.
+        storeSession(K.entered, {
+          mode: "email",
+          at: new Date().toISOString(),
+        });
+        resumeSession();
+        Rec.enterPlay();
+      } else {
+        enter(true);
+      }
+    }
     // Sign-in persists across reloads: an expired access token is renewed
     // silently with the stored refresh token. A failed renewal continues as
     // a guest (the entered flag stays), and never shows a login error.
@@ -5227,6 +5501,7 @@
         }
         store(K.acct, {
           mode: "email",
+          ...(a.provider ? { provider: a.provider } : {}),
           email: a.email,
           access_token: d.access_token,
           refresh_token: d.refresh_token || a.refresh_token,
@@ -5266,22 +5541,24 @@
       chip.append(who, acc, btn);
       tools.appendChild(chip);
     }
-    // Focus Sign In only once its entrance has finished (at the first frame
-    // in calm mode), so its focus ring never shows the button before the
-    // others. Chrome can drop focus() while the page is still loading, so
-    // retry on the next frames until it takes, unless the visitor has
-    // already moved focus somewhere or left the opening.
-    const focusSignin = (n) => {
-      const b = $("#signinBtn"),
+    // Focus the guest button, the main action, only once its entrance
+    // has finished (at the first frame in calm mode), so its focus
+    // ring never shows the button before the rest. Chrome can drop
+    // focus() while the page is still loading, so retry on the next
+    // frames until it takes, unless the visitor has already moved
+    // focus somewhere (the panel email field, for one) or left the
+    // opening.
+    const focusGuest = (n) => {
+      const b = $("#enterBtn"),
         a = document.activeElement;
       if (sp.classList.contains("gone") || b.hidden || (a && a !== document.body))
         return;
       b.focus({ preventScroll: true });
       if (document.activeElement !== b && n < 120)
-        requestAnimationFrame(() => focusSignin(n + 1));
+        requestAnimationFrame(() => focusGuest(n + 1));
     };
     Promise.all(anims.map((a) => a.finished))
-      .then(() => focusSignin(0))
+      .then(() => focusGuest(0))
       .catch(() => {});
   }
 

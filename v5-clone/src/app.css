@@ -644,14 +644,24 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-enter:hover .sp-fill{background:rgba(24,14,46,.75)}
 .sp-lbl{position:relative;display:inline-flex;align-items:center;gap:12px}
 .sp-lbl span:lang(en){font-family:var(--font-lat);font-size:15px;opacity:.85}
-/* Login (item 15): three explicit options on the opening page, Sign In,
-   Sign Up, Enter as Guest. No scroll
-   box here: any overflow box clips the nowrap verse sideways. While the form
-   is open the divider and name line step aside so it fits inside the arch. */
+/* Login: one main option on the opening page, Continue as a guest,
+   with a small Create account link beside it. No scroll box on the
+   page column itself in the choice state: any overflow box clips
+   the nowrap verse sideways. While the panel is open the divider
+   and name line step aside, and the panel scrolls inside its own
+   box (below), so the verse above it never clips. */
 #splash.lg-open .sp-in{justify-content:safe center}
 .sp-enter[hidden]{display:none}
 /* the opening holds still across a language switch: fixed row heights, labels never wrap */
 .sp-in>.sp-enter{height:52px;white-space:nowrap}
+.sp-in>.sp-enter.sp-guest-main{width:min(100%,380px);box-sizing:border-box;height:60px;min-height:60px;font-size:21px;margin-top:clamp(14px,3vh,26px)}
+.sp-enter.sp-guest-main .sp-fill{background:rgba(24,14,46,.72);box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}
+.sp-enter.sp-guest-main:hover .sp-fill{background:rgba(24,14,46,.88)}
+.sp-side{width:min(100%,380px);text-align:end;margin-top:6px}
+.sp-side[hidden]{display:none}
+.sp-side button{background:none;border:0;color:#EBD9B6;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;font-size:14px;line-height:20px;padding:12px 4px;height:44px;min-height:44px;box-sizing:border-box}
+.sp-side button[hidden]{display:none}
+@media (max-width:600px){.sp-side{text-align:center}.sp-in>.sp-enter.sp-guest-main{height:56px;min-height:56px;font-size:19px}}
 #splash.lg-open #spOrn,#splash.lg-open #spName,#splash.lg-open #spLang{display:none}
 .sp-lang{display:flex;gap:8px;justify-content:center;margin-top:clamp(8px,1.8vh,16px)}
 .sp-lang button{min-height:34px;height:34px;white-space:nowrap;min-width:84px;padding:0 14px;border-radius:17px;border:1px solid rgba(227,197,102,.55);background:transparent;color:#EBD9B6;font-size:14px;cursor:pointer;transition:background var(--t-fast),color var(--t-fast)}
@@ -660,10 +670,46 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-lang button[aria-pressed="true"]{background:rgba(227,197,102,.22);color:#FFF6E3}
 #splash.lg-open .sp-cite{margin-bottom:clamp(8px,2vh,16px)}
 @media (max-width:600px){#splash.lg-open .sp-cite{display:none}#lgForm,#lgResetForm{gap:6px}}
+/* Short landscape phones: the page width follows the height, so the
+   inner column is narrow and short. The verse shrinks to fit its
+   one line inside that width (it must never clip), the citation
+   steps aside while the panel is open, and the column itself may
+   scroll vertically in the choice state. In the panel state the
+   panel scroll box above does the scrolling and the verse stays.
+   The choice state must still fit without scrolling: the guest
+   button is the main action and may never sit below the fold, so
+   the column takes more of the page height, the ornament steps
+   aside, and the name and gaps shrink (verified by the landscape
+   layout checks, which assert the guest button and the create
+   account link end inside the viewport). */
+@media (max-height:520px){
+.sp-in{inset:7% 8% 2%;overflow-y:auto;overflow-x:hidden;justify-content:safe center;padding-block:6px;box-sizing:border-box}
+.sp-verse{font-size:clamp(16px,4.6vh,26px)}
+.sp-name{font-size:15px}
+#spOrn{display:none}
+.sp-lang{margin-top:4px}
+.sp-side{margin-top:2px}
+#splash.lg-open .sp-cite{display:none}
+#lgGoogle{font-size:15px;padding:6px 10px}
+.sp-in>.sp-enter.sp-guest-main{height:52px;min-height:52px;font-size:18px;margin-top:8px}
+}
 .sp-enter.sp-alt{margin-top:10px}
 .sp-enter.sp-alt .sp-fill{background:transparent;box-shadow:inset 0 0 0 1px rgba(227,197,102,.55)}
 #lgForm,#lgResetForm{margin-top:14px;width:min(100%,360px);display:flex;flex-direction:column;gap:10px}
 #lgForm[hidden],#lgResetForm[hidden]{display:none}
+/* Panel scroll guard: the panel is the only scroll box, never the
+   page column, so the nowrap verse above it cannot clip sideways.
+   min-height:0 lets the panel shrink inside the flex column and
+   scroll its own fields on short screens, portrait or landscape. */
+#splash.lg-open #lgForm,#splash.lg-open #lgResetForm{min-height:0;overflow-y:auto;overflow-x:hidden;box-sizing:border-box;padding:2px;scrollbar-width:thin}
+#splash.lg-open .sp-verse,#splash.lg-open .sp-cite{flex:none}
+#lgGoogle{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;min-height:48px;border-radius:12px;border:1px solid rgba(227,197,102,.5);background:#fff;color:#1f1f1f;font:inherit;font-size:16px;cursor:pointer;padding:6px 16px;text-align:center}
+#lgGoogle[hidden]{display:none}
+#lgGoogle:disabled{opacity:.6;cursor:default}
+#lgGoogle .g-mark{width:20px;height:20px;flex:none}
+.lg-or{display:flex;align-items:center;gap:10px;color:#EBD9B6;font-size:14px}
+.lg-or::before,.lg-or::after{content:"";flex:1;height:1px;background:rgba(227,197,102,.4)}
+.lg-or[hidden]{display:none}
 #lgForm label,#lgResetForm label{color:#EBD9B6;font-size:14px;line-height:1.5;text-align:start}
 #lgForm input,#lgResetForm input{min-height:44px;border-radius:12px;border:1px solid rgba(227,197,102,.5);background:rgba(11,8,32,.92);color:#FFF6E3;padding:0 14px;font-size:16px;width:100%;box-sizing:border-box;font-family:var(--font-ar)}
 #lgForm input:focus,#lgResetForm input:focus{outline:2px solid #E3C566;outline-offset:2px}

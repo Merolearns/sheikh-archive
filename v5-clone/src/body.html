@@ -105,10 +105,30 @@
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<!-- Opening: "The Illuminated Page". Verse, a language choice, then three choices: Sign In, Sign Up, Enter as Guest.
-     It is visible from the first paint so the library never shows before it; "pre" keeps its contents
-     out of sight until splash() has set every element to its entrance start. -->
+<!-- Opening: "The Illuminated Page". Verse, a language choice, then one main choice, Continue as a guest,
+     with a small Create account link beside it. It is visible from the first paint so the library never
+     shows before it; "pre" keeps its contents out of sight until splash() has set every element to its
+     entrance start. -->
 <div id="splash" class="pre" lang="ar" dir="rtl">
+<script>
+  // The one place that decides whether the opening shows; app.js splash() reads this result, so both always agree.
+  // A fresh visit always shows it; a same-session reload (entered flag in sessionStorage) or ?splash=0 hides it before the first paint.
+  // This script sits directly after the splash start tag so it runs during parsing, before any frame can paint the backdrop.
+  // ?splash=1 forces it (the first splash value wins). A password-reset link always opens it, and so does a
+  // Google sign-in return that carries the saved return context from this tab (splash() still completes a
+  // context-free token return, for example one opened in a new tab, by showing the opening itself).
+  (function () {
+    var e = null, oc = null, qs = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
+    try { localStorage.removeItem("archive-v5-entered"); } catch (_) {} // drop the old forever flag
+    try { e = JSON.parse(sessionStorage.getItem("archive-v5-entered")); } catch (_) {}
+    try { oc = JSON.parse(sessionStorage.getItem("archive-v5-oauth-return")); } catch (_) {}
+    var skip = qs.get("splash") === "0" || (!!e && qs.get("splash") !== "1");
+    var ocAge = oc && oc.at ? Date.now() - Date.parse(oc.at) : NaN;
+    var ocFresh = ocAge >= -60000 && ocAge < 600000;
+    var oauth = !!oc && ((h.get("access_token") && h.get("refresh_token") && h.get("type") !== "recovery") || (h.get("error") && ocFresh));
+    if (skip && !oauth && !(h.get("type") === "recovery" && h.get("access_token"))) document.getElementById("splash").hidden = true;
+  })();
+</script>
   <img class="art" src="Preview/assets/img/sunset.svg" alt="">
   <div class="sky" id="sky" aria-hidden="true"></div>
   <div class="scrim" id="spScrim" aria-hidden="true"></div>
@@ -145,23 +165,21 @@
           <button type="button" lang="en" dir="ltr" data-lang="en" aria-pressed="false">English</button>
           <button type="button" lang="ar" dir="rtl" data-lang="ar" aria-pressed="true">العربية</button>
         </div>
-        <button class="sp-enter" id="signinBtn" type="button">
+        <button class="sp-enter sp-guest-main" id="enterBtn" type="button">
           <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
           <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_signin_btn"></span>
+          <span class="sp-lbl" data-t="lg_guest_main"></span>
         </button>
-        <button class="sp-enter sp-alt" id="signupBtn" type="button">
-          <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
-          <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_signup_btn"></span>
-        </button>
-        <button class="sp-enter sp-alt" id="enterBtn" type="button">
-          <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
-          <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_guest"></span>
-        </button>
+        <div class="sp-side sp-fade-late" id="spSide">
+          <button type="button" id="signupLink" data-t="lg_signup_link"></button>
+        </div>
         <div id="lgForm" hidden>
           <p id="lgTitle" data-t="lg_signin_title" style="color:#F3DFA8;font-family:var(--font-head);font-weight:700;font-size:19px;line-height:1.6;margin:0;text-align:center"></p>
+          <button type="button" id="lgGoogle" hidden>
+            <svg class="g-mark" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+            <span data-t="lg_google"></span>
+          </button>
+          <div class="lg-or" id="lgOr" hidden aria-hidden="true"><span data-t="lg_or"></span></div>
           <label for="lgEmail" data-t="lg_email_l"></label>
           <input type="email" id="lgEmail" autocomplete="username" inputmode="email" spellcheck="false" aria-describedby="lgNotice">
           <label for="lgPass" data-t="lg_pass_l"></label>
@@ -202,16 +220,4 @@
     </div>
   </div>
 </div>
-<script>
-  // The one place that decides whether the opening shows; app.js splash() reads this result, so both always agree.
-  // A fresh visit always shows it; a same-session reload (entered flag in sessionStorage) or ?splash=0 hides it before the first paint.
-  // ?splash=1 forces it (the first splash value wins), and a password-reset link always opens it.
-  (function () {
-    var e = null, qs = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
-    try { localStorage.removeItem("archive-v5-entered"); } catch (_) {} // drop the old forever flag
-    try { e = JSON.parse(sessionStorage.getItem("archive-v5-entered")); } catch (_) {}
-    var skip = qs.get("splash") === "0" || (!!e && qs.get("splash") !== "1");
-    if (skip && !(h.get("type") === "recovery" && h.get("access_token"))) document.getElementById("splash").hidden = true;
-  })();
-</script>
 <audio id="recAudio" preload="none"></audio>
