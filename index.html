@@ -654,14 +654,24 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-enter:hover .sp-fill{background:rgba(24,14,46,.75)}
 .sp-lbl{position:relative;display:inline-flex;align-items:center;gap:12px}
 .sp-lbl span:lang(en){font-family:var(--font-lat);font-size:15px;opacity:.85}
-/* Login (item 15): three explicit options on the opening page, Sign In,
-   Sign Up, Enter as Guest. No scroll
-   box here: any overflow box clips the nowrap verse sideways. While the form
-   is open the divider and name line step aside so it fits inside the arch. */
+/* Login: one main option on the opening page, Continue as a guest,
+   with a small Create account link beside it. No scroll box on the
+   page column itself in the choice state: any overflow box clips
+   the nowrap verse sideways. While the panel is open the divider
+   and name line step aside, and the panel scrolls inside its own
+   box (below), so the verse above it never clips. */
 #splash.lg-open .sp-in{justify-content:safe center}
 .sp-enter[hidden]{display:none}
 /* the opening holds still across a language switch: fixed row heights, labels never wrap */
 .sp-in>.sp-enter{height:52px;white-space:nowrap}
+.sp-in>.sp-enter.sp-guest-main{width:min(100%,380px);box-sizing:border-box;height:60px;min-height:60px;font-size:21px;margin-top:clamp(14px,3vh,26px)}
+.sp-enter.sp-guest-main .sp-fill{background:rgba(24,14,46,.72);box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}
+.sp-enter.sp-guest-main:hover .sp-fill{background:rgba(24,14,46,.88)}
+.sp-side{width:min(100%,380px);text-align:end;margin-top:6px}
+.sp-side[hidden]{display:none}
+.sp-side button{background:none;border:0;color:#EBD9B6;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;font-size:14px;line-height:20px;padding:12px 4px;height:44px;min-height:44px;box-sizing:border-box}
+.sp-side button[hidden]{display:none}
+@media (max-width:600px){.sp-side{text-align:center}.sp-in>.sp-enter.sp-guest-main{height:56px;min-height:56px;font-size:19px}}
 #splash.lg-open #spOrn,#splash.lg-open #spName,#splash.lg-open #spLang{display:none}
 .sp-lang{display:flex;gap:8px;justify-content:center;margin-top:clamp(8px,1.8vh,16px)}
 .sp-lang button{min-height:34px;height:34px;white-space:nowrap;min-width:84px;padding:0 14px;border-radius:17px;border:1px solid rgba(227,197,102,.55);background:transparent;color:#EBD9B6;font-size:14px;cursor:pointer;transition:background var(--t-fast),color var(--t-fast)}
@@ -670,10 +680,46 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-lang button[aria-pressed="true"]{background:rgba(227,197,102,.22);color:#FFF6E3}
 #splash.lg-open .sp-cite{margin-bottom:clamp(8px,2vh,16px)}
 @media (max-width:600px){#splash.lg-open .sp-cite{display:none}#lgForm,#lgResetForm{gap:6px}}
+/* Short landscape phones: the page width follows the height, so the
+   inner column is narrow and short. The verse shrinks to fit its
+   one line inside that width (it must never clip), the citation
+   steps aside while the panel is open, and the column itself may
+   scroll vertically in the choice state. In the panel state the
+   panel scroll box above does the scrolling and the verse stays.
+   The choice state must still fit without scrolling: the guest
+   button is the main action and may never sit below the fold, so
+   the column takes more of the page height, the ornament steps
+   aside, and the name and gaps shrink (verified by the landscape
+   layout checks, which assert the guest button and the create
+   account link end inside the viewport). */
+@media (max-height:520px){
+.sp-in{inset:7% 8% 2%;overflow-y:auto;overflow-x:hidden;justify-content:safe center;padding-block:6px;box-sizing:border-box}
+.sp-verse{font-size:clamp(16px,4.6vh,26px)}
+.sp-name{font-size:15px}
+#spOrn{display:none}
+.sp-lang{margin-top:4px}
+.sp-side{margin-top:2px}
+#splash.lg-open .sp-cite{display:none}
+#lgGoogle{font-size:15px;padding:6px 10px}
+.sp-in>.sp-enter.sp-guest-main{height:52px;min-height:52px;font-size:18px;margin-top:8px}
+}
 .sp-enter.sp-alt{margin-top:10px}
 .sp-enter.sp-alt .sp-fill{background:transparent;box-shadow:inset 0 0 0 1px rgba(227,197,102,.55)}
 #lgForm,#lgResetForm{margin-top:14px;width:min(100%,360px);display:flex;flex-direction:column;gap:10px}
 #lgForm[hidden],#lgResetForm[hidden]{display:none}
+/* Panel scroll guard: the panel is the only scroll box, never the
+   page column, so the nowrap verse above it cannot clip sideways.
+   min-height:0 lets the panel shrink inside the flex column and
+   scroll its own fields on short screens, portrait or landscape. */
+#splash.lg-open #lgForm,#splash.lg-open #lgResetForm{min-height:0;overflow-y:auto;overflow-x:hidden;box-sizing:border-box;padding:2px;scrollbar-width:thin}
+#splash.lg-open .sp-verse,#splash.lg-open .sp-cite{flex:none}
+#lgGoogle{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;min-height:48px;border-radius:12px;border:1px solid rgba(227,197,102,.5);background:#fff;color:#1f1f1f;font:inherit;font-size:16px;cursor:pointer;padding:6px 16px;text-align:center}
+#lgGoogle[hidden]{display:none}
+#lgGoogle:disabled{opacity:.6;cursor:default}
+#lgGoogle .g-mark{width:20px;height:20px;flex:none}
+.lg-or{display:flex;align-items:center;gap:10px;color:#EBD9B6;font-size:14px}
+.lg-or::before,.lg-or::after{content:"";flex:1;height:1px;background:rgba(227,197,102,.4)}
+.lg-or[hidden]{display:none}
 #lgForm label,#lgResetForm label{color:#EBD9B6;font-size:14px;line-height:1.5;text-align:start}
 #lgForm input,#lgResetForm input{min-height:44px;border-radius:12px;border:1px solid rgba(227,197,102,.5);background:rgba(11,8,32,.92);color:#FFF6E3;padding:0 14px;font-size:16px;width:100%;box-sizing:border-box;font-family:var(--font-ar)}
 #lgForm input:focus,#lgResetForm input:focus{outline:2px solid #E3C566;outline-offset:2px}
@@ -1127,10 +1173,30 @@ html.calm .tx-bar{transition:none}
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<!-- Opening: "The Illuminated Page". Verse, a language choice, then three choices: Sign In, Sign Up, Enter as Guest.
-     It is visible from the first paint so the library never shows before it; "pre" keeps its contents
-     out of sight until splash() has set every element to its entrance start. -->
+<!-- Opening: "The Illuminated Page". Verse, a language choice, then one main choice, Continue as a guest,
+     with a small Create account link beside it. It is visible from the first paint so the library never
+     shows before it; "pre" keeps its contents out of sight until splash() has set every element to its
+     entrance start. -->
 <div id="splash" class="pre" lang="ar" dir="rtl">
+<script>
+  // The one place that decides whether the opening shows; app.js splash() reads this result, so both always agree.
+  // A fresh visit always shows it; a same-session reload (entered flag in sessionStorage) or ?splash=0 hides it before the first paint.
+  // This script sits directly after the splash start tag so it runs during parsing, before any frame can paint the backdrop.
+  // ?splash=1 forces it (the first splash value wins). A password-reset link always opens it, and so does a
+  // Google sign-in return that carries the saved return context from this tab (splash() still completes a
+  // context-free token return, for example one opened in a new tab, by showing the opening itself).
+  (function () {
+    var e = null, oc = null, qs = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
+    try { localStorage.removeItem("archive-v5-entered"); } catch (_) {} // drop the old forever flag
+    try { e = JSON.parse(sessionStorage.getItem("archive-v5-entered")); } catch (_) {}
+    try { oc = JSON.parse(sessionStorage.getItem("archive-v5-oauth-return")); } catch (_) {}
+    var skip = qs.get("splash") === "0" || (!!e && qs.get("splash") !== "1");
+    var ocAge = oc && oc.at ? Date.now() - Date.parse(oc.at) : NaN;
+    var ocFresh = ocAge >= -60000 && ocAge < 600000;
+    var oauth = !!oc && ((h.get("access_token") && h.get("refresh_token") && h.get("type") !== "recovery") || (h.get("error") && ocFresh));
+    if (skip && !oauth && !(h.get("type") === "recovery" && h.get("access_token"))) document.getElementById("splash").hidden = true;
+  })();
+</script>
   <img class="art" src="assets/img/sunset.svg" alt="">
   <div class="sky" id="sky" aria-hidden="true"></div>
   <div class="scrim" id="spScrim" aria-hidden="true"></div>
@@ -1167,23 +1233,21 @@ html.calm .tx-bar{transition:none}
           <button type="button" lang="en" dir="ltr" data-lang="en" aria-pressed="false">English</button>
           <button type="button" lang="ar" dir="rtl" data-lang="ar" aria-pressed="true">العربية</button>
         </div>
-        <button class="sp-enter" id="signinBtn" type="button">
+        <button class="sp-enter sp-guest-main" id="enterBtn" type="button">
           <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
           <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_signin_btn"></span>
+          <span class="sp-lbl" data-t="lg_guest_main"></span>
         </button>
-        <button class="sp-enter sp-alt" id="signupBtn" type="button">
-          <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
-          <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_signup_btn"></span>
-        </button>
-        <button class="sp-enter sp-alt" id="enterBtn" type="button">
-          <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
-          <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_guest"></span>
-        </button>
+        <div class="sp-side sp-fade-late" id="spSide">
+          <button type="button" id="signupLink" data-t="lg_signup_link"></button>
+        </div>
         <div id="lgForm" hidden>
           <p id="lgTitle" data-t="lg_signin_title" style="color:#F3DFA8;font-family:var(--font-head);font-weight:700;font-size:19px;line-height:1.6;margin:0;text-align:center"></p>
+          <button type="button" id="lgGoogle" hidden>
+            <svg class="g-mark" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+            <span data-t="lg_google"></span>
+          </button>
+          <div class="lg-or" id="lgOr" hidden aria-hidden="true"><span data-t="lg_or"></span></div>
           <label for="lgEmail" data-t="lg_email_l"></label>
           <input type="email" id="lgEmail" autocomplete="username" inputmode="email" spellcheck="false" aria-describedby="lgNotice">
           <label for="lgPass" data-t="lg_pass_l"></label>
@@ -1224,18 +1288,6 @@ html.calm .tx-bar{transition:none}
     </div>
   </div>
 </div>
-<script>
-  // The one place that decides whether the opening shows; app.js splash() reads this result, so both always agree.
-  // A fresh visit always shows it; a same-session reload (entered flag in sessionStorage) or ?splash=0 hides it before the first paint.
-  // ?splash=1 forces it (the first splash value wins), and a password-reset link always opens it.
-  (function () {
-    var e = null, qs = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.slice(1));
-    try { localStorage.removeItem("archive-v5-entered"); } catch (_) {} // drop the old forever flag
-    try { e = JSON.parse(sessionStorage.getItem("archive-v5-entered")); } catch (_) {}
-    var skip = qs.get("splash") === "0" || (!!e && qs.get("splash") !== "1");
-    if (skip && !(h.get("type") === "recovery" && h.get("access_token"))) document.getElementById("splash").hidden = true;
-  })();
-</script>
 <audio id="recAudio" preload="none"></audio>
 <script src="assets/catalog.js?v=e222bb5ff322"></script>
 <script>const BOOKS = [{"id":"b01","ar":"الفرقة بين الزوجين","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"كتاب الدكتوراه للشيخ: رسالة دكتوراه في الفقه المقارن، مؤسسة الدراسات اللاهوتية للخريجين ٢٠١٤-٢٠١٥، بإشراف د. صلاح الصاوي","en":"The Sheikh's PhD book: a dissertation in comparative fiqh, Graduate Theological Foundation 2014-2015, supervised by Dr. Salah al-Sawi"},"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-_______-____________-____.pdf","pages":330},{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-_______-____________-____-2.pdf","pages":230},{"n":3,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-_______-____________-____-3.pdf","pages":286},{"n":4,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-_______-____________-____-4.pdf","pages":211}],"companion":null,"pages":1057},{"id":"b02","ar":"إضاءات من سورة الفاتحة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"خواطر العشاء","en":"Dinner reflections"},"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-__-____-_______-_____-______-____.pdf","pages":50}],"companion":"b37","pages":50},{"id":"b03","ar":"أنت تسأل والشيخ يجيب","en":"Anta Tasalu wa al-Shaikhu Yujib","lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"٥٠٤ مسائل شرعية في ١٥ بابًا، جمع وإعداد م. عمرو محمود","en":"504 questions in 15 chapters; compiled by Amr Mahmoud"},"cover":"assets/img/books/anta-v1-front.jpg","parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/Part1_Interior_256pp.pdf","pages":256},{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/Part2_Interior_204pp.pdf","pages":204}],"companion":null,"pages":460},{"id":"b05","ar":"خطب الأخلاق","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-____.pdf","pages":99}],"companion":null,"pages":99},{"id":"b06","ar":"خطب الأسرة والتربية","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_______-________-____.pdf","pages":32}],"companion":null,"pages":32},{"id":"b07","ar":"خطب الأنبياء","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_________-____.pdf","pages":32}],"companion":null,"pages":32},{"id":"b08","ar":"خطب أول العام","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-____-_____-____.pdf","pages":25}],"companion":null,"pages":25},{"id":"b09","ar":"خطب الإيمان","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-____-2.pdf","pages":73}],"companion":null,"pages":73},{"id":"b10","ar":"خطب تزكية النفوس","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-______-____-2.pdf","pages":62}],"companion":null,"pages":62},{"id":"b11","ar":"خطب الحج","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-____-____.pdf","pages":39}],"companion":null,"pages":39},{"id":"b12","ar":"خطب الحديث القدسي","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-______-____.pdf","pages":6}],"companion":null,"pages":6},{"id":"b13","ar":"خطب الدعوة والإصلاح","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_________-____.pdf","pages":21}],"companion":null,"pages":21},{"id":"b14","ar":"خطب رجب","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-___-____.pdf","pages":10}],"companion":null,"pages":10},{"id":"b15","ar":"خطب رمضان","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-____-2.pdf","pages":88}],"companion":null,"pages":88},{"id":"b16","ar":"خطب سبعة يظلهم الله","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-____-_____-____-____.pdf","pages":18}],"companion":null,"pages":18},{"id":"b17","ar":"خطب السيرة النبوية","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_______-____.pdf","pages":68}],"companion":null,"pages":68},{"id":"b18","ar":"خطب شعبان","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-____.pdf","pages":35}],"companion":null,"pages":35},{"id":"b19","ar":"خطب الصحابة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_______-____.pdf","pages":17}],"companion":null,"pages":17},{"id":"b20","ar":"خطب العبادات","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-____-3.pdf","pages":36}],"companion":null,"pages":36},{"id":"b21","ar":"خطب قضايا الأمة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-______-____.pdf","pages":119}],"companion":null,"pages":119},{"id":"b22","ar":"خطب المجتمع والمسلم في الغرب","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_______-_______-__-_____-____.pdf","pages":58}],"companion":null,"pages":58},{"id":"b23","ar":"خطب الموت والآخرة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-________-____.pdf","pages":56}],"companion":null,"pages":56},{"id":"b24","ar":"خطب الهجرة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-____.pdf","pages":24}],"companion":null,"pages":24},{"id":"b25","ar":"دروس أصول الفقه للمبتدئين","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/usul-al-fiqh-lessons-____.pdf","pages":25}],"companion":null,"pages":25},{"id":"b26","ar":"دروس مؤتمر MAS LA","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"دروس المؤتمر: العزم والتوكل، قيادة تلهم، الهجرة","en":"Conference lessons: resolve and reliance, inspiring leadership, the Hijra"},"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/mas-la-introductions-____.pdf","pages":43}],"companion":null,"pages":43},{"id":"b27","ar":"دروس من كتاب الفضيلة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"دروس الشيخ على كتاب الفضيلة للمنفلوطي","en":"The Sheikh's lessons on al-Manfaluti's book al-Fadila"},"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/al-fadila-lessons-____.pdf","pages":26}],"companion":null,"pages":26},{"id":"b28","ar":"فقه الزواج الميسر","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"نحو أسرة مسلمة سعيدة","en":"Towards a happy Muslim family"},"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-______-____-2.pdf","pages":350}],"companion":null,"pages":350},{"id":"b29","ar":"قصص الأنبياء","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"الكتاب الكامل","en":"The complete book"},"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/prophets-stories-complete-book-____.pdf","pages":369}],"companion":null,"pages":369},{"id":"b30","ar":"قصة موسى عليه السلام","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/moses-story-book-____.pdf","pages":108}],"companion":null,"pages":108},{"id":"b31","ar":"مسائل في مشكلات الحياة الزوجية","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"docx","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://raw.githubusercontent.com/Merolearns/sheikh-archive/main/books/_______________________________.docx","pages":32}],"companion":null,"pages":32},{"id":"b32","ar":"من فضائل القرآن الكريم","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":{"ar":"نص خطبة الجمعة","en":"Friday sermon text"},"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____________________________________________________.pdf","pages":5}],"companion":null,"pages":5},{"id":"b33","ar":"وقفات من السيرة النبوية","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-__-______-_______-_____-______-____.pdf","pages":92},{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-__-______-_______-_____-______-____-2.pdf","pages":55}],"companion":"b35","pages":147},{"id":"b35","ar":"وقفات من السيرة النبوية","en":"Educational Reflections on the Seerah","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/educational-reflections-on-the-seerah-part-one.pdf","pages":124},{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/educational-reflections-on-the-seerah-part-two.pdf","pages":76}],"companion":"b33","pages":200},{"id":"b37","ar":"إضاءات من سورة الفاتحة","en":"Illuminations from Surah al-Fatiha (Dinner Reflections)","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/illuminations-from-surah-al-fatiha-dinner-reflections.pdf","pages":67}],"companion":"b02","pages":67},{"id":"b39","ar":"شهر رمضان 2024","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-2024-____.pdf","pages":39}],"companion":"b40","pages":39},{"id":"b40","ar":"شهر رمضان 2024","en":"Ramadan 2024","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/ramadan-2024.pdf","pages":51}],"companion":"b39","pages":51},{"id":"b41","ar":"القدوة الطيبة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-______-____.pdf","pages":65}],"companion":"b42","pages":65},{"id":"b42","ar":"القدوة الطيبة","en":"The Good Example","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/the-good-example.pdf","pages":84}],"companion":"b41","pages":84},{"id":"b43","ar":"المبشرون بالجنة من غير العشرة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/________-______-__-___-______-____.pdf","pages":89}],"companion":"b44","pages":89},{"id":"b44","ar":"المبشرون بالجنة من غير العشرة","en":"Those Given Glad Tidings of Paradise Besides the Ten","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/those-given-glad-tidings-of-paradise-besides-the-ten.pdf","pages":116}],"companion":"b43","pages":116},{"id":"b45","ar":"من أخلاق النصر في جيل الصحابة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/__-______-_____-__-___-_______-____.pdf","pages":109}],"companion":"b46","pages":109},{"id":"b46","ar":"من أخلاق النصر في جيل الصحابة","en":"The Ethics of Victory in the Generation of the Companions","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/the-ethics-of-victory-in-the-generation-of-the-companions.pdf","pages":127}],"companion":"b45","pages":127},{"id":"b47","ar":"شرح شمائل المصطفى الجزء الأول","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_______-_____-______-____.pdf","pages":83}],"companion":"b48","pages":83},{"id":"b48","ar":"شرح شمائل المصطفى الجزء الأول","en":"Explanation of the Prophet's Characteristics Part One","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/explanation-of-the-prophets-characteristics-part-one.pdf","pages":102}],"companion":"b47","pages":102},{"id":"b49","ar":"شرح شمائل المصطفى الجزء الثاني","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_______-_____-______-____-2.pdf","pages":69}],"companion":"b50","pages":69},{"id":"b50","ar":"شرح شمائل المصطفى الجزء الثاني","en":"Explanation of the Prophet's Characteristics Part Two","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/explanation-of-the-prophets-characteristics-part-two.pdf","pages":87}],"companion":"b49","pages":87},{"id":"b51","ar":"خواطر التراويح 2025","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-________-2025-____.pdf","pages":91}],"companion":"b52","pages":91},{"id":"b52","ar":"خواطر التراويح 2025","en":"Taraweeh Reflections 2025","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/taraweeh-reflections-2025.pdf","pages":116}],"companion":"b51","pages":116},{"id":"b53","ar":"الرسول يتحدث عن نفسه الجزء الأول","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-__-____-_____-______-____.pdf","pages":32}],"companion":"b54","pages":32},{"id":"b54","ar":"الرسول يتحدث عن نفسه الجزء الأول","en":"The Messenger Speaks About Himself Part One","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/the-messenger-speaks-about-himself-part-one.pdf","pages":42}],"companion":"b53","pages":42},{"id":"b55","ar":"رمضان كما عاشه رسول الله","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-___-____-____-____-____.pdf","pages":32}],"companion":"b56","pages":32},{"id":"b56","ar":"رمضان كما عاشه رسول الله","en":"Ramadan as the Messenger of Allah Lived It","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/ramadan-as-the-messenger-of-allah-lived-it.pdf","pages":38}],"companion":"b55","pages":38},{"id":"b57","ar":"شرح شمائل المصطفى الجزء الأول","en":"Explanation of the Prophet's Characteristics Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_______-_____-______-____-________.pdf","pages":226}],"companion":null,"pages":226},{"id":"b58","ar":"شهر رمضان 2024","en":"Ramadan 2024","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-2024-____-________.pdf","pages":102}],"companion":null,"pages":102},{"id":"b59","ar":"القدوة الطيبة","en":"The Good Example","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-______-____-________.pdf","pages":178}],"companion":null,"pages":178},{"id":"b60","ar":"المبشرون بالجنة من غير العشرة","en":"Those Given Glad Tidings of Paradise Besides the Ten","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/________-______-__-___-______-____-________.pdf","pages":236}],"companion":null,"pages":236},{"id":"b61","ar":"شرح شمائل المصطفى الجزء الثاني","en":"Explanation of the Prophet's Characteristics Part Two","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_______-_____-______-____-________-2.pdf","pages":182}],"companion":null,"pages":182},{"id":"b62","ar":"الرسول يتحدث عن نفسه الجزء الأول","en":"The Messenger Speaks About Himself Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-__-____-_____-______-____-________.pdf","pages":86}],"companion":null,"pages":86},{"id":"b63","ar":"من أخلاق النصر في جيل الصحابة","en":"The Ethics of Victory in the Generation of the Companions","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/__-______-_____-__-___-_______-____-________.pdf","pages":268}],"companion":null,"pages":268},{"id":"b64","ar":"خواطر التراويح 2025","en":"Taraweeh Reflections 2025","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-________-2025-____-________.pdf","pages":244}],"companion":null,"pages":244},{"id":"b65","ar":"رمضان كما عاشه رسول الله محمد","en":"Ramadan as the Messenger of Allah Lived It","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-___-____-____-____-____-____-________.pdf","pages":80}],"companion":null,"pages":80},{"id":"b67","ar":"وقفات تربوية مع سورة الفاتحة والإخلاص والفلق والناس","en":"Educational Reflections on Surah al-Fatiha, al-Ikhlas, al-Falaq and an-Nas","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-______-__-____-_______-_________-______-______-____-________.pdf","pages":212}],"companion":null,"pages":212},{"id":"b68","ar":"الزكاة سؤال وجواب","en":"Zakat: Questions and Answers","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-_____-____-________.pdf","pages":150}],"companion":null,"pages":150},{"id":"b69","ar":"قصص الأنبياء الكامل الجزء الأول","en":"Stories of the Prophets Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_________-______-_____-______-____-________.pdf","pages":310}],"companion":null,"pages":310},{"id":"b70","ar":"قصص الأنبياء الكامل الجزء الثاني","en":"Stories of the Prophets Part Two","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_________-______-_____-______-____-________-2.pdf","pages":282}],"companion":null,"pages":282},{"id":"b71","ar":"تقسيمات فرق الزواج والطلاق وأركان الطلاق","en":"Divisions of Marital Separation, Divorce, and the Pillars of Divorce Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-___-______-_______-_______-______-____-________.pdf","pages":348}],"companion":null,"pages":348},{"id":"b72","ar":"خطب الأسرة والتربية","en":"Friday Sermons on Family and Upbringing","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_______-________-____-________.pdf","pages":84}],"companion":null,"pages":84},{"id":"b73","ar":"وقفات من السيرة النبوية الجزء الأول","en":"Educational Reflections on the Seerah","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-__-______-_______-_____-______-____-________.pdf","pages":246}],"companion":null,"pages":246},{"id":"b74","ar":"الطلاق قبل الدخول والطلاق السني والطلاق البدعي","en":"Divorce Before Consummation and Sunna and Bid'i Divorce Part Two","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-______-_______-_____-_______-____-________.pdf","pages":86}],"companion":null,"pages":86},{"id":"b75","ar":"الفصل الخامس: أنواع التعبير عن الطلاق صيغة الطلاق وشروطها","en":"Forms of Divorce and Their Conditions Part Three","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":3,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-______-_______-____-________.pdf","pages":234}],"companion":null,"pages":234},{"id":"b76","ar":"الفصل السادس: حق المرأة في حل عصمة الزوجية الخلع","en":"The Woman's Right to End the Marriage Bond (Khul') Part Four","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":4,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-____-________.pdf","pages":150}],"companion":null,"pages":150},{"id":"b77","ar":"الفصل السابع: التفريق القضائي","en":"Judicial Separation Part Five","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":5,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-________-____-________.pdf","pages":268}],"companion":null,"pages":268},{"id":"b78","ar":"الفصل الثامن: حل عصمة الزوجية المعلق على الكفارة والظهار","en":"Ending the Marriage Bond When It Is Tied to Expiation (Zihar) Part Six","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":6,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____-________.pdf","pages":190}],"companion":null,"pages":190},{"id":"b79","ar":"الفصل التاسع: الإيلاء","en":"Ila' (The Oath of Abstention) Part Seven","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":7,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/________-____-________.pdf","pages":122}],"companion":null,"pages":122},{"id":"b80","ar":"الفصل العاشر: أحكام العدة","en":"The Rules of the Waiting Period (Al-Idda) Part Eight","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":8,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-____-________.pdf","pages":240}],"companion":null,"pages":240},{"id":"b81","ar":"الفصل الحادي عشر: الضوابط الشرعية للرجعة","en":"The Legal Controls of Taking Back One's Wife (Raj'a) Part Nine","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":9,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-_______-______-____-________.pdf","pages":106}],"companion":null,"pages":106},{"id":"b82","ar":"الفصل الثاني عشر: حق المطلقة في المتعة","en":"The Divorced Woman's Right to Mut'a (Compensation) Part Ten","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":10,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/__-_______-__-______-____-________.pdf","pages":54}],"companion":null,"pages":54},{"id":"b83","ar":"الفصل الثالث عشر: الحضانة","en":"Custody (Al-Hadana) Part Eleven","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":11,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-____-________.pdf","pages":64}],"companion":null,"pages":64},{"id":"b84","ar":"الطلاق في أمريكا وأحكام المطلقات ومن أحكام الفرقة بين الزوجين (أحكام الطلاق في المحاكم المدنية)","en":"Divorce in America, the Rulings of Divorced Women, and From the Rulings of Separation Between Spouses (Divorce Rulings in Civil Courts) Part Twelve","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":12,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-__-_______-_______-________-___-______-______-___-_______-____-________.pdf","pages":140}],"companion":null,"pages":140},{"id":"b85","ar":"فقه الزواج الميسر الجزء الأول","en":"The Facilitated Fiqh of Marriage Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-______-_____-______-____-________.pdf","pages":384}],"companion":null,"pages":384},{"id":"b86","ar":"فقه الزواج الميسر الجزء الثاني","en":"The Facilitated Fiqh of Marriage Part Two","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-______-_____-______-____-________-2.pdf","pages":532}],"companion":null,"pages":532},{"id":"b87","ar":"دروس أصول الفقه للمبتدئين","en":"Lessons in Usul al-Fiqh for Beginners","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-_____-_____-__________-____-________.pdf","pages":90}],"companion":null,"pages":90},{"id":"b88","ar":"دروس من كتاب الفضيلة","en":"Lessons from the Book Al-Fadila","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-__-____-_______-____-________.pdf","pages":106}],"companion":null,"pages":106},{"id":"b89","ar":"دروس مؤتمر MAS LA","en":"Lessons of the MAS LA Convention","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-______-MAS-LA-____-________.pdf","pages":156}],"companion":null,"pages":156},{"id":"b90","ar":"قصة موسى عليه السلام","en":"The Story of Moses","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-____-____-______-____-________.pdf","pages":238}],"companion":null,"pages":238},{"id":"b91","ar":"إضاءات من سورة الكهف الجزء الأول","en":"Friday Sermons: Illuminations from Surah al-Kahf Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-__-____-_____-____-________.pdf","pages":282}],"companion":null,"pages":282},{"id":"b92","ar":"وقفات من السيرة النبوية الجزء الثاني","en":"Educational Reflections on the Seerah","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-__-______-_______-_____-______-____-________-2.pdf","pages":148}],"companion":null,"pages":148},{"id":"b93","ar":"خطب الحديث القدسي","en":"Sermons on the Qudsi Hadith: O My Servants, I Have Forbidden Injustice for Myself","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-______-__-_____-____-____-_____-___-____-____-________.pdf","pages":14}],"companion":null,"pages":14},{"id":"b94","ar":"خطب ودروس الغزوات","en":"Sermons and Lessons on the Battles: Badr, Uhud and Hamra' al-Asad","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-_______-____-________.pdf","pages":96}],"companion":null,"pages":96},{"id":"b95","ar":"الخيانة الزوجية وسبل التعامل معها","en":"Marital Betrayal and Ways of Dealing with It","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_______-_______-____-_______-____-____-________.pdf","pages":50}],"companion":null,"pages":50},{"id":"b96","ar":"خطب تزكية النفوس","en":"Friday Sermons on Purification of the Soul","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-______-____-________.pdf","pages":154}],"companion":null,"pages":154},{"id":"b97","ar":"خطب المجتمع والمسلم في الغرب","en":"Friday Sermons on Society and the Muslim in the West","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_______-_______-__-_____-____-________.pdf","pages":142}],"companion":null,"pages":142},{"id":"b98","ar":"خطب السيرة النبوية","en":"Friday Sermons on the Prophet's Biography","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_______-____-________.pdf","pages":172}],"companion":null,"pages":172},{"id":"b99","ar":"خطب الهجرة","en":"Friday Sermons on the Hijra","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-____-________.pdf","pages":62}],"companion":null,"pages":62},{"id":"b100","ar":"خطب الأنبياء","en":"Friday Sermons on the Prophets","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_________-____-________.pdf","pages":80}],"companion":null,"pages":80},{"id":"b101","ar":"خطب الصحابة","en":"Friday Sermons on the Companions","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_______-____-________.pdf","pages":42}],"companion":null,"pages":42},{"id":"b102","ar":"خطب قضايا الأمة","en":"Friday Sermons on Issues of the Ummah","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/________________.pdf","pages":256}],"companion":null,"pages":256},{"id":"b103","ar":"خطب الدعوة والإصلاح","en":"Friday Sermons on Da'wa and Reform","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_________-____-________.pdf","pages":52}],"companion":null,"pages":52},{"id":"b104","ar":"محمد رسول الله ﷺ: نسبه الشريف وأجداده","en":"Muhammad, the Messenger of Allah: His Noble Lineage and Forefathers","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/محمد-رسول-الله-نسبه-الشريف-وأجداده-عربي-إنجليزي.pdf","pages":38}],"companion":null,"pages":38},{"id":"b105","ar":"معالم على طريق التوفيق","en":"Landmarks on the Path to Divine Success: Lessons on the Means of Success","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/معالم-على-طريق-التوفيق-عربي-إنجليزي.pdf","pages":164}],"companion":null,"pages":164},{"id":"b106","ar":"العزم والتوكل","en":"Resolve and Reliance","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/العزم-والتوكل-عربي-إنجليزي.pdf","pages":80}],"companion":null,"pages":80},{"id":"b107","ar":"العزم والتوكل","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/العزم-والتوكل-عربي.pdf","pages":37}],"companion":null,"pages":37},{"id":"b108","ar":"العزم والتوكل","en":"Resolve and Reliance","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/resolve-and-reliance.pdf","pages":42}],"companion":null,"pages":42},{"id":"b109","ar":"قيادة تلهم... وفرق تنجز","en":"Leadership That Inspires... and Teams That Achieve","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/leadership-that-inspires-complete.pdf","pages":26}],"companion":null,"pages":26},{"id":"b110","ar":"قيادة تلهم... وفرق تنجز","en":"Leadership That Inspires... and Teams That Achieve","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/قيادة-تلهم-المحاضرة-عربي-إنجليزي.pdf","pages":34}],"companion":null,"pages":34},{"id":"b111","ar":"القيادة الملهمة والعمل الجماعي الناجح","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/Arabic.pdf","pages":12}],"companion":null,"pages":12},{"id":"b112","ar":"القيادة الملهمة والعمل الجماعي الناجح","en":"Inspiring Leadership, Successful Teamwork","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/leadership-talk-english.pdf","pages":15}],"companion":null,"pages":15},{"id":"b113","ar":"التجويد المستوى الأول: دروس في علم التجويد","en":"Tajwid - Level One: Lessons in the Science of Tajwid","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/التجويد-عربي-إنجليزي-الجزء-الأول.pdf","pages":134}],"companion":null,"pages":134},{"id":"b114","ar":"التجويد المستوى الأول: دروس في علم التجويد","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/التجويد-عربي-الجزء-الأول.pdf","pages":63}],"companion":null,"pages":63},{"id":"b115","ar":"التجويد المستوى الأول: دروس في علم التجويد","en":"Tajwid - Level One: Lessons in the Science of Tajwid","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/tajwid-part-1.pdf","pages":70}],"companion":null,"pages":70},{"id":"b116","ar":"التجويد المستوى الثاني: دروس في علم التجويد","en":"Tajwid - Level Two: Lessons in the Science of Tajwid","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/التجويد-عربي-إنجليزي-الجزء-الثاني.pdf","pages":164}],"companion":null,"pages":164},{"id":"b117","ar":"التجويد المستوى الثاني: دروس في علم التجويد","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/التجويد-عربي-الجزء-الثاني.pdf","pages":79}],"companion":null,"pages":79},{"id":"b118","ar":"التجويد المستوى الثاني: دروس في علم التجويد","en":"Tajwid - Level Two: Lessons in the Science of Tajwid","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/tajwid-part-2.pdf","pages":85}],"companion":null,"pages":85},{"id":"b119","ar":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ","en":"Programme for Facilitating the Memorization of the Noble Qur'an Part One: Juz' an-Naba'","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-___-_______-______-__-_______-________-____-________-_____-______.pdf","pages":294}],"companion":null,"pages":294},{"id":"b120","ar":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-___-_______-______-__-_______-________-____-_____-______.pdf","pages":132}],"companion":null,"pages":132},{"id":"b121","ar":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ","en":"Programme for Facilitating the Memorization of the Noble Qur'an Part One: Juz' an-Naba'","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/facilitating-memorizing-the-noble-quran-part-1.pdf","pages":161}],"companion":null,"pages":161},{"id":"b122","ar":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك","en":"Programme for Facilitating the Memorization of the Noble Qur'an Part Two: Juz' al-Mulk","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-___-_______-______-__-_______-________-____-________-_____-______-2.pdf","pages":116}],"companion":null,"pages":116},{"id":"b123","ar":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-_____-___-_______-______-__-_______-________-____-_____-______-2.pdf","pages":50}],"companion":null,"pages":50},{"id":"b124","ar":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك","en":"Programme for Facilitating the Memorization of the Noble Qur'an Part Two: Juz' al-Mulk","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/facilitating-memorizing-the-noble-quran-part-2.pdf","pages":65}],"companion":null,"pages":65},{"id":"b125","ar":"إعراب بعض سور القرآن الكريم","en":"I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-___-_______-______-____-________.pdf","pages":82}],"companion":null,"pages":82},{"id":"b126","ar":"إعراب بعض سور القرآن الكريم","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-___-___-_______-______-____.pdf","pages":40}],"companion":null,"pages":40},{"id":"b127","ar":"إعراب بعض سور القرآن الكريم","en":"I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/irab-of-some-surahs-of-the-noble-quran.pdf","pages":42}],"companion":null,"pages":42},{"id":"b128","ar":"أسماء الله الحسنى الجزء الأول","en":"The Names of Allah Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____-______-____-________.pdf","pages":218}],"companion":null,"pages":218},{"id":"b129","ar":"أسماء الله الحسنى الجزء الأول","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____-______-____.pdf","pages":93}],"companion":null,"pages":93},{"id":"b130","ar":"أسماء الله الحسنى الجزء الأول","en":"The Names of Allah Part One","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/names-of-allah.pdf","pages":125}],"companion":null,"pages":125},{"id":"b131","ar":"أسماء الله الحسنى الجزء الثاني","en":"The Names of Allah Part Two","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____-______-_____-______-____-________.pdf","pages":276}],"companion":null,"pages":276},{"id":"b132","ar":"أسماء الله الحسنى الجزء الثاني","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____-______-_____-______-____.pdf","pages":129}],"companion":null,"pages":129},{"id":"b133","ar":"أسماء الله الحسنى الجزء الثاني","en":"The Names of Allah Part Two","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/names-of-allah-part-2.pdf","pages":146}],"companion":null,"pages":146},{"id":"b134","ar":"الدعاء","en":"Du'a - Supplication","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____-________-2.pdf","pages":56}],"companion":null,"pages":56},{"id":"b135","ar":"الدعاء","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/______-____.pdf","pages":23}],"companion":null,"pages":23},{"id":"b136","ar":"الدعاء","en":"Du'a - Supplication","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/dua-supplication.pdf","pages":27}],"companion":null,"pages":27},{"id":"b137","ar":"معالم السنة النبوية الشريفة","en":"Landmarks of the Noble Prophetic Sunna","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-_____-_______-_______-____-________.pdf","pages":52}],"companion":null,"pages":52},{"id":"b138","ar":"معالم السنة النبوية الشريفة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-_____-_______-_______-____.pdf","pages":22}],"companion":null,"pages":22},{"id":"b139","ar":"معالم السنة النبوية الشريفة","en":"Landmarks of the Noble Prophetic Sunna","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/landmarks-of-the-noble-prophetic-sunna.pdf","pages":29}],"companion":null,"pages":29},{"id":"b140","ar":"شرح المنظومة البيقونية","en":"Commentary on al-Bayquniyya","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-_________-____-________.pdf","pages":144}],"companion":null,"pages":144},{"id":"b141","ar":"شرح المنظومة البيقونية","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-_________-____.pdf","pages":63}],"companion":null,"pages":63},{"id":"b142","ar":"شرح المنظومة البيقونية","en":"Commentary on al-Bayquniyya","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/commentary-al-bayquniyya.pdf","pages":81}],"companion":null,"pages":81},{"id":"b143","ar":"دروس من كتاب الفضيلة","en":"Lessons from the Book Al-Fadila","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-__-____-_______-________.pdf","pages":75}],"companion":null,"pages":75},{"id":"b144","ar":"كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي","en":"How the Prophet Treated Them Part One: In the Prophetic Household","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-___-______-____-____-_-_____-______-____-________.pdf","pages":132}],"companion":null,"pages":132},{"id":"b145","ar":"كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-___-______-____-____-_-_____-______-____.pdf","pages":58}],"companion":null,"pages":58},{"id":"b146","ar":"كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي","en":"How the Prophet Treated Them Part One: In the Prophetic Household","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/commentary-how-the-prophet-treated-them-part-1.pdf","pages":73}],"companion":null,"pages":73},{"id":"b147","ar":"كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع","en":"How the Prophet Treated Them Part Two: In Society","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-___-______-____-____-_-_____-______-____-________-2.pdf","pages":232}],"companion":null,"pages":232},{"id":"b148","ar":"كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-___-______-____-____-_-_____-______-____-2.pdf","pages":98}],"companion":null,"pages":98},{"id":"b149","ar":"كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع","en":"How the Prophet Treated Them Part Two: In Society","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/commentary-how-the-prophet-treated-them-part-2.pdf","pages":133}],"companion":null,"pages":133},{"id":"b150","ar":"شرح كتاب موسوعة الفقه الإسلامي الجزء الأول","en":"Commentary on Mawsu'at al-Fiqh al-Islami Part One: Tawhid and Iman","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_____-_________-____-________-_____-______.pdf","pages":138}],"companion":null,"pages":138},{"id":"b151","ar":"شرح كتاب موسوعة الفقه الإسلامي الجزء الأول","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_____-_________-____-_____-______.pdf","pages":61}],"companion":null,"pages":61},{"id":"b152","ar":"شرح كتاب موسوعة الفقه الإسلامي الجزء الأول","en":"Commentary on Mawsu'at al-Fiqh al-Islami Part One: Tawhid and Iman","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/commentary-mawsuat-al-fiqh-al-islami-part-1.pdf","pages":77}],"companion":null,"pages":77},{"id":"b153","ar":"شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني","en":"Commentary on Mawsu'at al-Fiqh al-Islami Part Two: Faith in Allah, His Names and Attributes","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_____-_________-____-________-_____-______-2.pdf","pages":142}],"companion":null,"pages":142},{"id":"b154","ar":"شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-_____-_________-____-_____-______-2.pdf","pages":64}],"companion":null,"pages":64},{"id":"b155","ar":"شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني","en":"Commentary on Mawsu'at al-Fiqh al-Islami Part Two: Faith in Allah, His Names and Attributes","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/commentary-mawsuat-al-fiqh-al-islami-part-2.pdf","pages":77}],"companion":null,"pages":77},{"id":"b156","ar":"خطب أول العام","en":"Friday Sermons on the Beginning of the Year","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-____-_____-____-________.pdf","pages":70}],"companion":null,"pages":70},{"id":"b157","ar":"خطب أول العام","en":"Friday Sermons on the Beginning of the Year","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-beginning-of-the-year.pdf","pages":37}],"companion":null,"pages":37},{"id":"b158","ar":"خطب الإيمان","en":"Friday Sermons on Faith","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-____-________.pdf","pages":210}],"companion":null,"pages":210},{"id":"b159","ar":"خطب الإيمان","en":"Friday Sermons on Faith","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-faith.pdf","pages":116}],"companion":null,"pages":116},{"id":"b160","ar":"خطب العبادات","en":"Friday Sermons on Worship","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-____-________-2.pdf","pages":94}],"companion":null,"pages":94},{"id":"b161","ar":"خطب العبادات","en":"Friday Sermons on Worship","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-worship.pdf","pages":47}],"companion":null,"pages":47},{"id":"b162","ar":"خطب الأخلاق","en":"Friday Sermons on Manners","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-________-____-________-3.pdf","pages":254}],"companion":null,"pages":254},{"id":"b163","ar":"خطب الأخلاق","en":"Friday Sermons on Manners","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-manners.pdf","pages":122}],"companion":null,"pages":122},{"id":"b164","ar":"خطب تزكية النفوس","en":"Friday Sermons on Purification of the Soul","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-purification-of-the-soul.pdf","pages":94}],"companion":null,"pages":94},{"id":"b165","ar":"خطب الأسرة والتربية","en":"Friday Sermons on Family and Upbringing","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-family-and-upbringing.pdf","pages":52}],"companion":null,"pages":52},{"id":"b166","ar":"خطب الأنبياء","en":"Friday Sermons on the Prophets","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-the-prophets.pdf","pages":51}],"companion":null,"pages":51},{"id":"b167","ar":"خطب السيرة النبوية","en":"Friday Sermons on the Prophet's Biography","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-the-prophets-biography.pdf","pages":107}],"companion":null,"pages":107},{"id":"b168","ar":"خطب الصحابة","en":"Friday Sermons on the Companions","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-the-companions.pdf","pages":28}],"companion":null,"pages":28},{"id":"b169","ar":"خطب الهجرة","en":"Friday Sermons on the Hijra","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-the-hijra.pdf","pages":40}],"companion":null,"pages":40},{"id":"b170","ar":"خطب الحج","en":"Friday Sermons on Hajj","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-____-____-________.pdf","pages":112}],"companion":null,"pages":112},{"id":"b171","ar":"خطب الحج","en":"Friday Sermons on Hajj","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-hajj.pdf","pages":61}],"companion":null,"pages":61},{"id":"b172","ar":"خطب رجب","en":"Friday Sermons on Rajab","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-___-____-________.pdf","pages":32}],"companion":null,"pages":32},{"id":"b173","ar":"خطب رجب","en":"Friday Sermons on Rajab","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-rajab.pdf","pages":17}],"companion":null,"pages":17},{"id":"b174","ar":"خطب شعبان","en":"Friday Sermons on Sha'ban","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-____-________.pdf","pages":348}],"companion":null,"pages":348},{"id":"b175","ar":"خطب شعبان","en":"Friday Sermons on Sha'ban","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-shaban.pdf","pages":193}],"companion":null,"pages":193},{"id":"b176","ar":"خطب رمضان","en":"Friday Sermons on Ramadan","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-____-________-2.pdf","pages":254}],"companion":null,"pages":254},{"id":"b177","ar":"خطب رمضان","en":"Friday Sermons on Ramadan","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-ramadan.pdf","pages":141}],"companion":null,"pages":141},{"id":"b178","ar":"دروس مؤتمر MAS LA","en":"Lessons of the MAS LA Convention","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/lessons-of-the-mas-la-convention-english.pdf","pages":93}],"companion":null,"pages":93},{"id":"b179","ar":"خطب الموت والآخرة","en":"Friday Sermons on Death and the Hereafter","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-_____-________-____-________.pdf","pages":158}],"companion":null,"pages":158},{"id":"b180","ar":"خطب الموت والآخرة","en":"Friday Sermons on Death and the Hereafter","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-death-and-the-hereafter.pdf","pages":86}],"companion":null,"pages":86},{"id":"b181","ar":"خطب الدعوة والإصلاح","en":"Friday Sermons on Da'wa and Reform","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-dawah-and-reform.pdf","pages":34}],"companion":null,"pages":34},{"id":"b182","ar":"خطب قضايا الأمة","en":"Friday Sermons on Issues of the Ummah","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-issues-of-the-ummah.pdf","pages":149}],"companion":null,"pages":149},{"id":"b183","ar":"خطب المجتمع والمسلم في الغرب","en":"Friday Sermons on Society and the Muslim in the West","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-society-and-the-muslim-in-the-west.pdf","pages":87}],"companion":null,"pages":87},{"id":"b184","ar":"خطب سبعة يظلهم الله","en":"Friday Sermons on the Seven Shaded by Allah","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_________.pdf","pages":60}],"companion":null,"pages":60},{"id":"b185","ar":"خطب سبعة يظلهم الله","en":"Friday Sermons on the Seven Shaded by Allah","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons-seven-shaded-by-allah.pdf","pages":33}],"companion":null,"pages":33},{"id":"b186","ar":"خطب الحديث القدسي","en":"Sermons on the Qudsi Hadith: O My Servants, I Have Forbidden Injustice for Myself","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/sermons-on-the-qudsi-hadith-o-my-servants-i-have-forbidden-injustice-for-myself.pdf","pages":11}],"companion":null,"pages":11},{"id":"b187","ar":"خطب الجمعة","en":"Friday Sermons","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-____-________-3.pdf","pages":42}],"companion":null,"pages":42},{"id":"b188","ar":"خطب الجمعة","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/___-______-2.pdf","pages":20}],"companion":null,"pages":20},{"id":"b189","ar":"خطب الجمعة","en":"Friday Sermons","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/friday-sermons.pdf","pages":22}],"companion":null,"pages":22},{"id":"b190","ar":"القرآن هدى للناس","en":"The Quran: Guidance for Humanity","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-_______-___-_____-____-________.pdf","pages":38}],"companion":null,"pages":38},{"id":"b191","ar":"القرآن هدى للناس","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/____-_______-___-_____-____.pdf","pages":16}],"companion":null,"pages":16},{"id":"b192","ar":"القرآن هدى للناس","en":"The Quran: Guidance for Humanity","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":null,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/the-quran-guidance-for-humanity.pdf","pages":20}],"companion":null,"pages":20},{"id":"b193","ar":"رمضان 2022 1443هـ الجزء الأول","en":"Ramadan 2022 1443H Part One","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-2022-1443-____-________.pdf","pages":606}],"companion":null,"pages":606},{"id":"b194","ar":"رمضان 2022 1443هـ الجزء الأول","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-2022-1443-____.pdf","pages":264}],"companion":null,"pages":264},{"id":"b195","ar":"رمضان 2022 1443هـ الجزء الأول","en":"Ramadan 2022 1443H Part One","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":1,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/109_English.pdf","pages":341}],"companion":null,"pages":341},{"id":"b196","ar":"رمضان 2022 1443هـ الجزء الثاني","en":"Ramadan 2022 1443H Part Two","lang":"ar-en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-2022-1443-_____-______-____-________.pdf","pages":462}],"companion":null,"pages":462},{"id":"b197","ar":"رمضان 2022 1443هـ الجزء الثاني","en":null,"lang":"ar","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/_____-2022-1443-_____-______-____.pdf","pages":201}],"companion":null,"pages":201},{"id":"b198","ar":"رمضان 2022 1443هـ الجزء الثاني","en":"Ramadan 2022 1443H Part Two","lang":"en","author_ar":"د. مصطفى سليمان كامل","author_en":"Dr. Moustafa Suleiman Kamel","format":"pdf","blurb":null,"cover":null,"parts":[{"n":2,"file":"https://cdn.jsdelivr.net/gh/Merolearns/sheikh-archive@main/books/ramadan-2022-1443h-part-2.pdf","pages":261}],"companion":null,"pages":261}];</script>
@@ -2714,6 +2766,14 @@ html.calm .tx-bar{transition:none}
       sh_bio:
         "الشيخ الدكتور مصطفى سليمان كامل، حاصل على إجازة في حفظ القرآن الكريم وتجويده برواية حفص عن عاصم، ورواية قالون عن نافع، وإجازة في الحديث رواية ودراية. تخرج في كلية الشريعة والقانون بقسم القانون من جامعة الأزهر الشريف عام ١٩٩٢م، وقد أتم حفظ كتاب الله وهو في الحادية عشرة من عمره. حصل على درجة الماجستير في الفقه المقارن في الزواج برؤية مقاصدية عام ٢٠١٣م، ثم نال درجة الدكتوراه في الفقه المقارن بأطروحة عنوانها «الفرقة بين الزوجين في الشريعة الإسلامية وقانون الأسرة الأمريكي في ولاية كاليفورنيا». خطب ودرّس في المساجد قبل تخرجه، وعمل محاميًا في مصر من عام ١٩٩٢م إلى عام ١٩٩٤م، ثم إمامًا وخطيبًا بوزارة الأوقاف المصرية من عام ١٩٩٤م إلى عام ١٩٩٩م، وعمل بتدريس اللغة العربية والعلوم الشرعية. جاء إلى الولايات المتحدة الأمريكية عام ٢٠٠٣م، وعمل بمسجد الأنصار في كاليفورنيا، وهو إلى يومنا هذا إمام المركز الإسلامي.",
       lg_guest: "دخول كضيف",
+      lg_guest_main: "المتابعة كضيف",
+      lg_signup_link: "إنشاء حساب",
+      lg_google: "المتابعة باستخدام Google",
+      lg_or: "أو",
+      lg_google_off: "الدخول باستخدام Google غير متاح الآن. استخدم بريدك الإلكتروني، أو تابع كضيف.",
+      lg_google_cancel: "أُلغي الدخول باستخدام Google. يمكنك المحاولة مرة أخرى، أو استخدام بريدك الإلكتروني.",
+      lg_google_fail: "لم ينجح الدخول باستخدام Google. تحقق من اتصالك وحاول مرة أخرى، أو استخدم بريدك الإلكتروني.",
+      lg_google_wait: "جارٍ فتح الدخول باستخدام Google...",
       lg_signin_btn: "تسجيل الدخول",
       lg_signup_btn: "إنشاء حساب",
       lg_signin_title: "تسجيل الدخول",
@@ -3077,6 +3137,14 @@ html.calm .tx-bar{transition:none}
       sh_bio:
         "Sheikh Dr. Moustafa Suleiman Kamel holds ijazas in Quran memorization and tajweed according to the riwaya of Hafs an Asim and Qalun an Nafi, as well as an ijaza in hadith narration and understanding. He graduated from Al-Azhar University in 1992 with a degree in Sharia and Law, having completed his memorization of the Quran at the age of eleven. In 2013, he earned a Master's degree in comparative fiqh on marriage from a maqasid perspective, followed by a PhD in comparative fiqh with a dissertation entitled \"Dissolution of Marriage between Spouses in Islamic Sharia and American Family Law in California\". Before his graduation he preached and taught in mosques. He worked as a lawyer in Egypt from 1992 to 1994, then served as an Imam and Khatib for the Egyptian Ministry of Awqaf from 1994 to 1999, and he taught Arabic language and the Islamic sciences. He came to the United States in 2003 and worked at Masjid Al-Ansar in California, where he remains to this day the Imam of the Islamic Center.",
       lg_guest: "Enter as Guest",
+      lg_guest_main: "Continue as a guest",
+      lg_signup_link: "Create account",
+      lg_google: "Continue with Google",
+      lg_or: "or",
+      lg_google_off: "Google sign-in is not available right now. Use your email, or continue as a guest.",
+      lg_google_cancel: "Google sign-in was cancelled. You can try again, or use your email.",
+      lg_google_fail: "Google sign-in did not work. Check your connection and try again, or use your email.",
+      lg_google_wait: "Opening Google sign-in...",
       lg_signin_btn: "Sign In",
       lg_signup_btn: "Sign Up",
       lg_signin_title: "Sign In",
@@ -3269,6 +3337,8 @@ html.calm .tx-bar{transition:none}
     days: "archive-v3-days",
     acct: "archive-v5-account",
     entered: "archive-v5-entered",
+    oauthReturn: "archive-v5-oauth-return",
+    providers: "archive-v5-providers",
     watch: "archive-v5-watch-sec",
     quiz: "archive-v5-quiz",
     rem: "archive-v5-reminders",
@@ -3291,6 +3361,14 @@ html.calm .tx-bar{transition:none}
     try {
       sessionStorage.setItem(k, JSON.stringify(v));
     } catch (_) {}
+  }
+  function loadSession(k, d) {
+    try {
+      const v = JSON.parse(sessionStorage.getItem(k));
+      return v == null ? d : v;
+    } catch (_) {
+      return d;
+    }
   }
   const st = {
     lang: load(K.lang, "ar") === "en" ? "en" : "ar",
@@ -3481,11 +3559,13 @@ html.calm .tx-bar{transition:none}
       lesson: ["درس", "درسان", "دروس", "درسًا", "درس"],
       series: ["سلسلة", "سلسلتان", "سلاسل", "سلسلة", "سلسلة"],
       minute: ["دقيقة", "دقيقتان", "دقائق", "دقيقة", "دقيقة"],
+      hour: ["ساعة", "ساعتان", "ساعات", "ساعة", "ساعة"],
     },
     en: {
       lesson: ["lesson", "lessons"],
       series: ["series", "series"],
       minute: ["minute", "minutes"],
+      hour: ["hour", "hours"],
     },
   };
   const PR = { ar: new Intl.PluralRules("ar"), en: new Intl.PluralRules("en") };
@@ -3600,6 +3680,10 @@ html.calm .tx-bar{transition:none}
   const STATS = {
     videos: VIDEOS.length,
     series: PLAYLISTS.length,
+    // Library-wide listening time: the catalog's own durations summed
+    // over unique videos, rounded to whole hours. Computed at runtime
+    // like every other count, so the sync keeps it current.
+    hours: Math.round(VIDEOS.reduce((a, v) => a + (v.duration || 0), 0) / 3600),
   };
   const catCount = (c) =>
     VIDEOS.filter((v) => (v.categories || []).includes(c)).length;
@@ -6359,9 +6443,12 @@ html.calm .tx-bar{transition:none}
         `<header class="page-h">${kh()}<h1${L()}>${esc(t("ab_title"))}</h1><p${L()}>${esc(t("ab_lede"))}</p></header>` +
         statsRow([
           [nf(STATS.videos), word("lesson", STATS.videos)],
+          [nf(STATS.hours), word("hour", STATS.hours)],
           [nf(STATS.series), word("series", STATS.series)],
         ]) +
-        // Brief item 5: hours and years of publishing stay off until verified with a source.
+        // Brief item 5: the hours total is verified from the catalog's
+        // own durations (STATS.hours); years of publishing stays off
+        // until verified with a source.
         `<div class="prose"${L()}>` +
         ["is", "why", "order", "src", "off", "credit"]
           .map(
@@ -6394,6 +6481,7 @@ html.calm .tx-bar{transition:none}
         // Sheikh-only counts used to read 3,954 lessons / 69 series.)
         statsRow([
           [nf(STATS.videos), word("lesson", STATS.videos)],
+          [nf(STATS.hours), word("hour", STATS.hours)],
           [nf(STATS.series), word("series", STATS.series)],
         ]) +
         `<div class="prose"${L()}><h2>${esc(t("sh_bio_t"))}</h2><p>${esc(t("sh_bio"))}</p>` +
@@ -6857,9 +6945,16 @@ html.calm .tx-bar{transition:none}
     // once so it never lingers in the address bar or history. A recovery
     // landing always shows the set-new-password form, even with ?splash=0.
     const isRecovery = checkRecoveryHash();
+    // A Google sign-in return lands here with tokens or an error in the
+    // hash. checkOAuthHash() reads it, cleans the tokens out of the URL
+    // at once, and restores the saved route. It runs before the skip
+    // return below, so a return that the pre-paint script could not
+    // prove (no saved context, for example a new tab, or ?splash=0)
+    // still completes here instead of reaching the router unparsed.
+    const oauth = checkOAuthHash();
     // Show or skip was already decided before the first paint by the inline
     // script in body.html (fresh visit shows it, same-session reload skips).
-    if (sp.hidden && !isRecovery) {
+    if (sp.hidden && !isRecovery && !oauth) {
       sp.hidden = true;
       resumeSession();
       return;
@@ -6940,6 +7035,7 @@ html.calm .tx-bar{transition:none}
       A("#spLang", fade, 2700, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-bf .d", draw, 2700, 500);
       A(".sp-lbl", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
+      A(".sp-fade-late", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-fill", fade, 3150, 250, "cubic-bezier(0,0,.2,1)");
       birds.forEach((el) => el.classList.add("go"));
       Promise.all(anims.map((a) => a.finished))
@@ -6949,6 +7045,10 @@ html.calm .tx-bar{transition:none}
     // Every entrance now holds its first frame (or, in calm mode, the page is
     // its final frame), so the contents can show without an early button.
     sp.classList.remove("pre");
+    // Ask once, in the background, whether Google sign-in is on. The
+    // button lives inside the hidden panel, so a slow answer changes
+    // nothing the visitor sees until the panel opens.
+    refreshGoogleBtn();
     // Language first: English / Arabic switches the opening and the whole site.
     const syncSplashLang = () => {
       sp.lang = st.lang;
@@ -6964,7 +7064,13 @@ html.calm .tx-bar{transition:none}
         syncSplashLang();
       }),
     );
+    // Set once enter() has run. A Google sign-in that finishes after
+    // the visitor already entered (Escape during the user lookup)
+    // reads it and completes as a signed-in entry instead of entering
+    // twice.
+    let entered = false;
     const enter = (withVerse) => {
+      entered = true;
       // Remember the entry for this session only: a same-session reload skips
       // the opening, a fresh visit shows it again.
       const a = acctSession();
@@ -7001,13 +7107,15 @@ html.calm .tx-bar{transition:none}
     };
     document.addEventListener("keydown", onKey);
     $("#enterBtn").addEventListener("click", () => enter(true));
-    // Three explicit choices on the opening page: Sign In, Sign Up, Guest.
-    // Each account button opens the form in ITS mode, set fresh on every
-    // click, so the form can never reopen stuck in the other mode.
+    // One main choice on the opening page, Continue as a guest, with a
+    // small Create account link beside it. The link opens the panel in
+    // sign-up mode, set fresh on every click, so the panel can never
+    // reopen stuck in the other mode; the panel switch is the sign-in
+    // path for returning readers.
     const setChoiceBtns = (hidden) => {
       $("#enterBtn").hidden = hidden;
-      $("#signinBtn").hidden = hidden;
-      $("#signupBtn").hidden = hidden;
+      $("#spSide").hidden = hidden;
+      $("#signupLink").hidden = hidden;
     };
     const openLgForm = (mode) => {
       setLgMode(mode);
@@ -7015,16 +7123,17 @@ html.calm .tx-bar{transition:none}
       setChoiceBtns(true);
       $("#lgForm").hidden = false;
       $("#lgEmail").focus({ preventScroll: true });
+      refreshGoogleBtn();
     };
-    $("#signinBtn").addEventListener("click", () => openLgForm("signin"));
-    $("#signupBtn").addEventListener("click", () => openLgForm("signup"));
+    $("#signupLink").addEventListener("click", () => openLgForm("signup"));
     $("#lgBack").addEventListener("click", () => {
       sp.classList.remove("lg-open");
       setChoiceBtns(false);
       $("#lgForm").hidden = true;
-      $("#signinBtn").focus({ preventScroll: true });
+      $("#signupLink").focus({ preventScroll: true });
     });
     $("#lgSubmit").addEventListener("click", onLgSubmit);
+    $("#lgGoogle").addEventListener("click", startGoogle);
     const lgEnter = (e) => {
       if (e.key === "Enter") onLgSubmit();
     };
@@ -7052,6 +7161,80 @@ html.calm .tx-bar{transition:none}
         history.replaceState(null, "", location.pathname + location.search);
       } catch (_) {}
       return true;
+    }
+    // A saved route counts only if it still looks like one of this
+    // site's routes on read: a hash route with an optional argument
+    // and query (a shared lesson link keeps its ?pl= context), never
+    // a token hash. Anything else falls back to no saved route.
+    function validReturnHash(h) {
+      return (
+        typeof h === "string" &&
+        h.length <= 512 &&
+        /^#\/[a-z0-9-]+([/?][^\s#]*)?$/i.test(h) &&
+        h.indexOf("access_token") < 0 &&
+        h.indexOf("refresh_token") < 0
+      );
+    }
+    // Google sign-in landing (see the checkOAuthHash call at the top
+    // of splash()). Success needs both tokens and is honoured even
+    // without a saved context (a return opened in a new tab, or
+    // session storage denied): the tokens are the credential, and
+    // the route simply falls back to home. An error hash is honoured
+    // only with a fresh saved context, so a stray or pasted error
+    // link on a normal visit is ignored. A context older than ten
+    // minutes is stale: its route and mode are not restored, so a
+    // leftover from an abandoned attempt cannot hijack a later load.
+    // Tokens leave the URL at once, the saved route is restored,
+    // and render() runs again because replaceState fires no
+    // hashchange. Returns null when this load is no Google return.
+    function checkOAuthHash() {
+      let hash = "";
+      try {
+        hash = location.hash.slice(1);
+      } catch (_) {}
+      if (!hash || location.hash.startsWith("#/")) return null;
+      const p = new URLSearchParams(hash);
+      if (p.get("type") === "recovery") return null;
+      const saved = loadSession(K.oauthReturn, null);
+      const at = p.get("access_token");
+      const rt = p.get("refresh_token");
+      const err = p.get("error");
+      const savedAt = saved ? Date.parse(saved.at || "") : NaN;
+      const fresh =
+        !!saved &&
+        Number.isFinite(savedAt) &&
+        Date.now() - savedAt >= -60000 &&
+        Date.now() - savedAt < 10 * 60 * 1000;
+      if (!((at && rt) || (err && fresh))) return null;
+      const savedHash =
+        fresh && validReturnHash(saved.hash) ? saved.hash : "";
+      const mode =
+        fresh && saved.mode === "signup" ? "signup" : "signin";
+      try {
+        sessionStorage.removeItem(K.oauthReturn);
+      } catch (_) {}
+      try {
+        history.replaceState(
+          null,
+          "",
+          location.pathname + location.search + savedHash,
+        );
+      } catch (_) {}
+      render();
+      if (err) return { ok: false, error: err, mode };
+      const expAt = Number(p.get("expires_at"));
+      const expIn = Number(p.get("expires_in"));
+      return {
+        ok: true,
+        access_token: at,
+        refresh_token: rt,
+        mode,
+        expires_at:
+          Number.isFinite(expAt) && expAt > 0
+            ? expAt
+            : Math.floor(Date.now() / 1000) +
+              (Number.isFinite(expIn) ? expIn : 0),
+      };
     }
     function lgResetShow(msgKey) {
       const n = $("#lgResetNotice");
@@ -7163,6 +7346,21 @@ html.calm .tx-bar{transition:none}
       if (lgMode === "signup") signUpEmail();
       else signInEmail();
     }
+    // Google return landing: checkOAuthHash() already cleaned the
+    // URL and restored the saved route at the top of splash(). An
+    // error return reopens the panel in the saved mode with a plain
+    // message and stores nothing. A success return finishes in
+    // finishGoogle() below; the entrance keeps playing meanwhile,
+    // and enter() jumps it to the final frame on success.
+    if (oauth && !oauth.ok) {
+      openLgForm(oauth.mode);
+      lgShow(
+        oauth.error === "access_denied"
+          ? "lg_google_cancel"
+          : "lg_google_fail",
+      );
+    }
+    if (oauth && oauth.ok) finishGoogle(oauth);
     // showFn lets the reset form report a missing config in its own
     // notice instead of the (hidden) sign-in notice; defaults to lgShow.
     // The settings file ships in the published build at
@@ -7190,6 +7388,45 @@ html.calm .tx-bar{transition:none}
       }
       (showFn || lgShow)("lg_noconfig");
       return null;
+    }
+    // The Google button shows only when Supabase says the provider
+    // is on. One tiny settings GET, cached in this tab for five
+    // minutes; the panel re-checks when the cache is older, and a
+    // Google click always re-checks fresh before leaving, so the
+    // visitor never leaves for a dead provider page. Any failure
+    // means not enabled: the button stays hidden and email and
+    // guest paths are untouched.
+    async function googleEnabled(force) {
+      const cached = loadSession(K.providers, null);
+      if (
+        !force &&
+        cached &&
+        Date.now() - cached.at < 5 * 60 * 1000
+      )
+        return !!cached.google;
+      let on = false;
+      try {
+        const cfg = await supaCfg(() => {});
+        if (cfg) {
+          const res = await fetch(
+            String(cfg.url).replace(/\/$/, "") + "/auth/v1/settings",
+            { headers: { apikey: cfg.anonKey } },
+          );
+          if (res.ok) {
+            const d = await res.json();
+            on = !!(d && d.external && d.external.google === true);
+          }
+        }
+      } catch (_) {}
+      storeSession(K.providers, { google: on, at: Date.now() });
+      return on;
+    }
+    function paintGoogleBtn(on) {
+      $("#lgGoogle").hidden = !on;
+      $("#lgOr").hidden = !on;
+    }
+    async function refreshGoogleBtn() {
+      paintGoogleBtn(await googleEnabled(false));
     }
     // Admin Users list (see src/admin-profiles.sql): the anon key can
     // never list Auth users, so each sign-up and sign-in writes one
@@ -7416,6 +7653,95 @@ html.calm .tx-bar{transition:none}
       $("#lgPass").value = "";
       $("#lgPass").focus({ preventScroll: true });
     }
+    // Google sign-in, start: re-check the provider fresh, save the
+    // current route and panel mode for the return, then leave for
+    // Supabase, which sends the visitor to Google. The redirect
+    // target carries no hash: Supabase appends its own token hash,
+    // and the saved route is restored on return. prompt asks Google
+    // to show the account chooser, so signing out here and clicking
+    // Google again never silently re-picks the same account.
+    async function startGoogle() {
+      const cfg = await supaCfg();
+      if (!cfg) return;
+      if (!(await googleEnabled(true))) {
+        paintGoogleBtn(false);
+        lgShow("lg_google_off");
+        return;
+      }
+      storeSession(K.oauthReturn, {
+        hash: validReturnHash(location.hash) ? location.hash : "",
+        mode: lgMode,
+        at: new Date().toISOString(),
+      });
+      lgShow("lg_google_wait");
+      $("#lgGoogle").disabled = true;
+      location.assign(
+        String(cfg.url).replace(/\/$/, "") +
+          "/auth/v1/authorize?provider=google&prompt=select_account&redirect_to=" +
+          encodeURIComponent(location.origin + location.pathname),
+      );
+    }
+    // Google sign-in, finish: the return hash carries tokens but no
+    // user, so read the user first. A session without a known email
+    // would break the account chip and the admin gate, so a failed
+    // user read stores nothing and reopens the panel with a plain
+    // message. On success the session is stored in the same shape
+    // the email flow stores (mode email, plus inert provider
+    // metadata), so the chip, the account page, silent refresh, and
+    // the admin gate all work unchanged. The profile write stays
+    // best effort inside recordProfile(): a duplicate row can fail
+    // under the insert-only policy and must never break sign-in.
+    async function finishGoogle(oauth) {
+      const cfg = await supaCfg(() => {});
+      let user = null;
+      if (cfg) {
+        try {
+          const res = await fetch(
+            String(cfg.url).replace(/\/$/, "") + "/auth/v1/user",
+            {
+              headers: {
+                Authorization: "Bearer " + oauth.access_token,
+                apikey: cfg.anonKey,
+              },
+            },
+          );
+          if (res.ok) user = await res.json();
+        } catch (_) {}
+      }
+      if (!cfg || !user || !user.id || !user.email) {
+        if (!entered) {
+          openLgForm(oauth.mode);
+          lgShow("lg_google_fail");
+        }
+        return;
+      }
+      store(K.acct, {
+        mode: "email",
+        provider: "google",
+        email: user.email,
+        access_token: oauth.access_token,
+        refresh_token: oauth.refresh_token,
+        expires_at: oauth.expires_at,
+      });
+      recordProfile(
+        cfg,
+        { user, access_token: oauth.access_token },
+        user.email,
+      );
+      Rec.onSignIn();
+      if (entered) {
+        // The visitor already entered while the lookup ran (Escape):
+        // keep that entry, now as a signed-in one, and play the verse.
+        storeSession(K.entered, {
+          mode: "email",
+          at: new Date().toISOString(),
+        });
+        resumeSession();
+        Rec.enterPlay();
+      } else {
+        enter(true);
+      }
+    }
     // Sign-in persists across reloads: an expired access token is renewed
     // silently with the stored refresh token. A failed renewal continues as
     // a guest (the entered flag stays), and never shows a login error.
@@ -7450,6 +7776,7 @@ html.calm .tx-bar{transition:none}
         }
         store(K.acct, {
           mode: "email",
+          ...(a.provider ? { provider: a.provider } : {}),
           email: a.email,
           access_token: d.access_token,
           refresh_token: d.refresh_token || a.refresh_token,
@@ -7489,22 +7816,24 @@ html.calm .tx-bar{transition:none}
       chip.append(who, acc, btn);
       tools.appendChild(chip);
     }
-    // Focus Sign In only once its entrance has finished (at the first frame
-    // in calm mode), so its focus ring never shows the button before the
-    // others. Chrome can drop focus() while the page is still loading, so
-    // retry on the next frames until it takes, unless the visitor has
-    // already moved focus somewhere or left the opening.
-    const focusSignin = (n) => {
-      const b = $("#signinBtn"),
+    // Focus the guest button, the main action, only once its entrance
+    // has finished (at the first frame in calm mode), so its focus
+    // ring never shows the button before the rest. Chrome can drop
+    // focus() while the page is still loading, so retry on the next
+    // frames until it takes, unless the visitor has already moved
+    // focus somewhere (the panel email field, for one) or left the
+    // opening.
+    const focusGuest = (n) => {
+      const b = $("#enterBtn"),
         a = document.activeElement;
       if (sp.classList.contains("gone") || b.hidden || (a && a !== document.body))
         return;
       b.focus({ preventScroll: true });
       if (document.activeElement !== b && n < 120)
-        requestAnimationFrame(() => focusSignin(n + 1));
+        requestAnimationFrame(() => focusGuest(n + 1));
     };
     Promise.all(anims.map((a) => a.finished))
-      .then(() => focusSignin(0))
+      .then(() => focusGuest(0))
       .catch(() => {});
   }
 
