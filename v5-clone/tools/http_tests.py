@@ -245,5 +245,51 @@ check(
     f"{s} {h.get('Content-Type')} {b!r}",
 )
 
+# Favicon + custom 404 (launch readiness, Dec 4 2026). Locally the
+# bundle root files sit under /Preview/; deployed they sit at /.
+s, h, b = req("/Preview/favicon.ico")
+check(
+    "favicon: /favicon.ico served",
+    s == 200 and len(b) > 0 and b[:4] == b"\x00\x00\x01\x00",
+    f"{s} {h.get('Content-Type')} {len(b)} bytes",
+)
+s, h, b = req("/Preview/assets/favicon.svg")
+check(
+    "favicon: SVG icon served",
+    s == 200 and b"<svg" in b[:200],
+    f"{s} {h.get('Content-Type')} {len(b)} bytes",
+)
+s, h, b = req("/Preview/assets/site.webmanifest")
+try:
+    manifest = json.loads(b)
+    manifest_ok = (
+        s == 200
+        and manifest.get("theme_color") == "#151236"
+        and len(manifest.get("icons", [])) == 2
+    )
+except Exception:
+    manifest_ok = False
+check(
+    "favicon: webmanifest served with icons and theme",
+    manifest_ok,
+    f"{s} {len(b)} bytes",
+)
+s, h, b = req("/Preview/404.html")
+check(
+    "404: custom page served with the Arabic notice and library links",
+    s == 200
+    and "هذه الصفحة غير موجودة".encode() in b
+    and b'href="/#/library"' in b
+    and b'href="/#/books"' in b,
+    f"{s} {len(b)} bytes",
+)
+check(
+    "favicon: index head links the icon set",
+    'rel="icon" href="Preview/assets/favicon.svg"'.encode() in html.encode()
+    and 'rel="apple-touch-icon"'.encode() in html.encode()
+    and 'rel="manifest"'.encode() in html.encode(),
+    "head link tags",
+)
+
 print("FAILURES:", fails)
 sys.exit(1 if fails else 0)
