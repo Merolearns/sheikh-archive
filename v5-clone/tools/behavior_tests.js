@@ -3168,6 +3168,1207 @@ const G = "http://archive.test";
   );
   await pg.context().close();
 
+  // ---------- Share: series, lessons, books (Dec 2 2026) ----------
+  // Every series and lesson can be shared to anything: the device
+  // share sheet where the browser offers one, a dialog with direct
+  // app links plus a copyable URL everywhere else. Shared links are
+  // clean deep links that land on the exact series or lesson.
+  const CATD = (() => {
+    const t = fs.readFileSync(
+      path.join(__dirname, "..", "audit", "catalog-reconciled.js"),
+      "utf8",
+    );
+    const d = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1));
+    return { ...d, byId: Object.fromEntries(d.videos.map((v) => [v.id, v])) };
+  })();
+  const shPl = CATD.playlists.find((p) => p.titleEn && p.items.length >= 3);
+  const shLesson = CATD.byId[shPl.items[1].id];
+  const shLoose = CATD.videos.find((v) => !v.playlistIds.length);
+  const shMulti = CATD.videos.find((v) => v.playlistIds.length > 1);
+  const shBooksText = fs.readFileSync(
+    path.join(__dirname, "..", "books", "books-data.js"),
+    "utf8",
+  );
+  const shBookRaw = (shBooksText.match(/"id":\s*"(book-[^"]+)"/) || [])[1];
+  // The build maps books-data ids book-01 to the route id b01
+  // (build.py books_literal), so the test must use the route id.
+  const shBookId = "b" + shBookRaw.slice(5);
+  const shBook = JSON.parse(
+    shBooksText.slice(shBooksText.indexOf("{"), shBooksText.lastIndexOf("}") + 1),
+  ).books.find((b) => b.id === shBookRaw);
+  // Every video carries an English title today; the one held
+  // (untranslated) title in the catalog is a series.
+  const shHeldPl = CATD.playlists.find((p) => !p.titleEn);
+  const stubShare = (p) =>
+    p.evaluate(() => {
+      window.__shared = [];
+      Object.defineProperty(navigator, "share", {
+        configurable: true,
+        value: (d) => {
+          window.__shared.push(d);
+          return Promise.resolve();
+        },
+      });
+      Object.defineProperty(navigator, "canShare", {
+        configurable: true,
+        value: () => true,
+      });
+    });
+  const readShared = (p) => p.evaluate(() => window.__shared || []);
+  // A page served through a custom route, for the checks that need
+  // the document itself changed: opts.html rewrites the served
+  // archive.html (catalog injection), opts.strip rewrites request
+  // paths (nested deployment). Everything else relays to the test
+  // server exactly like page() above.
+  const shareRawPage = async (opts) => {
+    const ctx = await browser.newContext({
+      viewport: { width: 1440, height: 900 },
+    });
+    const p = await ctx.newPage();
+    await p.route("**/*", async (route) => {
+      const r = route.request(),
+        u = new URL(r.url());
+      if (u.origin !== G) return route.abort();
+      const path =
+        opts && opts.strip
+          ? u.pathname.replace(opts.strip, "") || "/"
+          : u.pathname;
+      const res = await fetch(RELAY + path + u.search, {
+        method: r.method(),
+        headers: r.headers().range ? { range: r.headers().range } : {},
+      });
+      let body =
+        r.method() === "HEAD" ? "" : Buffer.from(await res.arrayBuffer());
+      const headers = Object.fromEntries(res.headers);
+      if (opts && opts.html && path === "/" && body) {
+        body = Buffer.from(opts.html(body.toString("utf8")), "utf8");
+        delete headers["content-length"];
+      }
+      await route.fulfill({ status: res.status, headers, body });
+    });
+    return p;
+  };
+  const plHash = "#/playlist/" + encodeURIComponent(shPl.id);
+  const lsHash =
+    "#/lesson/" +
+    encodeURIComponent(shLesson.id) +
+    "?pl=" +
+    encodeURIComponent(shPl.id);
+
+  // Series page, Arabic: the labeled button shares the series deep
+  // link with the Arabic title through the device share sheet.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  const shBtnAr = await pg.evaluate(() => {
+    const b = document.querySelector('#v-playlist [data-share="series"]');
+    return b ? b.textContent.trim() : "";
+  });
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  const sh1 = await readShared(pg);
+  check(
+    "[share] series page (AR) shares its deep link with the Arabic title",
+    shBtnAr.includes("مشاركة") &&
+      sh1.length === 1 &&
+      sh1[0].url.endsWith(plHash) &&
+      sh1[0].title === shPl.title &&
+      sh1[0].text.includes(shPl.title),
+    JSON.stringify({ shBtnAr, sh1 }),
+  );
+
+  // Lesson page, English after a language switch: the payload follows
+  // the site language, keeps the series context, and carries no
+  // resume/caption params.
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(900);
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=en]").click(),
+  );
+  await pg.waitForTimeout(600);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const sh2 = await readShared(pg);
+  check(
+    "[share] lesson page (EN) shares lesson+series deep link with the English title, no extra params",
+    sh2.length === 1 &&
+      sh2[0].url.endsWith(lsHash) &&
+      sh2[0].title === shLesson.titleEn &&
+      !/resume|tx=|cc=/.test(sh2[0].url),
+    JSON.stringify(sh2),
+  );
+
+  // A lesson in several series shares the context it was opened in; a
+  // loose lesson shares without any series param.
+  const multiCtx = shMulti.playlistIds[1];
+  await pg.goto(
+    G +
+      "/?splash=0#/lesson/" +
+      encodeURIComponent(shMulti.id) +
+      "?pl=" +
+      encodeURIComponent(multiCtx),
+  );
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const sh3 = await readShared(pg);
+  await pg.goto(G + "/?splash=0#/lesson/" + encodeURIComponent(shLoose.id));
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const sh4 = await readShared(pg);
+  check(
+    "[share] multi-series lesson keeps its opened context; loose lesson shares with no series param",
+    sh3.length === 1 &&
+      sh3[0].url.endsWith(
+        "#/lesson/" +
+          encodeURIComponent(shMulti.id) +
+          "?pl=" +
+          encodeURIComponent(multiCtx),
+      ) &&
+      sh4.length === 1 &&
+      sh4[0].url.endsWith("#/lesson/" + encodeURIComponent(shLoose.id)) &&
+      !sh4[0].url.includes("?pl="),
+    JSON.stringify({ sh3, sh4 }),
+  );
+
+  // Dismissing the share sheet is silent; any other share failure
+  // opens the fallback dialog.
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: () =>
+        Promise.reject(new DOMException("dismissed", "AbortError")),
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const shAbort = await pg.evaluate(() => document.querySelector("#dlg").open);
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: () => Promise.reject(new Error("boom")),
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const shErr = await pg.evaluate(() => document.querySelector("#dlg").open);
+  check(
+    "[share] dismissed sheet stays silent; a share failure opens the fallback dialog",
+    shAbort === false && shErr === true,
+    JSON.stringify({ shAbort, shErr }),
+  );
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+
+  // Fallback dialog: WhatsApp link carries the encoded URL, Copy puts
+  // the exact URL on the clipboard, and a denied clipboard falls back
+  // to the selected input with an honest toast either way.
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: undefined,
+    });
+    window.__clip = "";
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: {
+        writeText: (t) => {
+          window.__clip = t;
+          return Promise.resolve();
+        },
+      },
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const shDlg = await pg.evaluate(() => {
+    const dlg = document.querySelector("#dlg");
+    const wa = dlg.querySelector('a[href^="https://wa.me/"]');
+    const input = dlg.querySelector("#shareUrl");
+    return {
+      open: dlg.open,
+      title: dlg.querySelector("#dlgTitle").textContent,
+      wa: wa ? wa.getAttribute("href") : "",
+      url: input ? input.value : "",
+    };
+  });
+  await pg.click("#shareCopy");
+  await pg.waitForTimeout(300);
+  const shCopy = await pg.evaluate(() => ({
+    clip: window.__clip,
+    toast: document.querySelector("#toast").textContent,
+  }));
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: { writeText: () => Promise.reject(new Error("denied")) },
+    });
+    document.execCommand = () => false;
+  });
+  await pg.click("#shareCopy");
+  await pg.waitForTimeout(300);
+  const shCopyFail = await pg.evaluate(() => ({
+    toast: document.querySelector("#toast").textContent,
+    selected:
+      document.querySelector("#shareUrl").selectionEnd -
+      document.querySelector("#shareUrl").selectionStart,
+    urlLen: document.querySelector("#shareUrl").value.length,
+  }));
+  check(
+    "[share] fallback dialog: WhatsApp link carries the URL, copy works, denied clipboard leaves the URL selected",
+    shDlg.open &&
+      shDlg.title === "Share" &&
+      shDlg.url.endsWith("#/lesson/" + encodeURIComponent(shLoose.id)) &&
+      shDlg.wa.includes(encodeURIComponent(shDlg.url)) &&
+      shCopy.clip === shDlg.url &&
+      shCopy.toast === "Link copied" &&
+      shCopyFail.toast === "Copy the link shown" &&
+      shCopyFail.selected === shCopyFail.urlLen,
+    JSON.stringify({ shDlg, shCopy, shCopyFail }),
+  );
+
+  // The other fallback destinations carry the exact encoded title,
+  // text and URL, and the dialog is labelled, focused and in the
+  // site language. The loose lesson may have no English title, in
+  // which case its Arabic title keeps Arabic lang/dir in the dialog.
+  const shDlg2 = await pg.evaluate(() => {
+    const dlg = document.querySelector("#dlg");
+    const q = (s) => dlg.querySelector(s);
+    const wa = q('a[href^="https://wa.me/"]');
+    const tg = q('a[href^="https://t.me/"]');
+    const mail = q('a[href^="mailto:"]');
+    const sms = q('a[href^="sms:"]');
+    const input = q("#shareUrl");
+    const tp = q("#dlgBody p");
+    return {
+      wa: wa ? wa.getAttribute("href") : "",
+      waT: wa ? wa.getAttribute("target") + "/" + wa.getAttribute("rel") : "",
+      tg: tg ? tg.getAttribute("href") : "",
+      tgT: tg ? tg.getAttribute("target") + "/" + tg.getAttribute("rel") : "",
+      mail: mail ? mail.getAttribute("href") : "",
+      sms: sms ? sms.getAttribute("href") : "",
+      url: input ? input.value : "",
+      readonly: input ? input.readOnly : false,
+      labelledby: dlg.getAttribute("aria-labelledby"),
+      closeLabel: q("#dlgClose").getAttribute("aria-label"),
+      bodyLang: q("#dlgBody").getAttribute("lang"),
+      bodyDir: q("#dlgBody").getAttribute("dir"),
+      focusId: document.activeElement ? document.activeElement.id : "",
+      titleLang: tp ? tp.getAttribute("lang") : "",
+      titleDir: tp ? tp.getAttribute("dir") : "",
+      titleText: tp ? tp.textContent : "",
+    };
+  });
+  const shLooseTitle = shLoose.titleEn || shLoose.title;
+  const shLooseText = "Listen to this lesson: " + shLooseTitle;
+  check(
+    "[share] fallback Telegram, email and SMS links carry the encoded title, text and URL; dialog is labelled and focused",
+    shDlg2.wa ===
+      "https://wa.me/?text=" +
+        encodeURIComponent(shLooseText + " " + shDlg2.url) &&
+      shDlg2.waT === "_blank/noopener" &&
+      shDlg2.tg ===
+        "https://t.me/share/url?url=" +
+          encodeURIComponent(shDlg2.url) +
+          "&text=" +
+          encodeURIComponent(shLooseText) &&
+      shDlg2.tgT === "_blank/noopener" &&
+      shDlg2.mail ===
+        "mailto:?subject=" +
+          encodeURIComponent(shLooseTitle) +
+          "&body=" +
+          encodeURIComponent(shLooseText + " " + shDlg2.url) &&
+      shDlg2.sms ===
+        "sms:?&body=" + encodeURIComponent(shLooseText + " " + shDlg2.url) &&
+      shDlg2.readonly &&
+      shDlg2.labelledby === "dlgTitle" &&
+      shDlg2.closeLabel === "Close" &&
+      shDlg2.bodyLang === "en" &&
+      shDlg2.bodyDir === "ltr" &&
+      shDlg2.titleText === shLooseTitle &&
+      shDlg2.titleLang === (shLoose.titleEn ? "en" : "ar") &&
+      shDlg2.titleDir === (shLoose.titleEn ? "ltr" : "rtl") &&
+      !/resume|tx=|cc=/.test(shDlg2.url + shDlg2.tg + shDlg2.mail),
+    JSON.stringify(shDlg2),
+  );
+
+  // A denied clipboard still copies through the selected input when
+  // the manual copy succeeds.
+  await pg.evaluate(() => {
+    document.execCommand = () => true;
+  });
+  await pg.click("#shareCopy");
+  await pg.waitForTimeout(300);
+  const shManual = await pg.evaluate(() => ({
+    toast: document.querySelector("#toast").textContent,
+    focusId: document.activeElement ? document.activeElement.id : "",
+  }));
+  check(
+    "[share] denied clipboard copies through the selected input when manual copy succeeds",
+    shManual.toast === "Link copied" && shManual.focusId === "shareUrl",
+    JSON.stringify(shManual),
+  );
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+
+  // canShare refusing, canShare throwing, and share itself throwing
+  // all open the fallback dialog instead of failing silently.
+  const shCan = {};
+  await pg.evaluate(() => {
+    window.__shared = [];
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: (d) => {
+        window.__shared.push(d);
+        return Promise.resolve();
+      },
+    });
+    Object.defineProperty(navigator, "canShare", {
+      configurable: true,
+      value: () => false,
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  shCan.falseDlg = await pg.evaluate(() => document.querySelector("#dlg").open);
+  shCan.falseShared = (await readShared(pg)).length;
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "canShare", {
+      configurable: true,
+      value: () => {
+        throw new Error("canShare boom");
+      },
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  shCan.throwDlg = await pg.evaluate(() => document.querySelector("#dlg").open);
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "canShare", {
+      configurable: true,
+      value: () => true,
+    });
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: () => {
+        throw new Error("share boom");
+      },
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  shCan.syncDlg = await pg.evaluate(() => document.querySelector("#dlg").open);
+  check(
+    "[share] canShare refusal, canShare throw and share throw all open the fallback dialog",
+    shCan.falseDlg && shCan.falseShared === 0 && shCan.throwDlg && shCan.syncDlg,
+    JSON.stringify(shCan),
+  );
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+
+  // Reopening the dialog replaces its content and never stacks copy
+  // handlers: one click copies exactly once, every time.
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: undefined,
+    });
+    window.__clipN = 0;
+    Object.defineProperty(navigator, "clipboard", {
+      configurable: true,
+      value: {
+        writeText: () => {
+          window.__clipN++;
+          return Promise.resolve();
+        },
+      },
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const shReopenA = await pg.evaluate(() => ({
+    url: document.querySelector("#shareUrl").value,
+    title: document.querySelector("#dlgBody p").textContent,
+  }));
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(900);
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  const shReopenB = await pg.evaluate(() => ({
+    url: document.querySelector("#shareUrl").value,
+    title: document.querySelector("#dlgBody p").textContent,
+    copies: document.querySelectorAll("#shareCopy").length,
+    inputs: document.querySelectorAll("#shareUrl").length,
+    focusId: document.activeElement ? document.activeElement.id : "",
+  }));
+  await pg.click("#shareCopy");
+  await pg.waitForTimeout(300);
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  await pg.click("#shareCopy");
+  await pg.waitForTimeout(300);
+  const shClipN = await pg.evaluate(() => window.__clipN);
+  check(
+    "[share] reopening the dialog replaces its content and copy handlers never accumulate",
+    shReopenA.url.endsWith("#/lesson/" + encodeURIComponent(shLoose.id)) &&
+      shReopenB.url.endsWith(plHash) &&
+      shReopenB.title === (shPl.titleEn || shPl.title) &&
+      shReopenB.title !== shReopenA.title &&
+      shReopenB.copies === 1 &&
+      shReopenB.inputs === 1 &&
+      shReopenB.focusId === "shareCopy" &&
+      shClipN === 2,
+    JSON.stringify({ shReopenA, shReopenB, shClipN }),
+  );
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+
+  // A share button for a missing object does nothing harmful, an
+  // unknown context is dropped, and a valid context is honoured.
+  await stubShare(pg);
+  const shFabric = await pg.evaluate(
+    (ids) => {
+      const mk = (kind, id, ctx) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.dataset.share = kind;
+        b.dataset.shareId = id;
+        b.dataset.shareCtx = ctx;
+        document.body.appendChild(b);
+        b.click();
+        b.remove();
+      };
+      mk("lesson", "missing-lesson-id", "");
+      mk("bogus", ids.lesson, "");
+      mk("lesson", ids.multi, "not-a-series");
+      mk("lesson", ids.multi, ids.ctx);
+      return {
+        dlgOpen: document.querySelector("#dlg").open,
+        shared: window.__shared || [],
+      };
+    },
+    { lesson: shLesson.id, multi: shMulti.id, ctx: shMulti.playlistIds[0] },
+  );
+  await pg.waitForTimeout(300);
+  check(
+    "[share] missing object shares nothing; unknown context drops, valid context is honoured",
+    !shFabric.dlgOpen &&
+      shFabric.shared.length === 2 &&
+      shFabric.shared[0].url.endsWith(
+        "#/lesson/" + encodeURIComponent(shMulti.id),
+      ) &&
+      !shFabric.shared[0].url.includes("?pl=") &&
+      shFabric.shared[1].url.endsWith(
+        "#/lesson/" +
+          encodeURIComponent(shMulti.id) +
+          "?pl=" +
+          encodeURIComponent(shMulti.playlistIds[0]),
+      ),
+    JSON.stringify(shFabric),
+  );
+
+  // Cards share too: a series card and a lesson card carry icon share
+  // buttons that produce the right links.
+  await pg.goto(G + "/?splash=0#/library");
+  await pg.waitForTimeout(1200);
+  await stubShare(pg);
+  const shCard = await pg.evaluate(() => {
+    const b = document.querySelector('.scard [data-share="series"]');
+    return b
+      ? { id: b.dataset.shareId, label: b.getAttribute("aria-label") }
+      : null;
+  });
+  await pg.click('.scard [data-share="series"]');
+  await pg.waitForTimeout(300);
+  const sh5 = await readShared(pg);
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(1200);
+  await stubShare(pg);
+  // Capture the exact card about to be clicked (the first lesson
+  // card's share button), so the payload must name that lesson,
+  // not just any lesson in the series.
+  const shCardLesson = await pg.evaluate(() => {
+    const b = document.querySelector('#plGrid [data-share="lesson"]');
+    const card = b ? b.closest(".lcard") : null;
+    return b
+      ? {
+          id: b.dataset.shareId,
+          ctx: b.dataset.shareCtx,
+          cardK: card ? card.dataset.k : "",
+        }
+      : null;
+  });
+  await pg.click('#plGrid [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const sh6 = await readShared(pg);
+  check(
+    "[share] series and lesson cards share the right deep links",
+    !!shCard &&
+      shCard.label === "Share this series" &&
+      sh5.length === 1 &&
+      sh5[0].url.endsWith("#/playlist/" + encodeURIComponent(shCard.id)) &&
+      !!shCardLesson &&
+      shCardLesson.id === shCardLesson.cardK &&
+      shCardLesson.ctx === shPl.id &&
+      sh6.length === 1 &&
+      sh6[0].url.endsWith(
+        "#/lesson/" +
+          encodeURIComponent(shCardLesson.id) +
+          "?pl=" +
+          encodeURIComponent(shPl.id),
+      ),
+    JSON.stringify({ shCard, sh5, shCardLesson, sh6 }),
+  );
+
+  // Books ride the same helper: the book page shares its deep link
+  // with the shown book title in the payload.
+  await pg.goto(G + "/?splash=0#/book/" + shBookId);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-book [data-share="book"]');
+  await pg.waitForTimeout(300);
+  const sh7 = await readShared(pg);
+  const shBookTitle = shBook.title_en || shBook.title_ar;
+  check(
+    "[share] book page shares its deep link with the shown title",
+    sh7.length === 1 &&
+      sh7[0].url.endsWith("#/book/" + shBookId) &&
+      sh7[0].title === shBookTitle &&
+      sh7[0].text.includes(shBookTitle),
+    JSON.stringify({ sh7, shBookTitle }),
+  );
+
+  // Arabic labels: card share buttons name what they share in
+  // Arabic, and the English lesson-card label follows the switch.
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=ar]").click(),
+  );
+  await pg.waitForTimeout(600);
+  await pg.goto(G + "/?splash=0#/library");
+  await pg.waitForTimeout(1200);
+  const shLabelsAr = await pg.evaluate(() => {
+    const s = document.querySelector('.scard [data-share="series"]');
+    return { series: s ? s.getAttribute("aria-label") : "" };
+  });
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(1200);
+  const shLessonLabelAr = await pg.evaluate(() => {
+    const b = document.querySelector('#plGrid [data-share="lesson"]');
+    return b ? b.getAttribute("aria-label") : "";
+  });
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=en]").click(),
+  );
+  await pg.waitForTimeout(600);
+  const shLessonLabelEn = await pg.evaluate(() => {
+    const b = document.querySelector('#plGrid [data-share="lesson"]');
+    return b ? b.getAttribute("aria-label") : "";
+  });
+  check(
+    "[share] card share buttons carry Arabic labels in Arabic and English labels after the switch",
+    shLabelsAr.series === "شارك هذه السلسلة" &&
+      shLessonLabelAr === "شارك هذا الدرس" &&
+      shLessonLabelEn === "Share this lesson",
+    JSON.stringify({ shLabelsAr, shLessonLabelAr, shLessonLabelEn }),
+  );
+
+  // A series with no English title keeps its Arabic title, with
+  // Arabic lang/dir, in the English fallback dialog.
+  await pg.goto(
+    G + "/?splash=0#/playlist/" + encodeURIComponent(shHeldPl.id),
+  );
+  await pg.waitForTimeout(900);
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: undefined,
+    });
+  });
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  const shHeldDlg = await pg.evaluate(() => {
+    const tp = document.querySelector("#dlgBody p");
+    return {
+      text: tp ? tp.textContent : "",
+      lang: tp ? tp.getAttribute("lang") : "",
+      dir: tp ? tp.getAttribute("dir") : "",
+    };
+  });
+  check(
+    "[share] untranslated series title stays Arabic with Arabic lang and dir in the English dialog",
+    shHeldDlg.text === shHeldPl.title &&
+      shHeldDlg.lang === "ar" &&
+      shHeldDlg.dir === "rtl",
+    JSON.stringify(shHeldDlg),
+  );
+  await pg.evaluate(() => document.querySelector("#dlg").close());
+  await pg.context().close();
+
+  // A cold shared link, taken from a real share payload: the payload
+  // keeps the deployment path with no test query params, and a fresh
+  // visitor opening it sees the opening first, then lands on the
+  // exact lesson with its series context after guest entry.
+  pg = await page(browser);
+  await pg.goto(G + "/" + lsHash);
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(1500);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const shPayload = await readShared(pg);
+  await pg.context().close();
+  pg = await page(browser);
+  await pg.goto(shPayload.length ? shPayload[0].url : G + "/" + lsHash);
+  await pg.waitForTimeout(1200);
+  const shColdPre = await pg.evaluate(
+    () => !document.querySelector("#splash").hidden,
+  );
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(1500);
+  const shCold = await pg.evaluate(() => ({
+    h1: document.querySelector("#v-lesson h1")
+      ? document.querySelector("#v-lesson h1").textContent
+      : "",
+    cur: !!document.querySelector("#lsSide .cur"),
+    hash: location.hash,
+  }));
+  check(
+    "[share] cold shared lesson link lands on that lesson with its series context after guest entry",
+    shPayload.length === 1 &&
+      shPayload[0].url === G + "/" + lsHash &&
+      shColdPre &&
+      shCold.h1 === shLesson.title &&
+      shCold.cur &&
+      shCold.hash === lsHash,
+    JSON.stringify({ shPayload, shColdPre, shCold }),
+  );
+  await pg.context().close();
+
+  // Synchronous AbortError: a share() that throws AbortError
+  // synchronously instead of rejecting is still a dismissal and
+  // must stay silent, exactly like a rejected AbortError.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(900);
+  await pg.evaluate(() => {
+    window.__shareCalls = 0;
+    Object.defineProperty(navigator, "canShare", {
+      configurable: true,
+      value: () => true,
+    });
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: () => {
+        window.__shareCalls++;
+        throw new DOMException("dismissed", "AbortError");
+      },
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const shSyncAbort = await pg.evaluate(() => ({
+    calls: window.__shareCalls,
+    dlgOpen: document.querySelector("#dlg").open,
+  }));
+  check(
+    "[share] synchronous AbortError stays silent (no fallback dialog)",
+    shSyncAbort.calls === 1 && shSyncAbort.dlgOpen === false,
+    JSON.stringify(shSyncAbort),
+  );
+  await pg.context().close();
+
+  // Unusual IDs and titles (spaces, &, /, ?, both quotes, <, >)
+  // through the rendered DOM: a synthetic series and lesson are
+  // injected into the catalog before the app boots, so the real
+  // render path builds their header, card and lesson buttons. The
+  // buttons must round-trip the raw IDs through HTML attributes,
+  // the payload URLs must be percent-encoded, and the dialog must
+  // show the title as text, never as markup.
+  const nastyPlId = 's &/"<>?x';
+  const nastyId = "a b&c/d?e\"f'g<h>";
+  const nastyTitle = "T <b>&\"q\" 'x'</b> &amp; end";
+  const nastyPlTitle = "S <i>&\"p\"</i> end";
+  const nastyPl = {
+    id: nastyPlId,
+    title: nastyPlTitle,
+    titleEn: nastyPlTitle,
+    cover: "",
+    count: 1,
+    items: [{ id: nastyId }],
+  };
+  const nastyLesson = {
+    id: nastyId,
+    title: nastyTitle,
+    titleEn: nastyTitle,
+    media: "videos/none.mp4",
+    thumbnail: "",
+    subtitles: [],
+    playlistIds: [nastyPlId],
+    categories: ["videos"],
+    uploadDate: "2020-01-01",
+    duration: 60,
+  };
+  pg = await shareRawPage({
+    html: (h) =>
+      h.replace(
+        "</script>\n<script>const BOOKS = [",
+        "</script><script>DATA.playlists.push(" +
+          JSON.stringify(nastyPl) +
+          ");DATA.videos.push(" +
+          JSON.stringify(nastyLesson) +
+          ");</script>\n<script>const BOOKS = [",
+      ),
+  });
+  await pg.goto(G + "/?splash=0#/playlist/" + encodeURIComponent(nastyPlId));
+  await pg.waitForSelector('#plGrid [data-share="lesson"]', {
+    timeout: 10000,
+  });
+  const nastyPlDom = await pg.evaluate(
+    (ids) => {
+      const b = document.querySelector('#v-playlist [data-share="series"]');
+      const card = document.querySelector('#plGrid [data-share="lesson"]');
+      const h1 = document.querySelector("#v-playlist h1");
+      return {
+        injected:
+          typeof DATA !== "undefined" &&
+          DATA.videos.some((v) => v.id === ids.lesson) &&
+          DATA.playlists.some((p) => p.id === ids.pl),
+        btnId: b ? b.dataset.shareId : null,
+        h1: h1 ? h1.textContent : "",
+        h1Kids: h1 ? h1.childElementCount : -1,
+        cardId: card ? card.dataset.shareId : null,
+        cardCtx: card ? card.dataset.shareCtx : null,
+      };
+    },
+    { lesson: nastyId, pl: nastyPlId },
+  );
+  await stubShare(pg);
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  await pg.click('#plGrid [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const nastyCardShares = await readShared(pg);
+  await pg.goto(
+    G +
+      "/?splash=0#/lesson/" +
+      encodeURIComponent(nastyId) +
+      "?pl=" +
+      encodeURIComponent(nastyPlId),
+  );
+  await pg.waitForSelector('#v-lesson [data-share="lesson"]', {
+    timeout: 10000,
+  });
+  await pg.waitForTimeout(600);
+  const nastyLsDom = await pg.evaluate(() => {
+    const b = document.querySelector('#v-lesson [data-share="lesson"]');
+    const h1 = document.querySelector("#v-lesson h1");
+    return {
+      btnId: b ? b.dataset.shareId : null,
+      btnCtx: b ? b.dataset.shareCtx : null,
+      h1: h1 ? h1.textContent : "",
+      h1Kids: h1 ? h1.childElementCount : -1,
+    };
+  });
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const nastyLsShare = await readShared(pg);
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: undefined,
+    });
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const nastyDlg = await pg.evaluate(() => {
+    const dlg = document.querySelector("#dlg");
+    const tp = dlg.querySelector("#dlgBody p");
+    const input = dlg.querySelector("#shareUrl");
+    const wa = dlg.querySelector('a[href^="https://wa.me/"]');
+    return {
+      open: dlg.open,
+      title: tp ? tp.textContent : "",
+      titleKids: tp ? tp.childElementCount : -1,
+      injectedTags: dlg.querySelectorAll("#dlgBody b, #dlgBody i").length,
+      rawMarkup: dlg.querySelector("#dlgBody").innerHTML.includes("<b>"),
+      url: input ? input.value : "",
+      wa: wa ? wa.getAttribute("href") : "",
+    };
+  });
+  const nastyLsHash =
+    "#/lesson/" +
+    encodeURIComponent(nastyId) +
+    "?pl=" +
+    encodeURIComponent(nastyPlId);
+  const nastyLsText = "استمع إلى هذا الدرس: " + nastyTitle;
+  check(
+    "[share] unusual ids/titles: rendered buttons round-trip, payload URLs percent-encoded, dialog shows title as text",
+    nastyPlDom.injected &&
+      nastyPlDom.btnId === nastyPlId &&
+      nastyPlDom.h1 === nastyPlTitle &&
+      nastyPlDom.h1Kids === 0 &&
+      nastyPlDom.cardId === nastyId &&
+      nastyPlDom.cardCtx === nastyPlId &&
+      nastyCardShares.length === 2 &&
+      nastyCardShares[0].url.endsWith(
+        "#/playlist/" + encodeURIComponent(nastyPlId),
+      ) &&
+      nastyCardShares[0].title === nastyPlTitle &&
+      nastyCardShares[0].text ===
+        "استمع إلى هذه السلسلة: " + nastyPlTitle &&
+      nastyCardShares[1].url.endsWith(nastyLsHash) &&
+      nastyCardShares[1].title === nastyTitle &&
+      nastyCardShares[1].text === nastyLsText &&
+      nastyLsDom.btnId === nastyId &&
+      nastyLsDom.btnCtx === nastyPlId &&
+      nastyLsDom.h1 === nastyTitle &&
+      nastyLsDom.h1Kids === 0 &&
+      nastyLsShare.length === 1 &&
+      nastyLsShare[0].url.endsWith(nastyLsHash) &&
+      !nastyLsShare[0].url.includes(" ") &&
+      !nastyLsShare[0].url.includes(nastyId) &&
+      nastyLsShare[0].url.includes("%20") &&
+      nastyLsShare[0].url.includes("%26") &&
+      nastyLsShare[0].url.includes("%2F") &&
+      nastyLsShare[0].url.includes("%3F") &&
+      nastyLsShare[0].title === nastyTitle &&
+      nastyLsShare[0].text === nastyLsText &&
+      nastyDlg.open &&
+      nastyDlg.title === nastyTitle &&
+      nastyDlg.titleKids === 0 &&
+      nastyDlg.injectedTags === 0 &&
+      !nastyDlg.rawMarkup &&
+      nastyDlg.url.endsWith(nastyLsHash) &&
+      nastyDlg.wa ===
+        "https://wa.me/?text=" +
+          encodeURIComponent(nastyLsText + " " + nastyDlg.url),
+    JSON.stringify({
+      nastyPlDom,
+      nastyCardShares,
+      nastyLsDom,
+      nastyLsShare,
+      nastyDlg,
+    }),
+  );
+  await pg.context().close();
+
+  // Nested deployment path: the app is loaded under /nested/app/
+  // (the harness strips that prefix before relaying to the test
+  // server, so relative assets resolve under the subpath exactly
+  // as they would behind a subpath deployment). The shared URL
+  // must keep the full deployment path.
+  pg = await shareRawPage({ strip: /^\/nested\/app/ });
+  await pg.goto(G + "/nested/app/" + lsHash);
+  await pg.waitForTimeout(1200);
+  await pg.click("#enterBtn");
+  await pg.waitForTimeout(1500);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const nestedShare = await readShared(pg);
+  const nestedH1 = await pg.evaluate(() => {
+    const h = document.querySelector("#v-lesson h1");
+    return h ? h.textContent : "";
+  });
+  check(
+    "[share] nested deployment path is retained in the shared URL",
+    nestedH1 === shLesson.title &&
+      nestedShare.length === 1 &&
+      nestedShare[0].url === G + "/nested/app/" + lsHash,
+    JSON.stringify({ nestedH1, nestedShare }),
+  );
+  await pg.context().close();
+
+  // Incoming playback params are stripped: a lesson opened with
+  // resume/tx/cc/t riding in its hash shares the clean deep link
+  // (lesson + series context only).
+  pg = await page(browser);
+  const dirtyHash =
+    "#/lesson/" +
+    encodeURIComponent(shLesson.id) +
+    "?pl=" +
+    encodeURIComponent(shPl.id) +
+    "&resume=1&tx=en&cc=en&t=123";
+  await pg.goto(G + "/?splash=0" + dirtyHash);
+  await pg.waitForSelector('#v-lesson [data-share="lesson"]', {
+    timeout: 10000,
+  });
+  await pg.waitForTimeout(600);
+  const dirtyIn = await pg.evaluate(() => location.hash);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const cleanShare = await readShared(pg);
+  check(
+    "[share] incoming resume/tx/cc/t params are stripped from the shared URL",
+    dirtyIn.includes("resume=1") &&
+      dirtyIn.includes("tx=en") &&
+      dirtyIn.includes("cc=en") &&
+      dirtyIn.includes("t=123") &&
+      cleanShare.length === 1 &&
+      cleanShare[0].url.endsWith(lsHash) &&
+      !/resume=|tx=|cc=|[?&]t=/.test(cleanShare[0].url.split("#")[1] || ""),
+    JSON.stringify({ dirtyIn, cleanShare }),
+  );
+  await pg.context().close();
+
+  // Payload localization follows the language switch exactly: a
+  // series and a lesson shared in Arabic, then in English after
+  // switching, then in Arabic again after switching back, each
+  // carry that language's exact title and share text.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  const locPlAr = await readShared(pg);
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const locLsAr = await readShared(pg);
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=en]").click(),
+  );
+  await pg.waitForTimeout(600);
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-playlist [data-share="series"]');
+  await pg.waitForTimeout(300);
+  const locPlEn = await readShared(pg);
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const locLsEn = await readShared(pg);
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=ar]").click(),
+  );
+  await pg.waitForTimeout(600);
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(900);
+  await stubShare(pg);
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(300);
+  const locLsAr2 = await readShared(pg);
+  check(
+    "[share] payload title and text follow the language switch exactly (AR, EN, back to AR)",
+    locPlAr.length === 1 &&
+      locPlAr[0].title === shPl.title &&
+      locPlAr[0].text === "استمع إلى هذه السلسلة: " + shPl.title &&
+      locLsAr.length === 1 &&
+      locLsAr[0].title === shLesson.title &&
+      locLsAr[0].text === "استمع إلى هذا الدرس: " + shLesson.title &&
+      locPlEn.length === 1 &&
+      locPlEn[0].title === shPl.titleEn &&
+      locPlEn[0].text === "Listen to this series: " + shPl.titleEn &&
+      locLsEn.length === 1 &&
+      locLsEn[0].title === shLesson.titleEn &&
+      locLsEn[0].text === "Listen to this lesson: " + shLesson.titleEn &&
+      locLsAr2.length === 1 &&
+      locLsAr2[0].title === shLesson.title &&
+      locLsAr2[0].text === "استمع إلى هذا الدرس: " + shLesson.title,
+    JSON.stringify({ locPlAr, locLsAr, locPlEn, locLsEn, locLsAr2 }),
+  );
+  await pg.context().close();
+
+  // Keyboard: Enter on the focused share button opens the dialog
+  // with focus inside it; Escape closes it and focus returns to
+  // the share button that opened it.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(900);
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: undefined,
+    });
+  });
+  await pg.focus('#v-lesson [data-share="lesson"]');
+  await pg.keyboard.press("Enter");
+  await pg.waitForTimeout(300);
+  const kbOpen = await pg.evaluate(() => ({
+    open: document.querySelector("#dlg").open,
+    focusId: document.activeElement ? document.activeElement.id : "",
+  }));
+  await pg.keyboard.press("Escape");
+  await pg.waitForTimeout(300);
+  const kbClosed = await pg.evaluate(() => {
+    const a = document.activeElement;
+    return {
+      open: document.querySelector("#dlg").open,
+      share: a && a.dataset ? a.dataset.share : "",
+      shareId: a && a.dataset ? a.dataset.shareId : "",
+    };
+  });
+  check(
+    "[share] keyboard: Enter opens the dialog, Escape closes it and focus returns to the share button",
+    kbOpen.open &&
+      kbOpen.focusId === "shareCopy" &&
+      !kbClosed.open &&
+      kbClosed.share === "lesson" &&
+      kbClosed.shareId === shLesson.id,
+    JSON.stringify({ kbOpen, kbClosed }),
+  );
+  await pg.context().close();
+
+  // Phone width, Arabic: share controls keep 44px targets, card
+  // rows fit their cards, the share icon never overlaps the
+  // language icon beside it, and nothing overflows sideways.
+  pg = await page(browser, { viewport: { width: 390, height: 844 } });
+  await pg.goto(G + "/?splash=0" + plHash);
+  await pg.waitForTimeout(1200);
+  const shMob = await pg.evaluate(() => {
+    const b = document.querySelector('#v-playlist [data-share="series"]');
+    const ic = document.querySelector('#plGrid [data-share="lesson"]');
+    const r1 = b ? b.getBoundingClientRect() : null;
+    const r2 = ic ? ic.getBoundingClientRect() : null;
+    const card = [...document.querySelectorAll("#plGrid .lcard")].find(
+      (c) => c.querySelector("[data-langs]") && c.querySelector("[data-share]"),
+    );
+    let overlap = -1;
+    let rowFit = false;
+    if (card) {
+      const sh = card.querySelector("[data-share]").getBoundingClientRect();
+      const lg = card.querySelector("[data-langs]").getBoundingClientRect();
+      const cr = card.getBoundingClientRect();
+      const ox = Math.max(
+        0,
+        Math.min(sh.right, lg.right) - Math.max(sh.left, lg.left),
+      );
+      const oy = Math.max(
+        0,
+        Math.min(sh.bottom, lg.bottom) - Math.max(sh.top, lg.top),
+      );
+      overlap = ox * oy;
+      rowFit = sh.left >= cr.left - 1 && sh.right <= cr.right + 1;
+    }
+    return {
+      btnH: r1 ? Math.round(r1.height) : 0,
+      btnRight: r1 ? Math.round(r1.right) : 9999,
+      icW: r2 ? Math.round(r2.width) : 0,
+      icH: r2 ? Math.round(r2.height) : 0,
+      overlap,
+      rowFit,
+      overflow: document.documentElement.scrollWidth,
+    };
+  });
+  await pg.goto(G + "/?splash=0#/library");
+  await pg.waitForTimeout(1200);
+  const shMobLib = await pg.evaluate(() => {
+    const ic = document.querySelector('.scard [data-share="series"]');
+    const r = ic ? ic.getBoundingClientRect() : null;
+    return {
+      icW: r ? Math.round(r.width) : 0,
+      icH: r ? Math.round(r.height) : 0,
+      icRight: r ? Math.round(r.right) : 9999,
+      overflow: document.documentElement.scrollWidth,
+    };
+  });
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(1200);
+  const shMobLessonAr = await pg.evaluate(() => {
+    const b = document.querySelector('#v-lesson [data-share="lesson"]');
+    const r = b ? b.getBoundingClientRect() : null;
+    return {
+      h: r ? Math.round(r.height) : 0,
+      right: r ? Math.round(r.right) : 9999,
+      overflow: document.documentElement.scrollWidth,
+    };
+  });
+  check(
+    "[share] 390px Arabic: share targets are 44px, rows fit, no overlap, no sideways overflow",
+    shMob.btnH >= 44 &&
+      shMob.btnRight <= 390 &&
+      shMob.icW >= 44 &&
+      shMob.icH >= 44 &&
+      shMob.overlap === 0 &&
+      shMob.rowFit &&
+      shMob.overflow <= 391 &&
+      shMobLib.icW >= 44 &&
+      shMobLib.icH >= 44 &&
+      shMobLib.icRight <= 390 &&
+      shMobLib.overflow <= 391 &&
+      shMobLessonAr.h >= 44 &&
+      shMobLessonAr.right <= 390 &&
+      shMobLessonAr.overflow <= 391,
+    JSON.stringify({ shMob, shMobLib, shMobLessonAr }),
+  );
+
+  // Phone width, English: the lesson action row wraps without
+  // clipping the share button, and the share dialog fits the
+  // screen with 44px controls and a border-box URL input.
+  await pg.goto(G + "/?splash=0" + lsHash);
+  await pg.waitForTimeout(1200);
+  await pg.evaluate(() =>
+    document.querySelector("#langSeg button[data-lang=en]").click(),
+  );
+  await pg.waitForTimeout(600);
+  await pg.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: undefined,
+    });
+  });
+  const shMobLs = await pg.evaluate(() => {
+    const b = document.querySelector('#v-lesson [data-share="lesson"]');
+    const r = b ? b.getBoundingClientRect() : null;
+    return {
+      h: r ? Math.round(r.height) : 0,
+      left: r ? Math.round(r.left) : -1,
+      right: r ? Math.round(r.right) : 9999,
+      overflowBefore: document.documentElement.scrollWidth,
+    };
+  });
+  await pg.click('#v-lesson [data-share="lesson"]');
+  await pg.waitForTimeout(400);
+  const shMobDlg = await pg.evaluate(() => {
+    const dlg = document.querySelector("#dlg");
+    const dr = dlg.getBoundingClientRect();
+    const btns = [...dlg.querySelectorAll(".share-opts .btn")].map((x) =>
+      Math.round(x.getBoundingClientRect().height),
+    );
+    const input = dlg.querySelector("#shareUrl");
+    const ir = input.getBoundingClientRect();
+    const cs = getComputedStyle(input);
+    return {
+      left: Math.round(dr.left),
+      right: Math.round(dr.right),
+      minBtnH: btns.length ? Math.min(...btns) : 0,
+      inputH: Math.round(ir.height),
+      inputRight: Math.round(ir.right),
+      boxSizing: cs.boxSizing,
+      overflow: document.documentElement.scrollWidth,
+    };
+  });
+  check(
+    "[share] 390px English: lesson share button fits, dialog fits with 44px controls and a border-box input",
+    shMobLs.h >= 44 &&
+      shMobLs.left >= 0 &&
+      shMobLs.right <= 390 &&
+      shMobDlg.left >= 0 &&
+      shMobDlg.right <= 390 &&
+      shMobDlg.minBtnH >= 44 &&
+      shMobDlg.inputH >= 44 &&
+      shMobDlg.inputRight <= shMobDlg.right &&
+      shMobDlg.boxSizing === "border-box" &&
+      shMobLs.overflowBefore <= 391 &&
+      shMobDlg.overflow <= 391,
+    JSON.stringify({ shMobLs, shMobDlg }),
+  );
+  await pg.context().close();
+
   await browser.close();
   console.log("FAILURES:", fails);
   process.exit(fails ? 1 : 0);

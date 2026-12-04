@@ -85,6 +85,13 @@ YT_LIVE_OK = "https://www.youtube.com/@dr.moustafakamel508/live"
 # to a dynamically created <script> element so the hosted player can
 # report its position. This exact URL only.
 YT_API_OK = "https://www.youtube.com/iframe_api"
+# Share fallback links (Dec 2 2026, owner order): the share dialog's
+# WhatsApp and Telegram anchors are user-initiated share links, never
+# loaded by the page; they act only when a visitor taps one. These
+# exact share-endpoint prefixes only; no other wa.me or t.me URL is
+# allowlisted.
+SHARE_WA_OK = "https://wa.me/?text="
+SHARE_TG_OK = "https://t.me/share/url?url="
 
 # Unfinished language that must never reach a shipped screen (brief, build action A).
 PLACEHOLDERS = (
@@ -738,6 +745,8 @@ def main():
             and not u.startswith(YT_THUMB_OK)
             and not u.startswith(YT_LIVE_OK)
             and not u.startswith(YT_API_OK)
+            and not u.startswith(SHARE_WA_OK)
+            and not u.startswith(SHARE_TG_OK)
             and not any(u.startswith(b) for b in _books_bases)
         ]
         assert not ext, f"external URL in {name}: {ext[:3]}"
@@ -820,6 +829,10 @@ def main():
         # Book files live on the configured books bases (see
         # books_literal); their URLs are intentional, not leaks.
         guard_cmd += ["--allow-prefix", _b]
+    # Share fallback anchors (Dec 2 2026): inert until tapped, the
+    # same class as the allowlisted YouTube live link.
+    guard_cmd += ["--allow-prefix", SHARE_WA_OK]
+    guard_cmd += ["--allow-prefix", SHARE_TG_OK]
     r = subprocess.run(guard_cmd, capture_output=True, text=True)
     print(r.stdout.strip())
     if r.stderr.strip():

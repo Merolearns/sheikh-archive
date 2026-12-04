@@ -324,6 +324,21 @@
       ls_all_series: "افتح صفحة السلسلة",
       ls_prev: "الدرس السابق",
       ls_next: "الدرس التالي",
+      share: "مشاركة",
+      share_series: "شارك هذه السلسلة",
+      share_lesson: "شارك هذا الدرس",
+      share_book: "شارك هذا الكتاب",
+      share_text_series: "استمع إلى هذه السلسلة: {title}",
+      share_text_lesson: "استمع إلى هذا الدرس: {title}",
+      share_text_book: "اقرأ هذا الكتاب: {title}",
+      share_hint: "أو انسخ الرابط والصقه في أي تطبيق تريده.",
+      share_copy: "انسخ الرابط",
+      share_copied: "تم نسخ الرابط",
+      share_copy_fail: "انسخ الرابط الظاهر أمامك",
+      share_wa: "واتساب",
+      share_tg: "تيليغرام",
+      share_email: "البريد الإلكتروني",
+      share_sms: "رسالة نصية",
       ls_resume_at: "أكمل من {t}",
       cap_ar: "ترجمة عربية",
       cap_en: "ترجمة إنجليزية",
@@ -661,6 +676,21 @@
       ls_all_series: "Open the series page",
       ls_prev: "Previous lesson",
       ls_next: "Next lesson",
+      share: "Share",
+      share_series: "Share this series",
+      share_lesson: "Share this lesson",
+      share_book: "Share this book",
+      share_text_series: "Listen to this series: {title}",
+      share_text_lesson: "Listen to this lesson: {title}",
+      share_text_book: "Read this book: {title}",
+      share_hint: "Or copy the link and paste it into any app you use.",
+      share_copy: "Copy link",
+      share_copied: "Link copied",
+      share_copy_fail: "Copy the link shown",
+      share_wa: "WhatsApp",
+      share_tg: "Telegram",
+      share_email: "Email",
+      share_sms: "Text message",
       ls_resume_at: "Resume from {t}",
       cap_ar: "Arabic captions",
       cap_en: "English captions",
@@ -1623,6 +1653,125 @@
     toastTimer = setTimeout(() => (el.hidden = true), 2500);
   }
 
+  /* ---------- Share (series, lessons, books) ---------- */
+  // One helper serves every share control: the device share sheet where
+  // the browser offers one (WhatsApp, messages, any installed app), and
+  // a dialog with direct links plus a copyable URL everywhere else.
+  // Shared links are clean deep links: a lesson link carries its series
+  // context (?pl=) and nothing else, never resume/caption params.
+  const shareObj = (kind, id) =>
+    kind === "series"
+      ? plById.get(id)
+      : kind === "lesson"
+        ? byId.get(id)
+        : bookById.get(id);
+  function shareData(kind, id, ctx) {
+    const o = shareObj(kind, id);
+    if (!o) return null;
+    const base = location.href.split("#")[0];
+    let url, title, tlang;
+    if (kind === "series") {
+      url = base + "#/playlist/" + encodeURIComponent(id);
+      title = dTitle(o);
+      tlang = st.lang === "en" && o.titleEn ? "en" : "ar";
+    } else if (kind === "lesson") {
+      const c = ctx && o.playlistIds.includes(ctx) ? ctx : "";
+      url =
+        base +
+        "#/lesson/" +
+        encodeURIComponent(id) +
+        (c ? "?pl=" + encodeURIComponent(c) : "");
+      title = dTitle(o);
+      tlang = st.lang === "en" && o.titleEn ? "en" : "ar";
+    } else {
+      url = base + "#/book/" + encodeURIComponent(id);
+      title = bookShown(o);
+      tlang = bookShownEn(o) ? "en" : "ar";
+    }
+    return { title, text: t("share_text_" + kind, { title }), url, tlang };
+  }
+  const shareBtn = (kind, id, ctx, labeled) =>
+    labeled
+      ? `<button class="btn" type="button" data-share="${esc(kind)}" data-share-id="${esc(id)}" data-share-ctx="${esc(ctx || "")}">${icon("i-share")}${esc(t("share"))}</button>`
+      : `<button class="icon-btn share-ic" type="button" data-share="${esc(kind)}" data-share-id="${esc(id)}" data-share-ctx="${esc(ctx || "")}" aria-label="${esc(t("share_" + kind))}" title="${esc(t("share_" + kind))}">${icon("i-share")}</button>`;
+  function doShare(kind, id, ctx) {
+    const data = shareData(kind, id, ctx);
+    if (!data) return;
+    // The share sheet must open inside the click gesture: no awaited
+    // work before this call. A dismissed sheet (AbortError) is silent;
+    // a missing API, an insecure context, a canShare refusal, or any
+    // other failure opens the fallback dialog instead.
+    const payload = { title: data.title, text: data.text, url: data.url };
+    let can = false;
+    try {
+      can =
+        !!navigator.share &&
+        (!navigator.canShare || navigator.canShare(payload));
+    } catch (_) {
+      can = false;
+    }
+    if (!can) return openShareDlg(data);
+    try {
+      const p = navigator.share(payload);
+      if (p && p.catch)
+        p.catch((err) => {
+          if (!err || err.name !== "AbortError") openShareDlg(data);
+        });
+    } catch (err) {
+      if (!err || err.name !== "AbortError") openShareDlg(data);
+    }
+  }
+  function copyShareUrl(input) {
+    const done = () => toast(t("share_copied"));
+    const manual = () => {
+      input.focus();
+      input.select();
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (_) {}
+      toast(t(ok ? "share_copied" : "share_copy_fail"));
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        navigator.clipboard.writeText(input.value).then(done, manual);
+      } catch (_) {
+        manual();
+      }
+    } else manual();
+  }
+  function openShareDlg(data) {
+    const dlg = $("#dlg");
+    $("#dlgTitle").textContent = t("share");
+    $("#dlgTitle").setAttribute("lang", st.lang);
+    $("#dlgTitle").setAttribute("dir", st.lang === "ar" ? "rtl" : "ltr");
+    $("#dlgClose").setAttribute("aria-label", t("close"));
+    $("#dlgBody").setAttribute("lang", st.lang);
+    $("#dlgBody").setAttribute("dir", st.lang === "ar" ? "rtl" : "ltr");
+    const eu = encodeURIComponent(data.url),
+      et = encodeURIComponent(data.text),
+      eTitle = encodeURIComponent(data.title),
+      both = encodeURIComponent(data.text + " " + data.url);
+    // The body is rebuilt on every open, so the copy handler wired
+    // below always sits on fresh nodes and never accumulates.
+    $("#dlgBody").innerHTML =
+      `<p lang="${esc(data.tlang)}" dir="${data.tlang === "en" ? "ltr" : "rtl"}" style="font-weight:500">${esc(data.title)}</p>` +
+      `<div class="share-opts"${L()}>` +
+      `<a class="btn small" href="https://wa.me/?text=${both}" target="_blank" rel="noopener">${esc(t("share_wa"))}</a>` +
+      `<a class="btn small" href="https://t.me/share/url?url=${eu}&text=${et}" target="_blank" rel="noopener">${esc(t("share_tg"))}</a>` +
+      `<a class="btn small" href="mailto:?subject=${eTitle}&body=${both}">${esc(t("share_email"))}</a>` +
+      `<a class="btn small" href="sms:?&body=${both}">${esc(t("share_sms"))}</a>` +
+      `<button class="btn small" type="button" id="shareCopy">${icon("i-share")}${esc(t("share_copy"))}</button>` +
+      "</div>" +
+      `<p class="muted" id="shareHint"${L()} style="margin-top:12px">${esc(t("share_hint"))}</p>` +
+      `<input class="share-url" id="shareUrl" type="text" readonly dir="ltr" value="${esc(data.url)}" aria-label="${esc(t("share_copy"))}" aria-describedby="shareHint">`;
+    const input = $("#shareUrl");
+    $("#shareCopy").addEventListener("click", () => copyShareUrl(input));
+    input.addEventListener("click", () => input.select());
+    if (!dlg.open) dlg.showModal();
+    $("#shareCopy").focus({ preventScroll: true });
+  }
+
   /* ---------- Cards ---------- */
   function imgTag(src) {
     return src
@@ -1665,6 +1814,7 @@
       (hasText(v)
         ? `<button class="icon-btn" type="button" data-langs="${esc(v.id)}" aria-label="${esc(t("langs"))}" title="${esc(t("langs"))}">${icon("i-text")}</button>`
         : "") +
+      shareBtn("lesson", v.id, p ? p.id : "", false) +
       "</div></div></article>"
     );
   }
@@ -1684,7 +1834,7 @@
       `<a class="stitle" href="${href}"${dLang(p)}>${esc(dTitle(p))}</a>` +
       `<div class="lmeta"${L()}><span>${esc(scholarOfPl(p.id))}</span>${lvlPill(p.id)}</div>` +
       `<div class="sbar"><i style="--p:${seriesPct(p).toFixed(3)}"></i></div>` +
-      `<div class="lacts"${L()}><a class="btn" href="${href}">${esc(t("open_series"))}</a></div>` +
+      `<div class="lacts"${L()}><a class="btn" href="${href}">${esc(t("open_series"))}</a>${shareBtn("series", p.id, "", false)}</div>` +
       "</div></article>"
     );
   }
@@ -2643,6 +2793,7 @@
         : first
           ? `<a class="btn primary" href="${lessonHref(first, p.id)}">${icon("i-play")}${esc(t("pl_start"))}</a>`
           : "") +
+      shareBtn("series", p.id, "", true) +
       "</div>" +
       `<div class="sbar" style="max-width:360px;margin-top:16px"><i style="--p:${seriesPct(p).toFixed(3)}"></i></div></div></header>` +
       `<div class="lib-bar"><form class="search" role="search" id="plSearch">${icon("i-search")}<input type="search" name="q" dir="auto" value="${esc(q.get("q") || "")}" placeholder="${esc(t("search_ph"))}" aria-label="${esc(t("search_ph"))}"></form>` +
@@ -2943,6 +3094,7 @@
         ? ""
         : `<button class="btn" type="button" data-mode="hosted" aria-pressed="${cur.mode === "hosted"}">${esc(t("pb_hosted"))}</button>`) +
       `<button class="btn" type="button" id="lsFull">⛶ ${esc(t("pb_full"))}</button>` +
+      shareBtn("lesson", v.id, p ? p.id : "", true) +
       (HOSTED
         ? `<span class="muted">${esc(t("pb_local_no"))}</span>`
         : `<button class="btn" type="button" data-mode="local" aria-pressed="${cur.mode === "local"}">${esc(t("pb_local"))}</button>`) +
@@ -3916,7 +4068,8 @@
       (b.blurb
         ? `<p${L()}>${esc(st.lang === "en" ? b.blurb.en : b.blurb.ar)}</p>`
         : "") +
-      `<div class="facts"${L()}>${langPill(b)}<span class="pill">${esc(count("page", b.pages))}</span></div></header>` +
+      `<div class="facts"${L()}>${langPill(b)}<span class="pill">${esc(count("page", b.pages))}</span></div>` +
+      `<div class="acts bk-share">${shareBtn("book", b.id, "", true)}</div></header>` +
       medal("bk-" + b.id) +
       (isWord ? `<p class="muted bk-note"${L()}>${esc(t("bk_word"))}</p>` : "") +
       `<ul class="bk-parts">${parts}</ul>` +
@@ -4345,6 +4498,9 @@
     if (e.target.closest("[data-days-reset]")) return resetDays();
     const lg = e.target.closest("[data-langs]");
     if (lg) return openLangs(lg.dataset.langs);
+    const sh = e.target.closest("[data-share]");
+    if (sh)
+      return doShare(sh.dataset.share, sh.dataset.shareId, sh.dataset.shareCtx);
     const cap = e.target.closest("[data-cap]");
     if (cap) return setCaptions(cap.dataset.cap);
     const md = e.target.closest("[data-mode]");
