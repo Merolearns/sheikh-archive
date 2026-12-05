@@ -242,7 +242,22 @@ def admin_overrides():
             "file",
             "lang",
             "new",
+            "cat",
+            "sub",
+            "tags",
         }, f"admin override for {b_id}: unknown key"
+        if "cat" in o or "sub" in o or "tags" in o:
+            _cats = book_categories()
+            _cat_ids = {c["id"] for c in _cats["categories"]}
+            _sub_ids = {c["id"]: {x["id"] for x in c["subcategories"]} for c in _cats["categories"]}
+            _tag_ids = {t["id"] for t in _cats["tags"]}
+            assert o.get("cat") in _cat_ids, f"admin override for {b_id}: cat must name a subject"
+            assert o.get("sub") is None or o["sub"] in _sub_ids[o["cat"]], (
+                f"admin override for {b_id}: sub must belong to cat"
+            )
+            assert isinstance(o.get("tags", []), list) and set(o.get("tags", [])) <= _tag_ids, (
+                f"admin override for {b_id}: tags must name known tags"
+            )
         if o.get("pages") is not None:
             assert isinstance(o["pages"], int) and o["pages"] > 0, (
                 f"admin override for {b_id}: pages must be a positive number"
@@ -334,6 +349,12 @@ def shell(head_extra, data_script):
         + data_script
         + "<script>const BOOKS = "
         + books_literal()[0]
+        + ";</script>\n"
+        + "<script>const BOOK_CATS = "
+        + books_cats_literal()[0]
+        + ";</script>\n"
+        + "<script>const BOOK_TAGS = "
+        + books_cats_literal()[1]
         + ";</script>\n"
         + "<script>const ADMIN_OVERRIDES = "
         + json.dumps(overrides, ensure_ascii=False, separators=(",", ":"))
@@ -455,6 +476,27 @@ def preview_bundle(pv, out):
 BOOKS_HELD = {"book-38", "book-66"}
 
 
+def book_categories():
+    """Subject taxonomy source (book-categories.json beside the inventory
+    in the prototype audit tree; copied with books-data.js at landing)."""
+    p = V5P / "books" / "book-categories.json"
+    if not p.exists():
+        p = pathlib.Path("/home/hatch/workspace/archive-rebuild/v5-prototype/books-audit/book-categories.json")
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def books_cats_literal():
+    cats = book_categories()
+    pub_cats = [{"id": c["id"], "ar": c["ar"], "en": c["en"],
+                 "subs": [{"id": x["id"], "ar": x["ar"], "en": x["en"]} for x in c["subcategories"]]}
+                for c in cats["categories"]]
+    pub_tags = [{"id": t["id"], "ar": t["ar"], "en": t["en"]} for t in cats["tags"]]
+    return (
+        json.dumps(pub_cats, ensure_ascii=False, separators=(",", ":")),
+        json.dumps(pub_tags, ensure_ascii=False, separators=(",", ":")),
+    )
+
+
 def books_literal():
     # Books bases for book files, split by type (Nov 21, 2026, verified
     # firsthand): PDFs go through jsDelivr
@@ -485,7 +527,11 @@ def books_literal():
         # An admin file override: a bare name goes to the books base like the
         # catalogued files; a full link must already be on a books base.
         if v.startswith("https://"):
-            assert any(v.startswith(b + "/") for b in (_pdf_base, _docx_base) if b), (
+            # The R2 base (r2-books-base.txt, when set) is an allowed host
+            # for single oversized files the GitHub/jsDelivr route cannot
+            # serve (Taraweeh 270 pp fallback, Dec 4, 2026).
+            _r2_base = _read_base("r2-books-base.txt")
+            assert any(v.startswith(b + "/") for b in (_pdf_base, _docx_base, _r2_base) if b), (
                 f"book file link is not on the books host: {v}"
             )
             return v
@@ -517,6 +563,11 @@ def books_literal():
                     "cover": None,
                     "companion": None,
                     "blurb": None,
+                    # Admin-added books must name a subject; the work
+                    # assembly below fails the build without one.
+                    "category": o.get("cat"),
+                    "subcategory": o.get("sub"),
+                    "tags": o.get("tags", []),
                 }
             )
     unknown = sorted(set(books_ov) - {b["id"] for b in src})
@@ -545,8 +596,26 @@ def books_literal():
                 "key": key, "id": "b" + b["id"][5:], "ar": b["title_ar"], "en": b["title_en"],
                 "lang": b["language"], "author_ar": b["author_ar"], "author_en": b["author_en"],
                 "format": b["format"], "blurb": b["blurb"], "cover": None, "parts": [], "companion": b["companion"],
+                "cat": b.get("category"), "sub": b.get("subcategory"), "tags": list(b.get("tags") or []),
+                "src_ms": ({"file": _f(b["source_manuscript"]["file"]), "pages": b["source_manuscript"]["pages"]}
+                           if b.get("source_manuscript") else None),
             }
             works.append(w)
+        # One primary subject per work: part entries of a work must agree.
+        assert w["cat"] == b.get("category"), (
+            f"{b['id']}: category {b.get('category')!r} disagrees with work {w['id']} category {w['cat']!r}"
+        )
+        assert w["sub"] == b.get("subcategory"), (
+            f"{b['id']}: subcategory {b.get('subcategory')!r} disagrees with work {w['id']} subcategory {w['sub']!r}"
+        )
+        # An admin subject override moves the whole work (all its entries
+        # stage the same override through the admin edit form).
+        if o.get("cat"):
+            w["cat"] = o["cat"]
+            w["sub"] = o.get("sub")
+        for tg in b.get("tags") or []:
+            if tg not in w["tags"]:
+                w["tags"].append(tg)
         by_book[b["id"]] = w
         if b["cover"] and not w["cover"]:
             w["cover"] = "Preview/assets/img/books/" + pathlib.Path(b["cover"]).name
@@ -565,6 +634,20 @@ def books_literal():
             assert (SRC / w["cover"].replace("Preview/", "", 1)).exists(), w["cover"]
     titles = [(w["ar"] or "", w["en"] or "", w["lang"]) for w in works]
     assert len(titles) == len(set(titles)), "a book title is listed twice"
+    # Subject integrity (Dec 4, 2026 taxonomy): every published work has
+    # exactly one known primary subject, and subject counts sum to the
+    # works total the Books page displays.
+    _cats = book_categories()
+    _cat_ids = {c["id"] for c in _cats["categories"]}
+    _tag_ids = {t["id"] for t in _cats["tags"]}
+    _sub_ids = {c["id"]: {x["id"] for x in c["subcategories"]} for c in _cats["categories"]}
+    for w in works:
+        assert w["cat"] in _cat_ids, f"{w['id']}: missing or unknown subject {w['cat']!r}"
+        assert w["sub"] is None or w["sub"] in _sub_ids[w["cat"]], (
+            f"{w['id']}: subcategory {w['sub']!r} does not belong to subject {w['cat']!r}"
+        )
+        assert set(w["tags"]) <= _tag_ids, f"{w['id']}: unknown tags {set(w['tags']) - _tag_ids}"
+    assert len(works) == sum(sum(1 for w in works if w["cat"] == c) for c in _cat_ids)
     files = [x["file"] for w in works for x in w["parts"]]
     assert len(files) == len(set(files)), "a book file is listed twice"
     return json.dumps(works, ensure_ascii=False, separators=(",", ":")), len(works), len(files)

@@ -78,6 +78,7 @@ const G = "http://archive.test";
 (async () => {
   const browser = await chromium.launch({
     executablePath: "/opt/meta-chromium/chrome",
+    timeout: 240000,
     args: ["--autoplay-policy=no-user-gesture-required", ...args],
   });
   let pg;
@@ -115,7 +116,7 @@ const G = "http://archive.test";
   );
   await pg.context().close();
 
-  // 3. Admin: link appears, page renders, 193 books, book-06 at 32 pages,
+  // 3. Admin: link appears, page renders, 195 books, book-06 at 43 pages (latest edition),
   // book-38 held with no author shown
   pg = await page(browser, ADMIN);
   await pg.goto(G + "/?splash=0#/admin");
@@ -138,8 +139,8 @@ const G = "http://archive.test";
     };
   });
   check(
-    "admin: link present, page renders, 193 books listed",
-    a1.link && a1.adminOn && a1.books === 193,
+    "admin: link present, page renders, 195 books listed",
+    a1.link && a1.adminOn && a1.books === 195,
     `link=${a1.link} books=${a1.books}`,
   );
   // The page-count cell, not the whole row: the row also shows the committed
@@ -148,8 +149,8 @@ const G = "http://archive.test";
     () => document.querySelector('[data-adm-book="b06"] td.num').textContent,
   );
   check(
-    "book-06 shows 32 pages (corrected count)",
-    b06pages === "32",
+    "book-06 shows 43 pages (latest edition)",
+    b06pages === "43",
     `pages cell=${b06pages} row=${a1.b06}`,
   );
   check(
@@ -340,6 +341,7 @@ const G = "http://archive.test";
       nb.title_ar === "كتاب اختبار مضاف" &&
       nb.title_en === "Added Test Book" &&
       nb.lang === "en" &&
+      nb.cat === "quran" &&
       nb.pages === 12 &&
       nb.file === "added-test-book.pdf" &&
       /الجلب اليومي/.test(addNote) &&
@@ -372,12 +374,12 @@ const G = "http://archive.test";
   await pg.click("[data-adm-cancel]");
   const n2 = await stagedObj();
   check(
-    "[new] edit book fields: language, pages and file staged under the source id; committed fields kept; multi-file books edit title and language only",
+    "[new] edit book fields: language, pages and file staged under the source id; only edited fields staged; multi-file books edit title and language only",
     JSON.stringify(n2.books["book-05"]) ===
       JSON.stringify({ lang: "ar-en", pages: 77, file: "renamed-test-file.pdf" }) &&
       n2.books["book-06"].title_en === "Family Sermons Test" &&
-      n2.books["book-06"].pages === 32 &&
-      !!n2.books["book-06"].note &&
+      !("pages" in n2.books["book-06"]) &&
+      !("note" in n2.books["book-06"]) &&
       !n2.books.b05 &&
       !multi.file &&
       !multi.pages &&
@@ -544,7 +546,8 @@ const G = "http://archive.test";
       w("b05").pages === 77 &&
       w("b05").parts[0].file === built.base + "/renamed-test-file.pdf" &&
       w("b06").en === "Family Sermons Test" &&
-      w("b06").pages === 32,
+      w("b06").pages === 43 &&
+      wn.cat === "quran",
     buildErr || JSON.stringify({ added: wn, b05: w("b05") }).slice(0, 400),
   );
 

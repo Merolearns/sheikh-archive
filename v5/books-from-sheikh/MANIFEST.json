@@ -23,9 +23,12 @@
  {
   "name": "-_____.pdf",
   "sha256": "f4af981d8508116217ef3387ada8134c9677e27450aa3f713d63108454ce0941",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T234310.824400239Z-3--_____.pdf",
-  "bytes": 310100
+  "bytes": 310100,
+  "superseded_by": "4f2f2c85b10ecc068efabb93386f3d722c2f48afe2c7800a7b3b0b8417eb47e3",
+  "superseded_on": "2026-12-04",
+  "decision": "review-02"
  },
  {
   "name": "Noor-Sprouts-Newsletter-01-EN.pdf",
@@ -86,9 +89,12 @@
  {
   "name": "kahf-khutbas-____-2.pdf",
   "sha256": "fa9969ea2ab6b10806edc1e8944b4ee9e2dece96741c52a69d945c589a1516dd",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T234935.503679186Z-12-kahf-khutbas-____.pdf",
-  "bytes": 2285275
+  "bytes": 2285275,
+  "superseded_by": "2c01de4be66636e9a8eda1b8bff222c15bca2d5df3d95e6de670e2f191bb9e8b",
+  "superseded_on": "2026-12-04",
+  "decision": "review-01"
  },
  {
   "name": "___-_______-____.pdf",
@@ -100,15 +106,21 @@
  {
   "name": "___-_______-____.pdf",
   "sha256": "29af974a89f69f8b920ee09fbf95047fccec195180b935d9f485d4c9b7dfbf10",
-  "status": "DUPLICATE of ___-_______-____.pdf",
-  "origin": "browser-download-20261120T235004.969182943Z-14-___-_______-____.pdf"
+  "status": "superseded",
+  "origin": "browser-download-20261120T235004.969182943Z-14-___-_______-____.pdf",
+  "superseded_by": "6a75b757b193528ead53131d4724191073311e98052af156336219eec6da1748",
+  "superseded_on": "2026-12-04",
+  "decision": "review-16"
  },
  {
   "name": "___-_____-______-____.pdf",
   "sha256": "e42994cf7bcf80265f9681b459fd9f7f177063a50f44d41c913ccc39c8d8f7f1",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235018.275170994Z-15-___-_____-______-____.pdf",
-  "bytes": 1168130
+  "bytes": 1168130,
+  "superseded_by": "e780eec450889f86e8be8aa50f375cd0a2c6e9fef4af39f7fe68203ebbf93c68",
+  "superseded_on": "2026-12-04",
+  "decision": "review-25"
  },
  {
   "name": "___-______-_________-____.pdf",
@@ -120,127 +132,181 @@
  {
   "name": "___-______-_________-____.pdf",
   "sha256": "9110d963ff1ddfa492cbff2e44b1fdfdb9ba303fec215e27c865114a3321835f",
-  "status": "DUPLICATE of ___-______-_________-____.pdf",
-  "origin": "browser-download-20261120T235038.871142912Z-17-___-______-_________-____.pdf"
+  "status": "superseded",
+  "origin": "browser-download-20261120T235038.871142912Z-17-___-______-_________-____.pdf",
+  "superseded_by": "174df05ecba692391fe92771cf77858900dc0818dcbc09d1b3d20982d08f3379",
+  "superseded_on": "2026-12-04",
+  "decision": "review-24"
  },
  {
   "name": "___-______-______-____.pdf",
   "sha256": "0af40910f22dca4a2b75d4e1639472ff848a3442461c6a5b4c6b54eec2dfa908",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235055.390647109Z-18-___-______-______-____.pdf",
-  "bytes": 83696
+  "bytes": 83696,
+  "superseded_by": "6d8047e10849ba66a416421c956d4900e63f6894f15d27b12155a2dbbee0f919",
+  "superseded_on": "2026-12-04",
+  "decision": "review-28"
  },
  {
   "name": "___-_____-______-____-2.pdf",
   "sha256": "a48e9a1770e2d87e1ef19332a78d5613cfcabdc37049fb808c15e26a95d282dd",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235124.216251737Z-19-___-_____-______-____.pdf",
-  "bytes": 625459
+  "bytes": 625459,
+  "superseded_by": "e041c0bcd2f1c4473cc995c2cebaa2ff1014d885e606ebec366eb5ec4d6422ce",
+  "superseded_on": "2026-12-04",
+  "decision": "review-12"
  },
  {
   "name": "___-_______-________-____.pdf",
   "sha256": "461b32e887bb4d1b3061dff38256125c3a4d6a18b3e8e695b3b822fa3aa6fddb",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235136.182384694Z-20-___-_______-________-____.pdf",
-  "bytes": 314150
+  "bytes": 314150,
+  "superseded_by": "54f9f5bd1a8fd99d140bd19486fc5c3ba49c1a7032d8f7b5e7cd546eb70c1b5a",
+  "superseded_on": "2026-12-04",
+  "decision": "review-13"
  },
  {
   "name": "___-_______-_______-__-_____-____.pdf",
   "sha256": "f470d4b1a4cb6327c1c2403cca52746c26ee9d7fe39cc067953a1264e4d91a1f",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235150.697975216Z-21-___-_______-_______-__-_____-____.pdf",
-  "bytes": 547938
+  "bytes": 547938,
+  "superseded_by": "ffcd434aa5a177fcd2455099c3f24ef1c093fc15fd1b5cb308ba45e5c1cc8506",
+  "superseded_on": "2026-12-04",
+  "decision": "review-26"
  },
  {
   "name": "___-______-_______-____.pdf",
   "sha256": "a9a30b024f2b114f378176270fccd51039971e9f9b3a95b36a542f26b66a97b1",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235201.937673025Z-22-___-______-_______-____.pdf",
-  "bytes": 653382
+  "bytes": 653382,
+  "superseded_by": "9a7ef2c6a8c2a3b2857b167f0dc25489bed95bb26dcbc1751e360d7d2228c2ba",
+  "superseded_on": "2026-12-04",
+  "decision": "review-15"
  },
  {
   "name": "___-______-____.pdf",
   "sha256": "dec697dc6700e95cb676e7a259f635bc7fa1f6a9f031fd1df8599d0f2feeeb17",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235212.994428807Z-23-___-______-____.pdf",
-  "bytes": 255093
+  "bytes": 255093,
+  "superseded_by": "1df73697420f33e8935556341e5dbbced638dc2fe1de0cdea3996545b13c9b05",
+  "superseded_on": "2026-12-04",
+  "decision": "review-17"
  },
  {
   "name": "___-_________-____.pdf",
   "sha256": "4b477fbc22741cdb3cfe3d923aade40c09cbde9152ad934c5888fc31b7db3092",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235223.319352028Z-24-___-_________-____.pdf",
-  "bytes": 345673
+  "bytes": 345673,
+  "superseded_by": "628ce4d4779939b0723c0db04de73948343e44945387b0af3676f98bd5489698",
+  "superseded_on": "2026-12-04",
+  "decision": "review-14"
  },
  {
   "name": "___-________-____.pdf",
   "sha256": "2f0a09eefa9e5011de63576758480305e23e7cb858af11672442523ac0bf2c1b",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235246.977586291Z-25-___-________-____.pdf",
-  "bytes": 931705
+  "bytes": 931705,
+  "superseded_by": "30cc14099c026541bfa36a0e7c04e4c221f26d461373c1d36ff0ba6030fae2dd",
+  "superseded_on": "2026-12-04",
+  "decision": "review-11"
  },
  {
   "name": "___-____-_____-____-____.pdf",
   "sha256": "4aea3e7c251d3367bbe195a0f6e9c02f32d75248c628fccbc0097fe8a497a4e7",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235256.578200915Z-26-___-____-_____-____-____.pdf",
-  "bytes": 214783
+  "bytes": 214783,
+  "superseded_by": "6634d642caad7923ed67cd5061a6b5c5272a488b4fe85d6c28a93fc6e51c9674",
+  "superseded_on": "2026-12-04",
+  "decision": "review-27"
  },
  {
   "name": "___-_____-________-____.pdf",
   "sha256": "d5d2ad244fab11450b82512e58e2252c0b6389277ce4b6513d0f071686ba2a99",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235308.631387589Z-27-___-_____-________-____.pdf",
-  "bytes": 522703
+  "bytes": 522703,
+  "superseded_by": "c392caf5472f04945e8f25e174a863ab12dc0d4584c11a0474d04fe6a9b2796a",
+  "superseded_on": "2026-12-04",
+  "decision": "review-23"
  },
  {
   "name": "___-________-____-2.pdf",
   "sha256": "159acf94fbb9a9ead22018f33dc05a1cb7b49fec0386d9e8781df57e5a56144c",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235320.322087480Z-28-___-________-____.pdf",
-  "bytes": 694182
+  "bytes": 694182,
+  "superseded_by": "6b73a10005fef651950c4be2ae8160e6019a5d961e4e1e1935617c10bb4668a1",
+  "superseded_on": "2026-12-04",
+  "decision": "review-09"
  },
  {
   "name": "___-________-____-3.pdf",
   "sha256": "9d4b8e4a51be766e5d1220c21c8e15dcd7eff23f11f81a40896eafb77f6b92eb",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235331.498573617Z-29-___-________-____.pdf",
-  "bytes": 476147
+  "bytes": 476147,
+  "superseded_by": "5fd5fd20218bdbd1cae5434cbc55810aac032edc46fe8a53b966a68a3448d56c",
+  "superseded_on": "2026-12-04",
+  "decision": "review-10"
  },
  {
   "name": "___-____-____.pdf",
   "sha256": "11d8800395264ee1eda5fabf69d57b6ff98f66c22f4c56ac3894d107e7b5beef",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235341.494471883Z-30-___-____-____.pdf",
-  "bytes": 407897
+  "bytes": 407897,
+  "superseded_by": "44a81aa43b3f26467732b12565129464ea132734ff216a7903a21d8fd3451c3f",
+  "superseded_on": "2026-12-04",
+  "decision": "review-18"
  },
  {
   "name": "___-____-_____-____.pdf",
   "sha256": "6712c5c6226faacb588d4953b0c30f642158a04d8e09cf145edb245e76de326f",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235354.008213671Z-31-___-____-_____-____.pdf",
-  "bytes": 254012
+  "bytes": 254012,
+  "superseded_by": "b7cc56a93631c21bf3adf963bb257979ba65faa1a87b1672829b5bfe79f6b276",
+  "superseded_on": "2026-12-04",
+  "decision": "review-08"
  },
  {
   "name": "___-___-____.pdf",
   "sha256": "276f914ea15e91fffec01a4137b95fadbe9029f8f1907d366082ba4f0b661466",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235404.882481930Z-32-___-___-____.pdf",
-  "bytes": 123165
+  "bytes": 123165,
+  "superseded_by": "8009737a503f84a81d0094296843e28fd685170c9350b0c558e921d97517f047",
+  "superseded_on": "2026-12-04",
+  "decision": "review-19"
  },
  {
   "name": "___-_____-____.pdf",
   "sha256": "347b5f72cf0166769e6a695436a67c6588619ecd26ead25d4f434bf0d09face1",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235415.186221227Z-33-___-_____-____.pdf",
-  "bytes": 331020
+  "bytes": 331020,
+  "superseded_by": "3f67b4f0d3a15d4401881aa8e49d0c78e7aa46fc496767f5bcc15fbd8780a821",
+  "superseded_on": "2026-12-04",
+  "decision": "review-20"
  },
  {
   "name": "___-_____-____-2.pdf",
   "sha256": "847e08d1f62a8f8a92e39f1c54e5c7f23b363085db9232be44bb2fbfcddc1c44",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235440.510759430Z-34-___-_____-____.pdf",
-  "bytes": 852869
+  "bytes": 852869,
+  "superseded_by": "2c5c3ae4e54ae9cf4f36e4b8ca10dfed850ae7f71ab28508bf6f864acb3516e9",
+  "superseded_on": "2026-12-04",
+  "decision": "review-21"
  },
  {
   "name": "WhatsApp_Image_2026-11-17_at_12.47.36_PM.jpeg",
@@ -252,9 +318,12 @@
  {
   "name": "al-fadila-lessons-____.pdf",
   "sha256": "bc8eb0e0e74c4ddb8b1dbe559cace26c41eb203b424f40a867f1c14e33ead484",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235521.521339750Z-36-al-fadila-lessons-____.pdf",
-  "bytes": 826885
+  "bytes": 826885,
+  "superseded_by": "59cd843b27981402bf3e6dd97e863dbf35a9a57f4542af221a563076310efb1c",
+  "superseded_on": "2026-12-04",
+  "decision": "review-07"
  },
  {
   "name": "usul-al-fiqh-lessons-____.pdf",
@@ -266,9 +335,12 @@
  {
   "name": "mas-la-introductions-____.pdf",
   "sha256": "02a73a6d746fe5fb1427ab7f52aac70f3e4b6c82bc097a4235624f9f549fc925",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235544.346447044Z-38-mas-la-introductions-____.pdf",
-  "bytes": 195980
+  "bytes": 195980,
+  "superseded_by": "fc68ab62536fb577286ee982f3e3b44d8cf6cf07f4fa601d8c2b5e83a790dada",
+  "superseded_on": "2026-12-04",
+  "decision": "review-22"
  },
  {
   "name": "moses-story-book-____.pdf",
@@ -280,9 +352,12 @@
  {
   "name": "kahf-khutbas-____-3.pdf",
   "sha256": "9d6312ca8de1e6966746f68f74f328d5b7f4ca66be37b87170385e692908fcdd",
-  "status": "saved",
+  "status": "superseded",
   "origin": "browser-download-20261120T235625.062193471Z-40-kahf-khutbas-____.pdf",
-  "bytes": 2194209
+  "bytes": 2194209,
+  "superseded_by": "2c01de4be66636e9a8eda1b8bff222c15bca2d5df3d95e6de670e2f191bb9e8b",
+  "superseded_on": "2026-12-04",
+  "decision": "review-01"
  },
  {
   "name": "prophets-stories-complete-book-____.pdf",
@@ -497,5 +572,1801 @@
   "origin": "browser-download-20261121T001458.016523026Z-70-Dr._Moustafa_Kamel_____________.zip",
   "bytes": 410544,
   "note": "full-chat export, 249 messages, whole chat from Aug 22 onward"
+ },
+ {
+  "name": "ramadan-2024.pdf",
+  "sha256": "3e534c3d0518ea41975bbb59851d4de9b2d3578140aa95411c5cfdc369b9f9ec",
+  "status": "superseded",
+  "origin": "browser-download-20261122T202942.709999101Z-0-ramadan-2024.pdf",
+  "bytes": 302290,
+  "superseded_by": "11ae5424dda50938c6a4f57f799917ef89655b42627749f328539d4498c9596e",
+  "superseded_on": "2026-12-04",
+  "decision": "review-30"
+ },
+ {
+  "name": "___-_____-2024-____.pdf",
+  "sha256": "553cb56da25fa4a331d784e714345770c0e112be860ae2eaef9cf8d060b5a702",
+  "status": "superseded",
+  "origin": "browser-download-20261122T203026.682098838Z-1-___-_____-2024-____.pdf",
+  "bytes": 294693,
+  "superseded_by": "39d2b33a026ad4027c367e64deb39028d430c37a3a46eaa322dcc7c1755beed3",
+  "superseded_on": "2026-12-04",
+  "decision": "review-30"
+ },
+ {
+  "name": "the-good-example.pdf",
+  "sha256": "cc861b657f9dc921cd185f503603a2b7d949f3202bf1b8656599c7167888fdc7",
+  "status": "saved",
+  "origin": "browser-download-20261122T203041.283388928Z-2-the-good-example.pdf",
+  "bytes": 422274
+ },
+ {
+  "name": "______-______-____.pdf",
+  "sha256": "99b29e84c340b525a3f1b02725c1c30d3c972f09bb26e9802853a4b08dcdaea6",
+  "status": "saved",
+  "origin": "browser-download-20261122T203054.042693046Z-3-______-______-____.pdf",
+  "bytes": 464441
+ },
+ {
+  "name": "those-given-glad-tidings-of-paradise-besides-the-ten.pdf",
+  "sha256": "54d9848b9dafc8720e4c13c48fe88bdf539908bf3836423a09c8449259b29bd8",
+  "status": "saved",
+  "origin": "browser-download-20261122T203110.523581896Z-4-those-given-glad-tidings-of-paradise-besides-the-ten.pdf",
+  "bytes": 518097
+ },
+ {
+  "name": "________-______-__-___-______-____.pdf",
+  "sha256": "08cd5100a6a28b07fb21c5390755062faffdcd263d0d4070e06d0908e5150dd3",
+  "status": "saved",
+  "origin": "browser-download-20261122T203122.971838190Z-5-________-______-__-___-______-____.pdf",
+  "bytes": 556226
+ },
+ {
+  "name": "the-ethics-of-victory-in-the-generation-of-the-companions.pdf",
+  "sha256": "cbfe29839d0d93677ec2ab4e18506c7aff990324ad6a326b13f2d9c6145c4409",
+  "status": "saved",
+  "origin": "browser-download-20261122T203136.584315691Z-6-the-ethics-of-victory-in-the-generation-of-the-companions.pdf",
+  "bytes": 578464
+ },
+ {
+  "name": "__-______-_____-__-___-_______-____.pdf",
+  "sha256": "3857cd0f2a9364382006ac903dc7b4ad6273f8c41865a8f5958bd1d459108ce9",
+  "status": "saved",
+  "origin": "browser-download-20261122T203157.966280273Z-7-__-______-_____-__-___-_______-____.pdf",
+  "bytes": 599363
+ },
+ {
+  "name": "explanation-of-the-prophets-characteristics-part-two.pdf",
+  "sha256": "364ae81c7539a1b11301cc7f6716479f988ecedf37f39a06808bd6b9e1714cee",
+  "status": "saved",
+  "origin": "browser-download-20261122T203211.286002815Z-8-explanation-of-the-prophets-characteristics-part-two.pdf",
+  "bytes": 416930
+ },
+ {
+  "name": "___-______-_______-_____-______-____.pdf",
+  "sha256": "8317f2cea455a5a3cb2ee9a89d8d7c8cfda8fa55cc9d5486b280ec733a6ca496",
+  "status": "saved",
+  "origin": "browser-download-20261122T203412.165604391Z-15-___-______-_______-_____-______-____.pdf",
+  "bytes": 529354,
+  "note": "Shamail part 1 (83 pp); download filename identical to part 2, saved under base name per multi-part convention"
+ },
+ {
+  "name": "___-______-_______-_____-______-____-2.pdf",
+  "sha256": "8c46ba1a73bbe96da2eb3367de78797547583cf584c6d683bcf874b2048ce68d",
+  "status": "saved",
+  "origin": "browser-download-20261122T203222.508776444Z-9-___-______-_______-_____-______-____.pdf",
+  "bytes": 446193,
+  "note": "Shamail part 2 (69 pp); download filename identical to part 1, saved with -2 suffix per multi-part convention"
+ },
+ {
+  "name": "taraweeh-reflections-2025.pdf",
+  "sha256": "05f83a46fe24e7c114f52605620ef64258b6f797486159339f326b9691b3253c",
+  "status": "saved",
+  "origin": "browser-download-20261122T203242.341807830Z-10-taraweeh-reflections-2025.pdf",
+  "bytes": 552107
+ },
+ {
+  "name": "_____-________-2025-____.pdf",
+  "sha256": "1e250c186541c9f2a0e399ba3ce2976bd5d393ab0a5792ebdf08b9030fa6bbb4",
+  "status": "saved",
+  "origin": "browser-download-20261122T203302.418730324Z-11-_____-________-2025-____.pdf",
+  "bytes": 588032
+ },
+ {
+  "name": "the-messenger-speaks-about-himself-part-one.pdf",
+  "sha256": "5b621ef0961a8b8e8d32968ba82d2c9a36f30f6082aa34d915155b43dc97bef0",
+  "status": "saved",
+  "origin": "browser-download-20261122T203317.777307186Z-12-the-messenger-speaks-about-himself-part-one.pdf",
+  "bytes": 248968
+ },
+ {
+  "name": "______-_____-__-____-_____-______-____.pdf",
+  "sha256": "86a25e71a44da6d5587e303ba9389e5010ff1904967208fa099e9c1ee05c490d",
+  "status": "saved",
+  "origin": "browser-download-20261122T203330.401469533Z-13-______-_____-__-____-_____-______-____.pdf",
+  "bytes": 270084
+ },
+ {
+  "name": "explanation-of-the-prophets-characteristics-part-one.pdf",
+  "sha256": "81e8283ad4544bb70a0a100b42d3855bd27d5af5727a3231d650f82b5f4419a9",
+  "status": "saved",
+  "origin": "browser-download-20261122T203349.448767615Z-14-explanation-of-the-prophets-characteristics-part-one.pdf",
+  "bytes": 504457
+ },
+ {
+  "name": "ramadan-as-the-messenger-of-allah-lived-it.pdf",
+  "sha256": "7e1b660275067c74494be07c92cb32e13bd5778c7881163a90b4846392c3c802",
+  "status": "superseded",
+  "origin": "browser-download-20261122T203432.640087673Z-16-ramadan-as-the-messenger-of-allah-lived-it.pdf",
+  "bytes": 213784,
+  "superseded_by": "4af1db127802aa608f7da83c512935f2f9709a97466173af0c3a96bb694f45e1",
+  "superseded_on": "2026-12-04",
+  "decision": "review-29"
+ },
+ {
+  "name": "_____-___-____-____-____-____.pdf",
+  "sha256": "072becff419f6557030257166396e5a7808b2a5efad004328ad94cbe81e3258d",
+  "status": "superseded",
+  "origin": "browser-download-20261122T203444.941690053Z-17-_____-___-____-____-____-____.pdf",
+  "bytes": 220880,
+  "superseded_by": "64a44172dacb21cd74dd6e46b29361acd6226ac24fa194ebbc22efe01a9228c8",
+  "superseded_on": "2026-12-04",
+  "decision": "review-29"
+ },
+ {
+  "name": "___-______-_______-_____-______-____-________.pdf",
+  "sha256": "a33c11ce251f5cf132eb0e3185e804888ee518fef92cb67b219f5d93471211ee",
+  "status": "saved",
+  "origin": "browser-download-20261123T170146.725965058Z-13-___-______-_______-_____-______-____-________.pdf",
+  "bytes": 2790432
+ },
+ {
+  "name": "___-______-_______-_____-______-____-________-2.pdf",
+  "sha256": "e201774734cd5d62948c203e332ddb765fef7c6fb65c22a2dc94a45723502750",
+  "status": "saved",
+  "origin": "browser-download-20261123T165924.826358390Z-9-___-______-_______-_____-______-____-________.pdf",
+  "bytes": 2343118
+ },
+ {
+  "name": "___-_____-2024-____-________.pdf",
+  "sha256": "c23190a0f475617b58911de8407fd4cd779ab5da362e6e656b2c9672df95e36b",
+  "status": "superseded",
+  "origin": "browser-download-20261123T170119.224132932Z-12-___-_____-2024-____-________.pdf",
+  "bytes": 1724381,
+  "superseded_by": "f269e48db7e7920f0dbc16b7193f673d86b9990790e219a72853e4d08b5b00b6",
+  "superseded_on": "2026-12-04",
+  "decision": "review-30"
+ },
+ {
+  "name": "______-______-____-________.pdf",
+  "sha256": "97bdc478bc66ab2b339ac63bb3e5a0fdd5b0352304beee6060ae8e75c0c9e6b6",
+  "status": "saved",
+  "origin": "browser-download-20261123T170053.132262346Z-11-______-______-____-________.pdf",
+  "bytes": 2306950
+ },
+ {
+  "name": "________-______-__-___-______-____-________.pdf",
+  "sha256": "77f95bfdb1e9dfefb9db6860cd087654af01c1cac13170057c8acda621c8e369",
+  "status": "saved",
+  "origin": "browser-download-20261123T165959.732983369Z-10-________-______-__-___-______-____-________.pdf",
+  "bytes": 2617474
+ },
+ {
+  "name": "__-______-_____-__-___-_______-____-________.pdf",
+  "sha256": "71cfd2e1fe3a351db510f6ecb602725a45c01f833ddf76f0902a16ccb95c6b2e",
+  "status": "saved",
+  "origin": "browser-download-20261123T165817.618827971Z-7-__-______-_____-__-___-_______-____-________.pdf",
+  "bytes": 2957469
+ },
+ {
+  "name": "_____-________-2025-____-________.pdf",
+  "sha256": "1173c9cf4be34524c4c49dd99357bed21f3f08a3158599c0be57a57435daaee7",
+  "status": "superseded",
+  "origin": "browser-download-20261123T165752.252770450Z-6-_____-________-2025-____-________.pdf",
+  "bytes": 2818524,
+  "superseded_by": "14552e56d2078d2bec04eb67ce52ff2aeee722c5ace387027d224c710825e04b",
+  "superseded_on": "2026-12-04",
+  "decision": "review-31"
+ },
+ {
+  "name": "______-_____-__-____-_____-______-____-________.pdf",
+  "sha256": "c37e0adba367b5e23563abcbdbc14867ba2748c38f0528dd288d396b940a8141",
+  "status": "saved",
+  "origin": "browser-download-20261123T165848.620811328Z-8-______-_____-__-____-_____-______-____-________.pdf",
+  "bytes": 1569855
+ },
+ {
+  "name": "_____-___-____-____-____-____-____-________.pdf",
+  "sha256": "8fa11160db2456c99827f882f80194a3d72c3852987a74b62e5e4750b7f8fb0d",
+  "status": "superseded",
+  "origin": "browser-download-20261123T165725.336511068Z-5-_____-___-____-____-____-____-____-________.pdf",
+  "bytes": 1440359,
+  "superseded_by": "4aa175cb42f3b08e30687a076e4d2da5d76d46eba0cb1e0cc51a3b6c4a6e9890",
+  "superseded_on": "2026-12-04",
+  "decision": "review-29"
+ },
+ {
+  "name": "___-_________-______-_____-______-____-________.pdf",
+  "sha256": "900cc4d4b91f54fb1698befd1395fd0263b323a63656ff52c498e5c39fcb439b",
+  "status": "saved",
+  "origin": "browser-download-20261123T165544.142636965Z-1-___-_________-______-_____-______-____-________.pdf",
+  "bytes": 2971806
+ },
+ {
+  "name": "___-_________-______-_____-______-____-________-2.pdf",
+  "sha256": "bef7a961c649ed72182614eaa9c88f895a1584eda523dccb39bf2e25ddb46c88",
+  "status": "saved",
+  "origin": "browser-download-20261123T165518.036062064Z-0-___-_________-______-_____-______-____-________.pdf",
+  "bytes": 3128856
+ },
+ {
+  "name": "_____-______-__-____-_______-_________-______-______-____-________.pdf",
+  "sha256": "fda5ef1807423695f5b027bad015d53757bb006a4d2d3b1fd13bc00e028153ac",
+  "status": "saved",
+  "origin": "browser-download-20261123T165631.841442196Z-3-_____-______-__-____-_______-_________-______-______-____-________.pdf",
+  "bytes": 5137788
+ },
+ {
+  "name": "______-_____-_____-____-________.pdf",
+  "sha256": "f1af9b237b9cebc014cdeb7a0742431739239a340451da87cb3ff60dfd91307e",
+  "status": "saved",
+  "origin": "browser-download-20261123T165612.130506484Z-2-______-_____-_____-____-________.pdf",
+  "bytes": 2016238
+ },
+ {
+  "name": "_17-_Series_of_-Proud_To_Be_Muslims-.pdf",
+  "sha256": "23a6e104bfb5eb512eb60f7a832a4479c6616d14778252a1ba3e6b61322a14d9",
+  "status": "saved",
+  "origin": "browser-download-20261123T165700.025763051Z-4-_17_Series_of_Proud_To_Be_Muslims.pdf",
+  "bytes": 1814748
+ },
+ {
+  "name": "_______-___-______-_______-_______-______-____-________.pdf",
+  "sha256": "50e5aa66ac05588bc0822f8c866d43a3a00925f2de365be74d24b6b5a9af69f6",
+  "status": "saved",
+  "origin": "browser-download-20261124T192434.784190948Z-0-_______-___-______-_______-_______-______-____-________.pdf",
+  "bytes": 3597112
+ },
+ {
+  "name": "___-_______-________-____-________.pdf",
+  "sha256": "283ea04a6871d73504959b1a72941fcef346172aff7cd0054ff2259339d3894f",
+  "status": "superseded",
+  "origin": "browser-download-20261124T192816.456342488Z-1-___-_______-________-____-________.pdf",
+  "bytes": 1544755,
+  "superseded_by": "c4b063251c137b0a7846bc2d7cee7ea96fa44bb6455cdf03d752fe91931a28b8",
+  "superseded_on": "2026-12-04",
+  "decision": "review-13"
+ },
+ {
+  "name": "_____-__-______-_______-_____-______-____-________.pdf",
+  "sha256": "4d525f3e7b848063f4bb152c7425a53ebdeda9dbf04e4ce19683007d227d8f67",
+  "status": "saved",
+  "origin": "browser-download-20261124T192932.984004537Z-2-_____-__-______-_______-_____-______-____-________.pdf",
+  "bytes": 3924091
+ },
+ {
+  "name": "______-___-______-_______-_____-_______-____-________.pdf",
+  "sha256": "52c751b8f58dd687644f4e5f166f0a7535d5b0566407484c2ae5874f306b9956",
+  "status": "saved",
+  "origin": "browser-download-20261124T194008.745400224Z-0-______-___-______-_______-_____-_______-____-________.pdf",
+  "bytes": 1883800
+ },
+ {
+  "name": "____-______-_______-____-________.pdf",
+  "sha256": "6bbf67729a815cb3d7220735c4dfaaf9499bae03ba314e78ffb0492e0e80c177",
+  "status": "saved",
+  "origin": "browser-download-20261124T194035.854663702Z-1-____-______-_______-____-________.pdf",
+  "bytes": 2693875
+ },
+ {
+  "name": "_____-____-________.pdf",
+  "sha256": "2e0bb2e4a508cd647b104b8345eabac0a1e5ea74124b0f3995044d82e36f01c2",
+  "status": "saved",
+  "origin": "browser-download-20261124T194246.462693150Z-2-_____-____-________.pdf",
+  "bytes": 2231216
+ },
+ {
+  "name": "_______-________-____-________.pdf",
+  "sha256": "5097fcf64a2a6afa361e9dd32f7d8006952c3aeae1091f942912713cb1bff2d8",
+  "status": "saved",
+  "origin": "browser-download-20261124T194558.285966425Z-3-_______-________-____-________.pdf",
+  "bytes": 2956403
+ },
+ {
+  "name": "______-____-________.pdf",
+  "sha256": "4df1dad53e5f676c76d63341afd46db3dae210d3397d5c75b3d9bb6316788f9d",
+  "status": "saved",
+  "origin": "browser-download-20261124T194724.250885145Z-4-______-____-________.pdf",
+  "bytes": 2359240
+ },
+ {
+  "name": "________-____-________.pdf",
+  "sha256": "8228159cbdb7400470dd09ae443e8dbab11b6913010cc4c73880a45ceb24295a",
+  "status": "saved",
+  "origin": "browser-download-20261124T194843.203758650Z-5-________-____-________.pdf",
+  "bytes": 1959314
+ },
+ {
+  "name": "______-_____-____-________.pdf",
+  "sha256": "f6107c5baff3ae43841e157aaeb10302007fbf6371b92c3ba4826abb88b34e0e",
+  "status": "saved",
+  "origin": "browser-download-20261124T195003.419653498Z-6-______-_____-____-________.pdf",
+  "bytes": 2743382
+ },
+ {
+  "name": "_______-_______-______-____-________.pdf",
+  "sha256": "f62f4952dd9cdb124088182b4a5e80d4be657334cbbe395bbbc3fd515b3862c7",
+  "status": "saved",
+  "origin": "browser-download-20261124T195134.068284580Z-7-_______-_______-______-____-________.pdf",
+  "bytes": 1905592
+ },
+ {
+  "name": "__-_______-__-______-____-________.pdf",
+  "sha256": "4f5d8c2674b7876c51bb972f236a12ece824cf959bb8e7b8f6c08087e5f07d89",
+  "status": "saved",
+  "origin": "browser-download-20261124T195305.904258884Z-8-__-_______-__-______-____-________.pdf",
+  "bytes": 1535997
+ },
+ {
+  "name": "_______-____-________.pdf",
+  "sha256": "e16908e753c1f032cba9ef4e20c51923a40a94fecebdcb9f7c33da1e351fe21a",
+  "status": "saved",
+  "origin": "browser-download-20261124T195436.063632915Z-9-_______-____-________.pdf",
+  "bytes": 1628630
+ },
+ {
+  "name": "______-__-_______-_______-________-___-______-______-___-_______-____-________.pdf",
+  "sha256": "ec356adbcb3235213579ffaeb7f76f8acfd81afb5df8e72839ceb8e3560861d5",
+  "status": "saved",
+  "origin": "browser-download-20261124T195615.203330757Z-10-______-__-_______-_______-________-___-______-______-___-_______-____-________.pdf",
+  "bytes": 2562568
+ },
+ {
+  "name": "___-______-______-_____-______-____-________.pdf",
+  "sha256": "46324db1d1d11f02fdc8c3e9ed73e98c1c8b7ed5beece8003aa1d4b4d95de7ac",
+  "status": "saved",
+  "origin": "browser-download-20261124T195815.633176589Z-11-___-______-______-_____-______-____-________.pdf",
+  "bytes": 2719902
+ },
+ {
+  "name": "___-______-______-_____-______-____-________-2.pdf",
+  "sha256": "d49587a36a3ca690bbbaf8d358d700329ae1b9364068715ae36aa9c612be1a9d",
+  "status": "saved",
+  "origin": "browser-download-20261124T200000.645201584Z-12-___-______-______-_____-______-____-________.pdf",
+  "bytes": 3181141
+ },
+ {
+  "name": "____-_____-_____-__________-____-________.pdf",
+  "sha256": "611f634b3a0cc4610e45302560ea39e4754af153d72c9133afd3d0a36550a730",
+  "status": "saved",
+  "origin": "browser-download-20261124T200213.615787162Z-14-____-_____-_____-__________-____-________.pdf",
+  "bytes": 1109272
+ },
+ {
+  "name": "____-__-____-_______-____-________.pdf",
+  "sha256": "1dddf7cc65ab8064ea5a598726ffd39209f17d245bee2b8acbc848c1c399c2f9",
+  "status": "superseded",
+  "origin": "browser-download-20261124T200417.887728699Z-15-____-__-____-_______-____-________.pdf",
+  "bytes": 2253525,
+  "superseded_by": "ead9cfadfb9a791275daf9f458492227c8e631038b358eb2201835c9a9fbf23d",
+  "superseded_on": "2026-12-04",
+  "decision": "review-07"
+ },
+ {
+  "name": "____-______-MAS-LA-____-________.pdf",
+  "sha256": "8cfeef6c7728551189ca9e73d6b1c1a84eb9c956cf1e3243855dcbe4a210041d",
+  "status": "saved",
+  "origin": "browser-download-20261124T200610.667318951Z-16-____-______-MAS-LA-____-________.pdf",
+  "bytes": 1264794
+ },
+ {
+  "name": "___-____-____-______-____-________.pdf",
+  "sha256": "0c87b16e3bdc8a7a9b2259a3ee2d08ed0ec5834248cf0e67c19a3fec8d913a41",
+  "status": "saved",
+  "origin": "browser-download-20261124T200808.904487490Z-17-___-____-____-______-____-________.pdf",
+  "bytes": 1649909
+ },
+ {
+  "name": "_______-__-____-_____-____-________.pdf",
+  "sha256": "4202f380cb626a7af968f5cbebfa693da7617458d5d51bbf1619f1d25d1ee12d",
+  "status": "saved",
+  "origin": "browser-download-20261124T201016.115164523Z-18-_______-__-____-_____-____-________.pdf",
+  "bytes": 4000691
+ },
+ {
+  "name": "_____-__-______-_______-_____-______-____-________-2.pdf",
+  "sha256": "58bd6d00f530d7e369b7fe2b34e279312fa873ef288ec9a91d45013168dd416c",
+  "status": "saved",
+  "origin": "browser-download-20261124T201200.224235820Z-19-_____-__-______-_______-_____-______-____-________.pdf",
+  "bytes": 2960887
+ },
+ {
+  "name": "___-______-______-__-_____-____-____-_____-___-____-____-________.pdf",
+  "sha256": "eb6676c8e4f3b0ec7e6e459fdbd173bc94d43428ae710dc7cc145e23a082426b",
+  "status": "superseded",
+  "origin": "browser-download-20261124T201415.667770396Z-20-___-______-______-__-_____-____-____-_____-___-____-____-________.pdf",
+  "bytes": 947128,
+  "superseded_by": "76277bd85512e206c5f4858c99f966211dd1d140424835b9dab39bcfbc2a79d4",
+  "superseded_on": "2026-12-04",
+  "decision": "review-28"
+ },
+ {
+  "name": "___-_____-_______-____-________.pdf",
+  "sha256": "3c00e6b2af448f6c8310ba4fe4e065a9dc8ebcc43aaf3f41d46d2d4cc9399f28",
+  "status": "saved",
+  "origin": "browser-download-20261124T201944.698483941Z-21-___-_____-_______-____-________.pdf",
+  "bytes": 1456603
+ },
+ {
+  "name": "_______-_______-____-_______-____-____-________.pdf",
+  "sha256": "9da932151417f9fd6ffe9a46f8a91f5de4d2d729a3cbb2d0499670879b09f845",
+  "status": "saved",
+  "origin": "browser-download-20261124T202411.333506274Z-22-_______-_______-____-_______-____-____-________.pdf",
+  "bytes": 1757713
+ },
+ {
+  "name": "___-_____-______-____-________.pdf",
+  "sha256": "defbf2b4a8f6796dcb8757a41b435d0d1b67486cc31304451ffc2e5ebca5d3e0",
+  "status": "superseded",
+  "origin": "browser-download-20261124T202512.780952489Z-23-___-_____-______-____-________.pdf",
+  "bytes": 2324352,
+  "superseded_by": "442fd3edc19c87ced4b5e6e11f4bc24986d05e03a509e76440819ae18ebc890c",
+  "superseded_on": "2026-12-04",
+  "decision": "review-12"
+ },
+ {
+  "name": "___-_______-_______-__-_____-____-________.pdf",
+  "sha256": "84a6855be7bbf281663c8291a9f07b03649372441f58baa5e80052d018caff3d",
+  "status": "superseded",
+  "origin": "browser-download-20261124T202600.440794533Z-24-___-_______-_______-__-_____-____-________.pdf",
+  "bytes": 2163728,
+  "superseded_by": "41dc59b499b8883bd8f351ef81feb8938df82ea8cbacaa8e6fcd4d8ea70ef26f",
+  "superseded_on": "2026-12-04",
+  "decision": "review-26"
+ },
+ {
+  "name": "___-______-_______-____-________.pdf",
+  "sha256": "8cc15e7e50e82080071811ce7ce7ef6abd16ed821baa18df5203137f5c61a2f9",
+  "status": "superseded",
+  "origin": "browser-download-20261124T202831.791502330Z-25-___-______-_______-____-________.pdf",
+  "bytes": 2357164,
+  "superseded_by": "40b5e447e3f138626a107199ed5c956507fd7162791171332593de90f87872b4",
+  "superseded_on": "2026-12-04",
+  "decision": "review-15"
+ },
+ {
+  "name": "___-______-____-________.pdf",
+  "sha256": "122ee3b762145f7014c639c3612438fce112d68833adab2d07d289dba8bf6b19",
+  "status": "superseded",
+  "origin": "browser-download-20261124T202950.989160515Z-26-___-______-____-________.pdf",
+  "bytes": 1345468,
+  "superseded_by": "4d6a7185aeedd36033c3c7f6d20faea79d0b5e55aacc8a9877c20a96141af441",
+  "superseded_on": "2026-12-04",
+  "decision": "review-17"
+ },
+ {
+  "name": "___-_________-____-________.pdf",
+  "sha256": "6bcc4cdfa6cb856128aeefcb9d7b8b3427182f533f55dc599c8107f01507c5a0",
+  "status": "superseded",
+  "origin": "browser-download-20261124T203131.417581751Z-27-___-_________-____-________.pdf",
+  "bytes": 1584866,
+  "superseded_by": "9e337ba30335a933bfc4f9e1533be7c1bc00b068e9a065dbfc9776b5ad3d8d21",
+  "superseded_on": "2026-12-04",
+  "decision": "review-14"
+ },
+ {
+  "name": "___-_______-____-________.pdf",
+  "sha256": "319e222b6b77fb5cfa59adc76f7847cf68f01fbebc2e2941f6d0c930b118a409",
+  "status": "superseded",
+  "origin": "browser-download-20261124T203245.880542009Z-28-___-_______-____-________.pdf",
+  "bytes": 1253343,
+  "superseded_by": "126e4f232625d3d91b46d5459e57192654c3f50836e0db9dc870956ba5d27595",
+  "superseded_on": "2026-12-04",
+  "decision": "review-16"
+ },
+ {
+  "name": "________________.pdf",
+  "sha256": "67f8e001e2ad6ec1ee28fefc58803d68151fa055a80c68e4d343bde94e1b227b",
+  "status": "superseded",
+  "origin": "browser-download-20261124T203317.888878092Z-29-________________.pdf",
+  "bytes": 3677313,
+  "superseded_by": "b769783a656c77653f53524447ffda4f4c7e8f46a926842a26f37650d38ac66e",
+  "superseded_on": "2026-12-04",
+  "decision": "review-25"
+ },
+ {
+  "name": "___-______-_________-____-________.pdf",
+  "sha256": "4a5d4238b091bef7266c3720118858798d4aeaa0d4d5966ee007ccac194f6c10",
+  "status": "superseded",
+  "origin": "browser-download-20261124T203542.507438760Z-31-___-______-_________-____-________.pdf",
+  "bytes": 1283012,
+  "superseded_by": "b387101ebbbf33ce34a0ea9b5f756ddb3f5ffd46728f1c4ae747b741949912ad",
+  "superseded_on": "2026-12-04",
+  "decision": "review-24"
+ },
+ {
+  "name": "tajwid-part-2.pdf",
+  "sha256": "5ec194a01ca138b0f4f7e3c227d81f41e31c40e473a49f29a58416024e4eceed",
+  "status": "saved",
+  "origin": "browser-download-20261128T163451.018181546Z-1-tajwid-part-2.pdf",
+  "bytes": 937371
+ },
+ {
+  "name": "التجويد-عربي-الجزء-الثاني.pdf",
+  "sha256": "52fda0dbb072e1be41e5f39a7baad92dc1be998486e688a64e522e54fb5b6c1e",
+  "status": "saved",
+  "origin": "browser-download-20261128T163532.011861669Z-2-_______-____-_____-______.pdf",
+  "bytes": 1219626
+ },
+ {
+  "name": "التجويد-عربي-إنجليزي-الجزء-الأول.pdf",
+  "sha256": "1246c6367fe5aed9b6046320984cb909ef70cd3d608c186b35c4263cd27be581",
+  "status": "saved",
+  "origin": "browser-download-20261128T163614.631118641Z-3-_______-____-________-_____-______.pdf",
+  "bytes": 2285014
+ },
+ {
+  "name": "التجويد-عربي-الجزء-الأول.pdf",
+  "sha256": "c535e8cd0a87ab9f235136a84e40114ff3195302b333972d3682aeafd04e6ca2",
+  "status": "saved",
+  "origin": "browser-download-20261128T163650.230898717Z-4-_______-____-_____-______.pdf",
+  "bytes": 1070420
+ },
+ {
+  "name": "tajwid-part-1.pdf",
+  "sha256": "9a3da6375b488a98e41fb29c68c052637a0a69bbe64e855a9d996701fd4f7be4",
+  "status": "saved",
+  "origin": "browser-download-20261128T163729.752961623Z-5-tajwid-part-1.pdf",
+  "bytes": 846702
+ },
+ {
+  "name": "التجويد-عربي-إنجليزي-الجزء-الثاني.pdf",
+  "sha256": "640ff8b52f2d8fa2b3e28c8fc594a137383f6a2308ca0b27c6d4cbc0af800ded",
+  "status": "saved",
+  "origin": "browser-download-20261128T163803.802615865Z-6-_______-____-________-_____-______.pdf",
+  "bytes": 2503566
+ },
+ {
+  "name": "قيادة-تلهم-المحاضرة-عربي-إنجليزي.pdf",
+  "sha256": "76b1b8f86ca3a5fd59f5b2b470a753bc95a0917befbbd9aa43fbb2a3cdc5e957",
+  "status": "saved",
+  "origin": "browser-download-20261128T163919.704368463Z-7-_____-____-________-____-________.pdf",
+  "bytes": 287469
+ },
+ {
+  "name": "leadership-that-inspires-complete.pdf",
+  "sha256": "85894e8987313e82f33c60d4441695584769f8d61aee093bf23623176e0e0d74",
+  "status": "saved",
+  "origin": "browser-download-20261128T164041.616745364Z-8-leadership-that-inspires-complete.pdf",
+  "bytes": 143686
+ },
+ {
+  "name": "Arabic.pdf",
+  "sha256": "eca492d8d13dea08aea3901ed5490625d8df1d20db6a1e8d0259aab33727bcac",
+  "status": "saved",
+  "origin": "browser-download-20261128T164119.186183469Z-9-Arabic.pdf",
+  "bytes": 107813
+ },
+ {
+  "name": "leadership-talk-english.pdf",
+  "sha256": "b99498e10accf2bd9d1e99f3f598c64f6435343986a74ec545a984579e5f9602",
+  "status": "saved",
+  "origin": "browser-download-20261128T164147.236796507Z-10-leadership-talk-english.pdf",
+  "bytes": 123825
+ },
+ {
+  "name": "العزم-والتوكل-عربي-إنجليزي.pdf",
+  "sha256": "56b8dc815d30da4add4cb9880eca3b520240fb27071465c071b6e8461209dba2",
+  "status": "saved",
+  "origin": "browser-download-20261128T164236.270737528Z-11-_____-_______-____-________.pdf",
+  "bytes": 629947
+ },
+ {
+  "name": "العزم-والتوكل-عربي.pdf",
+  "sha256": "4cb063d4b9524e311ce66e651059d136bafa7ceb943ae91c46e5108fb4e62fa0",
+  "status": "saved",
+  "origin": "browser-download-20261128T164332.609619468Z-12-_____-_______-____.pdf",
+  "bytes": 449436
+ },
+ {
+  "name": "resolve-and-reliance.pdf",
+  "sha256": "aa8a3dddf930de55aaa45d2066c3d2c65aae233e70cd77707e035b2fa73db371",
+  "status": "saved",
+  "origin": "browser-download-20261128T164411.377933925Z-13-resolve-and-reliance.pdf",
+  "bytes": 181556
+ },
+ {
+  "name": "معالم-على-طريق-التوفيق-عربي-إنجليزي.pdf",
+  "sha256": "a89d74547bba9dfa3cb831f4416add7daec7bb663c711bce88b6011e7403753d",
+  "status": "saved",
+  "origin": "browser-download-20261128T164511.336338160Z-14-_____-___-____-_______-____-________.pdf",
+  "bytes": 2948852
+ },
+ {
+  "name": "محمد-رسول-الله-نسبه-الشريف-وأجداده-عربي-إنجليزي.pdf",
+  "sha256": "dd9f81fc224f91539ff8f4c3d337ac636b51843416f6ea15dee5925055a1a537",
+  "status": "saved",
+  "origin": "browser-download-20261128T164556.236313122Z-15-____-____-____-____-______-________-____-________.pdf",
+  "bytes": 1491178
+ },
+ {
+  "name": "facilitating-memorizing-the-noble-quran-part-2.pdf",
+  "sha256": "cb4af3c0c759a5628ef1e205520aaf1e61c9604ad43ac8591ba57c7e7e7e1904",
+  "status": "saved",
+  "origin": "browser-download-20261129T164900.353654749Z-0-facilitating-memorizing-the-noble-quran-part-2.pdf",
+  "bytes": 693294
+ },
+ {
+  "name": "______-_____-___-_______-______-__-_______-________-____-________-_____-______.pdf",
+  "sha256": "58a1a8d00cce383b80a4e7a131b12440e7abf1e078b34c77d78ea008a2d0e2fe",
+  "status": "saved",
+  "origin": "browser-download-20261129T165259.360462993Z-1-______-_____-___-_______-______-__-_______-________-____-________-_____-______.pdf",
+  "bytes": 3665096
+ },
+ {
+  "name": "WhatsApp_Ptt_2026-11-28_at_10.04.22_AM.ogg",
+  "sha256": "c9d07715f06db407ffcd4b07234fd194929e5a557ce26cbbb4421e5695b0134d",
+  "status": "saved",
+  "origin": "browser-download-20261129T174020.705827363Z-2-WhatsApp_Ptt_2026-11-28_at_10.04.22_AM.ogg",
+  "bytes": 40385
+ },
+ {
+  "name": "______-_____-___-_______-______-__-_______-________-____-_____-______.pdf",
+  "sha256": "56e0f768edfc65b9139eeb66d5d769d44abb0017e65bf780060e5512420b810e",
+  "status": "saved",
+  "origin": "browser-download-20261129T183452.968891137Z-3-______-_____-___-_______-______-__-_______-________-____-_____-______.pdf",
+  "bytes": 1876612
+ },
+ {
+  "name": "facilitating-memorizing-the-noble-quran-part-1.pdf",
+  "sha256": "37f80ac66a8293a2a2d0f6a7b79e1160fb466e7ec9e4a769a0950bd9d4b710d7",
+  "status": "saved",
+  "origin": "browser-download-20261129T184135.565892302Z-4-facilitating-memorizing-the-noble-quran-part-1.pdf",
+  "bytes": 1597992
+ },
+ {
+  "name": "______-_____-___-_______-______-__-_______-________-____-________-_____-______-2.pdf",
+  "sha256": "29cd81771c90116d51240f29b0e7d90d9281ff2bcedd03ed8b84ecae2e94deb0",
+  "status": "saved",
+  "origin": "browser-download-20261129T184248.310401056Z-5-______-_____-___-_______-______-__-_______-________-____-________-_____-______.pdf",
+  "bytes": 1757805
+ },
+ {
+  "name": "______-_____-___-_______-______-__-_______-________-____-_____-______-2.pdf",
+  "sha256": "1c253c2cc572a587d33241bed8b6b5f97d3f39f27adc5972ee32335ab3e08408",
+  "status": "saved",
+  "origin": "browser-download-20261129T184521.717434165Z-6-______-_____-___-_______-______-__-_______-________-____-_____-______.pdf",
+  "bytes": 738489
+ },
+ {
+  "name": "______-___-___-_______-______-____-________.pdf",
+  "sha256": "b1dedd86fa99221b3b35e04abd892295e8f141e9bed73e553d4e851e25dbceba",
+  "status": "saved",
+  "origin": "browser-download-20261129T184615.002225693Z-7-______-___-___-_______-______-____-________.pdf",
+  "bytes": 1573055
+ },
+ {
+  "name": "______-___-___-_______-______-____.pdf",
+  "sha256": "ad937cf39beb9d14849a0738a6d40d50157e666cc55a60cbbdfd245e4b8d2585",
+  "status": "saved",
+  "origin": "browser-download-20261129T184655.325337170Z-8-______-___-___-_______-______-____.pdf",
+  "bytes": 712024
+ },
+ {
+  "name": "irab-of-some-surahs-of-the-noble-quran.pdf",
+  "sha256": "dcf52765b2862aa0b03586dcadef3c772ceec3d7cd57518dc69f8c2d376b356a",
+  "status": "saved",
+  "origin": "browser-download-20261129T184733.646056704Z-9-irab-of-some-surahs-of-the-noble-quran.pdf",
+  "bytes": 667829
+ },
+ {
+  "name": "______-____-______-____-________.pdf",
+  "sha256": "c539ea68d3940751d75258e808184724a7184b5e1da07646b7bc9adabfbb4659",
+  "status": "saved",
+  "origin": "browser-download-20261129T184809.326313044Z-10-______-____-______-____-________.pdf",
+  "bytes": 4734355
+ },
+ {
+  "name": "______-____-______-____.pdf",
+  "sha256": "6b39a9394f2257f3baf69faf31fbb48f4d4e8cb85fda758235a913ef2d93b089",
+  "status": "saved",
+  "origin": "browser-download-20261129T184918.617664378Z-11-______-____-______-____.pdf",
+  "bytes": 1706944
+ },
+ {
+  "name": "names-of-allah.pdf",
+  "sha256": "650b35cae11076c70baa6914230aad557ea8d843fcc6e28e92beb4e339f6e99a",
+  "status": "saved",
+  "origin": "browser-download-20261129T184957.677353071Z-12-names-of-allah.pdf",
+  "bytes": 1587541
+ },
+ {
+  "name": "______-____-______-_____-______-____-________.pdf",
+  "sha256": "77c44d2282ef027d12c549e9dfb8b7f1c817091bd9b54facd393629035da2570",
+  "status": "saved",
+  "origin": "browser-download-20261129T185023.857476104Z-13-______-____-______-_____-______-____-________.pdf",
+  "bytes": 6079410
+ },
+ {
+  "name": "______-____-______-_____-______-____.pdf",
+  "sha256": "4b38bdd004becc2ac4ae4dfe313a4755176787b79ae1ac3ea1ccdcdc59a7e05d",
+  "status": "saved",
+  "origin": "browser-download-20261129T185114.569929634Z-15-______-____-______-_____-______-____.pdf",
+  "bytes": 2284731
+ },
+ {
+  "name": "names-of-allah-part-2.pdf",
+  "sha256": "b32ffd0ffc7db8d67976b9653a3ff14985867fbf16ec3054ab21d9e96828a691",
+  "status": "saved",
+  "origin": "browser-download-20261129T185321.651816707Z-17-names-of-allah-part-2.pdf",
+  "bytes": 2101003
+ },
+ {
+  "name": "______-____-________-2.pdf",
+  "sha256": "8b8635af77ad1ca8df352934c9994cbd976797fffd0187493790dda9066a8acf",
+  "status": "saved",
+  "origin": "browser-download-20261129T185351.637785500Z-18-______-____-________.pdf",
+  "bytes": 1538140
+ },
+ {
+  "name": "______-____.pdf",
+  "sha256": "7068e9df1b6fe832103d2ea83fe66b37d5a644d0d68d01000e39d1e3de9bc1aa",
+  "status": "saved",
+  "origin": "browser-download-20261129T185422.582884030Z-19-______-____.pdf",
+  "bytes": 410932
+ },
+ {
+  "name": "dua-supplication.pdf",
+  "sha256": "f0cfe7f15e87ed0a8578541771f279665b20b89ac77b91d40ad08b6f43b3e552",
+  "status": "saved",
+  "origin": "browser-download-20261129T185459.488265167Z-20-dua-supplication.pdf",
+  "bytes": 361888
+ },
+ {
+  "name": "_____-_____-_______-_______-____-________.pdf",
+  "sha256": "1ee2d6f9fd11a1e836d37df0bc736675687e51bfa0c27040f95733768c7d0970",
+  "status": "saved",
+  "origin": "browser-download-20261129T185523.701801115Z-21-_____-_____-_______-_______-____-________.pdf",
+  "bytes": 1174809
+ },
+ {
+  "name": "_____-_____-_______-_______-____.pdf",
+  "sha256": "bfda53aa9ea879c0c517dd5da87565c0be306cbf9bbcaaa5126436eaf875e7ca",
+  "status": "saved",
+  "origin": "browser-download-20261129T185605.865262443Z-22-_____-_____-_______-_______-____.pdf",
+  "bytes": 423920
+ },
+ {
+  "name": "landmarks-of-the-noble-prophetic-sunna.pdf",
+  "sha256": "38860604d1e7e3cfc0fe6bc05f5e7a9b90fd152218cd120c8b76aa4b9479f523",
+  "status": "saved",
+  "origin": "browser-download-20261129T185637.750053905Z-23-landmarks-of-the-noble-prophetic-sunna.pdf",
+  "bytes": 340100
+ },
+ {
+  "name": "___-________-_________-____-________.pdf",
+  "sha256": "4eea224e293b0141cf662ad4a9431beb457f341add2a1df4a8afe5f6b5f31d20",
+  "status": "saved",
+  "origin": "browser-download-20261129T185703.934914564Z-24-___-________-_________-____-________.pdf",
+  "bytes": 2213379
+ },
+ {
+  "name": "___-________-_________-____.pdf",
+  "sha256": "a5d6ca88e96bc55e0c388ee528af6974a8ecf0c7ee715ab822b556ef715c269c",
+  "status": "saved",
+  "origin": "browser-download-20261129T185730.540582552Z-25-___-________-_________-____.pdf",
+  "bytes": 986028
+ },
+ {
+  "name": "commentary-al-bayquniyya.pdf",
+  "sha256": "658c8cec7833270b94b2b920c129ac43195e36a14294ef3398771c7c580038af",
+  "status": "saved",
+  "origin": "browser-download-20261129T185759.362740887Z-26-commentary-al-bayquniyya.pdf",
+  "bytes": 740119
+ },
+ {
+  "name": "____-__-____-_______-____-________-2.pdf",
+  "sha256": "ead9cfadfb9a791275daf9f458492227c8e631038b358eb2201835c9a9fbf23d",
+  "status": "saved",
+  "origin": "browser-download-20261129T185826.714343681Z-27-____-__-____-_______-____-________.pdf",
+  "bytes": 2385983
+ },
+ {
+  "name": "____-__-____-_______-____.pdf",
+  "sha256": "59cd843b27981402bf3e6dd97e863dbf35a9a57f4542af221a563076310efb1c",
+  "status": "saved",
+  "origin": "browser-download-20261129T185858.310552241Z-28-____-__-____-_______-____.pdf",
+  "bytes": 1003900
+ },
+ {
+  "name": "____-__-____-_______-________.pdf",
+  "sha256": "0490c615c2c383d4e3c02bf7777323020a8ffea57e71a09e24d2c15e3d4c8ecd",
+  "status": "saved",
+  "origin": "browser-download-20261129T191854.097866302Z-0-____-__-____-_______-________.pdf",
+  "bytes": 1171743
+ },
+ {
+  "name": "___-___-______-____-____-_-_____-______-____-________.pdf",
+  "sha256": "277edfbbb3c4a8d37af38dbc6c44c392af9c9a71c909dfe69a2ee9ae26d5ad65",
+  "status": "saved",
+  "origin": "browser-download-20261129T191933.897182726Z-1-___-___-______-____-____-_-_____-______-____-________.pdf",
+  "bytes": 2260777
+ },
+ {
+  "name": "___-___-______-____-____-_-_____-______-____.pdf",
+  "sha256": "bfd9d569abba51b8604b7e9241698021af3330f33c0c5b24d854026cc7052bb1",
+  "status": "saved",
+  "origin": "browser-download-20261129T192011.608976853Z-2-___-___-______-____-____-_-_____-______-____.pdf",
+  "bytes": 988090
+ },
+ {
+  "name": "commentary-how-the-prophet-treated-them-part-1.pdf",
+  "sha256": "947907254cc8cf2d9af8c91d2dc764698844380a5f2d95e98092962d83f5f4bf",
+  "status": "saved",
+  "origin": "browser-download-20261129T192041.421875639Z-3-commentary-how-the-prophet-treated-them-part-1.pdf",
+  "bytes": 775772
+ },
+ {
+  "name": "___-___-______-____-____-_-_____-______-____-________-2.pdf",
+  "sha256": "059c54cd5ed210e4338c1522545df122ed1e0ab785f8ffff7391b6834ed9e181",
+  "status": "saved",
+  "origin": "browser-download-20261129T192124.318557606Z-4-___-___-______-____-____-_-_____-______-____-________.pdf",
+  "bytes": 3828676
+ },
+ {
+  "name": "___-___-______-____-____-_-_____-______-____-2.pdf",
+  "sha256": "da330e2f0fdfad2f8f426ae4580e285a4227ba2488f316e4e3cce38f0d115d57",
+  "status": "saved",
+  "origin": "browser-download-20261129T192155.736191407Z-5-___-___-______-____-____-_-_____-______-____.pdf",
+  "bytes": 1828122
+ },
+ {
+  "name": "commentary-how-the-prophet-treated-them-part-2.pdf",
+  "sha256": "03372733bb3e13cc47fa9572e925a5d03886793c4e152d22746ee4cb5912e78f",
+  "status": "saved",
+  "origin": "browser-download-20261129T192224.402146079Z-6-commentary-how-the-prophet-treated-them-part-2.pdf",
+  "bytes": 1470038
+ },
+ {
+  "name": "___-______-_____-_________-____-________-_____-______.pdf",
+  "sha256": "b3d8eb32d2d6017b05d1f4a4918dc7d15c5f6526ef9b661e35fb79fe48b675d1",
+  "status": "saved",
+  "origin": "browser-download-20261129T192308.718123530Z-7-___-______-_____-_________-____-________-_____-______.pdf",
+  "bytes": 2346171
+ },
+ {
+  "name": "___-______-_____-_________-____-_____-______.pdf",
+  "sha256": "0ee20261f8c230dea38bc3423b1c5c10e05d653b831ec9d4876834685d88931f",
+  "status": "saved",
+  "origin": "browser-download-20261129T192340.099876809Z-8-___-______-_____-_________-____-_____-______.pdf",
+  "bytes": 1039296
+ },
+ {
+  "name": "commentary-mawsuat-al-fiqh-al-islami-part-1.pdf",
+  "sha256": "af7a6b3f01e13ea44d3bc92f3cc21e6eef8fef4d17bfdb600c0ec7ed32089349",
+  "status": "saved",
+  "origin": "browser-download-20261129T192421.448440480Z-9-commentary-mawsuat-al-fiqh-al-islami-part-1.pdf",
+  "bytes": 832482
+ },
+ {
+  "name": "___-______-_____-_________-____-________-_____-______-2.pdf",
+  "sha256": "9e43e24ef3f7d71b862d68fbba0e16777704941d4d4e4d06bd434095babcc3db",
+  "status": "saved",
+  "origin": "browser-download-20261129T192451.711787523Z-10-___-______-_____-_________-____-________-_____-______.pdf",
+  "bytes": 2405528
+ },
+ {
+  "name": "___-______-_____-_________-____-_____-______-2.pdf",
+  "sha256": "d318ca79537065d4bf41ade14388a9971fb64c94b703191cd7b7bc4c69d3adb8",
+  "status": "saved",
+  "origin": "browser-download-20261129T192523.401914197Z-11-___-______-_____-_________-____-_____-______.pdf",
+  "bytes": 1061645
+ },
+ {
+  "name": "commentary-mawsuat-al-fiqh-al-islami-part-2.pdf",
+  "sha256": "d7fcd6298624f70c79b9e8d3b04db21e9c26e0633ed6929709c79ba7ab28862b",
+  "status": "saved",
+  "origin": "browser-download-20261129T192603.891255259Z-12-commentary-mawsuat-al-fiqh-al-islami-part-2.pdf",
+  "bytes": 877767
+ },
+ {
+  "name": "___-____-_____-____-________.pdf",
+  "sha256": "89e30d648332bbd0261ecaebef0e773de8fb2e8d8aa2c1181bda41736b3c224c",
+  "status": "saved",
+  "origin": "browser-download-20261129T192634.298666695Z-13-___-____-_____-____-________.pdf",
+  "bytes": 1461267
+ },
+ {
+  "name": "___-____-_____.pdf",
+  "sha256": "3d9187beb211ded4d5b46677a5c9ec3c087ea4ae70122ed5dab1b36f61abff01",
+  "status": "superseded",
+  "origin": "browser-download-20261129T192718.090741667Z-14-___-____-_____.pdf",
+  "bytes": 633562,
+  "superseded_by": "b7cc56a93631c21bf3adf963bb257979ba65faa1a87b1672829b5bfe79f6b276",
+  "superseded_on": "2026-12-04",
+  "decision": "review-08"
+ },
+ {
+  "name": "___-____-_____-____-2.pdf",
+  "sha256": "b7cc56a93631c21bf3adf963bb257979ba65faa1a87b1672829b5bfe79f6b276",
+  "status": "saved",
+  "origin": "browser-download-20261129T192747.716158452Z-15-___-____-_____-____.pdf",
+  "bytes": 633563
+ },
+ {
+  "name": "friday-sermons-beginning-of-the-year.pdf",
+  "sha256": "4418de948a6c423f531829b742ea8806706a04cc1737dcea9e9da299c2c89eb8",
+  "status": "saved",
+  "origin": "browser-download-20261129T192830.519915496Z-16-friday-sermons-beginning-of-the-year.pdf",
+  "bytes": 829342
+ },
+ {
+  "name": "___-________-____-________.pdf",
+  "sha256": "7b05141bb4807056a64060911a8fb99ce06985fbcec7b080e33f00b25aacbf16",
+  "status": "saved",
+  "origin": "browser-download-20261129T192900.489755023Z-17-___-________-____-________.pdf",
+  "bytes": 2726410
+ },
+ {
+  "name": "___-________.pdf",
+  "sha256": "636ec24d845fa737003e55278a296ef07ff3a345f94c3b7d732a65b703f477ac",
+  "status": "superseded",
+  "origin": "browser-download-20261129T192930.998910738Z-18-___-________.pdf",
+  "bytes": 1478549,
+  "superseded_by": "6b73a10005fef651950c4be2ae8160e6019a5d961e4e1e1935617c10bb4668a1",
+  "superseded_on": "2026-12-04",
+  "decision": "review-09"
+ },
+ {
+  "name": "___-________-____-4.pdf",
+  "sha256": "6b73a10005fef651950c4be2ae8160e6019a5d961e4e1e1935617c10bb4668a1",
+  "status": "saved",
+  "origin": "browser-download-20261129T193012.391090635Z-19-___-________-____.pdf",
+  "bytes": 1478550
+ },
+ {
+  "name": "friday-sermons-faith.pdf",
+  "sha256": "347f15a448e0005b405b62498b8aacf8ba5e4c30ac1b1baf0598ee566a03aebf",
+  "status": "saved",
+  "origin": "browser-download-20261129T193041.494906871Z-20-friday-sermons-faith.pdf",
+  "bytes": 1247422
+ },
+ {
+  "name": "___-________-____-________-2.pdf",
+  "sha256": "81768565684995bb675e739ec54972cee095b532149c1e7655252f96e7c6f3e0",
+  "status": "saved",
+  "origin": "browser-download-20261129T193111.107188702Z-21-___-________-____-________.pdf",
+  "bytes": 1973663
+ },
+ {
+  "name": "___-________-2.pdf",
+  "sha256": "ba980adf0eca578b4017f05db7f8575f231669666c9e4c8f9104fe42174acaa9",
+  "status": "superseded",
+  "origin": "browser-download-20261129T193153.807947347Z-22-___-________.pdf",
+  "bytes": 950799,
+  "superseded_by": "5fd5fd20218bdbd1cae5434cbc55810aac032edc46fe8a53b966a68a3448d56c",
+  "superseded_on": "2026-12-04",
+  "decision": "review-10"
+ },
+ {
+  "name": "___-________-____-5.pdf",
+  "sha256": "5fd5fd20218bdbd1cae5434cbc55810aac032edc46fe8a53b966a68a3448d56c",
+  "status": "saved",
+  "origin": "browser-download-20261129T193237.797859328Z-23-___-________-____.pdf",
+  "bytes": 950800
+ },
+ {
+  "name": "friday-sermons-worship.pdf",
+  "sha256": "e7853995932dfdfbb6e54c316c1d5d3af2e7c4dd7dcaa42f194669aa8352bab0",
+  "status": "saved",
+  "origin": "browser-download-20261129T193321.597769162Z-24-friday-sermons-worship.pdf",
+  "bytes": 1025728
+ },
+ {
+  "name": "___-________-____-________-3.pdf",
+  "sha256": "3c10e41cd7c87b0f249702474d8a9361c5e5f4532878b58b50db459822ffe1b8",
+  "status": "saved",
+  "origin": "browser-download-20261129T193400.519141600Z-25-___-________-____-________.pdf",
+  "bytes": 3210353
+ },
+ {
+  "name": "___-________-3.pdf",
+  "sha256": "30cc14099c026541bfa36a0e7c04e4c221f26d461373c1d36ff0ba6030fae2dd",
+  "status": "saved",
+  "origin": "browser-download-20261129T193447.300687548Z-26-___-________.pdf",
+  "bytes": 1957911
+ },
+ {
+  "name": "friday-sermons-manners.pdf",
+  "sha256": "5dfafc342df0471be9e2445a0634ba7b4df0e7c40b39d81f8bb9b8cf12a4f122",
+  "status": "saved",
+  "origin": "browser-download-20261129T193609.221501093Z-28-friday-sermons-manners.pdf",
+  "bytes": 1251773
+ },
+ {
+  "name": "___-_____-______-____-________-2.pdf",
+  "sha256": "442fd3edc19c87ced4b5e6e11f4bc24986d05e03a509e76440819ae18ebc890c",
+  "status": "saved",
+  "origin": "browser-download-20261129T193655.514185306Z-29-___-_____-______-____-________.pdf",
+  "bytes": 2504945
+ },
+ {
+  "name": "___-_____-______.pdf",
+  "sha256": "6cc94c44be748ebbf510c2b5b0f018d81cdfc7b8a3c32260176df87c7a615f40",
+  "status": "superseded",
+  "origin": "browser-download-20261129T193734.714178801Z-30-___-_____-______.pdf",
+  "bytes": 1326664,
+  "superseded_by": "e041c0bcd2f1c4473cc995c2cebaa2ff1014d885e606ebec366eb5ec4d6422ce",
+  "superseded_on": "2026-12-04",
+  "decision": "review-12"
+ },
+ {
+  "name": "___-_____-______-____-3.pdf",
+  "sha256": "e041c0bcd2f1c4473cc995c2cebaa2ff1014d885e606ebec366eb5ec4d6422ce",
+  "status": "saved",
+  "origin": "browser-download-20261129T193821.001375359Z-31-___-_____-______-____.pdf",
+  "bytes": 1326665
+ },
+ {
+  "name": "friday-sermons-purification-of-the-soul.pdf",
+  "sha256": "7c549728c22f72fa451c11878c811b27cb43fbc754b6d0bad8beeaa9b7fc0e72",
+  "status": "saved",
+  "origin": "browser-download-20261129T193901.113041397Z-32-friday-sermons-purification-of-the-soul.pdf",
+  "bytes": 1179242
+ },
+ {
+  "name": "___-_______-________-____-________-2.pdf",
+  "sha256": "c4b063251c137b0a7846bc2d7cee7ea96fa44bb6455cdf03d752fe91931a28b8",
+  "status": "saved",
+  "origin": "browser-download-20261129T193944.296160504Z-33-___-_______-________-____-________.pdf",
+  "bytes": 1657235
+ },
+ {
+  "name": "___-_______-________.pdf",
+  "sha256": "f741441ef916c57ed3a1f6105bc0a442601f94362c46f46035a99a33dfc61c0c",
+  "status": "superseded",
+  "origin": "browser-download-20261129T194034.593365713Z-34-___-_______-________.pdf",
+  "bytes": 781871,
+  "superseded_by": "54f9f5bd1a8fd99d140bd19486fc5c3ba49c1a7032d8f7b5e7cd546eb70c1b5a",
+  "superseded_on": "2026-12-04",
+  "decision": "review-13"
+ },
+ {
+  "name": "___-_______-________-____-2.pdf",
+  "sha256": "54f9f5bd1a8fd99d140bd19486fc5c3ba49c1a7032d8f7b5e7cd546eb70c1b5a",
+  "status": "saved",
+  "origin": "browser-download-20261129T194118.510065254Z-35-___-_______-________-____.pdf",
+  "bytes": 781872
+ },
+ {
+  "name": "friday-sermons-family-and-upbringing.pdf",
+  "sha256": "7c9ecfa1aaadfa3cc1259c87b2963ec95909c39c741caaecb66dd0fe6eb50509",
+  "status": "saved",
+  "origin": "browser-download-20261129T194203.698814349Z-36-friday-sermons-family-and-upbringing.pdf",
+  "bytes": 876655
+ },
+ {
+  "name": "___-_________-____-________-2.pdf",
+  "sha256": "9e337ba30335a933bfc4f9e1533be7c1bc00b068e9a065dbfc9776b5ad3d8d21",
+  "status": "saved",
+  "origin": "browser-download-20261129T194241.813057609Z-37-___-_________-____-________.pdf",
+  "bytes": 1701125
+ },
+ {
+  "name": "___-_________.pdf",
+  "sha256": "9cdf3832f1dcf52d447874d0108857c0631d0c7f750f01b6c01535b83d196d0c",
+  "status": "superseded",
+  "origin": "browser-download-20261129T194328.036939721Z-38-___-_________.pdf",
+  "bytes": 793159,
+  "superseded_by": "628ce4d4779939b0723c0db04de73948343e44945387b0af3676f98bd5489698",
+  "superseded_on": "2026-12-04",
+  "decision": "review-14"
+ },
+ {
+  "name": "___-_________-____-2.pdf",
+  "sha256": "628ce4d4779939b0723c0db04de73948343e44945387b0af3676f98bd5489698",
+  "status": "saved",
+  "origin": "browser-download-20261129T194407.198084876Z-39-___-_________-____.pdf",
+  "bytes": 793160
+ },
+ {
+  "name": "friday-sermons-the-prophets.pdf",
+  "sha256": "9472abb1e89e2655af831c201531c57590881ab25443ec10cb170088f6cbbbec",
+  "status": "saved",
+  "origin": "browser-download-20261129T194451.136993310Z-40-friday-sermons-the-prophets.pdf",
+  "bytes": 909436
+ },
+ {
+  "name": "___-______-_______-____-________-2.pdf",
+  "sha256": "40b5e447e3f138626a107199ed5c956507fd7162791171332593de90f87872b4",
+  "status": "saved",
+  "origin": "browser-download-20261129T194529.202524367Z-41-___-______-_______-____-________.pdf",
+  "bytes": 2572403
+ },
+ {
+  "name": "___-______-_______.pdf",
+  "sha256": "0900695c869ba94df4000e1f22e36429e7879a552a60e5b21c0341145a2cfe29",
+  "status": "superseded",
+  "origin": "browser-download-20261129T194609.300509302Z-42-___-______-_______.pdf",
+  "bytes": 1421787,
+  "superseded_by": "9a7ef2c6a8c2a3b2857b167f0dc25489bed95bb26dcbc1751e360d7d2228c2ba",
+  "superseded_on": "2026-12-04",
+  "decision": "review-15"
+ },
+ {
+  "name": "___-______-_______-____-2.pdf",
+  "sha256": "9a7ef2c6a8c2a3b2857b167f0dc25489bed95bb26dcbc1751e360d7d2228c2ba",
+  "status": "saved",
+  "origin": "browser-download-20261129T194646.429964794Z-43-___-______-_______-____.pdf",
+  "bytes": 1421788
+ },
+ {
+  "name": "friday-sermons-the-prophets-biography.pdf",
+  "sha256": "aac6d94eaa652e062e36210f4f45d996f9f7e77cf8334d6302c59328046f4032",
+  "status": "saved",
+  "origin": "browser-download-20261129T194729.900482813Z-44-friday-sermons-the-prophets-biography.pdf",
+  "bytes": 1150317
+ },
+ {
+  "name": "___-_______-____-________-2.pdf",
+  "sha256": "126e4f232625d3d91b46d5459e57192654c3f50836e0db9dc870956ba5d27595",
+  "status": "saved",
+  "origin": "browser-download-20261129T194843.608473538Z-45-___-_______-____-________.pdf",
+  "bytes": 1322096
+ },
+ {
+  "name": "___-_______.pdf",
+  "sha256": "50dee0cbc44cd4a89553db5ac87e9df1cda22e30b2fbc64ac6e2d88795ba9272",
+  "status": "superseded",
+  "origin": "browser-download-20261129T194919.717895131Z-46-___-_______.pdf",
+  "bytes": 510208,
+  "superseded_by": "6a75b757b193528ead53131d4724191073311e98052af156336219eec6da1748",
+  "superseded_on": "2026-12-04",
+  "decision": "review-16"
+ },
+ {
+  "name": "___-_______-____-2.pdf",
+  "sha256": "6a75b757b193528ead53131d4724191073311e98052af156336219eec6da1748",
+  "status": "saved",
+  "origin": "browser-download-20261129T195011.092591328Z-47-___-_______-____.pdf",
+  "bytes": 510209
+ },
+ {
+  "name": "friday-sermons-the-companions.pdf",
+  "sha256": "609830dd7db14ddc4985d0477501770d71e854be457fe678f50786527a5e4e80",
+  "status": "saved",
+  "origin": "browser-download-20261129T195046.902111212Z-48-friday-sermons-the-companions.pdf",
+  "bytes": 813246
+ },
+ {
+  "name": "___-______-____-________-2.pdf",
+  "sha256": "4d6a7185aeedd36033c3c7f6d20faea79d0b5e55aacc8a9877c20a96141af441",
+  "status": "saved",
+  "origin": "browser-download-20261129T195132.398368105Z-49-___-______-____-________.pdf",
+  "bytes": 1446493
+ },
+ {
+  "name": "___-______.pdf",
+  "sha256": "7f43772dfe9eeffba9b0eb0e2dd004556d3721d6c7d8c1ec6e4ee759521e4a74",
+  "status": "superseded",
+  "origin": "browser-download-20261129T195209.689426925Z-50-___-______.pdf",
+  "bytes": 643406,
+  "superseded_by": "1df73697420f33e8935556341e5dbbced638dc2fe1de0cdea3996545b13c9b05",
+  "superseded_on": "2026-12-04",
+  "decision": "review-17"
+ },
+ {
+  "name": "___-______-____-2.pdf",
+  "sha256": "1df73697420f33e8935556341e5dbbced638dc2fe1de0cdea3996545b13c9b05",
+  "status": "saved",
+  "origin": "browser-download-20261129T195259.093123022Z-51-___-______-____.pdf",
+  "bytes": 643407
+ },
+ {
+  "name": "friday-sermons-the-hijra.pdf",
+  "sha256": "199705351ad6d13ceff9cd56521e4310651b8e3d819a09652b2de9e5b27c9cd3",
+  "status": "saved",
+  "origin": "browser-download-20261129T195336.405642033Z-52-friday-sermons-the-hijra.pdf",
+  "bytes": 804505
+ },
+ {
+  "name": "___-____-____-________.pdf",
+  "sha256": "d85a4beccbc6e68fc971bc15fefc831bac095ba9757c8d000e3cb390fb95fe39",
+  "status": "saved",
+  "origin": "browser-download-20261129T195421.505594663Z-53-___-____-____-________.pdf",
+  "bytes": 1844429
+ },
+ {
+  "name": "___-____.pdf",
+  "sha256": "2babda393209d335a48ad1beeaffe1f74d7138d1dcb4d8e2603fae88669fa2b2",
+  "status": "superseded",
+  "origin": "browser-download-20261129T195501.191862215Z-54-___-____.pdf",
+  "bytes": 912838,
+  "superseded_by": "44a81aa43b3f26467732b12565129464ea132734ff216a7903a21d8fd3451c3f",
+  "superseded_on": "2026-12-04",
+  "decision": "review-18"
+ },
+ {
+  "name": "___-____-____-2.pdf",
+  "sha256": "44a81aa43b3f26467732b12565129464ea132734ff216a7903a21d8fd3451c3f",
+  "status": "saved",
+  "origin": "browser-download-20261129T195551.088217529Z-55-___-____-____.pdf",
+  "bytes": 912839
+ },
+ {
+  "name": "friday-sermons-hajj.pdf",
+  "sha256": "d5925cdc8303ff915b068a353b3d7f796c183e23b0e2f170ed7e095ac0bca7f5",
+  "status": "saved",
+  "origin": "browser-download-20261129T195630.690471313Z-56-friday-sermons-hajj.pdf",
+  "bytes": 933094
+ },
+ {
+  "name": "___-___-____-________.pdf",
+  "sha256": "a7634588da7406e674fa784c4f6be182cad0d2921f47ee2ec732d7218bd06d06",
+  "status": "saved",
+  "origin": "browser-download-20261129T195709.203475898Z-57-___-___-____-________.pdf",
+  "bytes": 1101875
+ },
+ {
+  "name": "___-___.pdf",
+  "sha256": "4513560dd95a8e5cc4e824d3b113536f8d481de97c649b9116d4517378c7daec",
+  "status": "superseded",
+  "origin": "browser-download-20261129T195758.191681729Z-58-___-___.pdf",
+  "bytes": 374893,
+  "superseded_by": "8009737a503f84a81d0094296843e28fd685170c9350b0c558e921d97517f047",
+  "superseded_on": "2026-12-04",
+  "decision": "review-19"
+ },
+ {
+  "name": "___-___-____-2.pdf",
+  "sha256": "8009737a503f84a81d0094296843e28fd685170c9350b0c558e921d97517f047",
+  "status": "saved",
+  "origin": "browser-download-20261129T195840.390917314Z-59-___-___-____.pdf",
+  "bytes": 374894
+ },
+ {
+  "name": "friday-sermons-rajab.pdf",
+  "sha256": "1026f9b6f4a99aa1c90f201406df8f5fb2643e690f05160f514c2a600a473f47",
+  "status": "saved",
+  "origin": "browser-download-20261129T195927.224335380Z-60-friday-sermons-rajab.pdf",
+  "bytes": 728159
+ },
+ {
+  "name": "___-_____-____-________.pdf",
+  "sha256": "e3f9cf3a3e001b41e9010afac1d12d33bfb232bcefc155cd796ee996b8323b2a",
+  "status": "saved",
+  "origin": "browser-download-20261129T200010.097473803Z-61-___-_____-____-________.pdf",
+  "bytes": 3962906
+ },
+ {
+  "name": "___-_____.pdf",
+  "sha256": "3f67b4f0d3a15d4401881aa8e49d0c78e7aa46fc496767f5bcc15fbd8780a821",
+  "status": "saved",
+  "origin": "browser-download-20261129T200049.417620797Z-62-___-_____.pdf",
+  "bytes": 2262155
+ },
+ {
+  "name": "friday-sermons-shaban.pdf",
+  "sha256": "de2a0d91efdfa9f5168edf6c973f7901bada66181cd361b6073fbc73f42ad170",
+  "status": "saved",
+  "origin": "browser-download-20261129T200128.788715984Z-63-friday-sermons-shaban.pdf",
+  "bytes": 1696024
+ },
+ {
+  "name": "___-_____-____-________-2.pdf",
+  "sha256": "e96147aea12cc41a2cff6241585073659e758bbdc40e280e054533d546cb8395",
+  "status": "saved",
+  "origin": "browser-download-20261129T200457.798401631Z-64-___-_____-____-________.pdf",
+  "bytes": 3179514
+ },
+ {
+  "name": "___-_____-2.pdf",
+  "sha256": "1f1f6c5c3bca2ef871f20780d41756faf9068f0b5144533e577b2c3b15bcec2d",
+  "status": "superseded",
+  "origin": "browser-download-20261129T200522.820136564Z-65-___-_____.pdf",
+  "bytes": 1750773,
+  "superseded_by": "2c5c3ae4e54ae9cf4f36e4b8ca10dfed850ae7f71ab28508bf6f864acb3516e9",
+  "superseded_on": "2026-12-04",
+  "decision": "review-21"
+ },
+ {
+  "name": "___-_____-____-3.pdf",
+  "sha256": "2c5c3ae4e54ae9cf4f36e4b8ca10dfed850ae7f71ab28508bf6f864acb3516e9",
+  "status": "saved",
+  "origin": "browser-download-20261129T200632.824030596Z-66-___-_____-____.pdf",
+  "bytes": 1750774
+ },
+ {
+  "name": "friday-sermons-ramadan.pdf",
+  "sha256": "4f1dec902c4f12e1030baee8a42c9b203785affa8e714109751af158f6246bc6",
+  "status": "saved",
+  "origin": "browser-download-20261129T200700.115128722Z-67-friday-sermons-ramadan.pdf",
+  "bytes": 1428229
+ },
+ {
+  "name": "____-______-MAS-LA-____.pdf",
+  "sha256": "fc68ab62536fb577286ee982f3e3b44d8cf6cf07f4fa601d8c2b5e83a790dada",
+  "status": "saved",
+  "origin": "browser-download-20261129T200726.027074696Z-68-____-______-MAS-LA-____.pdf",
+  "bytes": 731138
+ },
+ {
+  "name": "lessons-of-the-mas-la-convention-english.pdf",
+  "sha256": "086eb061bf372e137f1db476f243b9c7320bfc3c75d5017ffb2343463cf19d2a",
+  "status": "saved",
+  "origin": "browser-download-20261129T200757.297471509Z-69-lessons-of-the-mas-la-convention-english.pdf",
+  "bytes": 686350
+ },
+ {
+  "name": "___-_____-________-____-________.pdf",
+  "sha256": "1160adbb4ba4cf8d90d3a1b58fbc32c35e1585aeb1de250eaf56d6ce495abe2e",
+  "status": "saved",
+  "origin": "browser-download-20261129T200823.694795266Z-70-___-_____-________-____-________.pdf",
+  "bytes": 2272066
+ },
+ {
+  "name": "___-_____-________.pdf",
+  "sha256": "7dc83d31ce9ac1799d02c8594f699b2806464ab35c8ed21009151c58c5a47cd3",
+  "status": "saved",
+  "origin": "browser-download-20261129T200856.296841022Z-71-___-_____-________.pdf",
+  "bytes": 1149409
+ },
+ {
+  "name": "___-_____-________-____-2.pdf",
+  "sha256": "c392caf5472f04945e8f25e174a863ab12dc0d4584c11a0474d04fe6a9b2796a",
+  "status": "saved",
+  "origin": "browser-download-20261129T201001.121194698Z-73-___-_____-________-____.pdf",
+  "bytes": 1149409
+ },
+ {
+  "name": "friday-sermons-death-and-the-hereafter.pdf",
+  "sha256": "cdce7d6f64be711e0e375ddc8bd3f10f0c01c06ee743b4eb946974fff476fa0f",
+  "status": "saved",
+  "origin": "browser-download-20261129T201028.106485055Z-74-friday-sermons-death-and-the-hereafter.pdf",
+  "bytes": 1123686
+ },
+ {
+  "name": "___-______-_________-____-________-2.pdf",
+  "sha256": "b387101ebbbf33ce34a0ea9b5f756ddb3f5ffd46728f1c4ae747b741949912ad",
+  "status": "saved",
+  "origin": "browser-download-20261129T201052.705947688Z-75-___-______-_________-____-________.pdf",
+  "bytes": 1361553
+ },
+ {
+  "name": "___-______-_________.pdf",
+  "sha256": "5c179514dbc545c9e6fa1237d9bf6d455b05cafd41288727aa624c17a48fe88d",
+  "status": "superseded",
+  "origin": "browser-download-20261129T201119.218933002Z-76-___-______-_________.pdf",
+  "bytes": 572838,
+  "superseded_by": "174df05ecba692391fe92771cf77858900dc0818dcbc09d1b3d20982d08f3379",
+  "superseded_on": "2026-12-04",
+  "decision": "review-24"
+ },
+ {
+  "name": "___-______-_________-____-2.pdf",
+  "sha256": "174df05ecba692391fe92771cf77858900dc0818dcbc09d1b3d20982d08f3379",
+  "status": "saved",
+  "origin": "browser-download-20261129T201145.677118509Z-77-___-______-_________-____.pdf",
+  "bytes": 572838
+ },
+ {
+  "name": "friday-sermons-dawah-and-reform.pdf",
+  "sha256": "1836d37bf20ea7aa5ff4babf9dd3fa9febd679100dd896b56bac7e6992ff770a",
+  "status": "saved",
+  "origin": "browser-download-20261129T201227.116165033Z-78-friday-sermons-dawah-and-reform.pdf",
+  "bytes": 790336
+ },
+ {
+  "name": "___-_____-______-____-________-3.pdf",
+  "sha256": "b769783a656c77653f53524447ffda4f4c7e8f46a926842a26f37650d38ac66e",
+  "status": "saved",
+  "origin": "browser-download-20261129T201251.910101906Z-79-___-_____-______-____-________.pdf",
+  "bytes": 4104298
+ },
+ {
+  "name": "___-_____-______-2.pdf",
+  "sha256": "6ccd45af526e8889df2d2e136aa59fa5d582a47de197e49c81dfbd47738915b2",
+  "status": "saved",
+  "origin": "browser-download-20261129T201316.806152753Z-80-___-_____-______.pdf",
+  "bytes": 2372594
+ },
+ {
+  "name": "___-_____-______-____-4.pdf",
+  "sha256": "e780eec450889f86e8be8aa50f375cd0a2c6e9fef4af39f7fe68203ebbf93c68",
+  "status": "saved",
+  "origin": "browser-download-20261129T201456.908407359Z-83-___-_____-______-____.pdf",
+  "bytes": 2372594
+ },
+ {
+  "name": "friday-sermons-issues-of-the-ummah.pdf",
+  "sha256": "994f6399e3542881a83f8a17a10a6d84b5a46232feddca5c6d516722b1b4e216",
+  "status": "saved",
+  "origin": "browser-download-20261129T201556.736226252Z-85-friday-sermons-issues-of-the-ummah.pdf",
+  "bytes": 1731250
+ },
+ {
+  "name": "___-_______-_______-__-_____-____-________-2.pdf",
+  "sha256": "41dc59b499b8883bd8f351ef81feb8938df82ea8cbacaa8e6fcd4d8ea70ef26f",
+  "status": "saved",
+  "origin": "browser-download-20261129T201654.534264394Z-86-___-_______-_______-__-_____-____-________.pdf",
+  "bytes": 2327918
+ },
+ {
+  "name": "___-_______-_______-__-_____.pdf",
+  "sha256": "200e278e8f281bc52389036eeed14a60297a27ae4a8bb2df24f20aed8b934c28",
+  "status": "saved",
+  "origin": "browser-download-20261129T201757.767491229Z-88-___-_______-_______-__-_____.pdf",
+  "bytes": 1210535
+ },
+ {
+  "name": "___-_______-_______-__-_____-____-2.pdf",
+  "sha256": "ffcd434aa5a177fcd2455099c3f24ef1c093fc15fd1b5cb308ba45e5c1cc8506",
+  "status": "saved",
+  "origin": "browser-download-20261129T201845.739168254Z-90-___-_______-_______-__-_____-____.pdf",
+  "bytes": 1210535
+ },
+ {
+  "name": "friday-sermons-society-and-the-muslim-in-the-west.pdf",
+  "sha256": "34d8ae93135a3d573f3700f2fb18df7c32589107696f30bbe5d40284879b4108",
+  "status": "saved",
+  "origin": "browser-download-20261129T201940.166099619Z-92-friday-sermons-society-and-the-muslim-in-the-west.pdf",
+  "bytes": 1118138
+ },
+ {
+  "name": "_________.pdf",
+  "sha256": "0a84bb74a46645b0a664bd2a04bc15e5c45c63175aa7cf2b5f332ef49cbdbaed",
+  "status": "saved",
+  "origin": "browser-download-20261129T202005.929545441Z-93-_________.pdf",
+  "bytes": 1342187
+ },
+ {
+  "name": "___-____-_____-____-3.pdf",
+  "sha256": "63f330d96758e9d2c25e37a0fbf90e96b2ac26b8448c9ea28acd3d2212084cd8",
+  "status": "saved",
+  "origin": "browser-download-20261129T202117.780385969Z-95-___-____-_____-____.pdf",
+  "bytes": 562651
+ },
+ {
+  "name": "___-____-_____-____-____-2.pdf",
+  "sha256": "6634d642caad7923ed67cd5061a6b5c5272a488b4fe85d6c28a93fc6e51c9674",
+  "status": "saved",
+  "origin": "browser-download-20261129T202252.081681227Z-98-___-____-_____-____-____.pdf",
+  "bytes": 562651
+ },
+ {
+  "name": "friday-sermons-seven-shaded-by-allah.pdf",
+  "sha256": "927ec8290fe1dd9d5ec102072b8d5b11a23bce678d39b6f2b6da414a136d3170",
+  "status": "saved",
+  "origin": "browser-download-20261129T202414.699553082Z-101-friday-sermons-seven-shaded-by-allah.pdf",
+  "bytes": 781181
+ },
+ {
+  "name": "___-______-______-__-_____-____-____-_____-___-____-____-________-2.pdf",
+  "sha256": "76277bd85512e206c5f4858c99f966211dd1d140424835b9dab39bcfbc2a79d4",
+  "status": "saved",
+  "origin": "browser-download-20261129T202441.367382684Z-102-___-______-______-__-_____-____-____-_____-___-____-____-________.pdf",
+  "bytes": 1010211
+ },
+ {
+  "name": "___-______-______-__-_____-____-____-_____-___-____.pdf",
+  "sha256": "aca031399e8faefd57143bc7fe249a8936d64b955a9c650ecaee5f322d4f473f",
+  "status": "saved",
+  "origin": "browser-download-20261129T202507.534680181Z-103-___-______-______-__-_____-____-____-_____-___-____.pdf",
+  "bytes": 324657
+ },
+ {
+  "name": "___-______-______-____-3.pdf",
+  "sha256": "6d8047e10849ba66a416421c956d4900e63f6894f15d27b12155a2dbbee0f919",
+  "status": "saved",
+  "origin": "browser-download-20261129T202600.753944730Z-105-___-______-______-____.pdf",
+  "bytes": 324658
+ },
+ {
+  "name": "sermons-on-the-qudsi-hadith-o-my-servants-i-have-forbidden-injustice-for-myself.pdf",
+  "sha256": "cde0236340fd3039dfc0325a277b7f6e9910f637a7cb4259a699d9c62797249f",
+  "status": "saved",
+  "origin": "browser-download-20261129T202633.472651240Z-106-sermons-on-the-qudsi-hadith-o-my-servants-i-have-forbidden-injustice-for-myself.pdf",
+  "bytes": 686371
+ },
+ {
+  "name": "___-______-____-________-3.pdf",
+  "sha256": "51c2d927f8b6245c1e14cd0593ae25aa640a39fb6e22b1f318d11d70e895953f",
+  "status": "saved",
+  "origin": "browser-download-20261129T202708.214273324Z-107-___-______-____-________.pdf",
+  "bytes": 1279740
+ },
+ {
+  "name": "___-______-2.pdf",
+  "sha256": "1d5f8ff7bfbf82c97b6c1e6d14a9732ed847e501861f7303e024396254bf9827",
+  "status": "saved",
+  "origin": "browser-download-20261129T202735.583108702Z-108-___-______.pdf",
+  "bytes": 503889
+ },
+ {
+  "name": "friday-sermons.pdf",
+  "sha256": "60017de7c8b09684cc18b3aaabc81e30733cc12a78a6ff631bd778c021d540c9",
+  "status": "saved",
+  "origin": "browser-download-20261129T202756.847344650Z-109-friday-sermons.pdf",
+  "bytes": 777566
+ },
+ {
+  "name": "____-_______-___-_____-____-________.pdf",
+  "sha256": "dfbd7141a02cd278e56d7b1707033c6088f218b6298003dc63a5af7295c6ca5e",
+  "status": "saved",
+  "origin": "browser-download-20261129T202846.533582910Z-111-____-_______-___-_____-____-________.pdf",
+  "bytes": 473440
+ },
+ {
+  "name": "____-_______-___-_____-____.pdf",
+  "sha256": "ea7d817810d411328f4c2cb8b2f47a59c855eb5e8921f85d6189a27e6b77c18c",
+  "status": "saved",
+  "origin": "browser-download-20261129T202914.140786320Z-112-____-_______-___-_____-____.pdf",
+  "bytes": 216903
+ },
+ {
+  "name": "the-quran-guidance-for-humanity.pdf",
+  "sha256": "a13e052438336f2c90a43054ce7cbea9e1960f01bf12df7ad31f6c869f8fcac3",
+  "status": "saved",
+  "origin": "browser-download-20261129T202956.298199197Z-113-the-quran-guidance-for-humanity.pdf",
+  "bytes": 162999
+ },
+ {
+  "name": "_____-2022-1443-____-________.pdf",
+  "sha256": "31fb8f86846a2132eaefe84a227d71462037e35b42d8d092ebe700945c777be6",
+  "status": "saved",
+  "origin": "browser-download-20261129T203112.608685235Z-115-_____-2022-1443-____-________.pdf",
+  "bytes": 10189779
+ },
+ {
+  "name": "_____-2022-1443-____.pdf",
+  "sha256": "10d019befe2e0d4296b0e9a739e5ca1b898b948e8e7c016cf92b7f9b1b70827e",
+  "status": "saved",
+  "origin": "browser-download-20261129T203148.530939659Z-116-_____-2022-1443-____.pdf",
+  "bytes": 5159892
+ },
+ {
+  "name": "109_English.pdf",
+  "sha256": "44982f74b368ddb1383945edf1317d8a814633c986b7d55156d4df66441a871c",
+  "status": "saved",
+  "origin": "browser-download-20261129T203233.522934217Z-117-109_English.pdf",
+  "bytes": 4332627
+ },
+ {
+  "name": "_____-2022-1443-_____-______-____-________.pdf",
+  "sha256": "df673abbd49da586419c29252452e6deb83749b03b9df292b33fb9654b76cf4f",
+  "status": "saved",
+  "origin": "browser-download-20261129T203350.762581107Z-119-_____-2022-1443-_____-______-____-________.pdf",
+  "bytes": 8593213
+ },
+ {
+  "name": "_____-2022-1443-_____-______-____.pdf",
+  "sha256": "010e3a5377aefde40cc6e2461ff34a053ccb3bf22ab83ee46b96c8f097ad6764",
+  "status": "saved",
+  "origin": "browser-download-20261129T203440.397972616Z-120-_____-2022-1443-_____-______-____.pdf",
+  "bytes": 4199521
+ },
+ {
+  "name": "ramadan-2022-1443h-part-2.pdf",
+  "sha256": "c4dd67f8e62464cd45d241f459d8ec199b0d68a1182e6a0cee5c67e9935338ad",
+  "status": "saved",
+  "origin": "browser-download-20261129T203515.484044811Z-121-ramadan-2022-1443h-part-2.pdf",
+  "bytes": 3520541
+ },
+ {
+  "name": "_____-___-____-____-____-____-____-________-2.pdf",
+  "sha256": "290bb8708c1736c27da40c62987da25b33b1d7945e5ef7d364805eee257965da",
+  "status": "saved",
+  "origin": "browser-download-20261129T203607.091712372Z-122-_____-___-____-____-____-____-____-________.pdf",
+  "bytes": 27521471,
+  "recompressed_to": "4aa175cb42f3b08e30687a076e4d2da5d76d46eba0cb1e0cc51a3b6c4a6e9890",
+  "recompressed_on": "2026-12-04"
+ },
+ {
+  "name": "_____-___-____-____-____-____-2.pdf",
+  "sha256": "64a44172dacb21cd74dd6e46b29361acd6226ac24fa194ebbc22efe01a9228c8",
+  "status": "saved",
+  "origin": "browser-download-20261129T203637.192599974Z-123-_____-___-____-____-____-____.pdf",
+  "bytes": 433664
+ },
+ {
+  "name": "ramadan-as-the-messenger-of-allah-lived-it-2.pdf",
+  "sha256": "4af1db127802aa608f7da83c512935f2f9709a97466173af0c3a96bb694f45e1",
+  "status": "saved",
+  "origin": "browser-download-20261129T203754.511720538Z-125-ramadan-as-the-messenger-of-allah-lived-it.pdf",
+  "bytes": 263806
+ },
+ {
+  "name": "___-_____-2024-____-________-2.pdf",
+  "sha256": "8af3c8850cf17e9826157dc2fa4dea85833c224ec613e880dfbc78ef4455981a",
+  "status": "saved",
+  "origin": "browser-download-20261129T203850.132867480Z-126-___-_____-2024-____-________.pdf",
+  "bytes": 31286379,
+  "recompressed_to": "f269e48db7e7920f0dbc16b7193f673d86b9990790e219a72853e4d08b5b00b6",
+  "recompressed_on": "2026-12-04"
+ },
+ {
+  "name": "___-_____-2024-____-2.pdf",
+  "sha256": "39d2b33a026ad4027c367e64deb39028d430c37a3a46eaa322dcc7c1755beed3",
+  "status": "saved",
+  "origin": "browser-download-20261129T203939.595819381Z-127-___-_____-2024-____.pdf",
+  "bytes": 837632
+ },
+ {
+  "name": "ramadan-2024-2.pdf",
+  "sha256": "11ae5424dda50938c6a4f57f799917ef89655b42627749f328539d4498c9596e",
+  "status": "saved",
+  "origin": "browser-download-20261129T204029.942166657Z-128-ramadan-2024.pdf",
+  "bytes": 325552
+ },
+ {
+  "name": "_____-________-2025-____-________-2.pdf",
+  "sha256": "efad4164601b32eb7e9d4d69c49c3473a1e410e86bc7375f8991de6af23c59d6",
+  "status": "saved",
+  "origin": "browser-download-20261129T204131.656189069Z-129-_____-________-2025-____-________.pdf",
+  "bytes": 121870835
+ },
+ {
+  "name": "names-of-allah.pdf",
+  "sha256": "650b35cae11076c70baa6914230aad557ea8d843fcc6e28e92beb4e339f6e99a",
+  "status": "DUPLICATE of names-of-allah.pdf",
+  "origin": "browser-download-20261129T185049.411449958Z-14-names-of-allah.pdf"
+ },
+ {
+  "name": "______-____-______-_____-______-____.pdf",
+  "sha256": "4b38bdd004becc2ac4ae4dfe313a4755176787b79ae1ac3ea1ccdcdc59a7e05d",
+  "status": "DUPLICATE of ______-____-______-_____-______-____.pdf",
+  "origin": "browser-download-20261129T185212.529362227Z-16-______-____-______-_____-______-____.pdf"
+ },
+ {
+  "name": "___-________.pdf",
+  "sha256": "30cc14099c026541bfa36a0e7c04e4c221f26d461373c1d36ff0ba6030fae2dd",
+  "status": "DUPLICATE of ___-________-3.pdf",
+  "origin": "browser-download-20261129T193520.702680118Z-27-___-________.pdf"
+ },
+ {
+  "name": "___-_____-________.pdf",
+  "sha256": "7dc83d31ce9ac1799d02c8594f699b2806464ab35c8ed21009151c58c5a47cd3",
+  "status": "superseded",
+  "origin": "browser-download-20261129T200934.199075023Z-72-___-_____-________.pdf",
+  "superseded_by": "c392caf5472f04945e8f25e174a863ab12dc0d4584c11a0474d04fe6a9b2796a",
+  "superseded_on": "2026-12-04",
+  "decision": "review-23"
+ },
+ {
+  "name": "___-_____-______.pdf",
+  "sha256": "6ccd45af526e8889df2d2e136aa59fa5d582a47de197e49c81dfbd47738915b2",
+  "status": "DUPLICATE of ___-_____-______-2.pdf",
+  "origin": "browser-download-20261129T201346.112875405Z-81-___-_____-______.pdf"
+ },
+ {
+  "name": "___-_____-______.pdf",
+  "sha256": "6ccd45af526e8889df2d2e136aa59fa5d582a47de197e49c81dfbd47738915b2",
+  "status": "superseded",
+  "origin": "browser-download-20261129T201407.714625171Z-82-___-_____-______.pdf",
+  "superseded_by": "e780eec450889f86e8be8aa50f375cd0a2c6e9fef4af39f7fe68203ebbf93c68",
+  "superseded_on": "2026-12-04",
+  "decision": "review-25"
+ },
+ {
+  "name": "___-_____-______-____.pdf",
+  "sha256": "e780eec450889f86e8be8aa50f375cd0a2c6e9fef4af39f7fe68203ebbf93c68",
+  "status": "DUPLICATE of ___-_____-______-____-4.pdf",
+  "origin": "browser-download-20261129T201529.493686568Z-84-___-_____-______-____.pdf"
+ },
+ {
+  "name": "___-_______-_______-__-_____-____-________.pdf",
+  "sha256": "41dc59b499b8883bd8f351ef81feb8938df82ea8cbacaa8e6fcd4d8ea70ef26f",
+  "status": "DUPLICATE of ___-_______-_______-__-_____-____-________-2.pdf",
+  "origin": "browser-download-20261129T201723.290453166Z-87-___-_______-_______-__-_____-____-________.pdf"
+ },
+ {
+  "name": "___-_______-_______-__-_____.pdf",
+  "sha256": "200e278e8f281bc52389036eeed14a60297a27ae4a8bb2df24f20aed8b934c28",
+  "status": "superseded",
+  "origin": "browser-download-20261129T201824.143355586Z-89-___-_______-_______-__-_____.pdf",
+  "superseded_by": "ffcd434aa5a177fcd2455099c3f24ef1c093fc15fd1b5cb308ba45e5c1cc8506",
+  "superseded_on": "2026-12-04",
+  "decision": "review-26"
+ },
+ {
+  "name": "___-_______-_______-__-_____-____.pdf",
+  "sha256": "ffcd434aa5a177fcd2455099c3f24ef1c093fc15fd1b5cb308ba45e5c1cc8506",
+  "status": "DUPLICATE of ___-_______-_______-__-_____-____-2.pdf",
+  "origin": "browser-download-20261129T201912.172614917Z-91-___-_______-_______-__-_____-____.pdf"
+ },
+ {
+  "name": "___-____-_____-____-____-________.pdf",
+  "sha256": "0a84bb74a46645b0a664bd2a04bc15e5c45c63175aa7cf2b5f332ef49cbdbaed",
+  "status": "DUPLICATE of _________.pdf",
+  "origin": "browser-download-20261129T202033.737606157Z-94-___-____-_____-____-____-________.pdf"
+ },
+ {
+  "name": "___-____-_____-____.pdf",
+  "sha256": "63f330d96758e9d2c25e37a0fbf90e96b2ac26b8448c9ea28acd3d2212084cd8",
+  "status": "DUPLICATE of ___-____-_____-____-3.pdf",
+  "origin": "browser-download-20261129T202143.908524740Z-96-___-____-_____-____.pdf"
+ },
+ {
+  "name": "___-____-_____-____.pdf",
+  "sha256": "63f330d96758e9d2c25e37a0fbf90e96b2ac26b8448c9ea28acd3d2212084cd8",
+  "status": "superseded",
+  "origin": "browser-download-20261129T202212.289811233Z-97-___-____-_____-____.pdf",
+  "superseded_by": "6634d642caad7923ed67cd5061a6b5c5272a488b4fe85d6c28a93fc6e51c9674",
+  "superseded_on": "2026-12-04",
+  "decision": "review-27"
+ },
+ {
+  "name": "___-____-_____-____-____.pdf",
+  "sha256": "6634d642caad7923ed67cd5061a6b5c5272a488b4fe85d6c28a93fc6e51c9674",
+  "status": "DUPLICATE of ___-____-_____-____-____-2.pdf",
+  "origin": "browser-download-20261129T202319.018107122Z-99-___-____-_____-____-____.pdf"
+ },
+ {
+  "name": "___-____-_____-____-____.pdf",
+  "sha256": "6634d642caad7923ed67cd5061a6b5c5272a488b4fe85d6c28a93fc6e51c9674",
+  "status": "DUPLICATE of ___-____-_____-____-____-2.pdf",
+  "origin": "browser-download-20261129T202348.926678930Z-100-___-____-_____-____-____.pdf"
+ },
+ {
+  "name": "___-______-______-__-_____-____-____-_____-___-____.pdf",
+  "sha256": "aca031399e8faefd57143bc7fe249a8936d64b955a9c650ecaee5f322d4f473f",
+  "status": "superseded",
+  "origin": "browser-download-20261129T202537.446517593Z-104-___-______-______-__-_____-____-____-_____-___-____.pdf",
+  "superseded_by": "6d8047e10849ba66a416421c956d4900e63f6894f15d27b12155a2dbbee0f919",
+  "superseded_on": "2026-12-04",
+  "decision": "review-28"
+ },
+ {
+  "name": "friday-sermons.pdf",
+  "sha256": "60017de7c8b09684cc18b3aaabc81e30733cc12a78a6ff631bd778c021d540c9",
+  "status": "DUPLICATE of friday-sermons.pdf",
+  "origin": "browser-download-20261129T202821.581120843Z-110-friday-sermons.pdf"
+ },
+ {
+  "name": "the-quran-guidance-for-humanity.pdf",
+  "sha256": "a13e052438336f2c90a43054ce7cbea9e1960f01bf12df7ad31f6c869f8fcac3",
+  "status": "DUPLICATE of the-quran-guidance-for-humanity.pdf",
+  "origin": "browser-download-20261129T203031.288738111Z-114-the-quran-guidance-for-humanity.pdf"
+ },
+ {
+  "name": "ramadan-2022-1443h.pdf",
+  "sha256": "44982f74b368ddb1383945edf1317d8a814633c986b7d55156d4df66441a871c",
+  "status": "DUPLICATE of 109_English.pdf",
+  "origin": "browser-download-20261129T203310.587460873Z-118-ramadan-2022-1443h.pdf"
+ },
+ {
+  "name": "_____-___-____-____-____-____.pdf",
+  "sha256": "64a44172dacb21cd74dd6e46b29361acd6226ac24fa194ebbc22efe01a9228c8",
+  "status": "DUPLICATE of _____-___-____-____-____-____-2.pdf",
+  "origin": "browser-download-20261129T203720.631395001Z-124-_____-___-____-____-____-____.pdf"
+ },
+ {
+  "name": "_____-________-2025-____-________.pdf",
+  "sha256": "efad4164601b32eb7e9d4d69c49c3473a1e410e86bc7375f8991de6af23c59d6",
+  "status": "DUPLICATE of _____-________-2025-____-________-2.pdf",
+  "origin": "browser-download-20261129T204226.713592765Z-130-_____-________-2025-____-________.pdf",
+  "recompressed_to": "14552e56d2078d2bec04eb67ce52ff2aeee722c5ace387027d224c710825e04b",
+  "recompressed_on": "2026-12-04"
+ },
+ {
+  "name": "_____-________-2025-____-________-2.pdf",
+  "sha256": "14552e56d2078d2bec04eb67ce52ff2aeee722c5ace387027d224c710825e04b",
+  "status": "saved",
+  "origin": "recompressed-20261204 ghostscript-ebook from efad4164601b32eb7e9d4d69c49c3473a1e410e86bc7375f8991de6af23c59d6",
+  "bytes": 11356504
+ },
+ {
+  "name": "_____-___-____-____-____-____-____-________-2.pdf",
+  "sha256": "4aa175cb42f3b08e30687a076e4d2da5d76d46eba0cb1e0cc51a3b6c4a6e9890",
+  "status": "saved",
+  "origin": "recompressed-20261204 ghostscript-ebook from 290bb8708c1736c27da40c62987da25b33b1d7945e5ef7d364805eee257965da",
+  "bytes": 3299189
+ },
+ {
+  "name": "___-_____-2024-____-________-2.pdf",
+  "sha256": "f269e48db7e7920f0dbc16b7193f673d86b9990790e219a72853e4d08b5b00b6",
+  "status": "saved",
+  "origin": "recompressed-20261204 ghostscript-ebook from 8af3c8850cf17e9826157dc2fa4dea85833c224ec613e880dfbc78ef4455981a",
+  "bytes": 4594911
  }
 ]

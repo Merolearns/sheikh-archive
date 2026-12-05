@@ -1,12 +1,12 @@
 /* Books data — generated mechanically from books-audit/books-inventory.json.
    Do not hand-edit: regenerate with books-audit/build-books-data.py. */
 window.BOOKS = {
- "generated": "2026-11-24T20:54:30.361240+00:00",
+ "generated": "2026-12-05T08:42:08.361860+00:00",
  "counts": {
-  "files_total": 117,
-  "listed": 103,
-  "review_groups": 4,
-  "review_files": 9,
+  "files_total": 310,
+  "listed": 200,
+  "review_groups": 29,
+  "review_files": 107,
   "cover_assets": 2
  },
  "books": [
@@ -53,7 +53,19 @@ window.BOOKS = {
    "blurb": {
     "ar": "كتاب الدكتوراه للشيخ: رسالة دكتوراه في الفقه المقارن، مؤسسة الدراسات اللاهوتية للخريجين ٢٠١٤-٢٠١٥، بإشراف د. صلاح الصاوي",
     "en": "The Sheikh's PhD book: a dissertation in comparative fiqh, Graduate Theological Foundation 2014-2015, supervised by Dr. Salah al-Sawi"
-   }
+   },
+   "source_manuscript": {
+    "file": "______________________________________________.docx",
+    "pages": 819,
+    "format": "docx"
+   },
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-02",
@@ -74,7 +86,15 @@ window.BOOKS = {
    "blurb": {
     "ar": "خواطر العشاء",
     "en": "Dinner reflections"
-   }
+   },
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "fatiha",
+    "dinner"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-03",
@@ -95,7 +115,16 @@ window.BOOKS = {
    "blurb": {
     "ar": "٥٠٤ مسائل شرعية في ١٥ بابًا، جمع وإعداد م. عمرو محمود",
     "en": "504 questions in 15 chapters; compiled by Amr Mahmoud"
-   }
+   },
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-q-a-807-questions",
+   "tags": [
+    "fiqh",
+    "chapters-15",
+    "compiled-amr"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-04",
@@ -116,7 +145,16 @@ window.BOOKS = {
    "blurb": {
     "ar": "٣٠٣ مسائل شرعية في ١٥ بابًا، جمع وإعداد م. عمرو محمود",
     "en": "303 questions in 15 chapters; compiled by Amr Mahmoud"
-   }
+   },
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-q-a-807-questions",
+   "tags": [
+    "fiqh",
+    "chapters-15",
+    "compiled-amr"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-05",
@@ -125,16 +163,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 99,
+   "pages": 131,
    "format": "pdf",
    "files": [
-    "books/files/___-________-____.pdf"
+    "books/files/___-________-3.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-06",
@@ -143,16 +188,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 32,
+   "pages": 43,
    "format": "pdf",
    "files": [
-    "books/files/___-_______-________-____.pdf"
+    "books/files/___-_______-________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "family",
+   "subcategory": "family-upbringing-sermons",
+   "tags": [
+    "khutab",
+    "parenting"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-07",
@@ -161,16 +214,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 32,
+   "pages": 43,
    "format": "pdf",
    "files": [
-    "books/files/___-_________-____.pdf"
+    "books/files/___-_________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-08",
@@ -179,34 +239,51 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 25,
+   "pages": 33,
    "format": "pdf",
    "files": [
-    "books/files/___-____-_____-____.pdf"
+    "books/files/___-____-_____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "new-year-occasions",
+   "tags": [
+    "muharram",
+    "ashura",
+    "khutab"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-09",
-   "title_ar": "خطب الإيمان",
+   "title_ar": "خطب الإيمان والتوحيد والقدر",
    "title_en": null,
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 73,
+   "pages": 94,
    "format": "pdf",
    "files": [
-    "books/files/___-________-____-2.pdf"
+    "books/files/___-________-____-4.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "khutab",
+    "qadar"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-10",
@@ -215,16 +292,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 62,
+   "pages": 81,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-______-____-2.pdf"
+    "books/files/___-_____-______-____-3.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-11",
@@ -233,16 +317,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 39,
+   "pages": 51,
    "format": "pdf",
    "files": [
-    "books/files/___-____-____.pdf"
+    "books/files/___-____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "hajj",
+   "tags": [
+    "khutab",
+    "fiqh"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-12",
@@ -251,16 +343,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 6,
+   "pages": 10,
    "format": "pdf",
    "files": [
-    "books/files/___-______-______-____.pdf"
+    "books/files/___-______-______-____-3.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "qudsi-hadith",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-13",
@@ -269,16 +368,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 21,
+   "pages": 28,
    "format": "pdf",
    "files": [
-    "books/files/___-______-_________-____.pdf"
+    "books/files/___-______-_________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "dawa-reform",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-14",
@@ -287,16 +393,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 10,
+   "pages": 14,
    "format": "pdf",
    "files": [
-    "books/files/___-___-____.pdf"
+    "books/files/___-___-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-15",
@@ -305,16 +418,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 88,
+   "pages": 112,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-____-2.pdf"
+    "books/files/___-_____-____-3.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-16",
@@ -323,16 +443,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 18,
+   "pages": 27,
    "format": "pdf",
    "files": [
-    "books/files/___-____-_____-____-____.pdf"
+    "books/files/___-____-_____-____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "seven-shaded-by-allah",
+   "tags": [
+    "hadith",
+    "khutab"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-17",
@@ -341,16 +469,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 68,
+   "pages": 91,
    "format": "pdf",
    "files": [
-    "books/files/___-______-_______-____.pdf"
+    "books/files/___-______-_______-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-18",
@@ -359,16 +494,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 35,
+   "pages": 155,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-____.pdf"
+    "books/files/___-_____.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab",
+    "lessons"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-19",
@@ -377,16 +520,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 17,
+   "pages": 23,
    "format": "pdf",
    "files": [
-    "books/files/___-_______-____.pdf"
+    "books/files/___-_______-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-20",
@@ -395,16 +545,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 36,
+   "pages": 47,
    "format": "pdf",
    "files": [
-    "books/files/___-________-____-3.pdf"
+    "books/files/___-________-____-5.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "worship-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-21",
@@ -413,16 +570,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 119,
+   "pages": 159,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-______-____.pdf"
+    "books/files/___-_____-______-____-4.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-22",
@@ -431,16 +595,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 58,
+   "pages": 74,
    "format": "pdf",
    "files": [
-    "books/files/___-_______-_______-__-_____-____.pdf"
+    "books/files/___-_______-_______-__-_____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "muslim-in-the-west",
+   "tags": [
+    "society",
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-23",
@@ -449,16 +621,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 56,
+   "pages": 72,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-________-____.pdf"
+    "books/files/___-_____-________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "death-the-hereafter-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-24",
@@ -467,16 +646,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 24,
+   "pages": 33,
    "format": "pdf",
    "files": [
-    "books/files/___-______-____.pdf"
+    "books/files/___-______-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "hijra",
+   "tags": [
+    "khutab",
+    "history"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-25",
@@ -494,7 +681,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "beginners",
+    "madhhabs"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-26",
@@ -503,10 +698,10 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 43,
+   "pages": 78,
    "format": "pdf",
    "files": [
-    "books/files/mas-la-introductions-____.pdf"
+    "books/files/____-______-MAS-LA-____.pdf"
    ],
    "part": null,
    "parts": null,
@@ -515,7 +710,15 @@ window.BOOKS = {
    "blurb": {
     "ar": "دروس المؤتمر: العزم والتوكل، قيادة تلهم، الهجرة",
     "en": "Conference lessons: resolve and reliance, inspiring leadership, the Hijra"
-   }
+   },
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "convention",
+    "three-lessons"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-27",
@@ -524,10 +727,10 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 26,
+   "pages": 54,
    "format": "pdf",
    "files": [
-    "books/files/al-fadila-lessons-____.pdf"
+    "books/files/____-__-____-_______-____.pdf"
    ],
    "part": null,
    "parts": null,
@@ -536,7 +739,14 @@ window.BOOKS = {
    "blurb": {
     "ar": "دروس الشيخ على كتاب الفضيلة للمنفلوطي",
     "en": "The Sheikh's lessons on al-Manfaluti's book al-Fadila"
-   }
+   },
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "adab-literature-lessons",
+   "tags": [
+    "fadila"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-28",
@@ -557,7 +767,15 @@ window.BOOKS = {
    "blurb": {
     "ar": "نحو أسرة مسلمة سعيدة",
     "en": "Towards a happy Muslim family"
-   }
+   },
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "family",
+    "happy-family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-29",
@@ -578,7 +796,15 @@ window.BOOKS = {
    "blurb": {
     "ar": "الكتاب الكامل",
     "en": "The complete book"
-   }
+   },
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "complete",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-30",
@@ -596,7 +822,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "moses"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-31",
@@ -614,7 +847,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "family-fiqh-research",
+   "tags": [
+    "amja",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-32",
@@ -635,7 +876,14 @@ window.BOOKS = {
    "blurb": {
     "ar": "نص خطبة الجمعة",
     "en": "Friday sermon text"
-   }
+   },
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "virtues-of-the-quran",
+   "tags": [
+    "khutba-text"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-33",
@@ -653,7 +901,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-35",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-34",
@@ -671,7 +927,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-36",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-35",
@@ -689,7 +953,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-33",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-36",
@@ -707,7 +979,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-34",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-37",
@@ -725,7 +1005,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-02",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "fatiha",
+    "dinner"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-38",
@@ -743,7 +1031,12 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": null,
+   "tags": [],
+   "confidence": null
   },
   {
    "id": "book-39",
@@ -752,16 +1045,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 39,
+   "pages": 48,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-2024-____.pdf"
+    "books/files/___-_____-2024-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": "book-40",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2024"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-40",
@@ -770,16 +1070,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "en",
-   "pages": 51,
+   "pages": 54,
    "format": "pdf",
    "files": [
-    "books/files/ramadan-2024.pdf"
+    "books/files/ramadan-2024-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": "book-39",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2024"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-41",
@@ -797,7 +1104,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-42",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-42",
@@ -815,7 +1129,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-41",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-43",
@@ -833,7 +1154,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-44",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "paradise"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-44",
@@ -851,7 +1179,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-43",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "paradise"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-45",
@@ -869,7 +1204,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-46",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "companions-gen"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-46",
@@ -887,7 +1229,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-45",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "companions-gen"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-47",
@@ -905,7 +1254,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-48",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-48",
@@ -923,7 +1279,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-47",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-49",
@@ -941,7 +1304,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-50",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-50",
@@ -959,7 +1329,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-49",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-51",
@@ -977,7 +1354,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-52",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "taraweeh-2025"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-52",
@@ -995,7 +1379,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-51",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "taraweeh-2025"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-53",
@@ -1013,7 +1404,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-54",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "prophetic-narrations",
+   "tags": [
+    "seerah",
+    "makki"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-54",
@@ -1031,7 +1430,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": "book-53",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "prophetic-narrations",
+   "tags": [
+    "seerah",
+    "makki"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-55",
@@ -1040,16 +1447,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 32,
+   "pages": 38,
    "format": "pdf",
    "files": [
-    "books/files/_____-___-____-____-____-____.pdf"
+    "books/files/_____-___-____-____-____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": "book-56",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-56",
@@ -1058,16 +1472,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "en",
-   "pages": 38,
+   "pages": 45,
    "format": "pdf",
    "files": [
-    "books/files/ramadan-as-the-messenger-of-allah-lived-it.pdf"
+    "books/files/ramadan-as-the-messenger-of-allah-lived-it-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": "book-55",
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-57",
@@ -1085,7 +1506,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-58",
@@ -1094,16 +1522,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 102,
+   "pages": 112,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-2024-____-________.pdf"
+    "books/files/___-_____-2024-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2024"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-59",
@@ -1121,7 +1556,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-60",
@@ -1139,7 +1581,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "paradise"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-61",
@@ -1157,7 +1606,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-62",
@@ -1175,7 +1631,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "prophetic-narrations",
+   "tags": [
+    "seerah",
+    "makki"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-63",
@@ -1193,7 +1657,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "companions-gen"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-64",
@@ -1202,16 +1673,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 244,
+   "pages": 270,
    "format": "pdf",
    "files": [
-    "books/files/_____-________-2025-____-________.pdf"
+    "books/files/_____-________-2025-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "taraweeh-2025"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-65",
@@ -1220,16 +1698,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 80,
+   "pages": 88,
    "format": "pdf",
    "files": [
-    "books/files/_____-___-____-____-____-____-____-________.pdf"
+    "books/files/_____-___-____-____-____-____-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-66",
@@ -1247,7 +1732,12 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": null,
+   "tags": [],
+   "confidence": null
   },
   {
    "id": "book-67",
@@ -1265,7 +1755,18 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "fatiha",
+    "ikhlas",
+    "falaq",
+    "nas",
+    "tawhid"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-68",
@@ -1283,7 +1784,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "zakat",
+   "tags": [
+    "qa"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-69",
@@ -1301,7 +1809,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "complete",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-70",
@@ -1319,7 +1835,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "complete",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-71",
@@ -1337,7 +1861,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-72",
@@ -1346,16 +1878,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 84,
+   "pages": 96,
    "format": "pdf",
    "files": [
-    "books/files/___-_______-________-____-________.pdf"
+    "books/files/___-_______-________-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "family",
+   "subcategory": "family-upbringing-sermons",
+   "tags": [
+    "khutab",
+    "parenting"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-73",
@@ -1373,7 +1913,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-74",
@@ -1391,7 +1939,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-75",
@@ -1409,7 +1965,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-76",
@@ -1427,7 +1991,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-77",
@@ -1445,7 +2017,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-78",
@@ -1463,7 +2043,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-79",
@@ -1481,7 +2069,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-80",
@@ -1499,7 +2095,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-81",
@@ -1517,7 +2121,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-82",
@@ -1535,7 +2147,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-83",
@@ -1553,7 +2173,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-84",
@@ -1571,7 +2199,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-85",
@@ -1589,7 +2225,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "family",
+    "happy-family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-86",
@@ -1607,7 +2251,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "family",
+    "happy-family"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-87",
@@ -1625,7 +2277,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "beginners",
+    "madhhabs"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-88",
@@ -1634,16 +2294,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 106,
+   "pages": 130,
    "format": "pdf",
    "files": [
-    "books/files/____-__-____-_______-____-________.pdf"
+    "books/files/____-__-____-_______-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "adab-literature-lessons",
+   "tags": [
+    "fadila"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-89",
@@ -1661,7 +2328,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "convention",
+    "three-lessons"
+   ],
+   "confidence": "medium"
   },
   {
    "id": "book-90",
@@ -1679,7 +2354,14 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "moses"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-91",
@@ -1696,8 +2378,16 @@ window.BOOKS = {
    "part": 1,
    "parts": null,
    "cover": null,
-   "companion": null,
-   "blurb": null
+   "companion": "book-199",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf",
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-92",
@@ -1715,7 +2405,15 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-93",
@@ -1724,16 +2422,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 14,
+   "pages": 22,
    "format": "pdf",
    "files": [
-    "books/files/___-______-______-__-_____-____-____-_____-___-____-____-________.pdf"
+    "books/files/___-______-______-__-_____-____-____-_____-___-____-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "qudsi-hadith",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-94",
@@ -1751,7 +2456,16 @@ window.BOOKS = {
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "battles-ghazawat",
+   "tags": [
+    "badr",
+    "uhud",
+    "hamra"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-95",
@@ -1768,8 +2482,17 @@ window.BOOKS = {
    "part": null,
    "parts": null,
    "cover": null,
-   "companion": null,
-   "blurb": null
+   "companion": "book-200",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "family",
+   "subcategory": "marital-problems-counsel",
+   "tags": [
+    "betrayal",
+    "prevention",
+    "treatment"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-96",
@@ -1778,16 +2501,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 154,
+   "pages": 176,
    "format": "pdf",
    "files": [
-    "books/files/___-_____-______-____-________.pdf"
+    "books/files/___-_____-______-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-97",
@@ -1796,16 +2526,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 142,
+   "pages": 162,
    "format": "pdf",
    "files": [
-    "books/files/___-_______-_______-__-_____-____-________.pdf"
+    "books/files/___-_______-_______-__-_____-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "muslim-in-the-west",
+   "tags": [
+    "society",
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-98",
@@ -1814,16 +2552,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 172,
+   "pages": 198,
    "format": "pdf",
    "files": [
-    "books/files/___-______-_______-____-________.pdf"
+    "books/files/___-______-_______-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-99",
@@ -1832,16 +2577,24 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 62,
+   "pages": 74,
    "format": "pdf",
    "files": [
-    "books/files/___-______-____-________.pdf"
+    "books/files/___-______-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "hijra",
+   "tags": [
+    "khutab",
+    "history"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-100",
@@ -1850,16 +2603,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 80,
+   "pages": 94,
    "format": "pdf",
    "files": [
-    "books/files/___-_________-____-________.pdf"
+    "books/files/___-_________-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-101",
@@ -1868,16 +2628,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 42,
+   "pages": 52,
    "format": "pdf",
    "files": [
-    "books/files/___-_______-____-________.pdf"
+    "books/files/___-_______-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-102",
@@ -1886,16 +2653,23 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 256,
+   "pages": 308,
    "format": "pdf",
    "files": [
-    "books/files/________________.pdf"
+    "books/files/___-_____-______-____-________-3.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
   },
   {
    "id": "book-103",
@@ -1904,16 +2678,2527 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar-en",
-   "pages": 52,
+   "pages": 62,
    "format": "pdf",
    "files": [
-    "books/files/___-______-_________-____-________.pdf"
+    "books/files/___-______-_________-____-________-2.pdf"
    ],
    "part": null,
    "parts": null,
    "cover": null,
    "companion": null,
-   "blurb": null
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "dawa-reform",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-104",
+   "title_ar": "محمد رسول الله ﷺ: نسبه الشريف وأجداده",
+   "title_en": "Muhammad, the Messenger of Allah: His Noble Lineage and Forefathers",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 38,
+   "format": "pdf",
+   "files": [
+    "books/files/محمد-رسول-الله-نسبه-الشريف-وأجداده-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "lineage",
+   "tags": [
+    "rabi"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-105",
+   "title_ar": "معالم على طريق التوفيق",
+   "title_en": "Landmarks on the Path to Divine Success: Lessons on the Means of Success",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "books/files/معالم-على-طريق-التوفيق-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "means-of-tawfiq",
+   "tags": [
+    "channel-35"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-106",
+   "title_ar": "العزم والتوكل",
+   "title_en": "Resolve and Reliance",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 80,
+   "format": "pdf",
+   "files": [
+    "books/files/العزم-والتوكل-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "masla-one"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-107",
+   "title_ar": "العزم والتوكل",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 37,
+   "format": "pdf",
+   "files": [
+    "books/files/العزم-والتوكل-عربي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "masla-one"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-108",
+   "title_ar": "العزم والتوكل",
+   "title_en": "Resolve and Reliance",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "books/files/resolve-and-reliance.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "masla-one"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-109",
+   "title_ar": "قيادة تلهم... وفرق تنجز",
+   "title_en": "Leadership That Inspires... and Teams That Achieve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 26,
+   "format": "pdf",
+   "files": [
+    "books/files/leadership-that-inspires-complete.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-full"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-110",
+   "title_ar": "قيادة تلهم... وفرق تنجز",
+   "title_en": "Leadership That Inspires... and Teams That Achieve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 34,
+   "format": "pdf",
+   "files": [
+    "books/files/قيادة-تلهم-المحاضرة-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-full"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-111",
+   "title_ar": "القيادة الملهمة والعمل الجماعي الناجح",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 12,
+   "format": "pdf",
+   "files": [
+    "books/files/Arabic.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-script"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-112",
+   "title_ar": "القيادة الملهمة والعمل الجماعي الناجح",
+   "title_en": "Inspiring Leadership, Successful Teamwork",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 15,
+   "format": "pdf",
+   "files": [
+    "books/files/leadership-talk-english.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-script"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-113",
+   "title_ar": "التجويد المستوى الأول: دروس في علم التجويد",
+   "title_en": "Tajwid - Level One: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 134,
+   "format": "pdf",
+   "files": [
+    "books/files/التجويد-عربي-إنجليزي-الجزء-الأول.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-114",
+   "title_ar": "التجويد المستوى الأول: دروس في علم التجويد",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 63,
+   "format": "pdf",
+   "files": [
+    "books/files/التجويد-عربي-الجزء-الأول.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-115",
+   "title_ar": "التجويد المستوى الأول: دروس في علم التجويد",
+   "title_en": "Tajwid - Level One: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "books/files/tajwid-part-1.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-116",
+   "title_ar": "التجويد المستوى الثاني: دروس في علم التجويد",
+   "title_en": "Tajwid - Level Two: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "books/files/التجويد-عربي-إنجليزي-الجزء-الثاني.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-117",
+   "title_ar": "التجويد المستوى الثاني: دروس في علم التجويد",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 79,
+   "format": "pdf",
+   "files": [
+    "books/files/التجويد-عربي-الجزء-الثاني.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-118",
+   "title_ar": "التجويد المستوى الثاني: دروس في علم التجويد",
+   "title_en": "Tajwid - Level Two: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 85,
+   "format": "pdf",
+   "files": [
+    "books/files/tajwid-part-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-119",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part One: Juz' an-Naba'",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 294,
+   "format": "pdf",
+   "files": [
+    "books/files/______-_____-___-_______-______-__-_______-________-____-________-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-120",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 132,
+   "format": "pdf",
+   "files": [
+    "books/files/______-_____-___-_______-______-__-_______-________-____-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-121",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part One: Juz' an-Naba'",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 161,
+   "format": "pdf",
+   "files": [
+    "books/files/facilitating-memorizing-the-noble-quran-part-1.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-122",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part Two: Juz' al-Mulk",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "books/files/______-_____-___-_______-______-__-_______-________-____-________-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-123",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/______-_____-___-_______-______-__-_______-________-____-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-124",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part Two: Juz' al-Mulk",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 65,
+   "format": "pdf",
+   "files": [
+    "books/files/facilitating-memorizing-the-noble-quran-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-125",
+   "title_ar": "إعراب بعض سور القرآن الكريم",
+   "title_en": "I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 82,
+   "format": "pdf",
+   "files": [
+    "books/files/______-___-___-_______-______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "irab-quranic-language",
+   "tags": [
+    "grammar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-126",
+   "title_ar": "إعراب بعض سور القرآن الكريم",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 40,
+   "format": "pdf",
+   "files": [
+    "books/files/______-___-___-_______-______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "irab-quranic-language",
+   "tags": [
+    "grammar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-127",
+   "title_ar": "إعراب بعض سور القرآن الكريم",
+   "title_en": "I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "books/files/irab-of-some-surahs-of-the-noble-quran.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "irab-quranic-language",
+   "tags": [
+    "grammar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-128",
+   "title_ar": "أسماء الله الحسنى الجزء الأول",
+   "title_en": "The Names of Allah Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 218,
+   "format": "pdf",
+   "files": [
+    "books/files/______-____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-129",
+   "title_ar": "أسماء الله الحسنى الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 93,
+   "format": "pdf",
+   "files": [
+    "books/files/______-____-______-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-130",
+   "title_ar": "أسماء الله الحسنى الجزء الأول",
+   "title_en": "The Names of Allah Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 125,
+   "format": "pdf",
+   "files": [
+    "books/files/names-of-allah.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-131",
+   "title_ar": "أسماء الله الحسنى الجزء الثاني",
+   "title_en": "The Names of Allah Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "books/files/______-____-______-_____-______-____-________.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-132",
+   "title_ar": "أسماء الله الحسنى الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 129,
+   "format": "pdf",
+   "files": [
+    "books/files/______-____-______-_____-______-____.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-133",
+   "title_ar": "أسماء الله الحسنى الجزء الثاني",
+   "title_en": "The Names of Allah Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 146,
+   "format": "pdf",
+   "files": [
+    "books/files/names-of-allah-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-134",
+   "title_ar": "الدعاء",
+   "title_en": "Du'a - Supplication",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "books/files/______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "dua",
+   "tags": [
+    "dua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-135",
+   "title_ar": "الدعاء",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 23,
+   "format": "pdf",
+   "files": [
+    "books/files/______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "dua",
+   "tags": [
+    "dua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-136",
+   "title_ar": "الدعاء",
+   "title_en": "Du'a - Supplication",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 27,
+   "format": "pdf",
+   "files": [
+    "books/files/dua-supplication.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "dua",
+   "tags": [
+    "dua"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-137",
+   "title_ar": "معالم السنة النبوية الشريفة",
+   "title_en": "Landmarks of the Noble Prophetic Sunna",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 52,
+   "format": "pdf",
+   "files": [
+    "books/files/_____-_____-_______-_______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "sunna-landmarks",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-138",
+   "title_ar": "معالم السنة النبوية الشريفة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 22,
+   "format": "pdf",
+   "files": [
+    "books/files/_____-_____-_______-_______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "sunna-landmarks",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-139",
+   "title_ar": "معالم السنة النبوية الشريفة",
+   "title_en": "Landmarks of the Noble Prophetic Sunna",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 29,
+   "format": "pdf",
+   "files": [
+    "books/files/landmarks-of-the-noble-prophetic-sunna.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "sunna-landmarks",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-140",
+   "title_ar": "شرح المنظومة البيقونية",
+   "title_en": "Commentary on al-Bayquniyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 144,
+   "format": "pdf",
+   "files": [
+    "books/files/___-________-_________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "bayquniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-141",
+   "title_ar": "شرح المنظومة البيقونية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 63,
+   "format": "pdf",
+   "files": [
+    "books/files/___-________-_________-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "bayquniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-142",
+   "title_ar": "شرح المنظومة البيقونية",
+   "title_en": "Commentary on al-Bayquniyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 81,
+   "format": "pdf",
+   "files": [
+    "books/files/commentary-al-bayquniyya.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "bayquniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-143",
+   "title_ar": "دروس من كتاب الفضيلة",
+   "title_en": "Lessons from the Book Al-Fadila",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 75,
+   "format": "pdf",
+   "files": [
+    "books/files/____-__-____-_______-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "adab-literature-lessons",
+   "tags": [
+    "fadila"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-144",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي",
+   "title_en": "How the Prophet Treated Them Part One: In the Prophetic Household",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 132,
+   "format": "pdf",
+   "files": [
+    "books/files/___-___-______-____-____-_-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-145",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 58,
+   "format": "pdf",
+   "files": [
+    "books/files/___-___-______-____-____-_-_____-______-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-146",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي",
+   "title_en": "How the Prophet Treated Them Part One: In the Prophetic Household",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 73,
+   "format": "pdf",
+   "files": [
+    "books/files/commentary-how-the-prophet-treated-them-part-1.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-147",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع",
+   "title_en": "How the Prophet Treated Them Part Two: In Society",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 232,
+   "format": "pdf",
+   "files": [
+    "books/files/___-___-______-____-____-_-_____-______-____-________-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-148",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 98,
+   "format": "pdf",
+   "files": [
+    "books/files/___-___-______-____-____-_-_____-______-____-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-149",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع",
+   "title_en": "How the Prophet Treated Them Part Two: In Society",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 133,
+   "format": "pdf",
+   "files": [
+    "books/files/commentary-how-the-prophet-treated-them-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-150",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الأول",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part One: Tawhid and Iman",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 138,
+   "format": "pdf",
+   "files": [
+    "books/files/___-______-_____-_________-____-________-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "book-151",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 61,
+   "format": "pdf",
+   "files": [
+    "books/files/___-______-_____-_________-____-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "book-152",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الأول",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part One: Tawhid and Iman",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 77,
+   "format": "pdf",
+   "files": [
+    "books/files/commentary-mawsuat-al-fiqh-al-islami-part-1.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "book-153",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part Two: Faith in Allah, His Names and Attributes",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "books/files/___-______-_____-_________-____-________-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "book-154",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 64,
+   "format": "pdf",
+   "files": [
+    "books/files/___-______-_____-_________-____-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "book-155",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part Two: Faith in Allah, His Names and Attributes",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 77,
+   "format": "pdf",
+   "files": [
+    "books/files/commentary-mawsuat-al-fiqh-al-islami-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "book-156",
+   "title_ar": "خطب أول العام",
+   "title_en": "Friday Sermons on the Beginning of the Year",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "books/files/___-____-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "new-year-occasions",
+   "tags": [
+    "muharram",
+    "ashura",
+    "khutab"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-157",
+   "title_ar": "خطب أول العام",
+   "title_en": "Friday Sermons on the Beginning of the Year",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 37,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-beginning-of-the-year.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "new-year-occasions",
+   "tags": [
+    "muharram",
+    "ashura",
+    "khutab"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-158",
+   "title_ar": "خطب الإيمان",
+   "title_en": "Friday Sermons on Faith",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 210,
+   "format": "pdf",
+   "files": [
+    "books/files/___-________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "khutab",
+    "qadar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-159",
+   "title_ar": "خطب الإيمان",
+   "title_en": "Friday Sermons on Faith",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-faith.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "khutab",
+    "qadar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-160",
+   "title_ar": "خطب العبادات",
+   "title_en": "Friday Sermons on Worship",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 94,
+   "format": "pdf",
+   "files": [
+    "books/files/___-________-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "worship-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-161",
+   "title_ar": "خطب العبادات",
+   "title_en": "Friday Sermons on Worship",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 47,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-worship.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "worship-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-162",
+   "title_ar": "خطب الأخلاق",
+   "title_en": "Friday Sermons on Manners",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 254,
+   "format": "pdf",
+   "files": [
+    "books/files/___-________-____-________-3.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-163",
+   "title_ar": "خطب الأخلاق",
+   "title_en": "Friday Sermons on Manners",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 122,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-manners.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-164",
+   "title_ar": "خطب تزكية النفوس",
+   "title_en": "Friday Sermons on Purification of the Soul",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 94,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-purification-of-the-soul.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-165",
+   "title_ar": "خطب الأسرة والتربية",
+   "title_en": "Friday Sermons on Family and Upbringing",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 52,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-family-and-upbringing.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "family",
+   "subcategory": "family-upbringing-sermons",
+   "tags": [
+    "khutab",
+    "parenting"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-166",
+   "title_ar": "خطب الأنبياء",
+   "title_en": "Friday Sermons on the Prophets",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 51,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-the-prophets.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-167",
+   "title_ar": "خطب السيرة النبوية",
+   "title_en": "Friday Sermons on the Prophet's Biography",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 107,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-the-prophets-biography.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-168",
+   "title_ar": "خطب الصحابة",
+   "title_en": "Friday Sermons on the Companions",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 28,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-the-companions.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-169",
+   "title_ar": "خطب الهجرة",
+   "title_en": "Friday Sermons on the Hijra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 40,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-the-hijra.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "hijra",
+   "tags": [
+    "khutab",
+    "history"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-170",
+   "title_ar": "خطب الحج",
+   "title_en": "Friday Sermons on Hajj",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 112,
+   "format": "pdf",
+   "files": [
+    "books/files/___-____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "hajj",
+   "tags": [
+    "khutab",
+    "fiqh"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-171",
+   "title_ar": "خطب الحج",
+   "title_en": "Friday Sermons on Hajj",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 61,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-hajj.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "hajj",
+   "tags": [
+    "khutab",
+    "fiqh"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-172",
+   "title_ar": "خطب رجب",
+   "title_en": "Friday Sermons on Rajab",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 32,
+   "format": "pdf",
+   "files": [
+    "books/files/___-___-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-173",
+   "title_ar": "خطب رجب",
+   "title_en": "Friday Sermons on Rajab",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 17,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-rajab.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-174",
+   "title_ar": "خطب شعبان",
+   "title_en": "Friday Sermons on Sha'ban",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 348,
+   "format": "pdf",
+   "files": [
+    "books/files/___-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab",
+    "lessons"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-175",
+   "title_ar": "خطب شعبان",
+   "title_en": "Friday Sermons on Sha'ban",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 193,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-shaban.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab",
+    "lessons"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-176",
+   "title_ar": "خطب رمضان",
+   "title_en": "Friday Sermons on Ramadan",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 254,
+   "format": "pdf",
+   "files": [
+    "books/files/___-_____-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-177",
+   "title_ar": "خطب رمضان",
+   "title_en": "Friday Sermons on Ramadan",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 141,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-ramadan.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-178",
+   "title_ar": "دروس مؤتمر MAS LA",
+   "title_en": "Lessons of the MAS LA Convention",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 93,
+   "format": "pdf",
+   "files": [
+    "books/files/lessons-of-the-mas-la-convention-english.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "convention",
+    "three-lessons"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-179",
+   "title_ar": "خطب الموت والآخرة",
+   "title_en": "Friday Sermons on Death and the Hereafter",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 158,
+   "format": "pdf",
+   "files": [
+    "books/files/___-_____-________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "death-the-hereafter-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-180",
+   "title_ar": "خطب الموت والآخرة",
+   "title_en": "Friday Sermons on Death and the Hereafter",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 86,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-death-and-the-hereafter.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "death-the-hereafter-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-181",
+   "title_ar": "خطب الدعوة والإصلاح",
+   "title_en": "Friday Sermons on Da'wa and Reform",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 34,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-dawah-and-reform.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "dawa-reform",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-182",
+   "title_ar": "خطب قضايا الأمة",
+   "title_en": "Friday Sermons on Issues of the Ummah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 149,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-issues-of-the-ummah.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-183",
+   "title_ar": "خطب المجتمع والمسلم في الغرب",
+   "title_en": "Friday Sermons on Society and the Muslim in the West",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 87,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-society-and-the-muslim-in-the-west.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "muslim-in-the-west",
+   "tags": [
+    "society",
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-184",
+   "title_ar": "خطب سبعة يظلهم الله",
+   "title_en": "Friday Sermons on the Seven Shaded by Allah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 60,
+   "format": "pdf",
+   "files": [
+    "books/files/_________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "seven-shaded-by-allah",
+   "tags": [
+    "hadith",
+    "khutab"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-185",
+   "title_ar": "خطب سبعة يظلهم الله",
+   "title_en": "Friday Sermons on the Seven Shaded by Allah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 33,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons-seven-shaded-by-allah.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "seven-shaded-by-allah",
+   "tags": [
+    "hadith",
+    "khutab"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-186",
+   "title_ar": "خطب الحديث القدسي",
+   "title_en": "Sermons on the Qudsi Hadith: O My Servants, I Have Forbidden Injustice for Myself",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 11,
+   "format": "pdf",
+   "files": [
+    "books/files/sermons-on-the-qudsi-hadith-o-my-servants-i-have-forbidden-injustice-for-myself.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "qudsi-hadith",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-187",
+   "title_ar": "خطب الجمعة",
+   "title_en": "Friday Sermons",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "books/files/___-______-____-________-3.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "general-khutab",
+    "aqsa",
+    "egypt",
+    "death"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-188",
+   "title_ar": "خطب الجمعة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 20,
+   "format": "pdf",
+   "files": [
+    "books/files/___-______-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "general-khutab",
+    "aqsa",
+    "egypt",
+    "death"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-189",
+   "title_ar": "خطب الجمعة",
+   "title_en": "Friday Sermons",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 22,
+   "format": "pdf",
+   "files": [
+    "books/files/friday-sermons.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "general-khutab",
+    "aqsa",
+    "egypt",
+    "death"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-190",
+   "title_ar": "القرآن هدى للناس",
+   "title_en": "The Quran: Guidance for Humanity",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 38,
+   "format": "pdf",
+   "files": [
+    "books/files/____-_______-___-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf-1827",
+    "single-khutba"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-191",
+   "title_ar": "القرآن هدى للناس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 16,
+   "format": "pdf",
+   "files": [
+    "books/files/____-_______-___-_____-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf-1827",
+    "single-khutba"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-192",
+   "title_ar": "القرآن هدى للناس",
+   "title_en": "The Quran: Guidance for Humanity",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 20,
+   "format": "pdf",
+   "files": [
+    "books/files/the-quran-guidance-for-humanity.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf-1827",
+    "single-khutba"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-193",
+   "title_ar": "رمضان 2022 1443هـ الجزء الأول",
+   "title_en": "Ramadan 2022 1443H Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 606,
+   "format": "pdf",
+   "files": [
+    "books/files/_____-2022-1443-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-194",
+   "title_ar": "رمضان 2022 1443هـ الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 264,
+   "format": "pdf",
+   "files": [
+    "books/files/_____-2022-1443-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-195",
+   "title_ar": "رمضان 2022 1443هـ الجزء الأول",
+   "title_en": "Ramadan 2022 1443H Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 341,
+   "format": "pdf",
+   "files": [
+    "books/files/109_English.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-196",
+   "title_ar": "رمضان 2022 1443هـ الجزء الثاني",
+   "title_en": "Ramadan 2022 1443H Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 462,
+   "format": "pdf",
+   "files": [
+    "books/files/_____-2022-1443-_____-______-____-________.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-197",
+   "title_ar": "رمضان 2022 1443هـ الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 201,
+   "format": "pdf",
+   "files": [
+    "books/files/_____-2022-1443-_____-______-____.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-198",
+   "title_ar": "رمضان 2022 1443هـ الجزء الثاني",
+   "title_en": "Ramadan 2022 1443H Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 261,
+   "format": "pdf",
+   "files": [
+    "books/files/ramadan-2022-1443h-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "book-199",
+   "title_ar": "إضاءات من سورة الكهف الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 138,
+   "format": "pdf",
+   "files": [
+    "books/files/kahf-khutbas-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-91",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf",
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-200",
+   "title_ar": "الخيانة الزوجية وسبل التعامل معها",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 17,
+   "format": "pdf",
+   "files": [
+    "books/files/_______-_______-____-_______-____-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-95",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "family",
+   "subcategory": "marital-problems-counsel",
+   "tags": [
+    "betrayal",
+    "prevention",
+    "treatment"
+   ],
+   "confidence": "high"
   }
  ]
 };

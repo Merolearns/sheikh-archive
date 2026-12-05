@@ -1,0 +1,2650 @@
+{
+ "generated": "2026-12-04",
+ "source": "audit classification.tsv (195 works); Arabic subcategory/tag labels translated from the audit English labels in build_categories.py",
+ "rule": "one primary category per work (audit taxonomy, 12 primaries); subcategory + tags carry form/secondary subjects; all language editions and parts of a work share the primary",
+ "categories": [
+  {
+   "id": "quran",
+   "en": "Qur'an & Tafsir",
+   "ar": "القرآن والتفسير",
+   "definition_en": "Works whose subject is the Qur'an itself: surah-by-surah reflections, memorization programme, recitation science, grammatical analysis, and Qur'an virtues.",
+   "works": 24,
+   "subcategories": [
+    {
+     "id": "irab-quranic-language",
+     "en": "I'rab & Qur'anic language",
+     "ar": "إعراب القرآن ولغته"
+    },
+    {
+     "id": "quran-memorization",
+     "en": "Qur'an memorization",
+     "ar": "حفظ القرآن"
+    },
+    {
+     "id": "surah-reflections",
+     "en": "Surah reflections",
+     "ar": "خواطر السور"
+    },
+    {
+     "id": "tajwid",
+     "en": "Tajwid",
+     "ar": "التجويد"
+    },
+    {
+     "id": "virtues-of-the-quran",
+     "en": "Virtues of the Qur'an",
+     "ar": "فضائل القرآن"
+    }
+   ]
+  },
+  {
+   "id": "hadith",
+   "en": "Hadith & Sunna",
+   "ar": "الحديث والسنة",
+   "definition_en": "Hadith collections and sciences: the Qudsi hadith sermons, Shamail commentary, the Messenger Speaks narrations, Sunna landmarks, and the Bayquniyya hadith-science poem.",
+   "works": 18,
+   "subcategories": [
+    {
+     "id": "hadith-sciences",
+     "en": "Hadith sciences",
+     "ar": "علوم الحديث"
+    },
+    {
+     "id": "prophetic-narrations",
+     "en": "Prophetic narrations",
+     "ar": "أحاديث النبي ﷺ عن نفسه"
+    },
+    {
+     "id": "qudsi-hadith",
+     "en": "Qudsi hadith",
+     "ar": "الحديث القدسي"
+    },
+    {
+     "id": "shamail-prophets-characteristics",
+     "en": "Shamail (Prophet's characteristics)",
+     "ar": "شمائل النبي ﷺ"
+    },
+    {
+     "id": "sunna-landmarks",
+     "en": "Sunna landmarks",
+     "ar": "معالم السنة"
+    }
+   ]
+  },
+  {
+   "id": "aqidah",
+   "en": "Aqidah & Iman",
+   "ar": "العقيدة والإيمان",
+   "definition_en": "Creed and faith: the Names of Allah, faith sermons, and the Tawhid/Iman parts of the Mawsu'at commentary (classified by content; the series title names the fiqh encyclopedia it comments on).",
+   "works": 15,
+   "subcategories": [
+    {
+     "id": "creed-commentaries",
+     "en": "Creed commentaries",
+     "ar": "شروح العقيدة"
+    },
+    {
+     "id": "faith-tawhid",
+     "en": "Faith & Tawhid",
+     "ar": "الإيمان والتوحيد"
+    },
+    {
+     "id": "names-attributes-of-allah",
+     "en": "Names & Attributes of Allah",
+     "ar": "أسماء الله وصفاته"
+    }
+   ]
+  },
+  {
+   "id": "fiqh",
+   "en": "Fiqh & Usul al-Fiqh",
+   "ar": "الفقه وأصول الفقه",
+   "definition_en": "Legal works: the PhD on marital separation and its chapter editions, facilitated marriage fiqh, zakat Q&A, usul lessons, and the AMJA marital-problems paper.",
+   "works": 20,
+   "subcategories": [
+    {
+     "id": "family-fiqh-research",
+     "en": "Family fiqh research",
+     "ar": "بحوث فقه الأسرة"
+    },
+    {
+     "id": "marriage-divorce-law",
+     "en": "Marriage & divorce law",
+     "ar": "فقه الزواج والطلاق"
+    },
+    {
+     "id": "usul-al-fiqh",
+     "en": "Usul al-Fiqh",
+     "ar": "أصول الفقه"
+    },
+    {
+     "id": "zakat",
+     "en": "Zakat",
+     "ar": "الزكاة"
+    }
+   ]
+  },
+  {
+   "id": "seerah",
+   "en": "Seerah & the Prophet ﷺ",
+   "ar": "السيرة النبوية",
+   "definition_en": "The Prophet life and example: seerah sermons and reflections, how he treated people, the Good Example, battles, lineage, and Hijra sermons.",
+   "works": 21,
+   "subcategories": [
+    {
+     "id": "battles-ghazawat",
+     "en": "Battles (ghazawat)",
+     "ar": "الغزوات"
+    },
+    {
+     "id": "hijra",
+     "en": "Hijra",
+     "ar": "الهجرة"
+    },
+    {
+     "id": "lineage",
+     "en": "Lineage",
+     "ar": "النسب"
+    },
+    {
+     "id": "prophetic-conduct-example",
+     "en": "Prophetic conduct & example",
+     "ar": "أخلاق النبي ﷺ وقدوته"
+    },
+    {
+     "id": "seerah-sermons-reflections",
+     "en": "Seerah sermons & reflections",
+     "ar": "خطب السيرة وخواطرها"
+    }
+   ]
+  },
+  {
+   "id": "prophets",
+   "en": "Prophets, Companions & History",
+   "ar": "الأنبياء والصحابة",
+   "definition_en": "Prophets stories (including Moses), Companions sermons, those given glad tidings of Paradise, and the ethics of victory in the Companions generation.",
+   "works": 17,
+   "subcategories": [
+    {
+     "id": "companions",
+     "en": "Companions",
+     "ar": "الصحابة"
+    },
+    {
+     "id": "glad-tidings-victory-ethics",
+     "en": "Glad tidings & victory ethics",
+     "ar": "المبشرون وأخلاق النصر"
+    },
+    {
+     "id": "stories-of-the-prophets",
+     "en": "Stories of the Prophets",
+     "ar": "قصص الأنبياء"
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "en": "Family & Marriage",
+   "ar": "الأسرة والزواج",
+   "definition_en": "Family life as subject: family and upbringing sermons and the marital-betrayal counsel book. Marriage law sits in Fiqh with a Family tag.",
+   "works": 5,
+   "subcategories": [
+    {
+     "id": "family-upbringing-sermons",
+     "en": "Family & upbringing sermons",
+     "ar": "خطب الأسرة والتربية"
+    },
+    {
+     "id": "marital-problems-counsel",
+     "en": "Marital problems & counsel",
+     "ar": "مشكلات الحياة الزوجية"
+    }
+   ]
+  },
+  {
+   "id": "worship",
+   "en": "Worship & Sacred Seasons",
+   "ar": "العبادات والمواسم",
+   "definition_en": "Worship and the sacred calendar: Ramadan books and sermons, Taraweeh, Hajj, Rajab, Sha'ban, general worship sermons, and beginning-of-year sermons.",
+   "works": 33,
+   "subcategories": [
+    {
+     "id": "hajj",
+     "en": "Hajj",
+     "ar": "الحج"
+    },
+    {
+     "id": "new-year-occasions",
+     "en": "New year & occasions",
+     "ar": "أول العام والمناسبات"
+    },
+    {
+     "id": "rajab-shaban",
+     "en": "Rajab & Sha'ban",
+     "ar": "رجب وشعبان"
+    },
+    {
+     "id": "ramadan",
+     "en": "Ramadan",
+     "ar": "رمضان"
+    },
+    {
+     "id": "worship-sermons",
+     "en": "Worship sermons",
+     "ar": "خطب العبادات"
+    }
+   ]
+  },
+  {
+   "id": "tazkiya",
+   "en": "Tazkiya, Manners & Spirituality",
+   "ar": "التزكية والأخلاق",
+   "definition_en": "Purification, character, supplication, reliance, the means of divine success, and lessons from al-Manfaluti Al-Fadila.",
+   "works": 16,
+   "subcategories": [
+    {
+     "id": "adab-literature-lessons",
+     "en": "Adab literature lessons",
+     "ar": "دروس الأدب (الفضيلة)"
+    },
+    {
+     "id": "dua",
+     "en": "Du'a",
+     "ar": "الدعاء"
+    },
+    {
+     "id": "manners",
+     "en": "Manners",
+     "ar": "الأخلاق"
+    },
+    {
+     "id": "means-of-tawfiq",
+     "en": "Means of tawfiq",
+     "ar": "أسباب التوفيق"
+    },
+    {
+     "id": "purification-of-the-soul",
+     "en": "Purification of the soul",
+     "ar": "تزكية النفوس"
+    },
+    {
+     "id": "resolve-reliance",
+     "en": "Resolve & reliance",
+     "ar": "العزم والتوكل"
+    }
+   ]
+  },
+  {
+   "id": "dawa",
+   "en": "Da'wa, Society & the Ummah",
+   "ar": "الدعوة والمجتمع",
+   "definition_en": "Da'wa and reform sermons, Ummah issues, society and the Muslim in the West, the MAS LA convention lessons and leadership talks, and the general Friday sermons (contents verified: Ummah, Aqsa, Egypt, Muslim in the West, death).",
+   "works": 19,
+   "subcategories": [
+    {
+     "id": "dawa-reform",
+     "en": "Da'wa & reform",
+     "ar": "الدعوة والإصلاح"
+    },
+    {
+     "id": "issues-of-the-ummah",
+     "en": "Issues of the Ummah",
+     "ar": "قضايا الأمة"
+    },
+    {
+     "id": "mas-la-leadership",
+     "en": "MAS LA & leadership",
+     "ar": "مؤتمر MAS LA والقيادة"
+    },
+    {
+     "id": "muslim-in-the-west",
+     "en": "Muslim in the West",
+     "ar": "المسلم في الغرب"
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "en": "Death & the Hereafter",
+   "ar": "الموت والآخرة",
+   "definition_en": "Death and afterlife sermons and the seven-shaded hadith sermons.",
+   "works": 6,
+   "subcategories": [
+    {
+     "id": "death-the-hereafter-sermons",
+     "en": "Death & the Hereafter sermons",
+     "ar": "خطب الموت والآخرة"
+    },
+    {
+     "id": "seven-shaded-by-allah",
+     "en": "Seven shaded by Allah",
+     "ar": "سبعة يظلهم الله"
+    }
+   ]
+  },
+  {
+   "id": "qa",
+   "en": "Q&A & Reference",
+   "ar": "الأسئلة والمراجع",
+   "definition_en": "The compiled question-and-answer reference (807 questions in 15 chapters). Subject Q&A such as Zakat sits in its subject category with a Q&A tag.",
+   "works": 1,
+   "subcategories": [
+    {
+     "id": "fatwa-q-a-807-questions",
+     "en": "Fatwa Q&A (807 questions)",
+     "ar": "أسئلة وفتاوى (٨٠٧ مسائل)"
+    }
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "id": "amja",
+   "en": "AMJA paper",
+   "ar": "بحث مجمع فقهاء الشريعة"
+  },
+  {
+   "id": "aqsa",
+   "en": "Aqsa",
+   "ar": "الأقصى"
+  },
+  {
+   "id": "ashura",
+   "en": "Ashura",
+   "ar": "عاشوراء"
+  },
+  {
+   "id": "badr",
+   "en": "Badr",
+   "ar": "بدر"
+  },
+  {
+   "id": "bayquniyya",
+   "en": "Bayquniyya poem",
+   "ar": "المنظومة البيقونية"
+  },
+  {
+   "id": "beginners",
+   "en": "beginners",
+   "ar": "للمبتدئين"
+  },
+  {
+   "id": "betrayal",
+   "en": "marital betrayal",
+   "ar": "الخيانة الزوجية"
+  },
+  {
+   "id": "channel-35",
+   "en": "35 channel lessons",
+   "ar": "٣٥ درسًا من القناة"
+  },
+  {
+   "id": "chapters-15",
+   "en": "15 chapters",
+   "ar": "١٥ بابًا"
+  },
+  {
+   "id": "commentary",
+   "en": "commentary",
+   "ar": "شرح"
+  },
+  {
+   "id": "companions-gen",
+   "en": "Companions generation",
+   "ar": "جيل الصحابة"
+  },
+  {
+   "id": "compiled-amr",
+   "en": "compiled by Amr Mahmoud",
+   "ar": "جمع وإعداد عمرو محمود"
+  },
+  {
+   "id": "complete",
+   "en": "complete book",
+   "ar": "الكتاب الكامل"
+  },
+  {
+   "id": "convention",
+   "en": "convention collection",
+   "ar": "دروس المؤتمر"
+  },
+  {
+   "id": "death",
+   "en": "death",
+   "ar": "الموت"
+  },
+  {
+   "id": "dinner",
+   "en": "dinner reflections",
+   "ar": "خواطر العشاء"
+  },
+  {
+   "id": "dua",
+   "en": "supplication",
+   "ar": "الدعاء"
+  },
+  {
+   "id": "edu-reflections",
+   "en": "educational reflections",
+   "ar": "وقفات تربوية"
+  },
+  {
+   "id": "egypt",
+   "en": "Egypt",
+   "ar": "مصر"
+  },
+  {
+   "id": "example",
+   "en": "following the Prophet example and character",
+   "ar": "الاقتداء بالنبي ﷺ وأخلاقه"
+  },
+  {
+   "id": "fadila",
+   "en": "al-Manfaluti Al-Fadila commentary",
+   "ar": "شرح الفضيلة للمنفلوطي"
+  },
+  {
+   "id": "falaq",
+   "en": "al-Falaq",
+   "ar": "سورة الفلق"
+  },
+  {
+   "id": "family",
+   "en": "Family",
+   "ar": "الأسرة"
+  },
+  {
+   "id": "fatiha",
+   "en": "al-Fatiha",
+   "ar": "سورة الفاتحة"
+  },
+  {
+   "id": "fiqh",
+   "en": "Fiqh",
+   "ar": "الفقه"
+  },
+  {
+   "id": "general-khutab",
+   "en": "general Friday sermons",
+   "ar": "خطب جمعة عامة"
+  },
+  {
+   "id": "grammar",
+   "en": "grammar",
+   "ar": "النحو والإعراب"
+  },
+  {
+   "id": "hadith",
+   "en": "Hadith",
+   "ar": "الحديث"
+  },
+  {
+   "id": "hamra",
+   "en": "Hamra al-Asad",
+   "ar": "حمراء الأسد"
+  },
+  {
+   "id": "happy-family",
+   "en": "towards a happy Muslim family",
+   "ar": "نحو أسرة مسلمة سعيدة"
+  },
+  {
+   "id": "history",
+   "en": "History",
+   "ar": "التاريخ"
+  },
+  {
+   "id": "household",
+   "en": "household",
+   "ar": "البيت النبوي"
+  },
+  {
+   "id": "ikhlas",
+   "en": "al-Ikhlas",
+   "ar": "سورة الإخلاص"
+  },
+  {
+   "id": "iman",
+   "en": "Iman",
+   "ar": "الإيمان"
+  },
+  {
+   "id": "juz-mulk",
+   "en": "Juz al-Mulk",
+   "ar": "جزء الملك"
+  },
+  {
+   "id": "juz-naba",
+   "en": "Juz an-Naba",
+   "ar": "جزء النبأ"
+  },
+  {
+   "id": "kahf",
+   "en": "al-Kahf",
+   "ar": "سورة الكهف"
+  },
+  {
+   "id": "kahf-1827",
+   "en": "al-Kahf 18:27",
+   "ar": "الكهف ١٨:٢٧"
+  },
+  {
+   "id": "khutab",
+   "en": "Friday sermons",
+   "ar": "خطب الجمعة"
+  },
+  {
+   "id": "khutba-text",
+   "en": "Friday sermon text",
+   "ar": "نص خطبة جمعة"
+  },
+  {
+   "id": "lecture2-full",
+   "en": "Lecture Two full lesson",
+   "ar": "المحاضرة الثانية: الدرس الكامل"
+  },
+  {
+   "id": "lecture2-script",
+   "en": "Lecture Two talk script",
+   "ar": "المحاضرة الثانية: نص الكلمة"
+  },
+  {
+   "id": "lessons",
+   "en": "lessons",
+   "ar": "دروس"
+  },
+  {
+   "id": "levels-1-2",
+   "en": "levels 1-2",
+   "ar": "المستويان الأول والثاني"
+  },
+  {
+   "id": "madhhabs",
+   "en": "four madhhabs compared",
+   "ar": "مقارنة المذاهب الأربعة"
+  },
+  {
+   "id": "makki",
+   "en": "Makki period",
+   "ar": "الفترة المكية"
+  },
+  {
+   "id": "masla-one",
+   "en": "MAS LA Lecture One",
+   "ar": "محاضرة MAS LA الأولى"
+  },
+  {
+   "id": "mawsuat",
+   "en": "Mawsu'at al-Fiqh commentary",
+   "ar": "شرح موسوعة الفقه الإسلامي"
+  },
+  {
+   "id": "meanings",
+   "en": "meanings",
+   "ar": "المعاني"
+  },
+  {
+   "id": "mixed",
+   "en": "mixed lessons, stories, fiqh, sermons",
+   "ar": "دروس وقصص وفقه وخطب"
+  },
+  {
+   "id": "moses",
+   "en": "Moses",
+   "ar": "موسى عليه السلام"
+  },
+  {
+   "id": "muharram",
+   "en": "Muharram",
+   "ar": "محرم"
+  },
+  {
+   "id": "munajjid",
+   "en": "commentary on al-Munajjid",
+   "ar": "شرح على كتاب المنجد"
+  },
+  {
+   "id": "nas",
+   "en": "an-Nas",
+   "ar": "سورة الناس"
+  },
+  {
+   "id": "paradise",
+   "en": "Paradise",
+   "ar": "الجنة"
+  },
+  {
+   "id": "parenting",
+   "en": "parenting",
+   "ar": "التربية"
+  },
+  {
+   "id": "parts",
+   "en": "parts",
+   "ar": "أجزاء"
+  },
+  {
+   "id": "parts-1-2",
+   "en": "parts 1-2",
+   "ar": "الجزآن الأول والثاني"
+  },
+  {
+   "id": "phd",
+   "en": "PhD dissertation",
+   "ar": "رسالة دكتوراه"
+  },
+  {
+   "id": "phd-chapters",
+   "en": "PhD chapters",
+   "ar": "فصول رسالة الدكتوراه"
+  },
+  {
+   "id": "prevention",
+   "en": "prevention",
+   "ar": "الوقاية"
+  },
+  {
+   "id": "qa",
+   "en": "Q&A",
+   "ar": "أسئلة وأجوبة"
+  },
+  {
+   "id": "qadar",
+   "en": "qadar",
+   "ar": "القدر"
+  },
+  {
+   "id": "rabi",
+   "en": "Rabi al-Awwal lessons",
+   "ar": "دروس ربيع الأول"
+  },
+  {
+   "id": "ramadan-2022",
+   "en": "Ramadan 2022 / 1443H",
+   "ar": "رمضان ٢٠٢٢ / ١٤٤٣هـ"
+  },
+  {
+   "id": "ramadan-2024",
+   "en": "Ramadan 2024 / 1445H",
+   "ar": "رمضان ٢٠٢٤ / ١٤٤٥هـ"
+  },
+  {
+   "id": "seerah",
+   "en": "Seerah",
+   "ar": "السيرة"
+  },
+  {
+   "id": "single-khutba",
+   "en": "single Friday sermon",
+   "ar": "خطبة جمعة واحدة"
+  },
+  {
+   "id": "society",
+   "en": "society",
+   "ar": "المجتمع"
+  },
+  {
+   "id": "tajwid",
+   "en": "tajwid",
+   "ar": "التجويد"
+  },
+  {
+   "id": "taraweeh-2025",
+   "en": "Taraweeh reflections 2025",
+   "ar": "خواطر التراويح ٢٠٢٥"
+  },
+  {
+   "id": "tawhid",
+   "en": "Tawhid",
+   "ar": "التوحيد"
+  },
+  {
+   "id": "three-lessons",
+   "en": "3 lessons",
+   "ar": "ثلاثة دروس"
+  },
+  {
+   "id": "treatment",
+   "en": "treatment",
+   "ar": "العلاج"
+  },
+  {
+   "id": "uhud",
+   "en": "Uhud",
+   "ar": "أحد"
+  }
+ ],
+ "assignments": {
+  "book-01": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b01"
+  },
+  "book-02": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "fatiha",
+    "dinner"
+   ],
+   "confidence": "high",
+   "work": "b02"
+  },
+  "book-03": {
+   "primary": "qa",
+   "subcategory": "fatwa-q-a-807-questions",
+   "tags": [
+    "fiqh",
+    "chapters-15",
+    "compiled-amr"
+   ],
+   "confidence": "high",
+   "work": "b03"
+  },
+  "book-04": {
+   "primary": "qa",
+   "subcategory": "fatwa-q-a-807-questions",
+   "tags": [
+    "fiqh",
+    "chapters-15",
+    "compiled-amr"
+   ],
+   "confidence": "high",
+   "work": "b03"
+  },
+  "book-05": {
+   "primary": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b05"
+  },
+  "book-06": {
+   "primary": "family",
+   "subcategory": "family-upbringing-sermons",
+   "tags": [
+    "khutab",
+    "parenting"
+   ],
+   "confidence": "high",
+   "work": "b06"
+  },
+  "book-07": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b07"
+  },
+  "book-08": {
+   "primary": "worship",
+   "subcategory": "new-year-occasions",
+   "tags": [
+    "muharram",
+    "ashura",
+    "khutab"
+   ],
+   "confidence": "medium",
+   "work": "b08"
+  },
+  "book-09": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "khutab",
+    "qadar"
+   ],
+   "confidence": "high",
+   "work": "b09"
+  },
+  "book-10": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b10"
+  },
+  "book-11": {
+   "primary": "worship",
+   "subcategory": "hajj",
+   "tags": [
+    "khutab",
+    "fiqh"
+   ],
+   "confidence": "high",
+   "work": "b11"
+  },
+  "book-12": {
+   "primary": "hadith",
+   "subcategory": "qudsi-hadith",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b12"
+  },
+  "book-13": {
+   "primary": "dawa",
+   "subcategory": "dawa-reform",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b13"
+  },
+  "book-14": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b14"
+  },
+  "book-15": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b15"
+  },
+  "book-16": {
+   "primary": "death",
+   "subcategory": "seven-shaded-by-allah",
+   "tags": [
+    "hadith",
+    "khutab"
+   ],
+   "confidence": "medium",
+   "work": "b16"
+  },
+  "book-17": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b17"
+  },
+  "book-18": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab",
+    "lessons"
+   ],
+   "confidence": "high",
+   "work": "b18"
+  },
+  "book-19": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b19"
+  },
+  "book-20": {
+   "primary": "worship",
+   "subcategory": "worship-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b20"
+  },
+  "book-21": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b21"
+  },
+  "book-22": {
+   "primary": "dawa",
+   "subcategory": "muslim-in-the-west",
+   "tags": [
+    "society",
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b22"
+  },
+  "book-23": {
+   "primary": "death",
+   "subcategory": "death-the-hereafter-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b23"
+  },
+  "book-24": {
+   "primary": "seerah",
+   "subcategory": "hijra",
+   "tags": [
+    "khutab",
+    "history"
+   ],
+   "confidence": "high",
+   "work": "b24"
+  },
+  "book-25": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "beginners",
+    "madhhabs"
+   ],
+   "confidence": "high",
+   "work": "b25"
+  },
+  "book-26": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "convention",
+    "three-lessons"
+   ],
+   "confidence": "medium",
+   "work": "b26"
+  },
+  "book-27": {
+   "primary": "tazkiya",
+   "subcategory": "adab-literature-lessons",
+   "tags": [
+    "fadila"
+   ],
+   "confidence": "medium",
+   "work": "b27"
+  },
+  "book-28": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "family",
+    "happy-family"
+   ],
+   "confidence": "high",
+   "work": "b28"
+  },
+  "book-29": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "complete",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b29"
+  },
+  "book-30": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "moses"
+   ],
+   "confidence": "high",
+   "work": "b30"
+  },
+  "book-31": {
+   "primary": "fiqh",
+   "subcategory": "family-fiqh-research",
+   "tags": [
+    "amja",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b31"
+  },
+  "book-32": {
+   "primary": "quran",
+   "subcategory": "virtues-of-the-quran",
+   "tags": [
+    "khutba-text"
+   ],
+   "confidence": "medium",
+   "work": "b32"
+  },
+  "book-33": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b33"
+  },
+  "book-34": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b33"
+  },
+  "book-35": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b35"
+  },
+  "book-36": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b35"
+  },
+  "book-37": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "fatiha",
+    "dinner"
+   ],
+   "confidence": "high",
+   "work": "b37"
+  },
+  "book-39": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2024"
+   ],
+   "confidence": "high",
+   "work": "b39"
+  },
+  "book-40": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2024"
+   ],
+   "confidence": "high",
+   "work": "b40"
+  },
+  "book-41": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example"
+   ],
+   "confidence": "high",
+   "work": "b41"
+  },
+  "book-42": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example"
+   ],
+   "confidence": "high",
+   "work": "b42"
+  },
+  "book-43": {
+   "primary": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "paradise"
+   ],
+   "confidence": "high",
+   "work": "b43"
+  },
+  "book-44": {
+   "primary": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "paradise"
+   ],
+   "confidence": "high",
+   "work": "b44"
+  },
+  "book-45": {
+   "primary": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "companions-gen"
+   ],
+   "confidence": "high",
+   "work": "b45"
+  },
+  "book-46": {
+   "primary": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "companions-gen"
+   ],
+   "confidence": "high",
+   "work": "b46"
+  },
+  "book-47": {
+   "primary": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium",
+   "work": "b47"
+  },
+  "book-48": {
+   "primary": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium",
+   "work": "b48"
+  },
+  "book-49": {
+   "primary": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium",
+   "work": "b49"
+  },
+  "book-50": {
+   "primary": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium",
+   "work": "b50"
+  },
+  "book-51": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "taraweeh-2025"
+   ],
+   "confidence": "high",
+   "work": "b51"
+  },
+  "book-52": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "taraweeh-2025"
+   ],
+   "confidence": "high",
+   "work": "b52"
+  },
+  "book-53": {
+   "primary": "hadith",
+   "subcategory": "prophetic-narrations",
+   "tags": [
+    "seerah",
+    "makki"
+   ],
+   "confidence": "medium",
+   "work": "b53"
+  },
+  "book-54": {
+   "primary": "hadith",
+   "subcategory": "prophetic-narrations",
+   "tags": [
+    "seerah",
+    "makki"
+   ],
+   "confidence": "medium",
+   "work": "b54"
+  },
+  "book-55": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "high",
+   "work": "b55"
+  },
+  "book-56": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "high",
+   "work": "b56"
+  },
+  "book-57": {
+   "primary": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium",
+   "work": "b57"
+  },
+  "book-58": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2024"
+   ],
+   "confidence": "high",
+   "work": "b58"
+  },
+  "book-59": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example"
+   ],
+   "confidence": "high",
+   "work": "b59"
+  },
+  "book-60": {
+   "primary": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "paradise"
+   ],
+   "confidence": "high",
+   "work": "b60"
+  },
+  "book-61": {
+   "primary": "hadith",
+   "subcategory": "shamail-prophets-characteristics",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "medium",
+   "work": "b61"
+  },
+  "book-62": {
+   "primary": "hadith",
+   "subcategory": "prophetic-narrations",
+   "tags": [
+    "seerah",
+    "makki"
+   ],
+   "confidence": "medium",
+   "work": "b62"
+  },
+  "book-63": {
+   "primary": "prophets",
+   "subcategory": "glad-tidings-victory-ethics",
+   "tags": [
+    "companions-gen"
+   ],
+   "confidence": "high",
+   "work": "b63"
+  },
+  "book-64": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "taraweeh-2025"
+   ],
+   "confidence": "high",
+   "work": "b64"
+  },
+  "book-65": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "seerah"
+   ],
+   "confidence": "high",
+   "work": "b65"
+  },
+  "book-67": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "fatiha",
+    "ikhlas",
+    "falaq",
+    "nas",
+    "tawhid"
+   ],
+   "confidence": "medium",
+   "work": "b67"
+  },
+  "book-68": {
+   "primary": "fiqh",
+   "subcategory": "zakat",
+   "tags": [
+    "qa"
+   ],
+   "confidence": "high",
+   "work": "b68"
+  },
+  "book-69": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "complete",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b69"
+  },
+  "book-70": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "complete",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b70"
+  },
+  "book-71": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b71"
+  },
+  "book-72": {
+   "primary": "family",
+   "subcategory": "family-upbringing-sermons",
+   "tags": [
+    "khutab",
+    "parenting"
+   ],
+   "confidence": "high",
+   "work": "b72"
+  },
+  "book-73": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b73"
+  },
+  "book-74": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b74"
+  },
+  "book-75": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b75"
+  },
+  "book-76": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b76"
+  },
+  "book-77": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b77"
+  },
+  "book-78": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b78"
+  },
+  "book-79": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b79"
+  },
+  "book-80": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b80"
+  },
+  "book-81": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b81"
+  },
+  "book-82": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b82"
+  },
+  "book-83": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b83"
+  },
+  "book-84": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "phd-chapters",
+    "family"
+   ],
+   "confidence": "high",
+   "work": "b84"
+  },
+  "book-85": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "family",
+    "happy-family"
+   ],
+   "confidence": "high",
+   "work": "b85"
+  },
+  "book-86": {
+   "primary": "fiqh",
+   "subcategory": "marriage-divorce-law",
+   "tags": [
+    "family",
+    "happy-family"
+   ],
+   "confidence": "high",
+   "work": "b86"
+  },
+  "book-87": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "beginners",
+    "madhhabs"
+   ],
+   "confidence": "high",
+   "work": "b87"
+  },
+  "book-88": {
+   "primary": "tazkiya",
+   "subcategory": "adab-literature-lessons",
+   "tags": [
+    "fadila"
+   ],
+   "confidence": "medium",
+   "work": "b88"
+  },
+  "book-89": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "convention",
+    "three-lessons"
+   ],
+   "confidence": "medium",
+   "work": "b89"
+  },
+  "book-90": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "moses"
+   ],
+   "confidence": "high",
+   "work": "b90"
+  },
+  "book-91": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf",
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b91"
+  },
+  "book-92": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "edu-reflections",
+    "parts"
+   ],
+   "confidence": "high",
+   "work": "b92"
+  },
+  "book-93": {
+   "primary": "hadith",
+   "subcategory": "qudsi-hadith",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b93"
+  },
+  "book-94": {
+   "primary": "seerah",
+   "subcategory": "battles-ghazawat",
+   "tags": [
+    "badr",
+    "uhud",
+    "hamra"
+   ],
+   "confidence": "high",
+   "work": "b94"
+  },
+  "book-95": {
+   "primary": "family",
+   "subcategory": "marital-problems-counsel",
+   "tags": [
+    "betrayal",
+    "prevention",
+    "treatment"
+   ],
+   "confidence": "high",
+   "work": "b95"
+  },
+  "book-96": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b96"
+  },
+  "book-97": {
+   "primary": "dawa",
+   "subcategory": "muslim-in-the-west",
+   "tags": [
+    "society",
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b97"
+  },
+  "book-98": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b98"
+  },
+  "book-99": {
+   "primary": "seerah",
+   "subcategory": "hijra",
+   "tags": [
+    "khutab",
+    "history"
+   ],
+   "confidence": "high",
+   "work": "b99"
+  },
+  "book-100": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b100"
+  },
+  "book-101": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b101"
+  },
+  "book-102": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b102"
+  },
+  "book-103": {
+   "primary": "dawa",
+   "subcategory": "dawa-reform",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b103"
+  },
+  "book-104": {
+   "primary": "seerah",
+   "subcategory": "lineage",
+   "tags": [
+    "rabi"
+   ],
+   "confidence": "high",
+   "work": "b104"
+  },
+  "book-105": {
+   "primary": "tazkiya",
+   "subcategory": "means-of-tawfiq",
+   "tags": [
+    "channel-35"
+   ],
+   "confidence": "high",
+   "work": "b105"
+  },
+  "book-106": {
+   "primary": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "masla-one"
+   ],
+   "confidence": "high",
+   "work": "b106"
+  },
+  "book-107": {
+   "primary": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "masla-one"
+   ],
+   "confidence": "high",
+   "work": "b107"
+  },
+  "book-108": {
+   "primary": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "masla-one"
+   ],
+   "confidence": "high",
+   "work": "b108"
+  },
+  "book-109": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-full"
+   ],
+   "confidence": "medium",
+   "work": "b109"
+  },
+  "book-110": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-full"
+   ],
+   "confidence": "medium",
+   "work": "b110"
+  },
+  "book-111": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-script"
+   ],
+   "confidence": "medium",
+   "work": "b111"
+  },
+  "book-112": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "lecture2-script"
+   ],
+   "confidence": "medium",
+   "work": "b112"
+  },
+  "book-113": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high",
+   "work": "b113"
+  },
+  "book-114": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high",
+   "work": "b114"
+  },
+  "book-115": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high",
+   "work": "b115"
+  },
+  "book-116": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high",
+   "work": "b116"
+  },
+  "book-117": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high",
+   "work": "b117"
+  },
+  "book-118": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "levels-1-2"
+   ],
+   "confidence": "high",
+   "work": "b118"
+  },
+  "book-119": {
+   "primary": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high",
+   "work": "b119"
+  },
+  "book-120": {
+   "primary": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high",
+   "work": "b120"
+  },
+  "book-121": {
+   "primary": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high",
+   "work": "b121"
+  },
+  "book-122": {
+   "primary": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high",
+   "work": "b122"
+  },
+  "book-123": {
+   "primary": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high",
+   "work": "b123"
+  },
+  "book-124": {
+   "primary": "quran",
+   "subcategory": "quran-memorization",
+   "tags": [
+    "juz-naba",
+    "juz-mulk",
+    "tajwid",
+    "meanings"
+   ],
+   "confidence": "high",
+   "work": "b124"
+  },
+  "book-125": {
+   "primary": "quran",
+   "subcategory": "irab-quranic-language",
+   "tags": [
+    "grammar"
+   ],
+   "confidence": "high",
+   "work": "b125"
+  },
+  "book-126": {
+   "primary": "quran",
+   "subcategory": "irab-quranic-language",
+   "tags": [
+    "grammar"
+   ],
+   "confidence": "high",
+   "work": "b126"
+  },
+  "book-127": {
+   "primary": "quran",
+   "subcategory": "irab-quranic-language",
+   "tags": [
+    "grammar"
+   ],
+   "confidence": "high",
+   "work": "b127"
+  },
+  "book-128": {
+   "primary": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high",
+   "work": "b128"
+  },
+  "book-129": {
+   "primary": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high",
+   "work": "b129"
+  },
+  "book-130": {
+   "primary": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high",
+   "work": "b130"
+  },
+  "book-131": {
+   "primary": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high",
+   "work": "b131"
+  },
+  "book-132": {
+   "primary": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high",
+   "work": "b132"
+  },
+  "book-133": {
+   "primary": "aqidah",
+   "subcategory": "names-attributes-of-allah",
+   "tags": [
+    "parts-1-2"
+   ],
+   "confidence": "high",
+   "work": "b133"
+  },
+  "book-134": {
+   "primary": "tazkiya",
+   "subcategory": "dua",
+   "tags": [
+    "dua"
+   ],
+   "confidence": "high",
+   "work": "b134"
+  },
+  "book-135": {
+   "primary": "tazkiya",
+   "subcategory": "dua",
+   "tags": [
+    "dua"
+   ],
+   "confidence": "high",
+   "work": "b135"
+  },
+  "book-136": {
+   "primary": "tazkiya",
+   "subcategory": "dua",
+   "tags": [
+    "dua"
+   ],
+   "confidence": "high",
+   "work": "b136"
+  },
+  "book-137": {
+   "primary": "hadith",
+   "subcategory": "sunna-landmarks",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b137"
+  },
+  "book-138": {
+   "primary": "hadith",
+   "subcategory": "sunna-landmarks",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b138"
+  },
+  "book-139": {
+   "primary": "hadith",
+   "subcategory": "sunna-landmarks",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b139"
+  },
+  "book-140": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "bayquniyya"
+   ],
+   "confidence": "high",
+   "work": "b140"
+  },
+  "book-141": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "bayquniyya"
+   ],
+   "confidence": "high",
+   "work": "b141"
+  },
+  "book-142": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "bayquniyya"
+   ],
+   "confidence": "high",
+   "work": "b142"
+  },
+  "book-143": {
+   "primary": "tazkiya",
+   "subcategory": "adab-literature-lessons",
+   "tags": [
+    "fadila"
+   ],
+   "confidence": "medium",
+   "work": "b143"
+  },
+  "book-144": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high",
+   "work": "b144"
+  },
+  "book-145": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high",
+   "work": "b145"
+  },
+  "book-146": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high",
+   "work": "b146"
+  },
+  "book-147": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high",
+   "work": "b147"
+  },
+  "book-148": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high",
+   "work": "b148"
+  },
+  "book-149": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "household",
+    "society",
+    "munajjid"
+   ],
+   "confidence": "high",
+   "work": "b149"
+  },
+  "book-150": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low",
+   "work": "b150"
+  },
+  "book-151": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low",
+   "work": "b151"
+  },
+  "book-152": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low",
+   "work": "b152"
+  },
+  "book-153": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low",
+   "work": "b153"
+  },
+  "book-154": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low",
+   "work": "b154"
+  },
+  "book-155": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "mawsuat",
+    "tawhid",
+    "iman"
+   ],
+   "confidence": "low",
+   "work": "b155"
+  },
+  "book-156": {
+   "primary": "worship",
+   "subcategory": "new-year-occasions",
+   "tags": [
+    "muharram",
+    "ashura",
+    "khutab"
+   ],
+   "confidence": "medium",
+   "work": "b156"
+  },
+  "book-157": {
+   "primary": "worship",
+   "subcategory": "new-year-occasions",
+   "tags": [
+    "muharram",
+    "ashura",
+    "khutab"
+   ],
+   "confidence": "medium",
+   "work": "b157"
+  },
+  "book-158": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "khutab",
+    "qadar"
+   ],
+   "confidence": "high",
+   "work": "b158"
+  },
+  "book-159": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "khutab",
+    "qadar"
+   ],
+   "confidence": "high",
+   "work": "b159"
+  },
+  "book-160": {
+   "primary": "worship",
+   "subcategory": "worship-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b160"
+  },
+  "book-161": {
+   "primary": "worship",
+   "subcategory": "worship-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b161"
+  },
+  "book-162": {
+   "primary": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b162"
+  },
+  "book-163": {
+   "primary": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b163"
+  },
+  "book-164": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b164"
+  },
+  "book-165": {
+   "primary": "family",
+   "subcategory": "family-upbringing-sermons",
+   "tags": [
+    "khutab",
+    "parenting"
+   ],
+   "confidence": "high",
+   "work": "b165"
+  },
+  "book-166": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b166"
+  },
+  "book-167": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b167"
+  },
+  "book-168": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b168"
+  },
+  "book-169": {
+   "primary": "seerah",
+   "subcategory": "hijra",
+   "tags": [
+    "khutab",
+    "history"
+   ],
+   "confidence": "high",
+   "work": "b169"
+  },
+  "book-170": {
+   "primary": "worship",
+   "subcategory": "hajj",
+   "tags": [
+    "khutab",
+    "fiqh"
+   ],
+   "confidence": "high",
+   "work": "b170"
+  },
+  "book-171": {
+   "primary": "worship",
+   "subcategory": "hajj",
+   "tags": [
+    "khutab",
+    "fiqh"
+   ],
+   "confidence": "high",
+   "work": "b171"
+  },
+  "book-172": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b172"
+  },
+  "book-173": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b173"
+  },
+  "book-174": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab",
+    "lessons"
+   ],
+   "confidence": "high",
+   "work": "b174"
+  },
+  "book-175": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab",
+    "lessons"
+   ],
+   "confidence": "high",
+   "work": "b175"
+  },
+  "book-176": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b176"
+  },
+  "book-177": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b177"
+  },
+  "book-178": {
+   "primary": "dawa",
+   "subcategory": "mas-la-leadership",
+   "tags": [
+    "convention",
+    "three-lessons"
+   ],
+   "confidence": "medium",
+   "work": "b178"
+  },
+  "book-179": {
+   "primary": "death",
+   "subcategory": "death-the-hereafter-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b179"
+  },
+  "book-180": {
+   "primary": "death",
+   "subcategory": "death-the-hereafter-sermons",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b180"
+  },
+  "book-181": {
+   "primary": "dawa",
+   "subcategory": "dawa-reform",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b181"
+  },
+  "book-182": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b182"
+  },
+  "book-183": {
+   "primary": "dawa",
+   "subcategory": "muslim-in-the-west",
+   "tags": [
+    "society",
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b183"
+  },
+  "book-184": {
+   "primary": "death",
+   "subcategory": "seven-shaded-by-allah",
+   "tags": [
+    "hadith",
+    "khutab"
+   ],
+   "confidence": "medium",
+   "work": "b184"
+  },
+  "book-185": {
+   "primary": "death",
+   "subcategory": "seven-shaded-by-allah",
+   "tags": [
+    "hadith",
+    "khutab"
+   ],
+   "confidence": "medium",
+   "work": "b185"
+  },
+  "book-186": {
+   "primary": "hadith",
+   "subcategory": "qudsi-hadith",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b186"
+  },
+  "book-187": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "general-khutab",
+    "aqsa",
+    "egypt",
+    "death"
+   ],
+   "confidence": "high",
+   "work": "b187"
+  },
+  "book-188": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "general-khutab",
+    "aqsa",
+    "egypt",
+    "death"
+   ],
+   "confidence": "high",
+   "work": "b188"
+  },
+  "book-189": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "general-khutab",
+    "aqsa",
+    "egypt",
+    "death"
+   ],
+   "confidence": "high",
+   "work": "b189"
+  },
+  "book-190": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf-1827",
+    "single-khutba"
+   ],
+   "confidence": "high",
+   "work": "b190"
+  },
+  "book-191": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf-1827",
+    "single-khutba"
+   ],
+   "confidence": "high",
+   "work": "b191"
+  },
+  "book-192": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf-1827",
+    "single-khutba"
+   ],
+   "confidence": "high",
+   "work": "b192"
+  },
+  "book-193": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium",
+   "work": "b193"
+  },
+  "book-194": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium",
+   "work": "b194"
+  },
+  "book-195": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium",
+   "work": "b195"
+  },
+  "book-196": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium",
+   "work": "b196"
+  },
+  "book-197": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium",
+   "work": "b197"
+  },
+  "book-198": {
+   "primary": "worship",
+   "subcategory": "ramadan",
+   "tags": [
+    "ramadan-2022",
+    "mixed"
+   ],
+   "confidence": "medium",
+   "work": "b198"
+  },
+  "book-199": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf",
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b199"
+  },
+  "book-200": {
+   "primary": "family",
+   "subcategory": "marital-problems-counsel",
+   "tags": [
+    "betrayal",
+    "prevention",
+    "treatment"
+   ],
+   "confidence": "high",
+   "work": "b200"
+  }
+ },
+ "held": {
+  "book-38": {
+   "status": "held: authorship unconfirmed",
+   "provisional_primary": "dawa"
+  },
+  "book-66": {
+   "status": "held: authorship unconfirmed",
+   "provisional_primary": "dawa"
+  }
+ }
+}

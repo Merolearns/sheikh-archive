@@ -100,7 +100,15 @@ button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 img{display:block;max-width:100%}
 ::selection{background:var(--gold);color:var(--bg)}
-:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px;border-radius:6px}
+/* Touch/press polish (owner order Dec 5, 2026): no blue tap flash;
+   keyboard focus gets an animated gold ring that follows each
+   element's own corner radius; presses animate subtly. */
+*{-webkit-tap-highlight-color:transparent}
+a,button,input,select,textarea,[role="button"],label{transition:transform 180ms var(--e-out),box-shadow 200ms var(--e-out),filter 180ms var(--e-out)}
+:focus-visible{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
+:focus:not(:focus-visible){outline:none}
+button:active,a:active,[role="button"]:active{transform:scale(.97);filter:brightness(1.07)}
+button[disabled]:active,a[aria-disabled="true"]:active{transform:none;filter:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sr:focus-visible{position:fixed;top:10px;left:10px;z-index:300;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;background:var(--gold);color:#241c04;font-weight:600;padding:10px 16px;border-radius:8px;box-shadow:0 4px 24px rgba(0,0,0,.35)}
 .ltr{direction:ltr;unicode-bidi:isolate}
@@ -193,7 +201,7 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .sw-track::after{content:"";position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;background:var(--ink2);transition:transform 220ms var(--e-x)}
 .calm-row input:checked+.sw-track{background:var(--brand)}
 .calm-row input:checked+.sw-track::after{transform:translateX(-18px);background:var(--brand-ink)}
-.calm-row input:focus-visible+.sw-track{outline:2px solid var(--gold-2);outline-offset:2px}
+.calm-row input:focus-visible+.sw-track{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
 
 /* ===== Section headings and medallion dividers ===== */
 .sec-h{display:flex;align-items:center;gap:14px;margin:0 0 18px}
@@ -346,7 +354,7 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 .tick .box{position:absolute;inset-inline-start:0;top:50%;transform:translateY(-50%);width:22px;height:22px;display:grid;place-items:center;pointer-events:none}
 .tick .box svg{width:14px;height:14px;fill:none;stroke:var(--brand-ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 360ms var(--e-in)}
 .tick input:checked+.box svg{stroke-dashoffset:0}
-.tick input:focus-visible{outline:2px solid var(--gold-2);outline-offset:2px}
+.tick input:focus-visible{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
 
 /* ===== Scholar card ===== */
 .mono{width:120px;height:120px;margin:4px auto 14px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;position:relative}
@@ -493,7 +501,7 @@ dialog[open]::backdrop{animation:backdropIn 200ms var(--e-in)}
 .share-opts{display:flex;flex-wrap:wrap;gap:8px}
 .share-opts .btn{min-height:44px}
 .share-url{width:100%;box-sizing:border-box;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font-size:16px;text-align:start}
-.share-url:focus{outline:2px solid var(--gold-2);outline-offset:2px}
+.share-url:focus{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
 .share-ic{width:44px;height:44px;flex:none}
 .lacts .share-ic{width:44px;height:44px}
 #dlgClose::after{content:"";position:absolute;inset:-2px}
@@ -712,7 +720,7 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .lg-or[hidden]{display:none}
 #lgForm label,#lgResetForm label{color:#EBD9B6;font-size:14px;line-height:1.5;text-align:start}
 #lgForm input,#lgResetForm input{min-height:44px;border-radius:12px;border:1px solid rgba(227,197,102,.5);background:rgba(11,8,32,.92);color:#FFF6E3;padding:0 14px;font-size:16px;width:100%;box-sizing:border-box;font-family:var(--font-ar)}
-#lgForm input:focus,#lgResetForm input:focus{outline:2px solid #E3C566;outline-offset:2px}
+#lgForm input:focus,#lgResetForm input:focus{outline:none;border-color:#E3C566;box-shadow:0 0 0 2px var(--bg),0 0 0 4px #E3C566}
 #lgForm input[type="checkbox"]{width:22px;height:22px;min-height:22px;flex:none;margin:2px 0 0;padding:0;accent-color:#C9A227;cursor:pointer}
 #lgTermsRow[hidden]{display:none}
 .lg-terms{display:flex;gap:10px;align-items:flex-start;color:#EBD9B6;font-size:14px;line-height:1.6;text-align:start;cursor:pointer}
@@ -979,8 +987,18 @@ html.calm .skel .thumb,html.calm .skel .sk{animation:none!important}
 html.calm .pend,html.calm .medal.pend::before,html.calm .medal.pend::after,html.calm .medal.pend .kh{opacity:1!important;transform:none!important}
 html.calm .tx-bar{transition:none}
 @media (prefers-reduced-motion:reduce){.pend,.medal.pend::before,.medal.pend::after,.medal.pend .kh{opacity:1!important;transform:none!important}}
+/* Calm/reduced-motion: no press scale or brightness shift; the gold
+   focus ring above stays fully visible (it just appears instantly). */
+html.calm button:active,html.calm a:active,html.calm [role="button"]:active,html.calm .btn:active,html.calm .lcard:active,html.calm .scard:active,html.calm .card:active{transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){button:active,a:active,[role="button"]:active,.btn:active,.lcard:active,.scard:active,.card:active{transform:none;filter:none}}
 /* Books (item 4): v4 card grid and page header; only the parts list is new. */
 .bk-chips{justify-content:center;margin-bottom:10px}
+.bk-cats{margin-bottom:12px}
+.bk-cats .bk-n{font-size:12px;color:var(--gold-2);font-weight:700}
+a.bk-cat{text-decoration:none}
+a.bk-cat:hover{border-color:var(--gold);color:var(--ink)}
+.bk-tags{margin-top:8px}
+.bk-tag{opacity:.85}
 .bk-chips .chipf{min-height:44px}
 #v-books .cnt{text-align:center;margin:0 0 18px}
 .side a.side-books{border-top:1px solid var(--line-soft)}

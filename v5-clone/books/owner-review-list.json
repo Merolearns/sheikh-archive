@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21T05:49:41.265443+00:00",
+ "generated": "2026-11-29T21:34:03.947965+00:00",
  "note": "Internal list for the owner only. Nothing here appears in the public Books list. Duplicates are never listed; the owner picks one version and the winner is listed then.",
  "items": [
   {
@@ -13,7 +13,8 @@
     "kahf-khutbas-____.pdf"
    ],
    "rule_fired": "normalized Arabic title match",
-   "recommendation": "Keep the 138 pp Nov 19 version unless the Sheikh says otherwise"
+   "recommendation": "Keep the 138 pp Nov 19 version unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
   },
   {
    "id": "review-02",
@@ -25,7 +26,8 @@
     "_______-_______-____-_______-____-____.pdf"
    ],
    "rule_fired": "normalized Arabic title match",
-   "recommendation": "Keep the 17 pp Nov 17 version unless the Sheikh says otherwise"
+   "recommendation": "Keep the 17 pp Nov 17 version unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
   },
   {
    "id": "review-03",
@@ -36,7 +38,8 @@
     "______________________________________________.docx"
    ],
    "rule_fired": "same work, different format",
-   "recommendation": "Attach as a downloadable source-manuscript format on the PhD entry; do not list separately"
+   "recommendation": "Attach as a downloadable source-manuscript format on the PhD entry; do not list separately",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
   },
   {
    "id": "review-04",
@@ -49,7 +52,8 @@
     "_______-________-02-_______-____-_____.pdf"
    ],
    "rule_fired": "authorship",
-   "recommendation": "Exclude from the Sheikh's Books list; owner decides whether they belong anywhere in the library and under what credit"
+   "recommendation": "Exclude from the Sheikh's Books list; owner decides whether they belong anywhere in the library and under what credit",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
   },
   {
    "id": "review-05",
@@ -60,7 +64,8 @@
     "_16-_Series_of_-Proud_To_Be_Muslims-.pdf"
    ],
    "rule_fired": "authorship unconfirmed",
-   "recommendation": "Confirm with the Sheikh whether it is his; credit him only if confirmed"
+   "recommendation": "Confirm with the Sheikh whether it is his; credit him only if confirmed",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
   },
   {
    "id": "review-06",
@@ -71,7 +76,381 @@
     "_17-_Series_of_-Proud_To_Be_Muslims-.pdf"
    ],
    "rule_fired": "authorship unconfirmed",
-   "recommendation": "Confirm with the Sheikh whether it is his; credit him only if confirmed"
+   "recommendation": "Confirm with the Sheikh whether it is his; credit him only if confirmed",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-07",
+   "group": "fadila",
+   "question": "Which Fadila version to keep?",
+   "detail": "Revised Nov 28 re-send of دروس من كتاب الفضيلة: the bilingual edition grew 106 pp to 130 pp and the Arabic edition 26 pp to 54 pp; the English edition (75 pp) has no listed counterpart and is proposed as book-143.",
+   "files": [
+    "____-__-____-_______-____-________.pdf",
+    "____-__-____-_______-____-________-2.pdf",
+    "al-fadila-lessons-____.pdf",
+    "____-__-____-_______-____.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (130 pp bilingual, 54 pp Arabic) unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-08",
+   "group": "beginning-of-year",
+   "question": "Which beginning-of-year version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب أول العام: the Arabic edition grew 25 pp to 33 pp; a second 33 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (70 pp) and English (37 pp) editions are new and proposed as book-156/157.",
+   "files": [
+    "___-____-_____-____.pdf",
+    "___-____-_____.pdf",
+    "___-____-_____-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 33 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-09",
+   "group": "faith",
+   "question": "Which faith-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الإيمان: the Arabic edition grew 73 pp to 94 pp; a second 94 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (210 pp) and English (116 pp) editions are new and proposed as book-158/159. Title page in full: خطب الإيمان والتوحيد والقدر.",
+   "files": [
+    "___-________-____-2.pdf",
+    "___-________.pdf",
+    "___-________-____-4.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 94 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-10",
+   "group": "worship",
+   "question": "Which worship-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب العبادات: the Arabic edition grew 36 pp to 47 pp; a second 47 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (94 pp) and English (47 pp) editions are new and proposed as book-160/161.",
+   "files": [
+    "___-________-____-3.pdf",
+    "___-________-2.pdf",
+    "___-________-____-5.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 47 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-11",
+   "group": "manners",
+   "question": "Which manners-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الأخلاق: the Arabic edition grew 99 pp to 131 pp. The bilingual (254 pp) and English (122 pp) editions are new and proposed as book-162/163.",
+   "files": [
+    "___-________-____.pdf",
+    "___-________-3.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 131 pp Arabic version unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-12",
+   "group": "purification",
+   "question": "Which purification-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب تزكية النفوس: the bilingual edition grew 154 pp to 176 pp and the Arabic edition 62 pp to 81 pp; a third 81 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (94 pp) is new and proposed as book-164.",
+   "files": [
+    "___-_____-______-____-________.pdf",
+    "___-_____-______-____-________-2.pdf",
+    "___-_____-______-____-2.pdf",
+    "___-_____-______.pdf",
+    "___-_____-______-____-3.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (176 pp bilingual, 81 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-13",
+   "group": "family",
+   "question": "Which family-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الأسرة والتربية: the bilingual edition grew 84 pp to 96 pp and the Arabic edition 32 pp to 43 pp; a third 43 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (52 pp) is new and proposed as book-165.",
+   "files": [
+    "___-_______-________-____-________.pdf",
+    "___-_______-________-____-________-2.pdf",
+    "___-_______-________-____.pdf",
+    "___-_______-________.pdf",
+    "___-_______-________-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (96 pp bilingual, 43 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-14",
+   "group": "prophets-sermons",
+   "question": "Which prophets-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الأنبياء: the bilingual edition grew 80 pp to 94 pp and the Arabic edition 32 pp to 43 pp; a third 43 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (51 pp) is new and proposed as book-166.",
+   "files": [
+    "___-_________-____-________.pdf",
+    "___-_________-____-________-2.pdf",
+    "___-_________-____.pdf",
+    "___-_________.pdf",
+    "___-_________-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (94 pp bilingual, 43 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-15",
+   "group": "seerah-sermons",
+   "question": "Which seerah-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب السيرة النبوية: the bilingual edition grew 172 pp to 198 pp and the Arabic edition 68 pp to 91 pp; a third 91 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (107 pp) is new and proposed as book-167.",
+   "files": [
+    "___-______-_______-____-________.pdf",
+    "___-______-_______-____-________-2.pdf",
+    "___-______-_______-____.pdf",
+    "___-______-_______.pdf",
+    "___-______-_______-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (198 pp bilingual, 91 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-16",
+   "group": "companions-sermons",
+   "question": "Which companions-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الصحابة: the bilingual edition grew 42 pp to 52 pp and the Arabic edition 17 pp to 23 pp; a third 23 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (28 pp) is new and proposed as book-168.",
+   "files": [
+    "___-_______-____-________.pdf",
+    "___-_______-____-________-2.pdf",
+    "___-_______-____.pdf",
+    "___-_______.pdf",
+    "___-_______-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (52 pp bilingual, 23 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-17",
+   "group": "hijra-sermons",
+   "question": "Which hijra-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الهجرة: the bilingual edition grew 62 pp to 74 pp and the Arabic edition 24 pp to 33 pp; a third 33 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (40 pp) is new and proposed as book-169.",
+   "files": [
+    "___-______-____-________.pdf",
+    "___-______-____-________-2.pdf",
+    "___-______-____.pdf",
+    "___-______.pdf",
+    "___-______-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (74 pp bilingual, 33 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-18",
+   "group": "hajj-sermons",
+   "question": "Which hajj-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الحج: the Arabic edition grew 39 pp to 51 pp; a second 51 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (112 pp) and English (61 pp) editions are new and proposed as book-170/171.",
+   "files": [
+    "___-____-____.pdf",
+    "___-____.pdf",
+    "___-____-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 51 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-19",
+   "group": "rajab-sermons",
+   "question": "Which rajab-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب رجب: the Arabic edition grew 10 pp to 14 pp; a second 14 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (32 pp) and English (17 pp) editions are new and proposed as book-172/173.",
+   "files": [
+    "___-___-____.pdf",
+    "___-___.pdf",
+    "___-___-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 14 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-20",
+   "group": "shaban-sermons",
+   "question": "Which shaban-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب شعبان: the Arabic edition grew 35 pp to 155 pp — a much larger jump than the other sermons (the new file carries 11 Friday sermons and 29 lessons). The bilingual (348 pp) and English (193 pp) editions are new and proposed as book-174/175.",
+   "files": [
+    "___-_____-____.pdf",
+    "___-_____.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 155 pp Arabic version unless the Sheikh says otherwise; confirm the 35-to-155 pp jump is a fuller edition, not a different book",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-21",
+   "group": "ramadan-sermons",
+   "question": "Which ramadan-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب رمضان: the Arabic edition grew 88 pp to 112 pp; a second 112 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (254 pp) and English (141 pp) editions are new and proposed as book-176/177.",
+   "files": [
+    "___-_____-____-2.pdf",
+    "___-_____-2.pdf",
+    "___-_____-____-3.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 112 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-22",
+   "group": "mas-la-lessons",
+   "question": "Which MAS LA lessons version to keep?",
+   "detail": "Revised Nov 28 re-send of دروس مؤتمر MAS LA: the Arabic edition grew 43 pp to 78 pp (same three lessons: Resolve and Reliance, Leadership That Inspires, The Hijra). The English edition (93 pp) is new and proposed as book-178.",
+   "files": [
+    "mas-la-introductions-____.pdf",
+    "____-______-MAS-LA-____.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 78 pp Arabic version unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-23",
+   "group": "death-sermons",
+   "question": "Which death-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الموت والآخرة: the Arabic edition grew 56 pp to 72 pp; a second 72 pp Arabic file (same byte size, different hash) is the ملون (color) twin of the same text. The bilingual (158 pp) and English (86 pp) editions are new and proposed as book-179/180.",
+   "files": [
+    "___-_____-________-____.pdf",
+    "___-_____-________.pdf",
+    "___-_____-________-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 72 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-24",
+   "group": "dawa-sermons",
+   "question": "Which dawa-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الدعوة والإصلاح: the bilingual edition grew 52 pp to 62 pp and the Arabic edition 21 pp to 28 pp; a third 28 pp Arabic file (same byte size, different hash) is the ملون (color) twin. The English edition (34 pp) is new and proposed as book-181.",
+   "files": [
+    "___-______-_________-____-________.pdf",
+    "___-______-_________-____-________-2.pdf",
+    "___-______-_________-____.pdf",
+    "___-______-_________.pdf",
+    "___-______-_________-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (62 pp bilingual, 28 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-25",
+   "group": "ummah-sermons",
+   "question": "Which ummah-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب قضايا الأمة: the bilingual edition grew 256 pp to 308 pp (46 to 47 Friday sermons) and the Arabic edition 119 pp to 159 pp; a third 159 pp Arabic file (same byte size, different hash) is the ملون (color) twin. The English edition (149 pp) is new and proposed as book-182.",
+   "files": [
+    "________________.pdf",
+    "___-_____-______-____-________-3.pdf",
+    "___-_____-______-____.pdf",
+    "___-_____-______-2.pdf",
+    "___-_____-______-____-4.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (308 pp bilingual, 159 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-26",
+   "group": "society-sermons",
+   "question": "Which society-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب المجتمع والمسلم في الغرب: the bilingual edition grew 142 pp to 162 pp and the Arabic edition 58 pp to 74 pp; a third 74 pp Arabic file (same byte size, different hash) is the ملون (color) twin. The English edition (87 pp) is new and proposed as book-183.",
+   "files": [
+    "___-_______-_______-__-_____-____-________.pdf",
+    "___-_______-_______-__-_____-____-________-2.pdf",
+    "___-_______-_______-__-_____-____.pdf",
+    "___-_______-_______-__-_____.pdf",
+    "___-_______-_______-__-_____-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (162 pp bilingual, 74 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-27",
+   "group": "seven-shaded-sermons",
+   "question": "Which seven-shaded-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب سبعة يظلهم الله: the Arabic edition grew 18 pp to 27 pp; a second 27 pp Arabic file (same byte size, different hash) is the ملون (color) twin of the same text. The bilingual (60 pp) and English (33 pp) editions are new and proposed as book-184/185.",
+   "files": [
+    "___-____-_____-____-____.pdf",
+    "___-____-_____-____-3.pdf",
+    "___-____-_____-____-____-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 27 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-28",
+   "group": "qudsi-sermons",
+   "question": "Which qudsi-sermons version to keep?",
+   "detail": "Revised Nov 28 re-send of خطب الحديث القدسي: the bilingual edition grew 14 pp to 22 pp and the Arabic edition 6 pp to 10 pp; a third 10 pp Arabic file (1 byte apart) is the ملون (color) twin (sent under the short name خطب الحديث القدسي ملون). The English edition (11 pp) is new and proposed as book-186.",
+   "files": [
+    "___-______-______-__-_____-____-____-_____-___-____-____-________.pdf",
+    "___-______-______-__-_____-____-____-_____-___-____-____-________-2.pdf",
+    "___-______-______-____.pdf",
+    "___-______-______-__-_____-____-____-_____-___-____.pdf",
+    "___-______-______-____-3.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (22 pp bilingual, 10 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-29",
+   "group": "ramadan-as-messenger",
+   "question": "Which Ramadan-as-the-Messenger version to keep?",
+   "detail": "Revised Nov 28 re-send of رمضان كما عاشه رسول الله محمد: the bilingual edition grew 80 pp to 88 pp, the Arabic edition 32 pp to 38 pp, and the English edition 38 pp to 45 pp. All three languages were already listed, so all three new files are held.",
+   "files": [
+    "_____-___-____-____-____-____-____-________.pdf",
+    "_____-___-____-____-____-____-____-________-2.pdf",
+    "_____-___-____-____-____-____.pdf",
+    "_____-___-____-____-____-____-2.pdf",
+    "ramadan-as-the-messenger-of-allah-lived-it.pdf",
+    "ramadan-as-the-messenger-of-allah-lived-it-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (88 pp bilingual, 38 pp Arabic, 45 pp English) unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-30",
+   "group": "ramadan-2024",
+   "question": "Which Ramadan 2024 version to keep?",
+   "detail": "Revised Nov 28 re-send of شهر رمضان 2024: the bilingual edition grew 102 pp to 112 pp, the Arabic edition 39 pp to 48 pp, and the English edition 51 pp to 54 pp. All three languages were already listed, so all three new files are held.",
+   "files": [
+    "___-_____-2024-____-________.pdf",
+    "___-_____-2024-____-________-2.pdf",
+    "___-_____-2024-____.pdf",
+    "___-_____-2024-____-2.pdf",
+    "ramadan-2024.pdf",
+    "ramadan-2024-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer fixed versions (112 pp bilingual, 48 pp Arabic, 54 pp English) unless the Sheikh says otherwise",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
+  },
+  {
+   "id": "review-31",
+   "group": "taraweeh-2025",
+   "question": "Which Taraweeh 2025 version to keep — and how to publish a 116 MB file?",
+   "detail": "Revised Nov 28 re-send of خواطر التراويح 2025: the bilingual edition grew 244 pp to 270 pp, but the new file is 121,870,835 bytes (116 MB), over GitHub's 100 MB per-file limit, so it cannot be uploaded to the repo as-is. The Arabic (91 pp, book-51) and English (116 pp, book-52) editions were not re-sent in this batch.",
+   "files": [
+    "_____-________-2025-____-________.pdf",
+    "_____-________-2025-____-________-2.pdf"
+   ],
+   "rule_fired": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "recommendation": "Keep the newer 270 pp version once a publish route exists (split, compress, or another host); do not list the 116 MB file until it can actually be uploaded",
+   "decision_2026_12_04": "decided: latest version wins (book-38/66 stay held; newsletters excluded)"
   }
  ]
 }

@@ -74,6 +74,8 @@
       adm_lang_ar: "العربية",
       adm_lang_en: "الإنجليزية",
       adm_lang_aren: "العربية والإنجليزية",
+      adm_cat: "الموضوع",
+      adm_sub: "الموضوع الفرعي",
       adm_file: "ملف الكتاب (اسم الملف أو رابطه الكامل)",
       adm_file_note: "ملف الكتاب نفسه يجب أن يصل إلى المستودع عبر الجلب اليومي أو عبر حفظه في المستودع، فهذه الصفحة لا ترفع ملفا إلى المستودع من المتصفح. اكتب اسم الملف كما سيكون في مجلد الكتب (مثل my-book.pdf) أو رابطه الكامل.",
       adm_add_book: "أضف كتابا",
@@ -161,6 +163,8 @@
       adm_lang_ar: "Arabic",
       adm_lang_en: "English",
       adm_lang_aren: "Arabic and English",
+      adm_cat: "Subject",
+      adm_sub: "Subcategory",
       adm_file: "Book file (file name or full link)",
       adm_file_note: "The book file itself still has to reach the repo through the daily fetch or a commit; this page cannot upload a file to the repo from the browser. Enter the file name as it will be in the books folder (for example my-book.pdf), or its full link.",
       adm_add_book: "Add a book",
@@ -399,12 +403,33 @@
       return '<option value="' + x[0] + '"' + (x[0] === cur ? " selected" : "") + ">" + esc(t(x[1])) + "</option>";
     }).join("") + "</select>";
   }
+  function catSelect(id, cur) {
+    return '<select id="' + id + '">' + (typeof BOOK_CATS !== "undefined" ? BOOK_CATS : []).map(function (c) {
+      return '<option value="' + c.id + '"' + (c.id === cur ? " selected" : "") + ">" + esc(lang() === "en" ? c.en : c.ar) + "</option>";
+    }).join("") + "</select>";
+  }
+  function subSelect(id, catId, cur) {
+    var c = (typeof BOOK_CATS !== "undefined" ? BOOK_CATS : []).filter(function (x) { return x.id === catId; })[0];
+    return '<select id="' + id + '">' + ((c && c.subs) || []).map(function (x) {
+      return '<option value="' + x.id + '"' + (x.id === cur ? " selected" : "") + ">" + esc(lang() === "en" ? x.en : x.ar) + "</option>";
+    }).join("") + "</select>";
+  }
+  function refreshSub(catSel, subSel) {
+    var cs = $(catSel), ss = $(subSel);
+    if (!cs || !ss) return;
+    var c = (typeof BOOK_CATS !== "undefined" ? BOOK_CATS : []).filter(function (x) { return x.id === cs.value; })[0];
+    ss.innerHTML = ((c && c.subs) || []).map(function (x) {
+      return '<option value="' + x.id + '">' + esc(lang() === "en" ? x.en : x.ar) + "</option>";
+    }).join("");
+  }
   function addBookForm() {
     return '<div class="adm-form" id="adm-add-book">' +
       '<p class="full adm-muted">' + esc(t("adm_file_note")) + "</p>" +
       '<label>' + esc(t("adm_title_ar")) + '<input type="text" id="adm-n-ar"></label>' +
       '<label>' + esc(t("adm_title_en")) + '<input type="text" id="adm-n-en"></label>' +
       '<label>' + esc(t("adm_lang")) + langSelect("adm-n-lang", "ar") + "</label>" +
+      '<label>' + esc(t("adm_cat")) + catSelect("adm-n-cat", (typeof BOOK_CATS !== "undefined" && BOOK_CATS[0]) ? BOOK_CATS[0].id : "") + "</label>" +
+      '<label>' + esc(t("adm_sub")) + subSelect("adm-n-sub", (typeof BOOK_CATS !== "undefined" && BOOK_CATS[0]) ? BOOK_CATS[0].id : "", "") + "</label>" +
       '<label>' + esc(t("adm_pages")) + '<input type="number" id="adm-n-pages" min="1"></label>' +
       '<label class="full">' + esc(t("adm_file")) + '<input type="text" id="adm-n-file" dir="ltr"></label>' +
       '<div class="full adm-row"><button type="button" class="btn primary small" data-adm-add-save="book">' + esc(t("adm_save")) + "</button>" +
@@ -415,7 +440,8 @@
     var pg = parseInt(val("#adm-n-pages"), 10);
     if (!ar && !en) return fail("adm_err_title");
     if (!fileOk(f)) return fail("adm_err_file");
-    var o = { new: true, lang: val("#adm-n-lang") || "ar", file: f };
+    var o = { new: true, lang: val("#adm-n-lang") || "ar", file: f, cat: val("#adm-n-cat") };
+    if (val("#adm-n-sub")) o.sub = val("#adm-n-sub");
     if (ar) o.title_ar = ar;
     if (en) o.title_en = en;
     if (pg >= 1) o.pages = pg;
@@ -429,6 +455,8 @@
       '<label>' + esc(t("adm_title_ar")) + '<input type="text" id="adm-f-ar" value="' + esc(o.title_ar || b.ar || "") + '"></label>' +
       '<label>' + esc(t("adm_title_en")) + '<input type="text" id="adm-f-en" value="' + esc(o.title_en || b.en || "") + '"></label>' +
       '<label>' + esc(t("adm_lang")) + langSelect("adm-f-lang", o.lang || b.lang) + "</label>" +
+      '<label>' + esc(t("adm_cat")) + catSelect("adm-f-cat", o.cat || b.cat) + "</label>" +
+      '<label>' + esc(t("adm_sub")) + subSelect("adm-f-sub", o.cat || b.cat, o.sub || b.sub) + "</label>" +
       (single(b) ? '<label>' + esc(t("adm_pages")) + '<input type="number" id="adm-f-pages" min="1" value="' + esc(pages) + '"></label>' +
         '<label class="full">' + esc(t("adm_file")) + '<input type="text" id="adm-f-file" dir="ltr" value="' + esc(o.file || b.parts[0].file) + '"></label>' +
         '<p class="full adm-muted">' + esc(t("adm_file_note")) + "</p>" : "") +
@@ -446,6 +474,8 @@
     if (ar && ar !== (b.ar || "")) o.title_ar = ar;
     if (en && en !== (b.en || "")) o.title_en = en;
     if (lg && lg !== b.lang) o.lang = lg;
+    var ct = val("#adm-f-cat"), sb = val("#adm-f-sub");
+    if (ct && (ct !== b.cat || sb !== (b.sub || ""))) { o.cat = ct; if (sb) o.sub = sb; else delete o.sub; }
     if (single(b)) {
       var pg = parseInt(val("#adm-f-pages"), 10), f = val("#adm-f-file");
       if (pg >= 1 && pg !== b.pages) o.pages = pg;
@@ -881,6 +911,10 @@
     host.dataset.admWired = "1";
     host.addEventListener("click", onClick);
     host.addEventListener("keydown", onKey);
+    host.addEventListener("change", function (e) {
+      if (e.target.id === "adm-n-cat") refreshSub("#adm-n-cat", "#adm-n-sub");
+      if (e.target.id === "adm-f-cat") refreshSub("#adm-f-cat", "#adm-f-sub");
+    });
   }
   window.__adminRender = function (arg, q) {
     if (q && q.get && q.get("tab") && ["books", "videos", "users", "settings"].indexOf(q.get("tab")) !== -1) tab = q.get("tab");

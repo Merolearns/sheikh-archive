@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-21T05:49:41.265443+00:00",
+ "generated": "2026-11-29T21:34:03.933403+00:00",
  "source": "52 book-candidate files in v5/books-from-sheikh (46 PDF + 2 DOCX + 4 Anta Tasalu PDFs); titles from each file's own first page; pages verified (pypdf / app.xml / LibreOffice render)",
  "counts": {
-  "files_total": 52,
-  "listed": 38,
-  "review_groups": 4,
-  "review_files": 9,
+  "files_total": 310,
+  "listed": 200,
+  "review_groups": 29,
+  "review_files": 107,
   "cover_assets": 2
  },
  "review_status": {
@@ -55,7 +55,12 @@
    "cover_file": null,
    "companion": null,
    "scan": false,
-   "notes": "The Sheikh's PhD book (dissertation, Graduate Theological Foundation 2014-2015, supervisor Dr. Salah al-Sawi); one title with four ordered parts per design verdict D15"
+   "notes": "The Sheikh's PhD book (dissertation, Graduate Theological Foundation 2014-2015, supervisor Dr. Salah al-Sawi); one title with four ordered parts per design verdict D15",
+   "source_manuscript": {
+    "file": "______________________________________________.docx",
+    "pages": 819,
+    "format": "docx"
+   }
   },
   {
    "id": "book-02",
@@ -93,7 +98,7 @@
    "cover_file": "anta-v1-front.jpg",
    "companion": null,
    "scan": false,
-   "notes": "Vol 1; 405 questions, 15 chapters; compiled by Amr Mahmoud (cover credit جمع وإعداد: م. عمرو محمود); cover Part1_Cover_Wraparound.pdf"
+   "notes": "Vol 1; 504 questions, 15 chapters; compiled by Amr Mahmoud (cover credit جمع وإعداد: م. عمرو محمود); cover Part1_Cover_Wraparound.pdf"
   },
   {
    "id": "book-04",
@@ -121,10 +126,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 99,
+   "pages": 131,
    "format": "pdf",
    "files": [
-    "___-________-____.pdf"
+    "___-________-3.pdf"
    ],
    "part": null,
    "parts": null,
@@ -140,10 +145,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 32,
+   "pages": 43,
    "format": "pdf",
    "files": [
-    "___-_______-________-____.pdf"
+    "___-_______-________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -159,10 +164,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 32,
+   "pages": 43,
    "format": "pdf",
    "files": [
-    "___-_________-____.pdf"
+    "___-_________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -178,10 +183,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 25,
+   "pages": 33,
    "format": "pdf",
    "files": [
-    "___-____-_____-____.pdf"
+    "___-____-_____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -192,15 +197,15 @@
   },
   {
    "id": "book-09",
-   "title_ar": "خطب الإيمان",
+   "title_ar": "خطب الإيمان والتوحيد والقدر",
    "title_en": null,
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 73,
+   "pages": 94,
    "format": "pdf",
    "files": [
-    "___-________-____-2.pdf"
+    "___-________-____-4.pdf"
    ],
    "part": null,
    "parts": null,
@@ -216,10 +221,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 62,
+   "pages": 81,
    "format": "pdf",
    "files": [
-    "___-_____-______-____-2.pdf"
+    "___-_____-______-____-3.pdf"
    ],
    "part": null,
    "parts": null,
@@ -235,10 +240,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 39,
+   "pages": 51,
    "format": "pdf",
    "files": [
-    "___-____-____.pdf"
+    "___-____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -254,10 +259,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 6,
+   "pages": 10,
    "format": "pdf",
    "files": [
-    "___-______-______-____.pdf"
+    "___-______-______-____-3.pdf"
    ],
    "part": null,
    "parts": null,
@@ -273,10 +278,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 21,
+   "pages": 28,
    "format": "pdf",
    "files": [
-    "___-______-_________-____.pdf"
+    "___-______-_________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -292,10 +297,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 10,
+   "pages": 14,
    "format": "pdf",
    "files": [
-    "___-___-____.pdf"
+    "___-___-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -311,10 +316,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 88,
+   "pages": 112,
    "format": "pdf",
    "files": [
-    "___-_____-____-2.pdf"
+    "___-_____-____-3.pdf"
    ],
    "part": null,
    "parts": null,
@@ -330,10 +335,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 18,
+   "pages": 27,
    "format": "pdf",
    "files": [
-    "___-____-_____-____-____.pdf"
+    "___-____-_____-____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -349,10 +354,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 68,
+   "pages": 91,
    "format": "pdf",
    "files": [
-    "___-______-_______-____.pdf"
+    "___-______-_______-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -368,10 +373,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 35,
+   "pages": 155,
    "format": "pdf",
    "files": [
-    "___-_____-____.pdf"
+    "___-_____.pdf"
    ],
    "part": null,
    "parts": null,
@@ -387,10 +392,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 17,
+   "pages": 23,
    "format": "pdf",
    "files": [
-    "___-_______-____.pdf"
+    "___-_______-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -406,10 +411,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 36,
+   "pages": 47,
    "format": "pdf",
    "files": [
-    "___-________-____-3.pdf"
+    "___-________-____-5.pdf"
    ],
    "part": null,
    "parts": null,
@@ -425,10 +430,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 119,
+   "pages": 159,
    "format": "pdf",
    "files": [
-    "___-_____-______-____.pdf"
+    "___-_____-______-____-4.pdf"
    ],
    "part": null,
    "parts": null,
@@ -444,10 +449,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 58,
+   "pages": 74,
    "format": "pdf",
    "files": [
-    "___-_______-_______-__-_____-____.pdf"
+    "___-_______-_______-__-_____-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -463,10 +468,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 56,
+   "pages": 72,
    "format": "pdf",
    "files": [
-    "___-_____-________-____.pdf"
+    "___-_____-________-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -482,10 +487,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 24,
+   "pages": 33,
    "format": "pdf",
    "files": [
-    "___-______-____.pdf"
+    "___-______-____-2.pdf"
    ],
    "part": null,
    "parts": null,
@@ -520,10 +525,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 43,
+   "pages": 78,
    "format": "pdf",
    "files": [
-    "mas-la-introductions-____.pdf"
+    "____-______-MAS-LA-____.pdf"
    ],
    "part": null,
    "parts": null,
@@ -539,10 +544,10 @@
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 26,
+   "pages": 54,
    "format": "pdf",
    "files": [
-    "al-fadila-lessons-____.pdf"
+    "____-__-____-_______-____.pdf"
    ],
    "part": null,
    "parts": null,
@@ -759,6 +764,3148 @@
    "companion": null,
    "scan": false,
    "notes": "Series #16; title from filename; author NOT stated in the file — confirm authorship before crediting"
+  },
+  {
+   "id": "book-39",
+   "title_ar": "شهر رمضان 2024",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 48,
+   "format": "pdf",
+   "files": [
+    "___-_____-2024-____-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-40",
+   "scan": false,
+   "notes": "Ramadan 2024 (Arabic); companion: English edition"
+  },
+  {
+   "id": "book-40",
+   "title_ar": "شهر رمضان 2024",
+   "title_en": "Ramadan 2024",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 54,
+   "format": "pdf",
+   "files": [
+    "ramadan-2024-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-39",
+   "scan": false,
+   "notes": "Ramadan 2024 (English); companion: Arabic edition"
+  },
+  {
+   "id": "book-41",
+   "title_ar": "القدوة الطيبة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 65,
+   "format": "pdf",
+   "files": [
+    "______-______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-42",
+   "scan": false,
+   "notes": "The Good Example (Arabic); companion: English edition"
+  },
+  {
+   "id": "book-42",
+   "title_ar": "القدوة الطيبة",
+   "title_en": "The Good Example",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 84,
+   "format": "pdf",
+   "files": [
+    "the-good-example.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-41",
+   "scan": false,
+   "notes": "The Good Example (English); companion: Arabic edition"
+  },
+  {
+   "id": "book-43",
+   "title_ar": "المبشرون بالجنة من غير العشرة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 89,
+   "format": "pdf",
+   "files": [
+    "________-______-__-___-______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-44",
+   "scan": false,
+   "notes": "Those Given Glad Tidings of Paradise Besides the Ten (Arabic); companion: English edition"
+  },
+  {
+   "id": "book-44",
+   "title_ar": "المبشرون بالجنة من غير العشرة",
+   "title_en": "Those Given Glad Tidings of Paradise Besides the Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "those-given-glad-tidings-of-paradise-besides-the-ten.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-43",
+   "scan": false,
+   "notes": "Those Given Glad Tidings of Paradise Besides the Ten (English); companion: Arabic edition"
+  },
+  {
+   "id": "book-45",
+   "title_ar": "من أخلاق النصر في جيل الصحابة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 109,
+   "format": "pdf",
+   "files": [
+    "__-______-_____-__-___-_______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-46",
+   "scan": false,
+   "notes": "The Ethics of Victory in the Generation of the Companions (Arabic); companion: English edition"
+  },
+  {
+   "id": "book-46",
+   "title_ar": "من أخلاق النصر في جيل الصحابة",
+   "title_en": "The Ethics of Victory in the Generation of the Companions",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 127,
+   "format": "pdf",
+   "files": [
+    "the-ethics-of-victory-in-the-generation-of-the-companions.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-45",
+   "scan": false,
+   "notes": "The Ethics of Victory in the Generation of the Companions (English); companion: Arabic edition"
+  },
+  {
+   "id": "book-47",
+   "title_ar": "شرح شمائل المصطفى الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 83,
+   "format": "pdf",
+   "files": [
+    "___-______-_______-_____-______-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-48",
+   "scan": false,
+   "notes": "Part 1 of 2 (Arabic), 83 pp"
+  },
+  {
+   "id": "book-48",
+   "title_ar": "شرح شمائل المصطفى الجزء الأول",
+   "title_en": "Explanation of the Prophet's Characteristics Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 102,
+   "format": "pdf",
+   "files": [
+    "explanation-of-the-prophets-characteristics-part-one.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-47",
+   "scan": false,
+   "notes": "Part 1 of 2 (English); Arabic title from the parallel Arabic edition"
+  },
+  {
+   "id": "book-49",
+   "title_ar": "شرح شمائل المصطفى الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 69,
+   "format": "pdf",
+   "files": [
+    "___-______-_______-_____-______-____-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-50",
+   "scan": false,
+   "notes": "Part 2 of 2 (Arabic), 69 pp"
+  },
+  {
+   "id": "book-50",
+   "title_ar": "شرح شمائل المصطفى الجزء الثاني",
+   "title_en": "Explanation of the Prophet's Characteristics Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 87,
+   "format": "pdf",
+   "files": [
+    "explanation-of-the-prophets-characteristics-part-two.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-49",
+   "scan": false,
+   "notes": "Part 2 of 2 (English); Arabic title from the parallel Arabic edition"
+  },
+  {
+   "id": "book-51",
+   "title_ar": "خواطر التراويح 2025",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 91,
+   "format": "pdf",
+   "files": [
+    "_____-________-2025-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-52",
+   "scan": false,
+   "notes": "Taraweeh Reflections 2025 (Arabic); companion: English edition"
+  },
+  {
+   "id": "book-52",
+   "title_ar": "خواطر التراويح 2025",
+   "title_en": "Taraweeh Reflections 2025",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "taraweeh-reflections-2025.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-51",
+   "scan": false,
+   "notes": "Taraweeh Reflections 2025 (English); companion: Arabic edition"
+  },
+  {
+   "id": "book-53",
+   "title_ar": "الرسول يتحدث عن نفسه الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 32,
+   "format": "pdf",
+   "files": [
+    "______-_____-__-____-_____-______-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-54",
+   "scan": false,
+   "notes": "Part 1 (Arabic), 32 pp"
+  },
+  {
+   "id": "book-54",
+   "title_ar": "الرسول يتحدث عن نفسه الجزء الأول",
+   "title_en": "The Messenger Speaks About Himself Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "the-messenger-speaks-about-himself-part-one.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-53",
+   "scan": false,
+   "notes": "Part 1 (English); Arabic title from the parallel Arabic edition"
+  },
+  {
+   "id": "book-55",
+   "title_ar": "رمضان كما عاشه رسول الله",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 38,
+   "format": "pdf",
+   "files": [
+    "_____-___-____-____-____-____-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-56",
+   "scan": false,
+   "notes": "Ramadan as the Messenger of Allah Lived It (Arabic); companion: English edition"
+  },
+  {
+   "id": "book-56",
+   "title_ar": "رمضان كما عاشه رسول الله",
+   "title_en": "Ramadan as the Messenger of Allah Lived It",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 45,
+   "format": "pdf",
+   "files": [
+    "ramadan-as-the-messenger-of-allah-lived-it-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-55",
+   "scan": false,
+   "notes": "Ramadan as the Messenger of Allah Lived It (English); companion: Arabic edition"
+  },
+  {
+   "id": "book-57",
+   "title_ar": "شرح شمائل المصطفى الجزء الأول",
+   "title_en": "Explanation of the Prophet's Characteristics Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 226,
+   "format": "pdf",
+   "files": [
+    "___-______-_______-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-47 (AR) and book-48 (EN)"
+  },
+  {
+   "id": "book-58",
+   "title_ar": "شهر رمضان 2024",
+   "title_en": "Ramadan 2024",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 112,
+   "format": "pdf",
+   "files": [
+    "___-_____-2024-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-39 (AR) and book-40 (EN)"
+  },
+  {
+   "id": "book-59",
+   "title_ar": "القدوة الطيبة",
+   "title_en": "The Good Example",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 178,
+   "format": "pdf",
+   "files": [
+    "______-______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-41 (AR) and book-42 (EN)"
+  },
+  {
+   "id": "book-60",
+   "title_ar": "المبشرون بالجنة من غير العشرة",
+   "title_en": "Those Given Glad Tidings of Paradise Besides the Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 236,
+   "format": "pdf",
+   "files": [
+    "________-______-__-___-______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-43 (AR) and book-44 (EN)"
+  },
+  {
+   "id": "book-61",
+   "title_ar": "شرح شمائل المصطفى الجزء الثاني",
+   "title_en": "Explanation of the Prophet's Characteristics Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 182,
+   "format": "pdf",
+   "files": [
+    "___-______-_______-_____-______-____-________-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-49 (AR) and book-50 (EN)"
+  },
+  {
+   "id": "book-62",
+   "title_ar": "الرسول يتحدث عن نفسه الجزء الأول",
+   "title_en": "The Messenger Speaks About Himself Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 86,
+   "format": "pdf",
+   "files": [
+    "______-_____-__-____-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-53 (AR) and book-54 (EN)"
+  },
+  {
+   "id": "book-63",
+   "title_ar": "من أخلاق النصر في جيل الصحابة",
+   "title_en": "The Ethics of Victory in the Generation of the Companions",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 268,
+   "format": "pdf",
+   "files": [
+    "__-______-_____-__-___-_______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-45 (AR) and book-46 (EN)"
+  },
+  {
+   "id": "book-64",
+   "title_ar": "خواطر التراويح 2025",
+   "title_en": "Taraweeh Reflections 2025",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 270,
+   "format": "pdf",
+   "files": [
+    "_____-________-2025-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); single-language editions are book-51 (AR) and book-52 (EN)"
+  },
+  {
+   "id": "book-65",
+   "title_ar": "رمضان كما عاشه رسول الله محمد",
+   "title_en": "Ramadan as the Messenger of Allah Lived It",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 88,
+   "format": "pdf",
+   "files": [
+    "_____-___-____-____-____-____-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); title page reads 'رمضان كما عاشه رسول الله محمد'; single-language editions are book-55 (AR) and book-56 (EN)"
+  },
+  {
+   "id": "book-66",
+   "title_ar": null,
+   "title_en": "Proud To Be Muslims",
+   "author_ar": null,
+   "author_en": null,
+   "language": "en",
+   "pages": 8,
+   "format": "pdf",
+   "files": [
+    "_17-_Series_of_-Proud_To_Be_Muslims-.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Series #17; title from filename; author NOT stated in the file — confirm authorship before crediting"
+  },
+  {
+   "id": "book-67",
+   "title_ar": "وقفات تربوية مع سورة الفاتحة والإخلاص والفلق والناس",
+   "title_en": "Educational Reflections on Surah al-Fatiha, al-Ikhlas, al-Falaq and an-Nas",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 212,
+   "format": "pdf",
+   "files": [
+    "_____-______-__-____-_______-_________-______-______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); English title translated from the Arabic title — the book's own English section heads a lesson 'Educational Reflections with Surah an-Nas'"
+  },
+  {
+   "id": "book-68",
+   "title_ar": "الزكاة سؤال وجواب",
+   "title_en": "Zakat: Questions and Answers",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 150,
+   "format": "pdf",
+   "files": [
+    "______-_____-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); English title as stated in the book's English section (the 22-episode Zakat Q&A series)"
+  },
+  {
+   "id": "book-69",
+   "title_ar": "قصص الأنبياء الكامل الجزء الأول",
+   "title_en": "Stories of the Prophets Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 310,
+   "format": "pdf",
+   "files": [
+    "___-_________-______-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 1: from Adam to Shuayb; 37 lectures for the complete work"
+  },
+  {
+   "id": "book-70",
+   "title_ar": "قصص الأنبياء الكامل الجزء الثاني",
+   "title_en": "Stories of the Prophets Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 282,
+   "format": "pdf",
+   "files": [
+    "___-_________-______-_____-______-____-________-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 2: from Moses to Jesus; with part 1 the complete book, Adam to Jesus"
+  },
+  {
+   "id": "book-71",
+   "title_ar": "تقسيمات فرق الزواج والطلاق وأركان الطلاق",
+   "title_en": "Divisions of Marital Separation, Divorce, and the Pillars of Divorce Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 348,
+   "format": "pdf",
+   "files": [
+    "_______-___-______-_______-_______-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 1 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split)"
+  },
+  {
+   "id": "book-72",
+   "title_ar": "خطب الأسرة والتربية",
+   "title_en": "Friday Sermons on Family and Upbringing",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 96,
+   "format": "pdf",
+   "files": [
+    "___-_______-________-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); ten Friday sermons; subtitle: البيت المسلم (The Muslim Home); single-language Arabic edition is book-06"
+  },
+  {
+   "id": "book-73",
+   "title_ar": "وقفات من السيرة النبوية الجزء الأول",
+   "title_en": "Educational Reflections on the Seerah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 246,
+   "format": "pdf",
+   "files": [
+    "_____-__-______-_______-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 26 reflections, from the world before Islam to the splitting of the chest; single-language editions are book-33 (AR) and book-35 (EN)"
+  },
+  {
+   "id": "book-74",
+   "title_ar": "الطلاق قبل الدخول والطلاق السني والطلاق البدعي",
+   "title_en": "Divorce Before Consummation and Sunna and Bid'i Divorce Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 86,
+   "format": "pdf",
+   "files": [
+    "______-___-______-_______-_____-_______-____-________.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 2 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split)"
+  },
+  {
+   "id": "book-75",
+   "title_ar": "الفصل الخامس: أنواع التعبير عن الطلاق صيغة الطلاق وشروطها",
+   "title_en": "Forms of Divorce and Their Conditions Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 234,
+   "format": "pdf",
+   "files": [
+    "____-______-_______-____-________.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 3 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter five"
+  },
+  {
+   "id": "book-76",
+   "title_ar": "الفصل السادس: حق المرأة في حل عصمة الزوجية الخلع",
+   "title_en": "The Woman's Right to End the Marriage Bond (Khul') Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 150,
+   "format": "pdf",
+   "files": [
+    "_____-____-________.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 4 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter six"
+  },
+  {
+   "id": "book-77",
+   "title_ar": "الفصل السابع: التفريق القضائي",
+   "title_en": "Judicial Separation Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 268,
+   "format": "pdf",
+   "files": [
+    "_______-________-____-________.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 5 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter seven"
+  },
+  {
+   "id": "book-78",
+   "title_ar": "الفصل الثامن: حل عصمة الزوجية المعلق على الكفارة والظهار",
+   "title_en": "Ending the Marriage Bond When It Is Tied to Expiation (Zihar) Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 190,
+   "format": "pdf",
+   "files": [
+    "______-____-________.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 6 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter eight"
+  },
+  {
+   "id": "book-79",
+   "title_ar": "الفصل التاسع: الإيلاء",
+   "title_en": "Ila' (The Oath of Abstention) Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 122,
+   "format": "pdf",
+   "files": [
+    "________-____-________.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 7 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter nine"
+  },
+  {
+   "id": "book-80",
+   "title_ar": "الفصل العاشر: أحكام العدة",
+   "title_en": "The Rules of the Waiting Period (Al-Idda) Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 240,
+   "format": "pdf",
+   "files": [
+    "______-_____-____-________.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 8 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter ten"
+  },
+  {
+   "id": "book-81",
+   "title_ar": "الفصل الحادي عشر: الضوابط الشرعية للرجعة",
+   "title_en": "The Legal Controls of Taking Back One's Wife (Raj'a) Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 106,
+   "format": "pdf",
+   "files": [
+    "_______-_______-______-____-________.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 9 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter eleven"
+  },
+  {
+   "id": "book-82",
+   "title_ar": "الفصل الثاني عشر: حق المطلقة في المتعة",
+   "title_en": "The Divorced Woman's Right to Mut'a (Compensation) Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 54,
+   "format": "pdf",
+   "files": [
+    "__-_______-__-______-____-________.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 10 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter twelve"
+  },
+  {
+   "id": "book-83",
+   "title_ar": "الفصل الثالث عشر: الحضانة",
+   "title_en": "Custody (Al-Hadana) Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 64,
+   "format": "pdf",
+   "files": [
+    "_______-____-________.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 11 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); chapter thirteen"
+  },
+  {
+   "id": "book-84",
+   "title_ar": "الطلاق في أمريكا وأحكام المطلقات ومن أحكام الفرقة بين الزوجين (أحكام الطلاق في المحاكم المدنية)",
+   "title_en": "Divorce in America, the Rulings of Divorced Women, and From the Rulings of Separation Between Spouses (Divorce Rulings in Civil Courts) Part Twelve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 140,
+   "format": "pdf",
+   "files": [
+    "______-__-_______-_______-________-___-______-______-___-_______-____-________.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); part 12 of 12 of the PhD dissertation الفرقة بين الزوجين في التشريع الإسلامي والقانون الأمريكي (Graduate Theological Foundation, 2016); the single-language parent edition is book-01 (AR, 4-part split); divorce in America, the rulings of divorced women, and divorce rulings in civil courts"
+  },
+  {
+   "id": "book-85",
+   "title_ar": "فقه الزواج الميسر الجزء الأول",
+   "title_en": "The Facilitated Fiqh of Marriage Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 384,
+   "format": "pdf",
+   "files": [
+    "___-______-______-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Master's thesis (Graduate Theological Foundation, 2013–2014); subtitle: نحو أسرة مسلمة سعيدة (Towards a Happy Muslim Family); single-language Arabic edition is book-28; TITLE NOTE: the Arabic cover also prints 'الفرقة بين الزوجين' (the PhD title) — title taken from the English title page and the contents, matching twin book-28; verify with the owner"
+  },
+  {
+   "id": "book-86",
+   "title_ar": "فقه الزواج الميسر الجزء الثاني",
+   "title_en": "The Facilitated Fiqh of Marriage Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 532,
+   "format": "pdf",
+   "files": [
+    "___-______-______-_____-______-____-________-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Master's thesis (Graduate Theological Foundation, 2013–2014); subtitle: نحو أسرة مسلمة سعيدة (Towards a Happy Muslim Family); single-language Arabic edition is book-28; TITLE NOTE: the Arabic cover also prints 'الفرقة بين الزوجين' (the PhD title) — title taken from the English title page and the contents, matching twin book-28; verify with the owner"
+  },
+  {
+   "id": "book-87",
+   "title_ar": "دروس أصول الفقه للمبتدئين",
+   "title_en": "Lessons in Usul al-Fiqh for Beginners",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 90,
+   "format": "pdf",
+   "files": [
+    "____-_____-_____-__________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); ten lessons, a comparison between the four madhhabs with applications from contemporary life; single-language Arabic edition is book-25"
+  },
+  {
+   "id": "book-88",
+   "title_ar": "دروس من كتاب الفضيلة",
+   "title_en": "Lessons from the Book Al-Fadila",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 130,
+   "format": "pdf",
+   "files": [
+    "____-__-____-_______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); ten lessons in easy language from al-Manfaluti's الفضيلة, with Qur'an, Sunnah and stories of the Companions — the Sheikh's commentary, not his own book; single-language Arabic edition is book-27"
+  },
+  {
+   "id": "book-89",
+   "title_ar": "دروس مؤتمر MAS LA",
+   "title_en": "Lessons of the MAS LA Convention",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 156,
+   "format": "pdf",
+   "files": [
+    "____-______-MAS-LA-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 29th Annual MAS LA Convention, 26–28 November 2026, Ontario Convention Center; lessons: العزم والتوكل، قيادة تلهم، الهجرة; single-language Arabic edition is book-26"
+  },
+  {
+   "id": "book-90",
+   "title_ar": "قصة موسى عليه السلام",
+   "title_en": "The Story of Moses",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 238,
+   "format": "pdf",
+   "files": [
+    "___-____-____-______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); nineteen lessons, from his birth to his death, as explained in his YouTube lessons; single-language Arabic edition is book-30"
+  },
+  {
+   "id": "book-91",
+   "title_ar": "إضاءات من سورة الكهف الجزء الأول",
+   "title_en": "Friday Sermons: Illuminations from Surah al-Kahf Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 282,
+   "format": "pdf",
+   "files": [
+    "_______-__-____-_____-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-199",
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); thirty-seven Friday sermons"
+  },
+  {
+   "id": "book-92",
+   "title_ar": "وقفات من السيرة النبوية الجزء الثاني",
+   "title_en": "Educational Reflections on the Seerah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 148,
+   "format": "pdf",
+   "files": [
+    "_____-__-______-_______-_____-______-____-________-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 17 reflections, from the first revelation to the Hijra; single-language editions are book-34 (AR) and book-36 (EN)"
+  },
+  {
+   "id": "book-93",
+   "title_ar": "خطب الحديث القدسي",
+   "title_en": "Sermons on the Qudsi Hadith: O My Servants, I Have Forbidden Injustice for Myself",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 22,
+   "format": "pdf",
+   "files": [
+    "___-______-______-__-_____-____-____-_____-___-____-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); one Friday sermon on the Qudsi hadith 'يا عبادي إني حرمت الظلم على نفسي' (Muslim 2577); single-language Arabic edition is book-12"
+  },
+  {
+   "id": "book-94",
+   "title_ar": "خطب ودروس الغزوات",
+   "title_en": "Sermons and Lessons on the Battles: Badr, Uhud and Hamra' al-Asad",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 96,
+   "format": "pdf",
+   "files": [
+    "___-_____-_______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); ten sermons and lessons (five sermons, five lessons) on Badr, Uhud and Hamra' al-Asad, with a closing sermon on the causes of victory"
+  },
+  {
+   "id": "book-95",
+   "title_ar": "الخيانة الزوجية وسبل التعامل معها",
+   "title_en": "Marital Betrayal and Ways of Dealing with It",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "_______-_______-____-_______-____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-200",
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); causes, prevention and treatment"
+  },
+  {
+   "id": "book-96",
+   "title_ar": "خطب تزكية النفوس",
+   "title_en": "Friday Sermons on Purification of the Soul",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 176,
+   "format": "pdf",
+   "files": [
+    "___-_____-______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); twenty-three Friday sermons; subtitle: إصلاح القلوب (Reforming the Hearts); single-language Arabic edition is book-10"
+  },
+  {
+   "id": "book-97",
+   "title_ar": "خطب المجتمع والمسلم في الغرب",
+   "title_en": "Friday Sermons on Society and the Muslim in the West",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 162,
+   "format": "pdf",
+   "files": [
+    "___-_______-_______-__-_____-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); twenty Friday sermons; single-language Arabic edition is book-22"
+  },
+  {
+   "id": "book-98",
+   "title_ar": "خطب السيرة النبوية",
+   "title_en": "Friday Sermons on the Prophet's Biography",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 198,
+   "format": "pdf",
+   "files": [
+    "___-______-_______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); twenty-eight Friday sermons; subtitle: سيرة خير الأنام (Biography of the Best of Mankind); single-language Arabic edition is book-17"
+  },
+  {
+   "id": "book-99",
+   "title_ar": "خطب الهجرة",
+   "title_en": "Friday Sermons on the Hijra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 74,
+   "format": "pdf",
+   "files": [
+    "___-______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); nine Friday sermons; subtitle: دروس وعبر (Lessons and Reflections); single-language Arabic edition is book-24"
+  },
+  {
+   "id": "book-100",
+   "title_ar": "خطب الأنبياء",
+   "title_en": "Friday Sermons on the Prophets",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 94,
+   "format": "pdf",
+   "files": [
+    "___-_________-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); fourteen Friday sermons; subtitle: قصص ودروس (Stories and Lessons); single-language Arabic edition is book-07"
+  },
+  {
+   "id": "book-101",
+   "title_ar": "خطب الصحابة",
+   "title_en": "Friday Sermons on the Companions",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 52,
+   "format": "pdf",
+   "files": [
+    "___-_______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); six Friday sermons; subtitle: خير القرون (The Best of Generations); single-language Arabic edition is book-19"
+  },
+  {
+   "id": "book-102",
+   "title_ar": "خطب قضايا الأمة",
+   "title_en": "Friday Sermons on Issues of the Ummah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 308,
+   "format": "pdf",
+   "files": [
+    "___-_____-______-____-________-3.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); forty-six Friday sermons; subtitle: فلسطين وغزة والفتن (Palestine, Gaza and the Tribulations); single-language Arabic edition is book-21"
+  },
+  {
+   "id": "book-103",
+   "title_ar": "خطب الدعوة والإصلاح",
+   "title_en": "Friday Sermons on Da'wa and Reform",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 62,
+   "format": "pdf",
+   "files": [
+    "___-______-_________-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); six Friday sermons; subtitle: الأمر بالمعروف (Enjoining What Is Right); single-language Arabic edition is book-13"
+  },
+  {
+   "id": "book-104",
+   "title_ar": "محمد رسول الله ﷺ: نسبه الشريف وأجداده",
+   "title_en": "Muhammad, the Messenger of Allah: His Noble Lineage and Forefathers",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 38,
+   "format": "pdf",
+   "files": [
+    "محمد-رسول-الله-نسبه-الشريف-وأجداده-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); from the series «Muhammad, the Messenger of Allah», Rabi al-Awwal lessons; the Prophet's noble lineage and forefathers"
+  },
+  {
+   "id": "book-105",
+   "title_ar": "معالم على طريق التوفيق",
+   "title_en": "Landmarks on the Path to Divine Success: Lessons on the Means of Success",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "معالم-على-طريق-التوفيق-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition; 35 lessons from the channel on the means of divine success (tawfiq)"
+  },
+  {
+   "id": "book-106",
+   "title_ar": "العزم والتوكل",
+   "title_en": "Resolve and Reliance",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 80,
+   "format": "pdf",
+   "files": [
+    "العزم-والتوكل-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition; MAS LA Convention Lectures 2026, Lecture One, Thu Nov 26, 11:45 AM – 1:00 PM, Track 1; Arabic-only edition is book-107, English edition is book-108"
+  },
+  {
+   "id": "book-107",
+   "title_ar": "العزم والتوكل",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 37,
+   "format": "pdf",
+   "files": [
+    "العزم-والتوكل-عربي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition of book-106; MAS LA Convention Lectures 2026, Lecture One"
+  },
+  {
+   "id": "book-108",
+   "title_ar": "العزم والتوكل",
+   "title_en": "Resolve and Reliance",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "resolve-and-reliance.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English-only edition of book-106; MAS LA Convention Lectures 2026, Lecture One"
+  },
+  {
+   "id": "book-109",
+   "title_ar": "قيادة تلهم... وفرق تنجز",
+   "title_en": "Leadership That Inspires... and Teams That Achieve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 26,
+   "format": "pdf",
+   "files": [
+    "leadership-that-inspires-complete.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; MAS LA Convention Lectures 2026, Lecture Two, Sat Nov 28, 11:30 AM – 1:00 PM, Track 6; bilingual edition is book-110"
+  },
+  {
+   "id": "book-110",
+   "title_ar": "قيادة تلهم... وفرق تنجز",
+   "title_en": "Leadership That Inspires... and Teams That Achieve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 34,
+   "format": "pdf",
+   "files": [
+    "قيادة-تلهم-المحاضرة-عربي-إنجليزي.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition; MAS LA Convention Lectures 2026, Lecture Two"
+  },
+  {
+   "id": "book-111",
+   "title_ar": "القيادة الملهمة والعمل الجماعي الناجح",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 12,
+   "format": "pdf",
+   "files": [
+    "Arabic.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition of the Lecture Two talk; MAS LA Convention Lectures 2026"
+  },
+  {
+   "id": "book-112",
+   "title_ar": "القيادة الملهمة والعمل الجماعي الناجح",
+   "title_en": "Inspiring Leadership, Successful Teamwork",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 15,
+   "format": "pdf",
+   "files": [
+    "leadership-talk-english.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English-only edition of the Lecture Two talk; MAS LA Convention Lectures 2026"
+  },
+  {
+   "id": "book-113",
+   "title_ar": "التجويد المستوى الأول: دروس في علم التجويد",
+   "title_en": "Tajwid - Level One: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 134,
+   "format": "pdf",
+   "files": [
+    "التجويد-عربي-إنجليزي-الجزء-الأول.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition; Tajwid Level One, 24 chapters; Arabic-only edition is book-114, English edition is book-115"
+  },
+  {
+   "id": "book-114",
+   "title_ar": "التجويد المستوى الأول: دروس في علم التجويد",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 63,
+   "format": "pdf",
+   "files": [
+    "التجويد-عربي-الجزء-الأول.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition of book-113; Tajwid Level One, 24 chapters"
+  },
+  {
+   "id": "book-115",
+   "title_ar": "التجويد المستوى الأول: دروس في علم التجويد",
+   "title_en": "Tajwid - Level One: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "tajwid-part-1.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English-only edition of book-113; Tajwid Level One, 24 chapters"
+  },
+  {
+   "id": "book-116",
+   "title_ar": "التجويد المستوى الثاني: دروس في علم التجويد",
+   "title_en": "Tajwid - Level Two: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "التجويد-عربي-إنجليزي-الجزء-الثاني.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition; Tajwid Level Two, 27 chapters; Arabic-only edition is book-117, English edition is book-118"
+  },
+  {
+   "id": "book-117",
+   "title_ar": "التجويد المستوى الثاني: دروس في علم التجويد",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 79,
+   "format": "pdf",
+   "files": [
+    "التجويد-عربي-الجزء-الثاني.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition of book-116; Tajwid Level Two, 27 chapters"
+  },
+  {
+   "id": "book-118",
+   "title_ar": "التجويد المستوى الثاني: دروس في علم التجويد",
+   "title_en": "Tajwid - Level Two: Lessons in the Science of Tajwid",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 85,
+   "format": "pdf",
+   "files": [
+    "tajwid-part-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English-only edition of book-116; Tajwid Level Two, 27 chapters"
+  },
+  {
+   "id": "book-119",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part One: Juz' an-Naba'",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 294,
+   "format": "pdf",
+   "files": [
+    "______-_____-___-_______-______-__-_______-________-____-________-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 44 chapters: an introduction, introductory Tajwid lessons, Surah al-Fatiha, the whole of Juz' an-Naba', a conclusion, and references; Arabic-only edition is book-120; English edition is book-121",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-120",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 132,
+   "format": "pdf",
+   "files": [
+    "______-_____-___-_______-______-__-_______-________-____-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-119; English edition is book-121"
+  },
+  {
+   "id": "book-121",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الأول: جزء النبأ",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part One: Juz' an-Naba'",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 161,
+   "format": "pdf",
+   "files": [
+    "facilitating-memorizing-the-noble-quran-part-1.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-119; Arabic-only edition is book-120",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-122",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part Two: Juz' al-Mulk",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "______-_____-___-_______-______-__-_______-________-____-________-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 14 chapters: Juz' al-Mulk (Tabarak) in the programme's order, a conclusion, and references; Arabic-only edition is book-123; English edition is book-124",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-123",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "______-_____-___-_______-______-__-_______-________-____-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-122; English edition is book-124"
+  },
+  {
+   "id": "book-124",
+   "title_ar": "برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني الجزء الثاني: جزء الملك",
+   "title_en": "Programme for Facilitating the Memorization of the Noble Qur'an Part Two: Juz' al-Mulk",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 65,
+   "format": "pdf",
+   "files": [
+    "facilitating-memorizing-the-noble-quran-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-122; Arabic-only edition is book-123",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-125",
+   "title_ar": "إعراب بعض سور القرآن الكريم",
+   "title_en": "I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 82,
+   "format": "pdf",
+   "files": [
+    "______-___-___-_______-______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Eighteen surahs from Juz' 'Amma, in the order of the Mushaf: from al-Qadr (97) to an-Nas (114); Arabic-only edition is book-126; English edition is book-127",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-126",
+   "title_ar": "إعراب بعض سور القرآن الكريم",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 40,
+   "format": "pdf",
+   "files": [
+    "______-___-___-_______-______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-125; English edition is book-127"
+  },
+  {
+   "id": "book-127",
+   "title_ar": "إعراب بعض سور القرآن الكريم",
+   "title_en": "I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "irab-of-some-surahs-of-the-noble-quran.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-125; Arabic-only edition is book-126",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-128",
+   "title_ar": "أسماء الله الحسنى الجزء الأول",
+   "title_en": "The Names of Allah Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 218,
+   "format": "pdf",
+   "files": [
+    "______-____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 37 lessons: an introduction and 36 Names of Allah, from the introduction to the Name Al-'Aliyy; Arabic-only edition is book-129; English edition is book-130",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-129",
+   "title_ar": "أسماء الله الحسنى الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 93,
+   "format": "pdf",
+   "files": [
+    "______-____-______-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-128; English edition is book-130"
+  },
+  {
+   "id": "book-130",
+   "title_ar": "أسماء الله الحسنى الجزء الأول",
+   "title_en": "The Names of Allah Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 125,
+   "format": "pdf",
+   "files": [
+    "names-of-allah.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-128; Arabic-only edition is book-129",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-131",
+   "title_ar": "أسماء الله الحسنى الجزء الثاني",
+   "title_en": "The Names of Allah Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "______-____-______-_____-______-____-________.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 57 lessons: from the Name Al-Hafiz to the conclusion; Arabic-only edition is book-132; English edition is book-133",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-132",
+   "title_ar": "أسماء الله الحسنى الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 129,
+   "format": "pdf",
+   "files": [
+    "______-____-______-_____-______-____.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-131; English edition is book-133"
+  },
+  {
+   "id": "book-133",
+   "title_ar": "أسماء الله الحسنى الجزء الثاني",
+   "title_en": "The Names of Allah Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 146,
+   "format": "pdf",
+   "files": [
+    "names-of-allah-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-131; Arabic-only edition is book-132",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-134",
+   "title_ar": "الدعاء",
+   "title_en": "Du'a - Supplication",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "______-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Five lessons on its virtue, its types, its times, its etiquettes, and its effects; Arabic-only edition is book-135; English edition is book-136",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-135",
+   "title_ar": "الدعاء",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 23,
+   "format": "pdf",
+   "files": [
+    "______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-134; English edition is book-136"
+  },
+  {
+   "id": "book-136",
+   "title_ar": "الدعاء",
+   "title_en": "Du'a - Supplication",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 27,
+   "format": "pdf",
+   "files": [
+    "dua-supplication.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-134; Arabic-only edition is book-135",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-137",
+   "title_ar": "معالم السنة النبوية الشريفة",
+   "title_en": "Landmarks of the Noble Prophetic Sunna",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 52,
+   "format": "pdf",
+   "files": [
+    "_____-_____-_______-_______-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Its rank, its landmarks, and its first two chapters; an introduction, four lessons, and a conclusion; a commentary on the book As-Sunna an-Nabawiyya by Salih Ahmad ash-Shami; Arabic-only edition is book-138; English edition is book-139",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-138",
+   "title_ar": "معالم السنة النبوية الشريفة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 22,
+   "format": "pdf",
+   "files": [
+    "_____-_____-_______-_______-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-137; English edition is book-139"
+  },
+  {
+   "id": "book-139",
+   "title_ar": "معالم السنة النبوية الشريفة",
+   "title_en": "Landmarks of the Noble Prophetic Sunna",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 29,
+   "format": "pdf",
+   "files": [
+    "landmarks-of-the-noble-prophetic-sunna.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-137; Arabic-only edition is book-138",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-140",
+   "title_ar": "شرح المنظومة البيقونية",
+   "title_en": "Commentary on al-Bayquniyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 144,
+   "format": "pdf",
+   "files": [
+    "___-________-_________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 16 chapters: an introduction, a four-part hadith course, nine lectures, a review and a conclusion; the poem is by 'Umar ibn Muhammad al-Bayquni; Arabic-only edition is book-141; English edition is book-142",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-141",
+   "title_ar": "شرح المنظومة البيقونية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 63,
+   "format": "pdf",
+   "files": [
+    "___-________-_________-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-140; English edition is book-142"
+  },
+  {
+   "id": "book-142",
+   "title_ar": "شرح المنظومة البيقونية",
+   "title_en": "Commentary on al-Bayquniyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 81,
+   "format": "pdf",
+   "files": [
+    "commentary-al-bayquniyya.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-140; Arabic-only edition is book-141",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-143",
+   "title_ar": "دروس من كتاب الفضيلة",
+   "title_en": "Lessons from the Book Al-Fadila",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 75,
+   "format": "pdf",
+   "files": [
+    "____-__-____-_______-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; ten lessons in easy words: Qur'an, Sunnah, and stories of the Companions; from the book Al-Fadila by Mustafa Lutfi al-Manfaluti; Arabic edition is book-27; bilingual edition is book-88 (both revised re-sends held for owner review, review-07)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-144",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي",
+   "title_en": "How the Prophet Treated Them Part One: In the Prophetic Household",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 132,
+   "format": "pdf",
+   "files": [
+    "___-___-______-____-____-_-_____-______-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 17 lessons in the Prophetic household; commentary on 'How the Prophet Treated Them' by Sheikh Muhammad Salih al-Munajjid; Arabic-only edition is book-145; English edition is book-146",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-145",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 58,
+   "format": "pdf",
+   "files": [
+    "___-___-______-____-____-_-_____-______-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-144; English edition is book-146"
+  },
+  {
+   "id": "book-146",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الأول: في البيت النبوي",
+   "title_en": "How the Prophet Treated Them Part One: In the Prophetic Household",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 73,
+   "format": "pdf",
+   "files": [
+    "commentary-how-the-prophet-treated-them-part-1.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-144; Arabic-only edition is book-145",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-147",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع",
+   "title_en": "How the Prophet Treated Them Part Two: In Society",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 232,
+   "format": "pdf",
+   "files": [
+    "___-___-______-____-____-_-_____-______-____-________-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 39 lessons in society; commentary on 'How the Prophet Treated Them' by Sheikh Muhammad Salih al-Munajjid; Arabic-only edition is book-148; English edition is book-149",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-148",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 98,
+   "format": "pdf",
+   "files": [
+    "___-___-______-____-____-_-_____-______-____-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-147; English edition is book-149"
+  },
+  {
+   "id": "book-149",
+   "title_ar": "كيف عاملهم رسول الله ﷺ الجزء الثاني: في المجتمع",
+   "title_en": "How the Prophet Treated Them Part Two: In Society",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 133,
+   "format": "pdf",
+   "files": [
+    "commentary-how-the-prophet-treated-them-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-147; Arabic-only edition is book-148",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-150",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الأول",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part One: Tawhid and Iman",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 138,
+   "format": "pdf",
+   "files": [
+    "___-______-_____-_________-____-________-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 21 lessons: an introduction, four introductory lessons, and sixteen lessons; by Muhammad ibn Ibrahim al-Tuwaijri; Arabic-only edition is book-151; English edition is book-152",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-151",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 61,
+   "format": "pdf",
+   "files": [
+    "___-______-_____-_________-____-_____-______.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-150; English edition is book-152"
+  },
+  {
+   "id": "book-152",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الأول",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part One: Tawhid and Iman",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 77,
+   "format": "pdf",
+   "files": [
+    "commentary-mawsuat-al-fiqh-al-islami-part-1.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-150; Arabic-only edition is book-151",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-153",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part Two: Faith in Allah, His Names and Attributes",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "___-______-_____-_________-____-________-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 23 lessons: an introduction, a theoretical introduction, twenty lessons, and a conclusion; by Muhammad ibn Ibrahim al-Tuwaijri; Arabic-only edition is book-154; English edition is book-155",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-154",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 64,
+   "format": "pdf",
+   "files": [
+    "___-______-_____-_________-____-_____-______-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-153; English edition is book-155"
+  },
+  {
+   "id": "book-155",
+   "title_ar": "شرح كتاب موسوعة الفقه الإسلامي الجزء الثاني",
+   "title_en": "Commentary on Mawsu'at al-Fiqh al-Islami Part Two: Faith in Allah, His Names and Attributes",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 77,
+   "format": "pdf",
+   "files": [
+    "commentary-mawsuat-al-fiqh-al-islami-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-153; Arabic-only edition is book-154",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-156",
+   "title_ar": "خطب أول العام",
+   "title_en": "Friday Sermons on the Beginning of the Year",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "___-____-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Seven Friday sermons on the beginning of the Hijri year: taking account of the year gone and the year to come, and the virtue of Muharram and 'Ashura; English edition is book-157; the revised Arabic re-send is held for owner review (review-08)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-157",
+   "title_ar": "خطب أول العام",
+   "title_en": "Friday Sermons on the Beginning of the Year",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 37,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-beginning-of-the-year.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-156",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-158",
+   "title_ar": "خطب الإيمان",
+   "title_en": "Friday Sermons on Faith",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 210,
+   "format": "pdf",
+   "files": [
+    "___-________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Twenty-six Friday sermons; title page in full: خطب الإيمان والتوحيد والقدر (Sermons on Faith, Tawhid and Qadar), on the increase and decrease of faith; English edition is book-159; the revised Arabic re-send is held for owner review (review-09)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-159",
+   "title_ar": "خطب الإيمان",
+   "title_en": "Friday Sermons on Faith",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-faith.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-158",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-160",
+   "title_ar": "خطب العبادات",
+   "title_en": "Friday Sermons on Worship",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 94,
+   "format": "pdf",
+   "files": [
+    "___-________-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Twenty-one Friday sermons; English edition is book-161; the revised Arabic re-send is held for owner review (review-10)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-161",
+   "title_ar": "خطب العبادات",
+   "title_en": "Friday Sermons on Worship",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 47,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-worship.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-160",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-162",
+   "title_ar": "خطب الأخلاق",
+   "title_en": "Friday Sermons on Manners",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 254,
+   "format": "pdf",
+   "files": [
+    "___-________-____-________-3.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Forty-one Friday sermons; English edition is book-163; the revised Arabic re-send is held for owner review (review-11)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-163",
+   "title_ar": "خطب الأخلاق",
+   "title_en": "Friday Sermons on Manners",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 122,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-manners.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-162",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-164",
+   "title_ar": "خطب تزكية النفوس",
+   "title_en": "Friday Sermons on Purification of the Soul",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 94,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-purification-of-the-soul.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; twenty-three Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-12)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-165",
+   "title_ar": "خطب الأسرة والتربية",
+   "title_en": "Friday Sermons on Family and Upbringing",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 52,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-family-and-upbringing.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; ten Friday sermons; subtitle: البيت المسلم (The Muslim Home); the revised bilingual and Arabic re-sends are held for owner review (review-13)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-166",
+   "title_ar": "خطب الأنبياء",
+   "title_en": "Friday Sermons on the Prophets",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 51,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-the-prophets.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; fourteen Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-14)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-167",
+   "title_ar": "خطب السيرة النبوية",
+   "title_en": "Friday Sermons on the Prophet's Biography",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 107,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-the-prophets-biography.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; twenty-eight Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-15)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-168",
+   "title_ar": "خطب الصحابة",
+   "title_en": "Friday Sermons on the Companions",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 28,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-the-companions.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; six Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-16)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-169",
+   "title_ar": "خطب الهجرة",
+   "title_en": "Friday Sermons on the Hijra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 40,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-the-hijra.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; eight Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-17)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-170",
+   "title_ar": "خطب الحج",
+   "title_en": "Friday Sermons on Hajj",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 112,
+   "format": "pdf",
+   "files": [
+    "___-____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Fifteen Friday sermons; English edition is book-171; the revised Arabic re-send is held for owner review (review-18)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-171",
+   "title_ar": "خطب الحج",
+   "title_en": "Friday Sermons on Hajj",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 61,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-hajj.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-170",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-172",
+   "title_ar": "خطب رجب",
+   "title_en": "Friday Sermons on Rajab",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 32,
+   "format": "pdf",
+   "files": [
+    "___-___-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Two Friday sermons; English edition is book-173; the revised Arabic re-send is held for owner review (review-19)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-173",
+   "title_ar": "خطب رجب",
+   "title_en": "Friday Sermons on Rajab",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 17,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-rajab.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-172",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-174",
+   "title_ar": "خطب شعبان",
+   "title_en": "Friday Sermons on Sha'ban",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 348,
+   "format": "pdf",
+   "files": [
+    "___-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Eleven Friday sermons and 29 lessons; English edition is book-175; the revised Arabic re-send is held for owner review (review-20)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-175",
+   "title_ar": "خطب شعبان",
+   "title_en": "Friday Sermons on Sha'ban",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 193,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-shaban.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-174",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-176",
+   "title_ar": "خطب رمضان",
+   "title_en": "Friday Sermons on Ramadan",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 254,
+   "format": "pdf",
+   "files": [
+    "___-_____-____-________-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Twenty-eight Friday sermons; English edition is book-177; the revised Arabic re-send is held for owner review (review-21)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-177",
+   "title_ar": "خطب رمضان",
+   "title_en": "Friday Sermons on Ramadan",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 141,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-ramadan.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-176",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-178",
+   "title_ar": "دروس مؤتمر MAS LA",
+   "title_en": "Lessons of the MAS LA Convention",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 93,
+   "format": "pdf",
+   "files": [
+    "lessons-of-the-mas-la-convention-english.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; three lessons: Resolve and Reliance (Thu 26 Nov, 11:45 AM), Leadership That Inspires (Sat 28 Nov, 11:30 AM), The Hijra (Sat 28 Nov, 3:15 PM); 29th Annual MAS LA Convention, 26-28 November 2026; the revised Arabic re-send is held for owner review (review-22)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-179",
+   "title_ar": "خطب الموت والآخرة",
+   "title_en": "Friday Sermons on Death and the Hereafter",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 158,
+   "format": "pdf",
+   "files": [
+    "___-_____-________-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Nineteen Friday sermons; English edition is book-180; the revised Arabic re-send is held for owner review (review-23)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-180",
+   "title_ar": "خطب الموت والآخرة",
+   "title_en": "Friday Sermons on Death and the Hereafter",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 86,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-death-and-the-hereafter.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-179",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-181",
+   "title_ar": "خطب الدعوة والإصلاح",
+   "title_en": "Friday Sermons on Da'wa and Reform",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 34,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-dawah-and-reform.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; six Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-24)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-182",
+   "title_ar": "خطب قضايا الأمة",
+   "title_en": "Friday Sermons on Issues of the Ummah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 149,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-issues-of-the-ummah.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; forty-seven Friday sermons; subtitle: فلسطين وغزة والفتن (Palestine, Gaza and the Tribulations); the revised bilingual and Arabic re-sends are held for owner review (review-25)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-183",
+   "title_ar": "خطب المجتمع والمسلم في الغرب",
+   "title_en": "Friday Sermons on Society and the Muslim in the West",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 87,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-society-and-the-muslim-in-the-west.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; twenty Friday sermons; the revised bilingual and Arabic re-sends are held for owner review (review-26)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-184",
+   "title_ar": "خطب سبعة يظلهم الله",
+   "title_en": "Friday Sermons on the Seven Shaded by Allah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 60,
+   "format": "pdf",
+   "files": [
+    "_________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Seven Friday sermons on the seven shaded by Allah in His shade; English edition is book-185; the revised Arabic re-send is held for owner review (review-27)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-185",
+   "title_ar": "خطب سبعة يظلهم الله",
+   "title_en": "Friday Sermons on the Seven Shaded by Allah",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 33,
+   "format": "pdf",
+   "files": [
+    "friday-sermons-seven-shaded-by-allah.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-184",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-186",
+   "title_ar": "خطب الحديث القدسي",
+   "title_en": "Sermons on the Qudsi Hadith: O My Servants, I Have Forbidden Injustice for Myself",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 11,
+   "format": "pdf",
+   "files": [
+    "sermons-on-the-qudsi-hadith-o-my-servants-i-have-forbidden-injustice-for-myself.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; one Friday sermon on the Qudsi hadith 'يا عبادي إني حرمت الظلم على نفسي' (Muslim 2577); the revised bilingual and Arabic re-sends are held for owner review (review-28)",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-187",
+   "title_ar": "خطب الجمعة",
+   "title_en": "Friday Sermons",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "___-______-____-________-3.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); Five Friday sermons: The Sun of the Ummah Never Sets; On Donald Trump's Victory in the Presidential Elections; Al-Aqsa Is in Danger - Here We Are, O Aqsa; Egypt Under the Gallows; Remembering Death; Arabic-only edition is book-188; English edition is book-189",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-188",
+   "title_ar": "خطب الجمعة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 20,
+   "format": "pdf",
+   "files": [
+    "___-______-2.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-187; English edition is book-189"
+  },
+  {
+   "id": "book-189",
+   "title_ar": "خطب الجمعة",
+   "title_en": "Friday Sermons",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 22,
+   "format": "pdf",
+   "files": [
+    "friday-sermons.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-187; Arabic-only edition is book-188",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-190",
+   "title_ar": "القرآن هدى للناس",
+   "title_en": "The Quran: Guidance for Humanity",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 38,
+   "format": "pdf",
+   "files": [
+    "____-_______-___-_____-____-________.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); A 35-minute Friday sermon on Surah al-Kahf, verse 27; a single sermon, not the إضاءات من سورة الكهف book (book-91; review-01 kahf versions do not cover it); Arabic-only edition is book-191; English edition is book-192",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-191",
+   "title_ar": "القرآن هدى للناس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 16,
+   "format": "pdf",
+   "files": [
+    "____-_______-___-_____-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-190; English edition is book-192"
+  },
+  {
+   "id": "book-192",
+   "title_ar": "القرآن هدى للناس",
+   "title_en": "The Quran: Guidance for Humanity",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 20,
+   "format": "pdf",
+   "files": [
+    "the-quran-guidance-for-humanity.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-190; Arabic-only edition is book-191",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-193",
+   "title_ar": "رمضان 2022 1443هـ الجزء الأول",
+   "title_en": "Ramadan 2022 1443H Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 606,
+   "format": "pdf",
+   "files": [
+    "_____-2022-1443-____-________.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 109 items: 34 lessons, 35 Qur'an parts, 7 preparation lessons, 29 stories, 2 Friday sermons, 1 Saturday lesson, 1 pre-Ramadan sermon; Arabic-only edition is book-194; English edition is book-195",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-194",
+   "title_ar": "رمضان 2022 1443هـ الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 264,
+   "format": "pdf",
+   "files": [
+    "_____-2022-1443-____.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-193; English edition is book-195"
+  },
+  {
+   "id": "book-195",
+   "title_ar": "رمضان 2022 1443هـ الجزء الأول",
+   "title_en": "Ramadan 2022 1443H Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 341,
+   "format": "pdf",
+   "files": [
+    "109_English.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-193; Arabic-only edition is book-194",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-196",
+   "title_ar": "رمضان 2022 1443هـ الجزء الثاني",
+   "title_en": "Ramadan 2022 1443H Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 462,
+   "format": "pdf",
+   "files": [
+    "_____-2022-1443-_____-______-____-________.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic–English bilingual edition (one file: Arabic section, then English section); 88 items: 15 fiqh lessons, 21 Companion stories, 4 dhikr, 4 zakat, 4 sermons, 6 Eid, 5 Isha lessons, 17 Friday sermons, 11 more lessons, 1 Eid sermon; Arabic-only edition is book-197; English edition is book-198",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-197",
+   "title_ar": "رمضان 2022 1443هـ الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 201,
+   "format": "pdf",
+   "files": [
+    "_____-2022-1443-_____-______-____.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "Arabic-only edition; bilingual edition is book-196; English edition is book-198"
+  },
+  {
+   "id": "book-198",
+   "title_ar": "رمضان 2022 1443هـ الجزء الثاني",
+   "title_en": "Ramadan 2022 1443H Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 261,
+   "format": "pdf",
+   "files": [
+    "ramadan-2022-1443h-part-2.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": null,
+   "scan": false,
+   "notes": "English edition; bilingual edition is book-196; Arabic-only edition is book-197",
+   "title_en_source": "title-page"
+  },
+  {
+   "id": "book-199",
+   "title_ar": "إضاءات من سورة الكهف الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 138,
+   "format": "pdf",
+   "files": [
+    "kahf-khutbas-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-91",
+   "scan": false,
+   "notes": "Arabic edition; latest of three versions (138 pp, sent Nov 19, 2026); bilingual edition is book-91. Listed Dec 4, 2026 under latest-wins (review-01)."
+  },
+  {
+   "id": "book-200",
+   "title_ar": "الخيانة الزوجية وسبل التعامل معها",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 17,
+   "format": "pdf",
+   "files": [
+    "_______-_______-____-_______-____-____.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-95",
+   "scan": false,
+   "notes": "Arabic edition; latest of two versions (17 pp, sent Nov 17, 2026); bilingual edition is book-95. Credit follows the 17 pp title page (the Sheikh alone); the superseded 16 pp also named Dr. Salah al-Sawi — co-credit question queued for the Sheikh. Listed Dec 4, 2026 under latest-wins (review-02)."
   }
  ],
  "review": [
@@ -772,7 +3919,8 @@
     "kahf-khutbas-____.pdf"
    ],
    "matches": "إضاءات من سورة الكهف — الجزء الأول, 126 pp (Nov 16) / 135 pp (Nov 18) / 138 pp (Nov 19)",
-   "recommendation": "Owner keeps ONE version (likely the latest 138 pp, Nov 19); list it once decided"
+   "recommendation": "Owner keeps ONE version (likely the latest 138 pp, Nov 19); list it once decided",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
   },
   {
    "group": "infidelity",
@@ -783,7 +3931,8 @@
     "_______-_______-____-_______-____-____.pdf"
    ],
    "matches": "الخيانة الزوجية وسبل التعامل معها, 16 pp (Nov 7) vs 17 pp (Nov 17)",
-   "recommendation": "Owner keeps ONE version (likely the later 17 pp, Nov 17); list it once decided"
+   "recommendation": "Owner keeps ONE version (likely the later 17 pp, Nov 17); list it once decided",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
   },
   {
    "group": "phd-docx",
@@ -793,7 +3942,8 @@
     "______________________________________________.docx"
    ],
    "matches": "PhD book الفرقة بين الزوجين (4 parts, 1,057 pp total)",
-   "recommendation": "Attach as the source-manuscript format of the PhD entry, not a separate book"
+   "recommendation": "Attach as the source-manuscript format of the PhD entry, not a separate book",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
   },
   {
    "group": "newsletters",
@@ -805,7 +3955,356 @@
     "_______-________-02-_______-____-_____.pdf"
    ],
    "matches": "—",
-   "recommendation": "Exclude from the Sheikh's Books list; owner decides whether to list elsewhere and under what credit"
+   "recommendation": "Exclude from the Sheikh's Books list; owner decides whether to list elsewhere and under what credit",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "fadila",
+   "issue": "Which Fadila version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "____-__-____-_______-____-________.pdf",
+    "____-__-____-_______-____-________-2.pdf",
+    "al-fadila-lessons-____.pdf",
+    "____-__-____-_______-____.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of دروس من كتاب الفضيلة: the bilingual edition grew 106 pp to 130 pp and the Arabic edition 26 pp to 54 pp; the English edition (75 pp) has no listed counterpart and is proposed as book-143.",
+   "recommendation": "Keep the newer fixed versions (130 pp bilingual, 54 pp Arabic) unless the Sheikh says otherwise",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "beginning-of-year",
+   "issue": "Which beginning-of-year version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-____-_____-____.pdf",
+    "___-____-_____.pdf",
+    "___-____-_____-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب أول العام: the Arabic edition grew 25 pp to 33 pp; a second 33 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (70 pp) and English (37 pp) editions are new and proposed as book-156/157.",
+   "recommendation": "Keep the newer 33 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "faith",
+   "issue": "Which faith-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-________-____-2.pdf",
+    "___-________.pdf",
+    "___-________-____-4.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الإيمان: the Arabic edition grew 73 pp to 94 pp; a second 94 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (210 pp) and English (116 pp) editions are new and proposed as book-158/159. Title page in full: خطب الإيمان والتوحيد والقدر.",
+   "recommendation": "Keep the newer 94 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "worship",
+   "issue": "Which worship-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-________-____-3.pdf",
+    "___-________-2.pdf",
+    "___-________-____-5.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب العبادات: the Arabic edition grew 36 pp to 47 pp; a second 47 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (94 pp) and English (47 pp) editions are new and proposed as book-160/161.",
+   "recommendation": "Keep the newer 47 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "manners",
+   "issue": "Which manners-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-________-____.pdf",
+    "___-________-3.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الأخلاق: the Arabic edition grew 99 pp to 131 pp. The bilingual (254 pp) and English (122 pp) editions are new and proposed as book-162/163.",
+   "recommendation": "Keep the newer 131 pp Arabic version unless the Sheikh says otherwise",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "purification",
+   "issue": "Which purification-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_____-______-____-________.pdf",
+    "___-_____-______-____-________-2.pdf",
+    "___-_____-______-____-2.pdf",
+    "___-_____-______.pdf",
+    "___-_____-______-____-3.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب تزكية النفوس: the bilingual edition grew 154 pp to 176 pp and the Arabic edition 62 pp to 81 pp; a third 81 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (94 pp) is new and proposed as book-164.",
+   "recommendation": "Keep the newer fixed versions (176 pp bilingual, 81 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "family",
+   "issue": "Which family-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_______-________-____-________.pdf",
+    "___-_______-________-____-________-2.pdf",
+    "___-_______-________-____.pdf",
+    "___-_______-________.pdf",
+    "___-_______-________-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الأسرة والتربية: the bilingual edition grew 84 pp to 96 pp and the Arabic edition 32 pp to 43 pp; a third 43 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (52 pp) is new and proposed as book-165.",
+   "recommendation": "Keep the newer fixed versions (96 pp bilingual, 43 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "prophets-sermons",
+   "issue": "Which prophets-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_________-____-________.pdf",
+    "___-_________-____-________-2.pdf",
+    "___-_________-____.pdf",
+    "___-_________.pdf",
+    "___-_________-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الأنبياء: the bilingual edition grew 80 pp to 94 pp and the Arabic edition 32 pp to 43 pp; a third 43 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (51 pp) is new and proposed as book-166.",
+   "recommendation": "Keep the newer fixed versions (94 pp bilingual, 43 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "seerah-sermons",
+   "issue": "Which seerah-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-______-_______-____-________.pdf",
+    "___-______-_______-____-________-2.pdf",
+    "___-______-_______-____.pdf",
+    "___-______-_______.pdf",
+    "___-______-_______-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب السيرة النبوية: the bilingual edition grew 172 pp to 198 pp and the Arabic edition 68 pp to 91 pp; a third 91 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (107 pp) is new and proposed as book-167.",
+   "recommendation": "Keep the newer fixed versions (198 pp bilingual, 91 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "companions-sermons",
+   "issue": "Which companions-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_______-____-________.pdf",
+    "___-_______-____-________-2.pdf",
+    "___-_______-____.pdf",
+    "___-_______.pdf",
+    "___-_______-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الصحابة: the bilingual edition grew 42 pp to 52 pp and the Arabic edition 17 pp to 23 pp; a third 23 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (28 pp) is new and proposed as book-168.",
+   "recommendation": "Keep the newer fixed versions (52 pp bilingual, 23 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "hijra-sermons",
+   "issue": "Which hijra-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-______-____-________.pdf",
+    "___-______-____-________-2.pdf",
+    "___-______-____.pdf",
+    "___-______.pdf",
+    "___-______-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الهجرة: the bilingual edition grew 62 pp to 74 pp and the Arabic edition 24 pp to 33 pp; a third 33 pp Arabic file (1 byte apart) is the ملون (color) twin. The English edition (40 pp) is new and proposed as book-169.",
+   "recommendation": "Keep the newer fixed versions (74 pp bilingual, 33 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "hajj-sermons",
+   "issue": "Which hajj-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-____-____.pdf",
+    "___-____.pdf",
+    "___-____-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الحج: the Arabic edition grew 39 pp to 51 pp; a second 51 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (112 pp) and English (61 pp) editions are new and proposed as book-170/171.",
+   "recommendation": "Keep the newer 51 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "rajab-sermons",
+   "issue": "Which rajab-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-___-____.pdf",
+    "___-___.pdf",
+    "___-___-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب رجب: the Arabic edition grew 10 pp to 14 pp; a second 14 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (32 pp) and English (17 pp) editions are new and proposed as book-172/173.",
+   "recommendation": "Keep the newer 14 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "shaban-sermons",
+   "issue": "Which shaban-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_____-____.pdf",
+    "___-_____.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب شعبان: the Arabic edition grew 35 pp to 155 pp — a much larger jump than the other sermons (the new file carries 11 Friday sermons and 29 lessons). The bilingual (348 pp) and English (193 pp) editions are new and proposed as book-174/175.",
+   "recommendation": "Keep the newer 155 pp Arabic version unless the Sheikh says otherwise; confirm the 35-to-155 pp jump is a fuller edition, not a different book",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "ramadan-sermons",
+   "issue": "Which ramadan-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_____-____-2.pdf",
+    "___-_____-2.pdf",
+    "___-_____-____-3.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب رمضان: the Arabic edition grew 88 pp to 112 pp; a second 112 pp Arabic file (1 byte apart) is the ملون (color) twin of the same text. The bilingual (254 pp) and English (141 pp) editions are new and proposed as book-176/177.",
+   "recommendation": "Keep the newer 112 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "mas-la-lessons",
+   "issue": "Which MAS LA lessons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "mas-la-introductions-____.pdf",
+    "____-______-MAS-LA-____.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of دروس مؤتمر MAS LA: the Arabic edition grew 43 pp to 78 pp (same three lessons: Resolve and Reliance, Leadership That Inspires, The Hijra). The English edition (93 pp) is new and proposed as book-178.",
+   "recommendation": "Keep the newer 78 pp Arabic version unless the Sheikh says otherwise",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "death-sermons",
+   "issue": "Which death-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_____-________-____.pdf",
+    "___-_____-________.pdf",
+    "___-_____-________-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الموت والآخرة: the Arabic edition grew 56 pp to 72 pp; a second 72 pp Arabic file (same byte size, different hash) is the ملون (color) twin of the same text. The bilingual (158 pp) and English (86 pp) editions are new and proposed as book-179/180.",
+   "recommendation": "Keep the newer 72 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "dawa-sermons",
+   "issue": "Which dawa-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-______-_________-____-________.pdf",
+    "___-______-_________-____-________-2.pdf",
+    "___-______-_________-____.pdf",
+    "___-______-_________.pdf",
+    "___-______-_________-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الدعوة والإصلاح: the bilingual edition grew 52 pp to 62 pp and the Arabic edition 21 pp to 28 pp; a third 28 pp Arabic file (same byte size, different hash) is the ملون (color) twin. The English edition (34 pp) is new and proposed as book-181.",
+   "recommendation": "Keep the newer fixed versions (62 pp bilingual, 28 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "ummah-sermons",
+   "issue": "Which ummah-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "________________.pdf",
+    "___-_____-______-____-________-3.pdf",
+    "___-_____-______-____.pdf",
+    "___-_____-______-2.pdf",
+    "___-_____-______-____-4.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب قضايا الأمة: the bilingual edition grew 256 pp to 308 pp (46 to 47 Friday sermons) and the Arabic edition 119 pp to 159 pp; a third 159 pp Arabic file (same byte size, different hash) is the ملون (color) twin. The English edition (149 pp) is new and proposed as book-182.",
+   "recommendation": "Keep the newer fixed versions (308 pp bilingual, 159 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "society-sermons",
+   "issue": "Which society-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_______-_______-__-_____-____-________.pdf",
+    "___-_______-_______-__-_____-____-________-2.pdf",
+    "___-_______-_______-__-_____-____.pdf",
+    "___-_______-_______-__-_____.pdf",
+    "___-_______-_______-__-_____-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب المجتمع والمسلم في الغرب: the bilingual edition grew 142 pp to 162 pp and the Arabic edition 58 pp to 74 pp; a third 74 pp Arabic file (same byte size, different hash) is the ملون (color) twin. The English edition (87 pp) is new and proposed as book-183.",
+   "recommendation": "Keep the newer fixed versions (162 pp bilingual, 74 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "seven-shaded-sermons",
+   "issue": "Which seven-shaded-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-____-_____-____-____.pdf",
+    "___-____-_____-____-3.pdf",
+    "___-____-_____-____-____-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب سبعة يظلهم الله: the Arabic edition grew 18 pp to 27 pp; a second 27 pp Arabic file (same byte size, different hash) is the ملون (color) twin of the same text. The bilingual (60 pp) and English (33 pp) editions are new and proposed as book-184/185.",
+   "recommendation": "Keep the newer 27 pp Arabic version; list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "qudsi-sermons",
+   "issue": "Which qudsi-sermons version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-______-______-__-_____-____-____-_____-___-____-____-________.pdf",
+    "___-______-______-__-_____-____-____-_____-___-____-____-________-2.pdf",
+    "___-______-______-____.pdf",
+    "___-______-______-__-_____-____-____-_____-___-____.pdf",
+    "___-______-______-____-3.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خطب الحديث القدسي: the bilingual edition grew 14 pp to 22 pp and the Arabic edition 6 pp to 10 pp; a third 10 pp Arabic file (1 byte apart) is the ملون (color) twin (sent under the short name خطب الحديث القدسي ملون). The English edition (11 pp) is new and proposed as book-186.",
+   "recommendation": "Keep the newer fixed versions (22 pp bilingual, 10 pp Arabic); list only one of the plain/ملون pair — the plain one unless the owner wants the color edition",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "ramadan-as-messenger",
+   "issue": "Which Ramadan-as-the-Messenger version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "_____-___-____-____-____-____-____-________.pdf",
+    "_____-___-____-____-____-____-____-________-2.pdf",
+    "_____-___-____-____-____-____.pdf",
+    "_____-___-____-____-____-____-2.pdf",
+    "ramadan-as-the-messenger-of-allah-lived-it.pdf",
+    "ramadan-as-the-messenger-of-allah-lived-it-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of رمضان كما عاشه رسول الله محمد: the bilingual edition grew 80 pp to 88 pp, the Arabic edition 32 pp to 38 pp, and the English edition 38 pp to 45 pp. All three languages were already listed, so all three new files are held.",
+   "recommendation": "Keep the newer fixed versions (88 pp bilingual, 38 pp Arabic, 45 pp English) unless the Sheikh says otherwise",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "ramadan-2024",
+   "issue": "Which Ramadan 2024 version to keep?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "___-_____-2024-____-________.pdf",
+    "___-_____-2024-____-________-2.pdf",
+    "___-_____-2024-____.pdf",
+    "___-_____-2024-____-2.pdf",
+    "ramadan-2024.pdf",
+    "ramadan-2024-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of شهر رمضان 2024: the bilingual edition grew 102 pp to 112 pp, the Arabic edition 39 pp to 48 pp, and the English edition 51 pp to 54 pp. All three languages were already listed, so all three new files are held.",
+   "recommendation": "Keep the newer fixed versions (112 pp bilingual, 48 pp Arabic, 54 pp English) unless the Sheikh says otherwise",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
+  },
+  {
+   "group": "taraweeh-2025",
+   "issue": "Which Taraweeh 2025 version to keep — and how to publish a 116 MB file?",
+   "rule": "revised re-send of an already-listed file (same work + same language, different bytes/pages); ملون files are color-variant duplicates of the same text",
+   "files": [
+    "_____-________-2025-____-________.pdf",
+    "_____-________-2025-____-________-2.pdf"
+   ],
+   "matches": "Revised Nov 28 re-send of خواطر التراويح 2025: the bilingual edition grew 244 pp to 270 pp, but the new file is 121,870,835 bytes (116 MB), over GitHub's 100 MB per-file limit, so it cannot be uploaded to the repo as-is. The Arabic (91 pp, book-51) and English (116 pp, book-52) editions were not re-sent in this batch.",
+   "recommendation": "Keep the newer 270 pp version once a publish route exists (split, compress, or another host); do not list the 116 MB file until it can actually be uploaded",
+   "decision_2026_12_04": "latest version wins; see dedupe-decisions.json + audit duplicate-clusters.md"
   }
  ],
  "cover_assets": [

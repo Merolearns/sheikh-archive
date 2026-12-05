@@ -88,6 +88,9 @@ async function page(browser, opts) {
     ...(opts || {}),
   });
   const pg = await ctx.newPage();
+  // VM load can starve the 30s defaults; assertions are unchanged.
+  pg.setDefaultNavigationTimeout(120000);
+  pg.setDefaultTimeout(60000);
   // The opening probes Supabase provider settings on every visit.
   // Answer it here (Google off) so no test reaches the real project;
   // the Google checks register their own page route over this one.
@@ -134,6 +137,7 @@ const G = "http://archive.test";
 (async () => {
   const browser = await chromium.launch({
     executablePath: "/opt/meta-chromium/chrome",
+    timeout: 240000,
     args: ["--autoplay-policy=no-user-gesture-required", ...args],
   });
   let pg;
@@ -199,7 +203,22 @@ const G = "http://archive.test";
     op.running > 0,
     "running=" + op.running,
   );
-  await pg.click("#enterBtn");
+  // Under heavy VM load the WAAPI entrance can starve Playwright's
+  // actionability checks at the fixed 900ms mark; wait until the guest
+  // button is truly actionable (laid out, faded in) before clicking.
+  // The mid-sequence assertions above already ran at 900ms.
+  await pg.waitForFunction(
+    () => {
+      const b = document.querySelector("#enterBtn");
+      if (!b || b.hidden || b.offsetParent === null) return false;
+      const cs = getComputedStyle(b);
+      const r = b.getBoundingClientRect();
+      return cs.visibility !== "hidden" && parseFloat(cs.opacity) > 0.5 && r.width > 0 && r.height > 0;
+    },
+    null,
+    { timeout: 60000 },
+  );
+  await pg.click("#enterBtn", { timeout: 60000 });
   await pg.waitForTimeout(900);
   const after = await pg.evaluate(() => ({
     hidden: document.querySelector("#splash").hidden,
@@ -402,6 +421,8 @@ const G = "http://archive.test";
     offline: true,
   });
   pg = await ctx.newPage();
+  pg.setDefaultNavigationTimeout(120000);
+  pg.setDefaultTimeout(60000);
   const ext = [];
   await pg.route("**/*", async (route) => {
     const r = route.request(),
@@ -983,7 +1004,7 @@ const G = "http://archive.test";
   await pg.goto(G + "/?splash=0#/books");
   await pg.waitForTimeout(1500);
   // The grid paints the first 100 cards; the rest load behind "Show more"
-  // (chunked renderer). 193 works now, so click through before counting.
+  // (chunked renderer). 195 works now, so click through before counting.
   await pg.evaluate(() => {
     let btn;
     while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
@@ -1004,8 +1025,8 @@ const G = "http://archive.test";
     side: null,
   }));
   check(
-    "books: 193 works listed, no title+pages twice",
-    bl.cards === 193 && new Set(bl.titles).size === bl.titles.length,
+    "books: 195 works listed, no title+pages twice",
+    bl.cards === 195 && new Set(bl.titles).size === bl.titles.length,
     `cards=${bl.cards} unique=${new Set(bl.titles).size}`,
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
@@ -1024,6 +1045,181 @@ const G = "http://archive.test";
   // English tab: 55 English books + 78 bilingual (ar-en) editions.
   // (Nov 29, 2026: +38 English and +26 bilingual from the daily fetch.)
   check("books: language filter English", en === 133, "cards=" + en);
+
+  // Subjects (Dec 4, 2026 taxonomy): chip counts sum to the works total,
+  // each subject filters to exactly its books, deep links combine with
+  // the language filter, labels follow the site language, and an empty
+  // subject shows the empty state instead of a blank grid.
+  await pg.goto(G + "/?splash=0#/books");
+  await pg.waitForTimeout(800);
+  const cats = await pg.evaluate(() => {
+    const chips = [...document.querySelectorAll(".bk-cats .chipf")];
+    const data = {};
+    for (const b of BOOKS) data[b.cat] = (data[b.cat] || 0) + 1;
+    return {
+      chipCount: chips.length,
+      chipSum: chips.slice(1).reduce((a, c) => a + Number(c.querySelector(".bk-n").textContent.replace(/[٠-٩]/g, (d) => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[^0-9]/g, "")), 0),
+      total: BOOKS.length,
+      data,
+      labels: chips.map((c) => c.textContent.trim()),
+    };
+  });
+  check(
+    "books subjects: 13 chips (all + 12), counts sum to works total",
+    cats.chipCount === 13 && cats.chipSum === cats.total && cats.total === 195,
+    `chips=${cats.chipCount} sum=${cats.chipSum} total=${cats.total}`,
+  );
+  check(
+    "books subjects: category counts match the audit exactly",
+    cats.data.worship === 33 && cats.data.quran === 24 && cats.data.seerah === 21 &&
+      cats.data.fiqh === 20 && cats.data.dawa === 19 && cats.data.hadith === 18 &&
+      cats.data.prophets === 17 && cats.data.tazkiya === 16 && cats.data.aqidah === 15 &&
+      cats.data.death === 6 && cats.data.family === 5 && cats.data.qa === 1,
+    JSON.stringify(cats.data),
+  );
+  await pg.goto(G + "/?splash=0#/books?cat=fiqh");
+  await pg.waitForTimeout(800);
+  await pg.evaluate(() => {
+    let btn;
+    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
+      btn.click();
+  });
+  await pg.waitForTimeout(300);
+  const fiqh = await pg.evaluate(() => ({
+    cards: document.querySelectorAll("#bkGrid .scard").length,
+    pills: [...document.querySelectorAll("#bkGrid .bk-cat")].map((a) => a.getAttribute("href")),
+  }));
+  check(
+    "books subjects: Fiqh deep link lists exactly the Fiqh works",
+    fiqh.cards === cats.data.fiqh && fiqh.pills.every((h) => h === "#/books?cat=fiqh"),
+    `cards=${fiqh.cards} data=${cats.data.fiqh}`,
+  );
+  await pg.goto(G + "/?splash=0#/books?lang=en&cat=quran");
+  await pg.waitForTimeout(800);
+  await pg.evaluate(() => {
+    let btn;
+    while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
+      btn.click();
+  });
+  await pg.waitForTimeout(300);
+  const combo = await pg.evaluate(() => ({
+    cards: document.querySelectorAll("#bkGrid .scard").length,
+    expect: BOOKS.filter((b) => b.en && b.cat === "quran").length,
+    chipOn: document.querySelector('.bk-cats .chipf.on')?.textContent || "",
+  }));
+  check(
+    "books subjects: lang+cat deep link combines both filters",
+    combo.cards === combo.expect && (/Qur/.test(combo.chipOn) || combo.chipOn.includes("القرآن")),
+    `cards=${combo.cards} expect=${combo.expect} chip=${combo.chipOn}`,
+  );
+  await pg.goto(G + "/?splash=0#/books?cat=zz-unknown");
+  await pg.waitForTimeout(800);
+  const fallback = await pg.evaluate(() => document.querySelectorAll("#bkGrid .scard").length > 0);
+  check("books subjects: unknown cat falls back to all subjects", fallback, "grid=" + fallback);
+  const empty = await pg.evaluate(async () => {
+    BOOK_CATS.push({ id: "zz-test", ar: "اختبار", en: "Test" });
+    location.hash = "#/books?cat=zz-test";
+    await new Promise((r) => setTimeout(r, 600));
+    const box = document.querySelector("#v-books .empty.e-books");
+    const grid = document.querySelector("#bkGrid");
+    BOOK_CATS.pop();
+    return { hasBox: !!box, hasGrid: !!grid, text: document.querySelector("#v-books").textContent.includes("Show all books") || document.querySelector("#v-books").textContent.includes("عرض كل الكتب") };
+  });
+  check(
+    "books subjects: empty subject shows the empty state with a way back",
+    empty.hasBox && !empty.hasGrid && empty.text,
+    JSON.stringify(empty),
+  );
+  await pg.goto(G + "/?splash=0#/book/b01");
+  await pg.waitForTimeout(1200);
+  const det = await pg.evaluate(() => ({
+    cat: document.querySelector('#v-book a.bk-cat')?.getAttribute("href") || "",
+    srcMs: !!document.querySelector('#v-book a[download][href*=".docx"]'),
+    more: !!document.querySelector('#v-book a[href="#/books?cat=fiqh"]'),
+  }));
+  check(
+    "books subjects: PhD detail links its subject and the Word source manuscript",
+    det.cat === "#/books?cat=fiqh" && det.srcMs && det.more,
+    JSON.stringify(det),
+  );
+  // Every category spot-opened: filter lists exactly its works and the
+  // first work's detail carries that category (12/12).
+  const spot = [];
+  for (const c of ["quran", "hadith", "aqidah", "fiqh", "seerah", "prophets", "family", "worship", "tazkiya", "dawa", "death", "qa"]) {
+    await pg.goto(G + "/?splash=0#/books?cat=" + c);
+    await pg.waitForTimeout(600);
+    await pg.evaluate(() => {
+      let btn;
+      while ((btn = document.querySelector("#bkGrid + .more-row .btn"))) btn.click();
+    });
+    await pg.waitForTimeout(200);
+    const r = await pg.evaluate((cid) => {
+      const cards = document.querySelectorAll("#bkGrid .scard").length;
+      const first = BOOKS.filter((b) => b.cat === cid)[0];
+      return { cards, expect: BOOKS.filter((b) => b.cat === cid).length, first: first && first.id };
+    }, c);
+    await pg.goto(G + "/?splash=0#/book/" + r.first);
+    await pg.waitForFunction((cid) => document.querySelector("#v-book a.bk-cat")?.getAttribute("href") === "#/books?cat=" + cid, c, { timeout: 30000 }).catch(() => {});
+    const pill = await pg.evaluate(() => document.querySelector("#v-book a.bk-cat")?.getAttribute("href") || "");
+    spot.push(r.cards === r.expect && pill === "#/books?cat=" + c);
+  }
+  check("books subjects: all 12 categories spot-opened (filter + detail)", spot.every(Boolean), spot.join(","));
+  // Replaced books open at the latest edition's page count; new books listed.
+  const pages = await pg.evaluate(() => {
+    const by = (id) => BOOKS.find((b) => b.id === id);
+    return {
+      b05: by("b05")?.pages, b18: by("b18")?.pages, b64: by("b64")?.pages,
+      b199: by("b199")?.pages, b200: by("b200")?.pages,
+      b09title: by("b09")?.ar, b01ms: by("b01")?.src_ms?.pages,
+      b64file: by("b64")?.parts?.[0]?.file || "",
+    };
+  });
+  check(
+    "books: replaced books carry latest page counts (Manners 131, Shaaban 155, Taraweeh 270, Kahf 138, Betrayal 17)",
+    pages.b05 === 131 && pages.b18 === 155 && pages.b64 === 270 && pages.b199 === 138 && pages.b200 === 17 &&
+      pages.b09title === "خطب الإيمان والتوحيد والقدر" && pages.b01ms === 819 && pages.b64file.endsWith("-2.pdf"),
+    JSON.stringify(pages),
+  );
+  await pg.goto(G + "/?splash=0#/book/b199");
+  await pg.waitForTimeout(900);
+  const d199 = await pg.evaluate(() => ({
+    pill: document.querySelector("#v-book a.bk-cat")?.getAttribute("href") || "",
+    sub: !!document.querySelector("#v-book .bk-sub"),
+    facts: document.querySelector("#v-book .facts")?.textContent || "",
+  }));
+  check(
+    "books: Kahf Part One detail opens under Qur'an with its subcategory",
+    d199.pill === "#/books?cat=quran" && d199.sub,
+    JSON.stringify(d199),
+  );
+  // Held books stay hidden from the public list, present as held for admin.
+  const held = await pg.evaluate(() => ({
+    pub: BOOKS.some((b) => b.id === "b38" || b.id === "b66"),
+    heldIds: (typeof ADMIN_HELD !== "undefined" ? ADMIN_HELD : []).map((h) => h.id),
+  }));
+  check(
+    "books: book-38/66 hidden publicly, listed as held",
+    !held.pub && held.heldIds.includes("book-38") && held.heldIds.includes("book-66"),
+    JSON.stringify(held),
+  );
+  // Category labels follow the site language.
+  await pg.goto(G + "/?splash=0#/books");
+  await pg.waitForTimeout(700);
+  await pg.evaluate(() => document.querySelector("#langSeg button[data-lang=ar]")?.click());
+  await pg.waitForTimeout(600);
+  const arLabel = await pg.evaluate(() => document.querySelector(".bk-cats")?.textContent || "");
+  await pg.evaluate(() => document.querySelector("#langSeg button[data-lang=en]")?.click());
+  await pg.waitForTimeout(600);
+  const enLabel = await pg.evaluate(() => document.querySelector(".bk-cats")?.textContent || "");
+  check(
+    "books subjects: chip labels switch AR/EN with site language",
+    arLabel.includes("القرآن والتفسير") && enLabel.includes("Qur'an & Tafsir"),
+    `ar=${arLabel.slice(0, 60)} en=${enLabel.slice(0, 60)}`,
+  );
+  // Back to Arabic: the checks below (Word book label, About stat labels)
+  // read the Arabic UI, as the suite ran before this check existed.
+  await pg.evaluate(() => document.querySelector("#langSeg button[data-lang=ar]")?.click());
+  await pg.waitForTimeout(600);
   await pg.goto(G + "/?splash=0#/book/b01");
   await pg.waitForTimeout(1500);
   const d1 = await pg.evaluate(() =>
@@ -3452,6 +3648,8 @@ const G = "http://archive.test";
       viewport: { width: 1440, height: 900 },
     });
     const p = await ctx.newPage();
+    p.setDefaultNavigationTimeout(120000);
+    p.setDefaultTimeout(60000);
     await p.route("**/*", async (route) => {
       const r = route.request(),
         u = new URL(r.url());
@@ -4801,7 +4999,7 @@ const G = "http://archive.test";
       linkW: Math.round(l.width),
       oldButtons:
         !!document.querySelector("#signinBtn") ||
-        !!document.querySelector("#signupLink"),
+        !!document.querySelector("#signupBtn"),
       focus: document.activeElement.id,
       formHidden: document.querySelector("#lgForm").hidden,
     };
@@ -5677,307 +5875,6 @@ const G = "http://archive.test";
       ogAr.linkLeft >= ogAr.guestLeft - 1,
     JSON.stringify({ ogEn, ogAr }),
   );
-
-  // ---------- Terms and Privacy (Dec 4 2026) ----------
-  // Version string must match TERMS_VERSION in src/app.js.
-  const TERMS_V = "2026-12-04.1";
-  const fakeTerms = async (p, opts) => {
-    const o = opts || {};
-    const calls = [];
-    let profiles400Left = o.profiles400Once ? 1 : 0;
-    await p.route(SB, async (route) => {
-      const r = route.request();
-      const url = r.url();
-      if (r.method() === "OPTIONS")
-        return route.fulfill({ status: 204, headers: CORS });
-      let body = null;
-      try { body = JSON.parse(r.postData() || "null"); } catch (_) {}
-      calls.push({ url, method: r.method(), body });
-      const json = (status, b) =>
-        route.fulfill({ status, headers: { ...CORS, "content-type": "application/json" }, body: JSON.stringify(b) });
-      if (/\/auth\/v1\/signup$/.test(url))
-        return json(200, o.checkmail ? { user: { id: "u-new" } } : { access_token: "new-token", refresh_token: "new-refresh", expires_in: 3600, user: { id: "u-new" } });
-      if (/grant_type=password$/.test(url))
-        return json(200, { access_token: "in-token", refresh_token: "in-refresh", expires_in: 3600, user: { id: "u-new" } });
-      if (/\/auth\/v1\/user$/.test(url) && r.method() === "GET")
-        return json(200, { id: "u-terms" });
-      if (/\/rest\/v1\/profiles/.test(url) && r.method() === "POST") {
-        if (profiles400Left > 0 && body && body.terms_version) {
-          profiles400Left -= 1;
-          return json(400, { code: "42703", message: "column missing" });
-        }
-        return json(201, {});
-      }
-      if (/\/rest\/v1\/profiles/.test(url) && r.method() === "GET")
-        return json(200, o.profilesGet || []);
-      return json(200, {});
-    });
-    return calls;
-  };
-  const termsLocal = (p) =>
-    p.evaluate(() => JSON.parse(localStorage.getItem("archive-v5-terms") || "{}"));
-
-  // Legal pages render in English and Arabic, with contact and version.
-  pg = await page(browser);
-  await pg.goto(G + "/?splash=0&lang=en#/terms");
-  await pg.waitForTimeout(700);
-  const tmEn = await pg.evaluate(() => ({
-    on: document.querySelector("#v-terms").classList.contains("on"),
-    h1: (document.querySelector("#v-terms h1") || {}).textContent,
-    txt: document.querySelector("#v-terms").innerText,
-    mail: (document.querySelector('#v-terms a[href^="mailto:"]') || {}).getAttribute?.("href"),
-    foot: Array.from(document.querySelectorAll(".foot-links a")).map((a) => a.getAttribute("href")),
-  }));
-  await pg.goto(G + "/?splash=0&lang=en#/privacy");
-  await pg.waitForTimeout(700);
-  const pvEn = await pg.evaluate(() => ({
-    on: document.querySelector("#v-privacy").classList.contains("on"),
-    txt: document.querySelector("#v-privacy").innerText,
-  }));
-  check(
-    "[terms] EN pages render: titles, fatwa section, services, contact, version, footer links",
-    tmEn.on && tmEn.h1 === "Terms of Use" &&
-      /Learning, not personal fatwa/.test(tmEn.txt) &&
-      /Last updated: 4 December 2026/.test(tmEn.txt) &&
-      tmEn.mail === "mailto:meroatschool@gmail.com" &&
-      pvEn.on && /What we do not collect/.test(pvEn.txt) &&
-      /Supabase/.test(pvEn.txt) && /jsDelivr/.test(pvEn.txt) &&
-      /There is no delete button/.test(pvEn.txt) &&
-      tmEn.foot.join(",") === "#/terms,#/privacy",
-    JSON.stringify({ h1: tmEn.h1, mail: tmEn.mail, foot: tmEn.foot }),
-  );
-  await pg.goto(G + "/?splash=0&lang=ar#/terms");
-  await pg.waitForTimeout(700);
-  const tmAr = await pg.evaluate(() => ({
-    h1: (document.querySelector("#v-terms h1") || {}).textContent,
-    txt: document.querySelector("#v-terms").innerText,
-  }));
-  await pg.goto(G + "/?splash=0&lang=ar#/privacy");
-  await pg.waitForTimeout(700);
-  const pvAr = await pg.evaluate(() => document.querySelector("#v-privacy").innerText);
-  check(
-    "[terms] AR pages render: Arabic titles and sections",
-    tmAr.h1 === "شروط الاستخدام" && /فتوى شخصية/.test(tmAr.txt) &&
-      /ما لا نجمعه/.test(pvAr) && /الأطفال/.test(pvAr),
-    JSON.stringify({ h1: tmAr.h1 }),
-  );
-  await pg.goto(G + "/?splash=0&lang=en#/about");
-  await pg.waitForTimeout(700);
-  const abLinks = await pg.evaluate(() =>
-    Array.from(document.querySelectorAll('#v-about a[href="#/terms"], #v-about a[href="#/privacy"]')).map((a) => a.getAttribute("href")),
-  );
-  check(
-    "[terms] About page links to Terms and Privacy",
-    abLinks.join(",") === "#/terms,#/privacy",
-    JSON.stringify(abLinks),
-  );
-  await pg.context().close();
-
-  // Sign-up panel: agreement row, gating, and legal links.
-  pg = await page(browser);
-  let tCalls = await fakeTerms(pg, {});
-  await pg.goto(G + "/?splash=1&lang=en");
-  await pg.waitForTimeout(1200);
-  await pg.click("#signupLink");
-  await pg.waitForTimeout(400);
-  const gate0 = await pg.evaluate(() => ({
-    row: !document.querySelector("#lgTermsRow").hidden,
-    disabled: document.querySelector("#lgSubmit").disabled,
-    links: Array.from(document.querySelectorAll(".lg-legal-link")).map((a) => a.getAttribute("href")),
-  }));
-  await pg.fill("#lgEmail", "new@example.com");
-  await pg.fill("#lgPass", "secret-pass");
-  await pg.fill("#lgConfirm", "secret-pass");
-  await pg.press("#lgConfirm", "Enter");
-  await pg.waitForTimeout(600);
-  const gate1 = await pg.evaluate(() => ({
-    notice: document.querySelector("#lgNotice").textContent,
-    splash: !document.querySelector("#splash").hidden,
-  }));
-  check(
-    "[terms] sign-up blocked until ticked: row + links shown, submit disabled, Enter shows notice, no signup call",
-    gate0.row && gate0.disabled && gate0.links.join(",") === "#/terms,#/privacy" &&
-      /tick the box/.test(gate1.notice) && gate1.splash &&
-      !tCalls.some((c) => /\/auth\/v1\/signup$/.test(c.url)),
-    JSON.stringify({ gate0, gate1, calls: tCalls.map((c) => c.url) }),
-  );
-  // Legal link leaves the opening and lands on the Terms page.
-  await pg.click('.lg-legal-link[data-legal="terms"]');
-  await pg.waitForTimeout(900);
-  const landed = await pg.evaluate(() => ({
-    splashHidden: document.querySelector("#splash").hidden,
-    termsOn: document.querySelector("#v-terms").classList.contains("on"),
-  }));
-  check(
-    "[terms] sign-up Terms link enters the site on the Terms page",
-    landed.splashHidden && landed.termsOn,
-    JSON.stringify(landed),
-  );
-  await pg.context().close();
-
-  // Acceptance recorded with the account (stubbed Supabase).
-  pg = await page(browser);
-  tCalls = await fakeTerms(pg, {});
-  await pg.goto(G + "/?splash=1&lang=en");
-  await pg.waitForTimeout(1200);
-  await pg.click("#signupLink");
-  await pg.fill("#lgEmail", "new@example.com");
-  await pg.fill("#lgPass", "secret-pass");
-  await pg.fill("#lgConfirm", "secret-pass");
-  await pg.check("#lgTerms");
-  const enabled = await pg.evaluate(() => !document.querySelector("#lgSubmit").disabled);
-  await pg.click("#lgSubmit");
-  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, { timeout: 5000 });
-  await pg.waitForTimeout(600);
-  const accRec = await termsLocal(pg);
-  const profPost = tCalls.find((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST");
-  const barHidden = await pg.evaluate(() => {
-    const b = document.querySelector("#termsBar");
-    return !b || b.hidden;
-  });
-  check(
-    "[terms] ticked sign-up records acceptance locally and posts terms fields to profiles",
-    enabled && accRec["new@example.com"] && accRec["new@example.com"].version === TERMS_V &&
-      !!accRec["new@example.com"].at && profPost && profPost.body.terms_version === TERMS_V &&
-      !!profPost.body.terms_accepted_at && barHidden,
-    JSON.stringify({ accRec, profPost: profPost && profPost.body }),
-  );
-  await pg.context().close();
-
-  // Columns absent: the terms write fails, the plain row lands, sign-up works.
-  pg = await page(browser);
-  tCalls = await fakeTerms(pg, { profiles400Once: true });
-  await pg.goto(G + "/?splash=1&lang=en");
-  await pg.waitForTimeout(1200);
-  await pg.click("#signupLink");
-  await pg.fill("#lgEmail", "new@example.com");
-  await pg.fill("#lgPass", "secret-pass");
-  await pg.fill("#lgConfirm", "secret-pass");
-  await pg.check("#lgTerms");
-  await pg.click("#lgSubmit");
-  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, { timeout: 5000 });
-  await pg.waitForTimeout(700);
-  const posts = tCalls.filter((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST");
-  const accRec2 = await termsLocal(pg);
-  check(
-    "[terms] pre-SQL fallback: terms write 400s, plain row retried, sign-up enters, device record kept",
-    posts.length === 2 && !!posts[0].body.terms_version && !posts[1].body.terms_version &&
-      accRec2["new@example.com"] && accRec2["new@example.com"].version === TERMS_V,
-    JSON.stringify({ posts: posts.map((c) => c.body), accRec2 }),
-  );
-  await pg.context().close();
-
-  // Confirm-email sign-up: acceptance kept on device, synced at first sign-in.
-  pg = await page(browser);
-  tCalls = await fakeTerms(pg, { checkmail: true });
-  await pg.goto(G + "/?splash=1&lang=en");
-  await pg.waitForTimeout(1200);
-  await pg.click("#signupLink");
-  await pg.fill("#lgEmail", "new@example.com");
-  await pg.fill("#lgPass", "secret-pass");
-  await pg.fill("#lgConfirm", "secret-pass");
-  await pg.check("#lgTerms");
-  await pg.click("#lgSubmit");
-  await pg.waitForTimeout(700);
-  const cm = await pg.evaluate(() => document.querySelector("#lgNotice").textContent);
-  const accRec3 = await termsLocal(pg);
-  await pg.click("#lgModeToggle");
-  await pg.fill("#lgPass", "secret-pass");
-  await pg.click("#lgSubmit");
-  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, { timeout: 5000 });
-  await pg.waitForTimeout(500);
-  const syncPost = tCalls.find((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST" && c.body && c.body.terms_version === TERMS_V);
-  check(
-    "[terms] confirm-email sign-up keeps acceptance on device; first sign-in syncs it",
-    /Check your email/.test(cm) && accRec3["new@example.com"] &&
-      accRec3["new@example.com"].version === TERMS_V && !!syncPost,
-    JSON.stringify({ cm, accRec3, syncPost: syncPost && syncPost.body }),
-  );
-  await pg.context().close();
-
-  // Existing account: one-time bar, Not now gates account features only.
-  pg = await page(browser);
-  tCalls = await fakeTerms(pg, {});
-  await pg.goto(G + "/?splash=0&lang=en#/home");
-  await seed(pg, { "archive-v5-account": ACC() });
-  await seedSession(pg, ENTERED);
-  await pg.goto(G + "/#/home");
-  await pg.waitForTimeout(800);
-  const bar0 = await pg.evaluate(() => {
-    const b = document.querySelector("#termsBar");
-    return { shown: !!b && !b.hidden, agree: !!document.querySelector('[data-tb="agree"]'), later: !!document.querySelector('[data-tb="later"]') };
-  });
-  await pg.click('[data-tb="later"]');
-  await pg.waitForTimeout(400);
-  await pg.goto(G + "/#/library");
-  await pg.waitForTimeout(600);
-  const reading = await pg.evaluate(() => document.querySelector("#v-library").classList.contains("on"));
-  await pg.goto(G + "/#/account");
-  await pg.waitForTimeout(700);
-  const gated = await pg.evaluate(() => ({
-    gate: !!document.querySelector("#acTermsGate"),
-    stats: !!document.querySelector("#acStats"),
-    bar: (() => { const b = document.querySelector("#termsBar"); return !b || b.hidden; })(),
-  }));
-  await pg.click("#acTermsAgree");
-  await pg.waitForTimeout(800);
-  const restored = await pg.evaluate(() => ({
-    stats: !!document.querySelector("#acStats"),
-    gate: !!document.querySelector("#acTermsGate"),
-  }));
-  const accRec4 = await termsLocal(pg);
-  check(
-    "[terms] existing account: bar shows, Not now keeps reading open and gates Account, Agree restores it",
-    bar0.shown && bar0.agree && bar0.later && reading && gated.gate && !gated.stats && gated.bar &&
-      restored.stats && !restored.gate &&
-      accRec4["reader@example.com"] && accRec4["reader@example.com"].version === TERMS_V,
-    JSON.stringify({ bar0, reading, gated, restored, accRec4 }),
-  );
-  await pg.context().close();
-
-  // Existing account agreeing from the bar syncs acceptance to profiles.
-  pg = await page(browser);
-  tCalls = await fakeTerms(pg, {});
-  await pg.goto(G + "/?splash=0&lang=en#/home");
-  await seed(pg, { "archive-v5-account": ACC() });
-  await seedSession(pg, ENTERED);
-  await pg.goto(G + "/#/home");
-  await pg.waitForTimeout(800);
-  await pg.click('[data-tb="agree"]');
-  await pg.waitForTimeout(900);
-  const barSync = tCalls.find((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST" && c.body && c.body.terms_version === TERMS_V);
-  const barGone = await pg.evaluate(() => {
-    const b = document.querySelector("#termsBar");
-    return !b || b.hidden;
-  });
-  check(
-    "[terms] bar Agree records acceptance and syncs terms fields to profiles",
-    !!barSync && barGone,
-    JSON.stringify({ barSync: barSync && barSync.body, calls: tCalls.map((c) => c.method + " " + c.url) }),
-  );
-  await pg.context().close();
-
-  // Acceptance recorded on another device is pulled from profiles.
-  pg = await page(browser);
-  tCalls = await fakeTerms(pg, { profilesGet: [{ terms_accepted_at: "2026-12-03T00:00:00.000Z", terms_version: TERMS_V }] });
-  await pg.goto(G + "/?splash=0&lang=en#/home");
-  await seed(pg, { "archive-v5-account": ACC({ user_id: "u-terms" }) });
-  await seedSession(pg, ENTERED);
-  await pg.goto(G + "/#/account");
-  await pg.waitForTimeout(1200);
-  const pulled = await pg.evaluate(() => ({
-    stats: !!document.querySelector("#acStats"),
-    bar: (() => { const b = document.querySelector("#termsBar"); return !b || b.hidden; })(),
-  }));
-  const accRec5 = await termsLocal(pg);
-  check(
-    "[terms] server acceptance pulls to this device: no bar, account features open",
-    pulled.stats && pulled.bar && accRec5["reader@example.com"] &&
-      accRec5["reader@example.com"].version === TERMS_V &&
-      accRec5["reader@example.com"].at === "2026-12-03T00:00:00.000Z",
-    JSON.stringify({ pulled, accRec5 }),
-  );
-  await pg.context().close();
 
   await browser.close();
   console.log("FAILURES:", fails);

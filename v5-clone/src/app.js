@@ -662,6 +662,11 @@
       bk_other_ar: "متوفر أيضًا بالعربية",
       bk_back: "عودة إلى الكتب",
       bk_from_sheikh: "كتبه",
+      bk_cat_all: "كل الموضوعات",
+      bk_none: "لا كتب في هذا الموضوع بهذه اللغة.",
+      bk_show_all: "عرض كل الكتب",
+      bk_more_cat: "المزيد في هذا الموضوع",
+      bk_src_ms: "المخطوطة المصدر (Word)",
       sv_empty: "لم تحفظ أي درس بعد. اضغط النجمة على أي درس ليظهر هنا.",
     },
     en: {
@@ -1136,6 +1141,11 @@
       bk_other_ar: "Also available in Arabic",
       bk_back: "Back to books",
       bk_from_sheikh: "His books",
+      bk_cat_all: "All subjects",
+      bk_none: "No books in this subject in this language.",
+      bk_show_all: "Show all books",
+      bk_more_cat: "More in this subject",
+      bk_src_ms: "Source manuscript (Word)",
       sv_empty:
         "You have not saved a lesson yet. Press the star on any lesson and it will appear here.",
     },
@@ -4407,6 +4417,25 @@
   // the browser either way, and a part whose file is not there shows the
   // installed-app note on the hosted site instead of a dead button.
   const bookById = new Map(BOOKS.map((b) => [b.id, b]));
+  // Book subjects (Dec 4, 2026 taxonomy): BOOK_CATS is emitted by build.py
+  // from book-categories.json; every work carries one primary subject in
+  // b.cat plus subject/form tags in b.tags. Labels follow the site
+  // language, like the library pillar chips.
+  const bookCatById = new Map(BOOK_CATS.map((c) => [c.id, c]));
+  const bookCatLabel = (c) => (st.lang === "en" ? c.en : c.ar);
+  const bookCatPill = (b) => {
+    const c = bookCatById.get(b.cat);
+    return c
+      ? `<a class="pill bk-cat" href="#/books?cat=${c.id}"><span${L()}>${esc(bookCatLabel(c))}</span></a>`
+      : "";
+  };
+  const bookSubPill = (b) => {
+    const c = bookCatById.get(b.cat);
+    const x = c && (c.subs || []).find((y) => y.id === b.sub);
+    return x
+      ? `<span class="pill bk-sub"><span${L()}>${esc(st.lang === "en" ? x.en : x.ar)}</span></span>`
+      : "";
+  };
   // Display title (Nov 24, 2026 bilingual fix): in English mode a book
   // shows its English title when one exists, so bilingual (ar-en) books
   // read in English like the series and videos do; otherwise Arabic.
@@ -4456,31 +4485,46 @@
       `<a class="arch" href="${href}" tabindex="-1" aria-hidden="true">${b.cover ? imgTag(b.cover) : bookCoverArt(b)}</a>` +
       `<div class="sbody"><span class="eyebrow"${L()}>${esc(count("page", b.pages))}${b.parts.length > 1 ? " · " + esc(t("bk_parts")) + " " + nf(b.parts.length) : ""}</span>` +
       `<a class="stitle" href="${href}">${bookTitle(b)}</a>` +
-      `<div class="lmeta"${L()}><span>${esc(bookAuthor(b))}</span>${langPill(b)}</div>` +
+      `<div class="lmeta"${L()}><span>${esc(bookAuthor(b))}</span>${langPill(b)}${bookCatPill(b)}</div>` +
       `<div class="lacts"${L()}><a class="btn" href="${href}">${esc(t("bk_details"))}</a></div>` +
       "</div></article>"
     );
   }
   function renderBooks(_, q) {
     const lang = ["ar", "en"].includes(q.get("lang")) ? q.get("lang") : "";
+    const catObj = BOOK_CATS.find((c) => c.id === q.get("cat"));
+    const cat = catObj ? catObj.id : "";
     // Books list in alphabetical order, so the order is plain to see.
     const bcol = new Intl.Collator("ar", { numeric: true, sensitivity: "base" });
     // The English tab lists every book that has an English title (the
     // English books and the bilingual ar-en editions); the Arabic tab
     // lists the Arabic and bilingual editions. One Arabic work (b03, the
     // Q and A book) also carries an English title in the data, so it
-    // appears on the English tab too.
-    const list = BOOKS.filter(
-      (b) =>
-        !lang ||
-        (lang === "en" ? !!b.en : b.lang === "ar" || b.lang === "ar-en"),
-    ).sort((a, b) =>
-      // Sort by the title actually shown on the card, so a translated book
-      // sits with the other books in its own language, not beside its twin.
-      bcol.compare(bookShown(a) || "", bookShown(b) || ""),
+    // appears on the English tab too. The subject filter (cat) combines
+    // with the language filter; deep links look like
+    // #/books?lang=en&cat=fiqh. An unknown cat falls back to all subjects.
+    const inLang = (b) =>
+      !lang || (lang === "en" ? !!b.en : b.lang === "ar" || b.lang === "ar-en");
+    const list = BOOKS.filter((b) => inLang(b) && (!cat || b.cat === cat)).sort(
+      (a, b) =>
+        // Sort by the title actually shown on the card, so a translated book
+        // sits with the other books in its own language, not beside its twin.
+        bcol.compare(bookShown(a) || "", bookShown(b) || ""),
     );
+    const href = (l, c) => {
+      const p = new URLSearchParams();
+      if (l) p.set("lang", l);
+      if (c) p.set("cat", c);
+      const qs = p.toString();
+      return "#/books" + (qs ? "?" + qs : "");
+    };
     const chip = (k, label) =>
-      `<a class="chipf${k === lang ? " on" : ""}" href="#/books${k ? "?lang=" + k : ""}"${k === lang ? ' aria-current="true"' : ""}>${label}</a>`;
+      `<a class="chipf${k === lang ? " on" : ""}" href="${href(k, cat)}"${k === lang ? ' aria-current="true"' : ""}>${label}</a>`;
+    // Subject counts are computed under the current language filter, so a
+    // chip never promises books the language tab would hide.
+    const catCount = (id) => BOOKS.filter((b) => inLang(b) && b.cat === id).length;
+    const catChip = (id, label, n) =>
+      `<a class="chipf${id === cat ? " on" : ""}" href="${href(lang, id)}"${id === cat ? ' aria-current="true"' : ""}><span${L()}>${esc(label)}</span><span class="bk-n">${nf(n)}</span></a>`;
     $("#v-books").innerHTML =
       '<div class="wrap" style="padding:40px 24px 50px">' +
       `<header class="page-h">${kh()}<h1${L()}>${esc(t("bk_title"))}</h1><p${L()}>${esc(t("bk_lede"))}</p></header>` +
@@ -4488,9 +4532,14 @@
       chip("", `<span${L()}>${esc(t("bk_all"))}</span>`) +
       chip("ar", '<span lang="ar">العربية</span>') +
       chip("en", '<span lang="en" dir="ltr">English</span>') +
-      `</div><p class="muted cnt"${L()}>${esc(count("book", list.length))}</p>` +
-      '<div class="grid" id="bkGrid"></div></div>';
-    mountList($("#bkGrid"), list, bookCard);
+      `</div><div class="chips bk-chips bk-cats" role="group" aria-label="${esc(t("bk_cat_all"))}">` +
+      catChip("", t("bk_cat_all"), BOOKS.filter(inLang).length) +
+      BOOK_CATS.map((c) => catChip(c.id, bookCatLabel(c), catCount(c.id))).join("") +
+      `</div><p class="muted cnt"${L()}>${esc(count("book", list.length))}${catObj ? " · " + esc(bookCatLabel(catObj)) : ""}</p>` +
+      (list.length
+        ? '<div class="grid" id="bkGrid"></div></div>'
+        : emptyBox(esc(t("bk_none")), btnA("#/books", t("bk_show_all"), true), "books") + "</div>");
+    if (list.length) mountList($("#bkGrid"), list, bookCard);
   }
   function renderBook(id) {
     const b = bookById.get(id);
@@ -4524,13 +4573,22 @@
       (b.blurb
         ? `<p${L()}>${esc(st.lang === "en" ? b.blurb.en : b.blurb.ar)}</p>`
         : "") +
-      `<div class="facts"${L()}>${langPill(b)}<span class="pill">${esc(count("page", b.pages))}</span></div>` +
+      `<div class="facts"${L()}>${langPill(b)}<span class="pill">${esc(count("page", b.pages))}</span>${bookCatPill(b)}${bookSubPill(b)}</div>` +
+      (b.tags && b.tags.length
+        ? `<div class="facts bk-tags"${L()}>${b.tags.map((tg) => { const x = BOOK_TAGS.find((y) => y.id === tg); return x ? `<span class="pill bk-tag"><span${L()}>${esc(st.lang === "en" ? x.en : x.ar)}</span></span>` : ""; }).join("")}</div>`
+        : "") +
       `<div class="acts bk-share">${shareBtn("book", b.id, "", true)}</div></header>` +
       medal("bk-" + b.id) +
       (isWord ? `<p class="muted bk-note"${L()}>${esc(t("bk_word"))}</p>` : "") +
       `<ul class="bk-parts">${parts}</ul>` +
+      (b.src_ms
+        ? `<p class="bk-note"${L()}><a class="btn small" href="${esc(b.src_ms.file)}" download>${esc(t("bk_src_ms"))} · ${esc(count("page", b.src_ms.pages))}</a></p>`
+        : "") +
       (other
         ? `<p class="bk-note"${L()}><a class="btn small" href="#/book/${other.id}">${esc(t(other.lang === "en" ? "bk_other_en" : "bk_other_ar"))}</a></p>`
+        : "") +
+      (bookCatById.has(b.cat)
+        ? `<p class="bk-note"${L()}><a class="btn small" href="#/books?cat=${b.cat}">${esc(t("bk_more_cat"))}</a></p>`
         : "") +
       "</div>";
     drawLines($("#v-book"));
