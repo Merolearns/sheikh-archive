@@ -79,6 +79,8 @@
   <section class="view" id="v-book"></section>
   <section class="view" id="v-admin"></section>
   <section class="view" id="v-account"></section>
+  <section class="view" id="v-terms"></section>
+  <section class="view" id="v-privacy"></section>
 </main>
 
 <footer class="foot-bar">
@@ -94,6 +96,10 @@
       <span class="rec-status" id="recStatus" role="status"></span>
     </div>
     <span data-t="foot_note"></span>
+    <nav class="foot-links" aria-label="Legal">
+      <a href="#/terms" data-t="tm_title"></a>
+      <a href="#/privacy" data-t="pv_title"></a>
+    </nav>
   </div>
 </footer>
 
@@ -186,6 +192,9 @@
           <input type="password" id="lgPass" autocomplete="current-password" spellcheck="false" aria-describedby="lgNotice">
           <label for="lgConfirm" id="lgConfirmL" data-t="lg_confirm_l" hidden></label>
           <input type="password" id="lgConfirm" autocomplete="new-password" spellcheck="false" aria-describedby="lgNotice" hidden>
+          <div id="lgTermsRow" hidden>
+            <label class="lg-terms" for="lgTerms"><input type="checkbox" id="lgTerms" aria-describedby="lgNotice"><span><span data-t="lg_terms_a"></span> <a href="#/terms" class="lg-legal-link" data-legal="terms" data-t="tm_title"></a><span data-t="lg_terms_b"></span> <a href="#/privacy" class="lg-legal-link" data-legal="privacy" data-t="pv_title"></a><span data-t="lg_terms_c"></span></span></label>
+          </div>
           <button class="sp-enter" id="lgSubmit" type="button">
             <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
             <span class="sp-fill" aria-hidden="true"></span>

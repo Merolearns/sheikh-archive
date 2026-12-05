@@ -534,6 +534,107 @@
         "تعذّر تحديث كلمة المرور. قد يكون الرابط منتهيًا؛ اطلب رابطًا جديدًا من صفحة الدخول.",
       lg_registered: "هذا البريد مسجل بالفعل. جرّب تسجيل الدخول.",
       lg_signup_fail: "تعذّر إنشاء الحساب. تحقق من البيانات وحاول مجددًا",
+      tm_title: "شروط الاستخدام",
+      pv_title: "الخصوصية",
+      legal_updated: "آخر تحديث: 4 ديسمبر 2026",
+      legal_ver: "الإصدار {v}",
+      legal_see: "انظر أيضًا:",
+      legal_home: "عودة إلى الصفحة الرئيسية للمكتبة",
+      legal_contact_t: "التواصل",
+      tm_contact_p: "للأسئلة عن هذه الشروط:",
+      pv_contact_p: "للأسئلة عن الخصوصية:",
+      legal_agree_t: "موافقتكم",
+      legal_agree_p:
+        "أنتم مسجلون الدخول. وافقوا هنا لمتابعة استخدام خصائص الحساب.",
+      lg_terms_a: "أوافق على",
+      lg_terms_b: " و",
+      lg_terms_c: ".",
+      lg_terms_need:
+        "يرجى وضع علامة في المربع للموافقة على الشروط والخصوصية قبل إنشاء الحساب.",
+      tb_text:
+        "لدينا شروط استخدام جديدة وصفحة خصوصية جديدة. نرجو قراءتهما والموافقة لمتابعة استخدام خصائص الحساب. وتبقى القراءة مفتوحة في كل حال.",
+      tb_agree: "أوافق",
+      tb_later: "ليس الآن",
+      ac_terms_t: "نرجو الموافقة للمتابعة",
+      ac_terms_p:
+        "لاستخدام خصائص الحساب، كإحصاءات التقدم والاختبارات والتذكيرات، وافقوا على شروط الاستخدام وصفحة الخصوصية. وتبقى القراءة والمشاهدة والكتب والدروس المحفوظة مفتوحة دون موافقة.",
+      ab_legal_t: "الشروط والخصوصية",
+      ab_legal_p:
+        "قواعد استخدام هذه المكتبة بكلمات بسيطة، وما تجمعه من بيانات.",
+      tm_intro:
+        "مرحبًا بكم في مكتبة فضيلة الشيخ الدكتور مصطفى كامل. هذه الشروط هي قواعد استخدام هذا الموقع بكلمات بسيطة وواضحة. نرجو قراءتها قبل إنشاء حساب. ويمكنكم القراءة والمشاهدة كضيوف دون حساب.",
+      tm_1_t: "ما هذا الموقع",
+      tm_1_p:
+        "هذا الموقع أرشيف مجاني لدروس فضيلة الشيخ الدكتور مصطفى كامل وخطبه وكتبه، مرتّب ليتيسّر على الطالب أن يجد الدرس ويتابعه في موضعه. يديره صاحب الموقع خدمةً للمتعلمين. وليس الموقع متجرًا، ولا شيء فيه للبيع.",
+      tm_2_t: "الاستخدام المجاني",
+      tm_2_p:
+        "القراءة والمشاهدة وتنزيل الكتب للتعلم الشخصي مجانًا. ولكم أن تشاركوا روابط الدروس والكتب مع الأهل والأصدقاء، ونشجعكم على ذلك. ونرجو مشاركة الرابط نفسه، ليصل غيركم إلى الدرس في موضعه وترتيبه.",
+      tm_3_t: "الحسابات",
+      tm_3_p:
+        "الحساب اختياري. وهو يجعل الموقع يعرف بريدكم ويحفظ موضعكم على هذا الجهاز. فإذا أنشأتم حسابًا:",
+      tm_3_1: "استخدموا بريدًا إلكترونيًا يخصكم، واكتبوا بيانات صحيحة.",
+      tm_3_2: "الحساب الواحد لشخص واحد. فلا تشاركوا حسابكم مع غيركم.",
+      tm_3_3:
+        "احفظوا كلمة المرور جيدًا. فأنتم مسؤولون عما يحدث من خلال حسابكم. وأخبرونا فورًا إن ظننتم أن غيركم يستخدمه.",
+      tm_3_4:
+        "الحسابات للبالغين. والأطفال مرحّب بهم أن يقرؤوا ويشاهدوا مع أهلهم كضيوف.",
+      tm_3_end:
+        "ولنا أن نوقف حسابًا يسيء استخدام الموقع أو نحذفه، كمن يرسل رسائل مزعجة، أو يهاجم الموقع، أو ينتحل شخصية غيره. وتبقى القراءة كضيف مفتوحة للجميع.",
+      tm_4_t: "الدروس والكتب",
+      tm_4_p:
+        "الدروس والخطب والكتب ملك لفضيلة الشيخ الدكتور مصطفى كامل ولأصحاب الحقوق فيها. ويعرضها هذا الموقع للتعلم الشخصي. فلا يجوز بيعها، ولا نسبتها إلى غير صاحبها، ولا تغييرها بما يبدّل معناها. ومن اقتبس منها اقتباسًا يسيرًا للتعليم أو الكتابة فليذكر اسم الشيخ وليضع رابط الدرس أو الكتاب.",
+      tm_5_t: "تعلّم، لا فتوى شخصية",
+      tm_5_p:
+        "تُعرض الدروس كما علّمها الشيخ. وقد تقع أخطاء في النصوص المصاحبة والترجمات، فراجعوا التسجيل نفسه عند الحاجة إلى التحقق. وهذا الأرشيف للتعلّم، وليس خدمة إفتاء، والدرس ليس حكمًا لحالكم الخاصة. فمن احتاج حكمًا في مسألته فليسأل عالمًا مؤهلًا يسمع حاله كاملة.",
+      tm_6_t: "الخدمة قد تتغير أو تتوقف",
+      tm_6_p:
+        "هذه خدمة مجانية. فقد تُضاف دروس وكتب وخصائص، وقد تتغير أو تُحذف، وقد يتوقف الموقع مؤقتًا أو نهائيًا. ولا نعد بأن الموقع متاح في كل وقت. وتقدّمكم ودروسكم المحفوظة على جهازكم، فمسح بيانات المتصفح قد يمحوها.",
+      tm_7_t: "تغيير هذه الشروط",
+      tm_7_p:
+        "إذا تغيرت هذه الشروط حدّثنا هذه الصفحة وتاريخها. وإذا كان التغيير مهمًا لأصحاب الحسابات، طلب منكم الموقع الموافقة من جديد قبل استخدام خصائص الحساب. وتبقى القراءة مفتوحة في كل حال.",
+      pv_intro:
+        "تبيّن هذه الصفحة بكلمات بسيطة ما يجمعه هذا الموقع، وما لا يجمعه، والخدمات الأخرى التي تصلها بيانات عند استخدامكم لها. وهي مطابقة لطريقة بناء الموقع فعلًا.",
+      pv_1_t: "ما نجمعه عند إنشاء الحساب",
+      pv_1_1: "بريدكم الإلكتروني.",
+      pv_1_2: "تاريخ إنشاء الحساب.",
+      pv_1_3:
+        "سجل موافقتكم على شروط الاستخدام وصفحة الخصوصية، مع التاريخ والإصدار الذي وافقتم عليه.",
+      pv_1_end:
+        "وتُرسَل كلمة المرور إلى Supabase، وهي الخدمة التي تدير تسجيل الدخول في هذا الموقع. ولا يحفظ هذا الموقع كلمة مروركم أبدًا. ولا نطلب اسمكم ولا رقم هاتفكم ولا عنوانكم ولا بيانات دفع، لأن الموقع لا يحتاج شيئًا من ذلك.",
+      pv_2_t: "ما يبقى على جهازكم",
+      pv_2_p:
+        "يبقى تقدّمكم في التعلم في متصفحكم على هذا الجهاز: الدروس المحفوظة، وموضع توقفكم في كل درس، والدروس المتمة، ومجموع وقت المشاهدة، ونتائج الاختبارات، والتذكيرات التي كتبتموها، واختياراتكم للغة والألوان وهدوء الحركة والترتيب. ويحفظ الموقع أيضًا رمز دخول ليبقى دخولكم قائمًا، وعلامات قصيرة العمر لهذه الزيارة، كأن يُعرَف أنكم تجاوزتم صفحة الافتتاح. ولا يُرسَل شيء من ذلك إلينا. ومسح بيانات هذا الموقع من المتصفح يمحوها. ولا ينتقل التقدّم بين الأجهزة اليوم. فإن أُضيفت المزامنة يومًا حدّثنا هذه الصفحة أولًا وبيّنا ما سيُحفظ على الحساب قبل أن تبدأ.",
+      pv_3_t: "ما لا نجمعه",
+      pv_3_p: "نحرص على جمع أقل قدر ممكن:",
+      pv_3_1: "لا إعلانات، ولا أدوات تتبّع إعلانية.",
+      pv_3_2: "لا أدوات تحليل أو تتبّع يديرها هذا الموقع.",
+      pv_3_3: "لا نبيع بياناتكم ولا نؤجرها، ولا نشاركها للتسويق.",
+      pv_3_4: "لا نطلب موقعكم ولا جهات اتصالكم ولا صوركم ولا ملفاتكم.",
+      pv_3_end:
+        "ولا يضع الموقع نفسه أي ملفات تعريف ارتباط. وككل موقع، تحتفظ الخدمات التي توصّل الصفحات والفيديو والملفات بسجلات تقنية أساسية للطلبات، كالوقت وعنوان الشبكة الذي جاء منه الطلب. وهذه السجلات تخص تلك الخدمات وتخضع لسياساتها.",
+      pv_4_t: "خدمات أخرى تصلها بيانات عند استخدامكم لها",
+      pv_4_p: "تشغّل خدمات معروفة أجزاء من هذا الموقع:",
+      pv_4_1:
+        "تدير Supabase الحسابات. فيصلها بريدكم وكلمة مروركم عند إنشاء الحساب أو تسجيل الدخول، وتحفظ سجل حسابكم.",
+      pv_4_2:
+        "يشغّل يوتيوب (Google) الدروس في هذا الموقع. فتُحمَّل صور الدروس من يوتيوب. وعند تشغيل الدرس يبثّه يوتيوب وقد يضع ملفات تعريف ارتباط خاصة به ويجمع بيانات مشاهدة وفق سياسة Google. ونستخدم مضيف يوتيوب المعزّز للخصوصية، وهو يحدّ من ملفات يوتيوب قبل التشغيل، لكننا لا نتحكم فيما تفعله Google بعد ذلك.",
+      pv_4_3:
+        "توصّل jsDelivr وGitHub ملفات الكتب. فعند قراءة كتاب أو تنزيله يأتي الملف من إحداهما، وترى الطلب.",
+      pv_4_4: "توصّل الشركة المستضيفة لهذا الموقع صفحاته وترى طلبات الصفحات.",
+      pv_4_end:
+        "وترى كل خدمة من هذه عنوان الشبكة وبيانات المتصفح للطلبات التي تخدمها. ونستخدمها لتشغيل الموقع فقط: الحسابات والدروس والكتب والصفحات.",
+      pv_5_t: "أين تعيش البيانات، وإلى متى",
+      pv_5_p:
+        "تعيش بيانات الحساب في مشروع Supabase الخاص بالموقع. وتعيش بيانات الجهاز في متصفحكم حتى تمسحوها. وتعيش الفيديوهات على يوتيوب وملفات الكتب على GitHub وjsDelivr. ونحتفظ بحسابكم حتى تطلبوا حذفه. وقد تحتفظ الخدمات المذكورة بنسخ احتياطية مدةً وفق سياساتها.",
+      pv_6_t: "حذف الحساب، أو السؤال عن بياناتكم",
+      pv_6_p:
+        "لا يوجد زر حذف في الموقع اليوم. ولحذف حسابكم أرسلوا بريدًا من بريد الحساب إلى عنوان التواصل أدناه واطلبوا الحذف. وسيحذف المالك الحساب وسجله ويرد عليكم بالتأكيد. ولكم العنوان نفسه للسؤال عما نحتفظ به عنكم أو لتصحيحه. ولمحو ما على جهازكم سجّلوا الخروج وامسحوا بيانات هذا الموقع من إعدادات المتصفح.",
+      pv_7_t: "الأطفال",
+      pv_7_p:
+        "هذه المكتبة تعليم ديني لجمهور عام. والحسابات مقصودة للبالغين. ويجوز للأطفال أن يقرؤوا ويشاهدوا مع أهلهم كضيوف. فإن ظننتم أن طفلًا أنشأ حسابًا فتواصلوا معنا وسنحذفه.",
+      pv_8_t: "التغييرات",
+      pv_8_p:
+        "إذا تغيرت هذه الصفحة حدّثناها هنا وغيّرنا تاريخها. وإذا كان التغيير مهمًا لأصحاب الحسابات، طلب منكم الموقع الموافقة من جديد قبل استخدام خصائص الحساب.",
       pb_yt: "مشاهدة على يوتيوب داخل التطبيق",
       pb_hosted: "النسخة المستضافة",
       pb_local: "الملف المحلي",
@@ -905,6 +1006,109 @@
       lg_registered: "This email is already registered. Try signing in.",
       lg_signup_fail:
         "Could not create the account. Check the details and try again",
+      tm_title: "Terms of Use",
+      pv_title: "Privacy",
+      legal_updated: "Last updated: 4 December 2026",
+      legal_ver: "Version {v}",
+      legal_see: "See also:",
+      legal_home: "Back to the library home",
+      legal_contact_t: "Contact",
+      tm_contact_p: "Questions about these terms:",
+      pv_contact_p: "Questions about privacy:",
+      legal_agree_t: "Your agreement",
+      legal_agree_p:
+        "You are signed in. Agree here to keep using account features.",
+      lg_terms_a: "I agree to the",
+      lg_terms_b: " and the",
+      lg_terms_c: " page.",
+      lg_terms_need:
+        "Please tick the box to agree to the Terms and Privacy before creating your account.",
+      tb_text:
+        "We have new Terms of Use and a new Privacy page. Please read them and agree to keep using account features. Reading stays open either way.",
+      tb_agree: "I agree",
+      tb_later: "Not now",
+      ac_terms_t: "Please agree to continue",
+      ac_terms_p:
+        "To use account features, such as progress statistics, quizzes and reminders, please agree to the Terms of Use and the Privacy page. Reading, watching, books and saved lessons stay open without agreement.",
+      ab_legal_t: "Terms and Privacy",
+      ab_legal_p:
+        "The plain rules for using this library, and what data it collects.",
+      tm_intro:
+        "Welcome to the library of Sheikh Dr. Moustafa Kamel. These terms are the plain rules for using this site. Please read them before you create an account. You can read and watch as a guest without an account.",
+      tm_1_t: "What this site is",
+      tm_1_p:
+        "This site is a free archive of the lessons, sermons and books of Sheikh Dr. Moustafa Kamel, organised so students can find and follow them in order. It is run by the site owner as a service for learners. It is not a shop, and nothing here is for sale.",
+      tm_2_t: "Free use",
+      tm_2_p:
+        "Reading, watching and downloading the books for your own learning is free. You may share links to lessons and books with family and friends, and we encourage you to do so. Please share the link itself, so others reach the lesson in its place and order.",
+      tm_3_t: "Accounts",
+      tm_3_p:
+        "An account is optional. It lets the site greet you by your email and keep your place on this device. If you create one:",
+      tm_3_1: "Use an email address that belongs to you, and give true details.",
+      tm_3_2: "One account is for one person. Please do not share your account.",
+      tm_3_3:
+        "Keep your password safe. You are responsible for what happens through your account. Tell us at once if you think someone else is using it.",
+      tm_3_4:
+        "Accounts are for adults. Children are welcome to read and watch with their family as guests.",
+      tm_3_end:
+        "We may suspend or remove an account that abuses the site, for example by spamming, attacking the site, or pretending to be another person. Reading as a guest stays open.",
+      tm_4_t: "The lessons and books",
+      tm_4_p:
+        "The lessons, sermons and books belong to Sheikh Dr. Moustafa Kamel and to their other rights holders. This site presents them for personal learning. You may not sell them, present them as your own work, or change them in a way that alters their meaning. Short quotations for teaching or writing should name the Sheikh and link back to the lesson or book.",
+      tm_5_t: "Learning, not personal fatwa",
+      tm_5_p:
+        "Lessons are presented as the Sheikh taught them. Captions, transcripts and translations can contain mistakes, so check the recording itself when a point matters. This archive is for learning. It is not a fatwa service, and a lesson is not a ruling for your personal situation. For a personal ruling, ask a qualified scholar who can hear your full case.",
+      tm_6_t: "The service may change or stop",
+      tm_6_p:
+        "This is a free service. Lessons, books and features may be added, changed or removed, and the site may pause or stop. We do not promise that the site will always be available. Your progress and saved lessons are kept on your device, so clearing your browser data can erase them.",
+      tm_7_t: "Changes to these terms",
+      tm_7_p:
+        "If these terms change, we will update this page and its date. When a change matters for account holders, the site will ask you to agree again before you use account features. Reading stays open either way.",
+      pv_intro:
+        "This page says, in plain words, what this site collects, what it does not collect, and which other services receive data when you use them. It matches how the site is actually built.",
+      pv_1_t: "What we collect when you create an account",
+      pv_1_1: "Your email address.",
+      pv_1_2: "The date your account was created.",
+      pv_1_3:
+        "A record that you agreed to the Terms and this Privacy page, with the date and the version you agreed to.",
+      pv_1_end:
+        "Your password is sent to Supabase, the service that runs sign-in for this site. This site never stores your password. We do not ask for your name, phone number, address or payment details, because the site has no use for them.",
+      pv_2_t: "What stays on your device",
+      pv_2_p:
+        "Your learning progress stays in your browser on this device: saved lessons, where you stopped in each lesson, finished lessons, total watching time, quiz results, reminders you typed, and your language, colour, calm-motion and sorting choices. The site also keeps a sign-in token so you stay signed in, and short-lived flags for this visit, such as whether you already passed the opening page. None of this is sent to us. Clearing your browser site data erases it. Progress does not sync between devices today. If sync is ever added, we will update this page first and explain what will be stored on your account before it starts.",
+      pv_3_t: "What we do not collect",
+      pv_3_p: "We keep collection as small as we can:",
+      pv_3_1: "No adverts, and no advertising trackers.",
+      pv_3_2: "No analytics or tracking tools run by this site.",
+      pv_3_3:
+        "We do not sell or rent your data, and we do not share it for marketing.",
+      pv_3_4: "We do not ask for your location, contacts, photos or files.",
+      pv_3_end:
+        "The site itself sets no cookies. Like every website, the services that deliver pages, videos and files keep basic technical logs of requests, such as the time and the network address the request came from. Those logs belong to those services and follow their own policies.",
+      pv_4_t: "Other services that receive data when you use them",
+      pv_4_p: "Known services run parts of this site:",
+      pv_4_1:
+        "Supabase runs accounts. It receives your email and password when you sign up or sign in, and it stores your account record.",
+      pv_4_2:
+        "YouTube (Google) plays the lessons on this website. Lesson pictures load from YouTube. When a lesson plays, YouTube streams it and may set its own cookies and collect viewing data under Google policy. We use the YouTube privacy-enhanced embed host, which limits YouTube cookies until playback, but we cannot control what Google does after that.",
+      pv_4_3:
+        "jsDelivr and GitHub deliver the book files. When you read or download a book, the file comes from one of them, and they see the request.",
+      pv_4_4:
+        "The company that hosts this site delivers its pages and sees page requests.",
+      pv_4_end:
+        "Each of these services sees the network address and browser details of the requests it serves. We use them only to run the site: accounts, lessons, books and pages.",
+      pv_5_t: "Where data lives, and how long",
+      pv_5_p:
+        "Account data lives in the site Supabase project. Device data lives in your browser until you clear it. Videos live on YouTube and book files on GitHub and jsDelivr. We keep your account until you ask us to delete it. The providers above may keep backups for a time under their own policies.",
+      pv_6_t: "Delete your account, or ask about your data",
+      pv_6_p:
+        "There is no delete button on the site today. To delete your account, email the contact address below from your account email address and ask for deletion. The owner will delete the account and its record and reply to confirm. You can use the same address to ask what data we hold about you or to correct it. To erase what is on your device, sign out and clear this site data in your browser settings.",
+      pv_7_t: "Children",
+      pv_7_p:
+        "This library is religious education for a general audience. Accounts are intended for adults. Children may read and watch with their family as guests. If you believe a child created an account, contact us and we will delete it.",
+      pv_8_t: "Changes",
+      pv_8_p:
+        "If this page changes, we will update it here and change its date. When a change matters for account holders, the site will ask you to agree again before you use account features.",
       pb_yt: "Watch on YouTube in-app",
       pb_hosted: "Hosted Version",
       pb_local: "Local File",
@@ -1064,7 +1268,14 @@
     watch: "archive-v5-watch-sec",
     quiz: "archive-v5-quiz",
     rem: "archive-v5-reminders",
+    terms: "archive-v5-terms",
+    termsNo: "archive-v5-terms-declined",
   };
+  // Terms and Privacy version shown at sign-up and on the legal pages.
+  // Bump this string (and the legal_updated wording) whenever the
+  // approved legal text changes: account holders are asked again.
+  const TERMS_VERSION = "2026-12-04.1";
+  const LEGAL_CONTACT = "meroatschool@gmail.com";
   function load(k, d) {
     try {
       const v = JSON.parse(localStorage.getItem(k));
@@ -1146,6 +1357,200 @@
       if (sessionStorage.getItem("archive-v5-ann") === "0") return "";
     } catch (_) {}
     return a;
+  }
+  /* ---------- Terms and Privacy agreement ----------
+     Acceptance is kept on this device under K.terms, keyed by email,
+     and written to the profiles row when the terms columns exist.
+     Before the owner runs src/terms-acceptance.sql the server write
+     falls back to the plain profile row and sign-up still works; the
+     device record syncs at the next sign-in after the columns land.
+     Existing accounts see a one-time bar on their next sign-in.
+     Agreeing records acceptance. Choosing Not now gates only account
+     features (the Account page); reading, watching, books and saved
+     lessons stay open, and the Account page keeps an Agree path. */
+  let supaCfgShared = null;
+  let termsPulledFor = "";
+  function termsMap(k) {
+    const m = load(k, {});
+    return m && typeof m === "object" ? m : {};
+  }
+  function termsRec(email) {
+    if (!email) return null;
+    return termsMap(K.terms)[String(email).toLowerCase()] || null;
+  }
+  function termsAgreed(email) {
+    const r = termsRec(email);
+    return !!(r && r.version === TERMS_VERSION);
+  }
+  function termsDeclined(email) {
+    if (!email) return false;
+    const r = termsMap(K.termsNo)[String(email).toLowerCase()];
+    return !!(r && r.version === TERMS_VERSION);
+  }
+  function recordTermsLocal(email, at) {
+    if (!email) return null;
+    const key = String(email).toLowerCase();
+    const rec = { at: at || new Date().toISOString(), version: TERMS_VERSION };
+    const m = termsMap(K.terms);
+    m[key] = rec;
+    store(K.terms, m);
+    const n = termsMap(K.termsNo);
+    if (n[key]) {
+      delete n[key];
+      store(K.termsNo, n);
+    }
+    return rec;
+  }
+  function declineTermsLocal(email) {
+    if (!email) return;
+    const m = termsMap(K.termsNo);
+    m[String(email).toLowerCase()] = {
+      at: new Date().toISOString(),
+      version: TERMS_VERSION,
+    };
+    store(K.termsNo, m);
+  }
+  function postProfileRow(cfg, token, body) {
+    return fetch(String(cfg.url).replace(/\/$/, "") + "/rest/v1/profiles", {
+      method: "POST",
+      headers: {
+        apikey: cfg.anonKey,
+        Authorization: "Bearer " + token,
+        "Content-Type": "application/json",
+        Prefer: "resolution=merge-duplicates,return=minimal",
+      },
+      body: JSON.stringify(body),
+    })
+      .then((r) => r.ok)
+      .catch(() => false);
+  }
+  async function fetchUserId(cfg, a) {
+    if (a && a.user_id) return a.user_id;
+    try {
+      const res = await fetch(
+        String(cfg.url).replace(/\/$/, "") + "/auth/v1/user",
+        {
+          headers: {
+            apikey: cfg.anonKey,
+            Authorization: "Bearer " + a.access_token,
+          },
+        },
+      );
+      if (!res.ok) return "";
+      const d = await res.json();
+      return (d && d.id) || "";
+    } catch (_) {
+      return "";
+    }
+  }
+  async function syncTermsToServer(email) {
+    try {
+      const a = acctSession();
+      const rec = termsRec(email);
+      if (!a || !rec || !supaCfgShared) return;
+      const cfg = await supaCfgShared(() => {});
+      if (!cfg) return;
+      const uid = await fetchUserId(cfg, a);
+      if (!uid) return;
+      const full = {
+        id: uid,
+        email: email,
+        terms_accepted_at: rec.at,
+        terms_version: rec.version,
+      };
+      const ok = await postProfileRow(cfg, a.access_token, full);
+      if (!ok)
+        await postProfileRow(cfg, a.access_token, { id: uid, email: email });
+    } catch (_) {}
+  }
+  async function pullTermsFromServer(email) {
+    try {
+      if (!email || termsAgreed(email)) return;
+      const a = acctSession();
+      // The first render runs before splash() shares the config
+      // loader, so check for it before marking the pull as done.
+      if (!a || !supaCfgShared) return;
+      const key = String(email).toLowerCase();
+      if (termsPulledFor === key) return;
+      termsPulledFor = key;
+      const cfg = await supaCfgShared(() => {});
+      if (!cfg) {
+        termsPulledFor = "";
+        return;
+      }
+      const uid = await fetchUserId(cfg, a);
+      if (!uid) {
+        termsPulledFor = "";
+        return;
+      }
+      const res = await fetch(
+        String(cfg.url).replace(/\/$/, "") +
+          "/rest/v1/profiles?id=eq." +
+          encodeURIComponent(uid) +
+          "&select=terms_accepted_at,terms_version",
+        {
+          headers: {
+            apikey: cfg.anonKey,
+            Authorization: "Bearer " + a.access_token,
+          },
+        },
+      );
+      if (!res.ok) return;
+      const rows = await res.json();
+      const row = Array.isArray(rows) ? rows[0] : null;
+      if (row && row.terms_version === TERMS_VERSION) {
+        recordTermsLocal(email, row.terms_accepted_at || undefined);
+        paintTermsBar();
+        if (route.name === "account") render({ keepScroll: true });
+      }
+    } catch (_) {}
+  }
+  function agreeTerms() {
+    const a = acctSession();
+    if (!a) return;
+    recordTermsLocal(a.email);
+    paintTermsBar();
+    syncTermsToServer(a.email);
+    render({ keepScroll: true });
+  }
+  function paintTermsBar() {
+    const main = $("#main");
+    if (!main) return;
+    let bar = $("#termsBar");
+    if (!bar) {
+      bar = document.createElement("div");
+      bar.id = "termsBar";
+      bar.className = "terms-bar";
+      main.parentNode.insertBefore(bar, main);
+    }
+    const a = acctSession();
+    const show = !!(
+      a &&
+      !termsAgreed(a.email) &&
+      !termsDeclined(a.email)
+    );
+    bar.hidden = !show;
+    if (!show) {
+      bar.innerHTML = "";
+      return;
+    }
+    bar.innerHTML =
+      `<p${L()}>${esc(t("tb_text"))}</p>` +
+      `<span class="tb-acts"${L()}>` +
+      `<a class="btn small" href="#/terms">${esc(t("tm_title"))}</a>` +
+      `<a class="btn small" href="#/privacy">${esc(t("pv_title"))}</a>` +
+      `<button class="btn small primary" type="button" data-tb="agree">${esc(t("tb_agree"))}</button>` +
+      `<button class="btn small" type="button" data-tb="later">${esc(t("tb_later"))}</button></span>`;
+    bar.onclick = (e) => {
+      const b = e.target.closest("[data-tb]");
+      if (!b) return;
+      if (b.dataset.tb === "agree") agreeTerms();
+      else {
+        declineTermsLocal(a.email);
+        paintTermsBar();
+        if (route.name === "account") render({ keepScroll: true });
+      }
+    };
   }
   function paintAdminLink() {
     const nav = $("#nav");
@@ -1969,6 +2374,8 @@
     book: renderBook,
     admin: renderAdmin,
     account: renderAccount,
+    terms: renderTerms,
+    privacy: renderPrivacy,
   };
   const REDIRECT = { mission: "#/about/mission", sheikh: "#/about/sheikh" };
   function go(hash) {
@@ -2014,6 +2421,7 @@
       else a.removeAttribute("aria-current");
     });
     VIEWS[route.name](route.arg, route.q, opts || {});
+    paintTermsBar();
     if (!(opts && opts.keepScroll)) window.scrollTo(0, 0);
   }
   let booted = false;
@@ -2420,6 +2828,22 @@
         head("") +
         emptyBox(esc(t("ac_guest")), btnA("?splash=1", t("lg_signin_btn"), true)) +
         "</div>";
+      return;
+    }
+    const acctNow = acctSession();
+    if (!termsAgreed(acctNow.email)) pullTermsFromServer(acctNow.email);
+    if (termsDeclined(acctNow.email) && !termsAgreed(acctNow.email)) {
+      // Declined the current Terms and Privacy: account features wait
+      // for agreement. Reading, watching, books and saved lessons are
+      // untouched, and agreeing here restores this page at once.
+      box.innerHTML =
+        head("") +
+        `<section class="block" id="acTermsGate"><h2${L()}>${esc(t("ac_terms_t"))}</h2>` +
+        `<p${L()}>${esc(t("ac_terms_p"))}</p>` +
+        `<div class="acts"${L()}><a class="btn small" href="#/terms">${esc(t("tm_title"))}</a>` +
+        `<a class="btn small" href="#/privacy">${esc(t("pv_title"))}</a>` +
+        `<button class="btn small primary" type="button" id="acTermsAgree">${esc(t("tb_agree"))}</button></div></section></div>`;
+      $("#acTermsAgree", box).addEventListener("click", agreeTerms);
       return;
     }
     const ids = doneIds(),
@@ -4134,6 +4558,82 @@
     });
   }
 
+  /* ---------- Terms and Privacy pages ----------
+     Text lives in the tm_ and pv_ wording keys so the approved words
+     can be swapped in one place per language. Sections list their
+     heading key, body key, optional bullet keys and optional closing
+     paragraph key. */
+  const LEGAL = {
+    terms: {
+      title: "tm_title",
+      intro: "tm_intro",
+      contactP: "tm_contact_p",
+      other: "privacy",
+      secs: [
+        ["tm_1_t", "tm_1_p"],
+        ["tm_2_t", "tm_2_p"],
+        ["tm_3_t", "tm_3_p", ["tm_3_1", "tm_3_2", "tm_3_3", "tm_3_4"], "tm_3_end"],
+        ["tm_4_t", "tm_4_p"],
+        ["tm_5_t", "tm_5_p"],
+        ["tm_6_t", "tm_6_p"],
+        ["tm_7_t", "tm_7_p"],
+      ],
+    },
+    privacy: {
+      title: "pv_title",
+      intro: "pv_intro",
+      contactP: "pv_contact_p",
+      other: "terms",
+      secs: [
+        ["pv_1_t", null, ["pv_1_1", "pv_1_2", "pv_1_3"], "pv_1_end"],
+        ["pv_2_t", "pv_2_p"],
+        ["pv_3_t", null, ["pv_3_1", "pv_3_2", "pv_3_3", "pv_3_4"], "pv_3_end"],
+        ["pv_4_t", null, ["pv_4_1", "pv_4_2", "pv_4_3", "pv_4_4"], "pv_4_end"],
+        ["pv_5_t", "pv_5_p"],
+        ["pv_6_t", "pv_6_p"],
+        ["pv_7_t", "pv_7_p"],
+        ["pv_8_t", "pv_8_p"],
+      ],
+    },
+  };
+  function renderLegal(kind) {
+    const spec = LEGAL[kind];
+    const box = $("#v-" + kind);
+    const a = acctSession();
+    const needsAgree = !!(a && !termsAgreed(a.email));
+    const secs = spec.secs
+      .map((s) => {
+        let h = `<h2>${esc(t(s[0]))}</h2>` + (s[1] ? `<p>${esc(t(s[1]))}</p>` : "");
+        if (s[2])
+          h +=
+            "<ul>" +
+            s[2].map((k) => `<li>${esc(t(k))}</li>`).join("") +
+            "</ul>";
+        if (s[3]) h += `<p>${esc(t(s[3]))}</p>`;
+        return h;
+      })
+      .join("");
+    box.innerHTML =
+      '<div class="page">' +
+      `<header class="page-h">${kh()}<h1${L()}>${esc(t(spec.title))}</h1>` +
+      `<p class="legal-meta"${L()}>${esc(t("legal_updated"))} · ${esc(t("legal_ver", { v: TERMS_VERSION }))}</p></header>` +
+      `<div class="prose"${L()}><p>${esc(t(spec.intro))}</p>` +
+      secs +
+      `<h2>${esc(t("legal_contact_t"))}</h2><p>${esc(t(spec.contactP))} <a href="mailto:${LEGAL_CONTACT}">${esc(LEGAL_CONTACT)}</a></p>` +
+      (needsAgree
+        ? `<div class="legal-agree"><h2>${esc(t("legal_agree_t"))}</h2><p>${esc(t("legal_agree_p"))}</p><button class="btn small primary" type="button" id="legalAgree">${esc(t("tb_agree"))}</button></div>`
+        : "") +
+      `<p>${esc(t("legal_see"))} <a href="#/${spec.other}">${esc(t(LEGAL[spec.other].title))}</a> · <a href="#/home">${esc(t("legal_home"))}</a></p></div></div>`;
+    const btn = $("#legalAgree", box);
+    if (btn) btn.addEventListener("click", agreeTerms);
+  }
+  function renderTerms() {
+    renderLegal("terms");
+  }
+  function renderPrivacy() {
+    renderLegal("privacy");
+  }
+
   /* ---------- About hub: About the library, Mission, The Sheikh ---------- */
   let status = null;
   function statsRow(cells) {
@@ -4179,7 +4679,9 @@
               (k === "is" ? `<p>${esc(t("ab_not_p"))}</p>` : ""),
           )
           .join("") +
-        `<details id="abDetails"><summary>${esc(t("ab_details"))}</summary><div class="facts-l" id="abDet"></div></details></div>`;
+        `<details id="abDetails"><summary>${esc(t("ab_details"))}</summary><div class="facts-l" id="abDet"></div></details>` +
+        `<h2>${esc(t("ab_legal_t"))}</h2><p>${esc(t("ab_legal_p"))}</p>` +
+        `<p><a class="btn small" href="#/terms">${esc(t("tm_title"))}</a> <a class="btn small" href="#/privacy">${esc(t("pv_title"))}</a></p></div>`;
     } else if (tab === "mission") {
       html =
         `<header class="page-h">${kh()}<h1${L()}>${esc(t("mi_title"))}</h1><p${L()}>${esc(t("mi_lede"))}</p></header>` +
@@ -4647,7 +5149,7 @@
     `<g transform="translate(3 -4)"><g class="wn">${WING}</g></g></g></svg>`;
   const BIRDS = [
     // width, travel s, delay s, opacity, colour, flap s, bob s, height of path (fraction), drift, reduced-motion stop, glide
-    [26, 46, -12, 0.55, "#3a2a55", 0.8, 5, 0.2, 40, "22%", true],
+    [26, 46, -12, 0.55, "#3a2a55", 0.8, 5, 0.2, 40, "22%", false],
     [36, 36, -20, 0.8, "#24183a", 0.86, 4.2, 0.3, 60, "70%", false],
     [22, 54, -38, 0.45, "#4a3560", 0.74, 5.6, 0.13, 30, "48%", false],
     [66, 24, 2.3, 0.94, "#140d24", 0.62, 3.4, 0.36, 90, "84%", false], // the near bird crosses behind the arch
@@ -4665,6 +5167,10 @@
     // It lives only in this closure: never stored as a login session
     // (no K.acct write) and dropped the moment the reset completes.
     let recoveryToken = "";
+    // Share the config loader with the Terms sync helpers, which live
+    // outside this closure. The function declaration is hoisted, so
+    // this assignment also covers the splash-skipped early return.
+    supaCfgShared = supaCfg;
     // A password-reset email lands here with #access_token=...&type=recovery.
     // checkRecoveryHash() reads the token, then clears it from the URL at
     // once so it never lingers in the address bar or history. A recovery
@@ -4718,6 +5224,8 @@
     const draw = [{ strokeDashoffset: 100 }, { strokeDashoffset: 0 }];
     const fade = [{ opacity: 0 }, { opacity: 1 }];
     if (!calm()) {
+      // Birds start first, independent of the entrance sequence.
+      birds.forEach((el) => el.classList.add("go"));
       A(
         ".art",
         [{ opacity: 0.55 }, { opacity: 1 }],
@@ -4762,7 +5270,6 @@
       A(".sp-lbl", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-fade-late", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-fill", fade, 3150, 250, "cubic-bezier(0,0,.2,1)");
-      birds.forEach((el) => el.classList.add("go"));
       Promise.all(anims.map((a) => a.finished))
         .then(() => $(".sp-gold", sp).classList.add("sheen"))
         .catch(() => {});
@@ -4825,6 +5332,7 @@
       );
       if (withVerse) Rec.enterPlay();
       else Rec.stop();
+      paintTermsBar();
       $("#main").focus({ preventScroll: true });
     };
     const onKey = (e) => {
@@ -4857,6 +5365,17 @@
       $("#lgForm").hidden = true;
       $("#signupLink").focus({ preventScroll: true });
     });
+    $("#lgTerms").addEventListener("change", syncLgSubmit);
+    // Terms and Privacy links on the sign-up panel: leave the opening
+    // (as guest, or keeping a stored session) and land on the page.
+    $$(".lg-legal-link").forEach((a) =>
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const h = a.getAttribute("href");
+        enter(false);
+        location.hash = h;
+      }),
+    );
     $("#lgSubmit").addEventListener("click", onLgSubmit);
     $("#lgGoogle").addEventListener("click", startGoogle);
     const lgEnter = (e) => {
@@ -5048,6 +5567,10 @@
       n.hidden = true;
       $("#lgResend").hidden = true;
     }
+    function syncLgSubmit() {
+      // Sign-up stays blocked until the agreement box is ticked.
+      $("#lgSubmit").disabled = lgMode === "signup" && !$("#lgTerms").checked;
+    }
     function setLgMode(mode) {
       lgMode = mode;
       const up = mode === "signup";
@@ -5056,6 +5579,9 @@
       title.textContent = t(title.dataset.t);
       $("#lgConfirmL").hidden = !up;
       $("#lgConfirm").hidden = !up;
+      $("#lgTermsRow").hidden = !up;
+      if (up) $("#lgTerms").checked = false;
+      syncLgSubmit();
       $("#lgForgot").hidden = up;
       $("#lgPass").autocomplete = up ? "new-password" : "current-password";
       const submitLbl = $("#lgSubmit .sp-lbl");
@@ -5157,19 +5683,25 @@
     // never list Auth users, so each sign-up and sign-in writes one
     // profile row for its own account. Best effort only: a failed
     // write never blocks the sign-in, and nothing here reads the list.
-    function recordProfile(cfg, d, email) {
+    function recordProfile(cfg, d, email, termsRec) {
       try {
         if (!d || !d.user || !d.user.id || !d.access_token) return;
-        fetch(String(cfg.url).replace(/\/$/, "") + "/rest/v1/profiles", {
-          method: "POST",
-          headers: {
-            apikey: cfg.anonKey,
-            Authorization: "Bearer " + d.access_token,
-            "Content-Type": "application/json",
-            Prefer: "resolution=merge-duplicates,return=minimal",
-          },
-          body: JSON.stringify({ id: d.user.id, email: email }),
-        }).catch(function () {});
+        const plain = { id: d.user.id, email: email };
+        if (!termsRec) {
+          postProfileRow(cfg, d.access_token, plain);
+          return;
+        }
+        // With an acceptance record, write it with the row. If the
+        // terms columns do not exist yet the write fails and the plain
+        // row is written instead, so sign-up works before the SQL runs.
+        postProfileRow(cfg, d.access_token, {
+          id: d.user.id,
+          email: email,
+          terms_accepted_at: termsRec.at,
+          terms_version: termsRec.version,
+        }).then((ok) => {
+          if (!ok) postProfileRow(cfg, d.access_token, plain);
+        });
       } catch (_) {}
     }
     async function signUpEmail() {
@@ -5186,6 +5718,11 @@
         lgShow("lg_mismatch");
         $("#lgConfirm").value = "";
         $("#lgConfirm").focus({ preventScroll: true });
+        return;
+      }
+      if (!$("#lgTerms").checked) {
+        lgShow("lg_terms_need");
+        $("#lgTerms").focus({ preventScroll: true });
         return;
       }
       const cfg = await supaCfg();
@@ -5208,23 +5745,29 @@
         );
         if (res.ok) {
           const d = await res.json();
+          // The account now exists and the box was ticked: record the
+          // acceptance on this device first, then with the account.
+          const termsRec = recordTermsLocal(email);
           if (d.access_token) {
             // Confirm-email is off: the sign-up already returned a
             // session, so log straight in exactly like sign-in does.
             store(K.acct, {
               mode: "email",
               email,
+              user_id: (d.user && d.user.id) || "",
               access_token: d.access_token,
               refresh_token: d.refresh_token || "",
               expires_at: Math.floor(Date.now() / 1000) + (d.expires_in || 0),
             });
-            recordProfile(cfg, d, email);
+            recordProfile(cfg, d, email, termsRec);
             Rec.onSignIn();
             enter(true);
             return;
           }
           // Default "Confirm email" on: a user object and NO usable
           // session. Say so plainly, never the generic bad-login line.
+          // The device acceptance record above syncs to the account at
+          // the first sign-in.
           lgShow("lg_checkmail");
           $("#lgPass").value = "";
           $("#lgConfirm").value = "";
@@ -5336,11 +5879,13 @@
             store(K.acct, {
               mode: "email",
               email,
+              user_id: (d.user && d.user.id) || "",
               access_token: d.access_token,
               refresh_token: d.refresh_token || "",
               expires_at: Math.floor(Date.now() / 1000) + (d.expires_in || 0),
             });
-            recordProfile(cfg, d, email);
+            recordProfile(cfg, d, email, termsRec(email));
+            pullTermsFromServer(email);
             Rec.onSignIn();
             enter(true);
             return;
@@ -5386,6 +5931,14 @@
     // to show the account chooser, so signing out here and clicking
     // Google again never silently re-picks the same account.
     async function startGoogle() {
+      // Creating an account with Google needs the same agreement as
+      // the email form; returning-user sign-in stays ungated, and
+      // the post-sign-in bar remains as backstop.
+      if (lgMode === "signup" && !$("#lgTerms").checked) {
+        lgShow("lg_terms_need");
+        $("#lgTerms").focus({ preventScroll: true });
+        return;
+      }
       const cfg = await supaCfg();
       if (!cfg) return;
       if (!(await googleEnabled(true))) {
@@ -5496,6 +6049,7 @@
         if (!d || !d.access_token) {
           store(K.acct, null);
           paintAdminLink();
+          paintTermsBar();
           if (route.name === "admin" || route.name === "account") render();
           return;
         }
@@ -5503,12 +6057,17 @@
           mode: "email",
           ...(a.provider ? { provider: a.provider } : {}),
           email: a.email,
+          user_id: a.user_id || "",
           access_token: d.access_token,
           refresh_token: d.refresh_token || a.refresh_token,
           expires_at: Math.floor(Date.now() / 1000) + (d.expires_in || 0),
         });
       }
       showAcctChip(a.email);
+      paintTermsBar();
+      // Boot renders the Account page before the config loader is
+      // shared; pull again now that it exists.
+      if (route.name === "account") pullTermsFromServer(a.email);
     }
     function syncAccountProgress() {
       // stub: no-op while no archive Supabase project is configured; no network call.

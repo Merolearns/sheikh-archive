@@ -412,6 +412,11 @@ def preview_bundle(pv, out):
     # serves it for unknown paths). Both are asserted non-empty below.
     shutil.copy2(pv / "404.html", new / "404.html")
     shutil.copy2(pv / "favicon.ico", new / "favicon.ico")
+    # Terms + Privacy static pages: clean root URLs Google accepts
+    # for the OAuth branding privacy link, same approved text as the
+    # in-app #/terms and #/privacy routes.
+    shutil.copy2(pv / "terms.html", new / "terms.html")
+    shutil.copy2(pv / "privacy.html", new / "privacy.html")
     # Books (item 4): the public bundle NEVER ships book PDFs — the share
     # review blocks them as personal details (Nov 21 2026). Book files live
     # on R2 when r2-books-base.txt is set, else in books/ beside the local
@@ -431,7 +436,7 @@ def preview_bundle(pv, out):
         assert by_name[n].stat().st_size > 0, f"preview: book {n} empty"
     for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js|ico|png|webmanifest)", html)):
         assert (new / ref).stat().st_size > 0, f"preview: {ref} missing or empty"
-    for root_name in ("404.html", "favicon.ico"):
+    for root_name in ("404.html", "favicon.ico", "terms.html", "privacy.html"):
         assert (new / root_name).stat().st_size > 0, f"preview: {root_name} missing or empty"
     for name, _sha, _s, _tol in RECITERS:
         assert (new / "assets" / name).stat().st_size > 0, f"preview: reciter file {name} missing or empty"
@@ -708,6 +713,8 @@ def main():
     # build and the deploy bundle serve the same root files.
     shutil.copy2(SRC / "404.html", PV / "404.html")
     shutil.copy2(SRC / "assets" / "favicon.ico", PV / "favicon.ico")
+    shutil.copy2(SRC / "terms.html", PV / "terms.html")
+    shutil.copy2(SRC / "privacy.html", PV / "privacy.html")
 
     # ---- verify ----
     for name in ("archive.html", "catalog.js"):

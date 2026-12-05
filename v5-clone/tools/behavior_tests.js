@@ -5674,6 +5674,307 @@ const G = "http://archive.test";
     JSON.stringify({ ogEn, ogAr }),
   );
 
+  // ---------- Terms and Privacy (Dec 4 2026) ----------
+  // Version string must match TERMS_VERSION in src/app.js.
+  const TERMS_V = "2026-12-04.1";
+  const fakeTerms = async (p, opts) => {
+    const o = opts || {};
+    const calls = [];
+    let profiles400Left = o.profiles400Once ? 1 : 0;
+    await p.route(SB, async (route) => {
+      const r = route.request();
+      const url = r.url();
+      if (r.method() === "OPTIONS")
+        return route.fulfill({ status: 204, headers: CORS });
+      let body = null;
+      try { body = JSON.parse(r.postData() || "null"); } catch (_) {}
+      calls.push({ url, method: r.method(), body });
+      const json = (status, b) =>
+        route.fulfill({ status, headers: { ...CORS, "content-type": "application/json" }, body: JSON.stringify(b) });
+      if (/\/auth\/v1\/signup$/.test(url))
+        return json(200, o.checkmail ? { user: { id: "u-new" } } : { access_token: "new-token", refresh_token: "new-refresh", expires_in: 3600, user: { id: "u-new" } });
+      if (/grant_type=password$/.test(url))
+        return json(200, { access_token: "in-token", refresh_token: "in-refresh", expires_in: 3600, user: { id: "u-new" } });
+      if (/\/auth\/v1\/user$/.test(url) && r.method() === "GET")
+        return json(200, { id: "u-terms" });
+      if (/\/rest\/v1\/profiles/.test(url) && r.method() === "POST") {
+        if (profiles400Left > 0 && body && body.terms_version) {
+          profiles400Left -= 1;
+          return json(400, { code: "42703", message: "column missing" });
+        }
+        return json(201, {});
+      }
+      if (/\/rest\/v1\/profiles/.test(url) && r.method() === "GET")
+        return json(200, o.profilesGet || []);
+      return json(200, {});
+    });
+    return calls;
+  };
+  const termsLocal = (p) =>
+    p.evaluate(() => JSON.parse(localStorage.getItem("archive-v5-terms") || "{}"));
+
+  // Legal pages render in English and Arabic, with contact and version.
+  pg = await page(browser);
+  await pg.goto(G + "/?splash=0&lang=en#/terms");
+  await pg.waitForTimeout(700);
+  const tmEn = await pg.evaluate(() => ({
+    on: document.querySelector("#v-terms").classList.contains("on"),
+    h1: (document.querySelector("#v-terms h1") || {}).textContent,
+    txt: document.querySelector("#v-terms").innerText,
+    mail: (document.querySelector('#v-terms a[href^="mailto:"]') || {}).getAttribute?.("href"),
+    foot: Array.from(document.querySelectorAll(".foot-links a")).map((a) => a.getAttribute("href")),
+  }));
+  await pg.goto(G + "/?splash=0&lang=en#/privacy");
+  await pg.waitForTimeout(700);
+  const pvEn = await pg.evaluate(() => ({
+    on: document.querySelector("#v-privacy").classList.contains("on"),
+    txt: document.querySelector("#v-privacy").innerText,
+  }));
+  check(
+    "[terms] EN pages render: titles, fatwa section, services, contact, version, footer links",
+    tmEn.on && tmEn.h1 === "Terms of Use" &&
+      /Learning, not personal fatwa/.test(tmEn.txt) &&
+      /Last updated: 4 December 2026/.test(tmEn.txt) &&
+      tmEn.mail === "mailto:meroatschool@gmail.com" &&
+      pvEn.on && /What we do not collect/.test(pvEn.txt) &&
+      /Supabase/.test(pvEn.txt) && /jsDelivr/.test(pvEn.txt) &&
+      /There is no delete button/.test(pvEn.txt) &&
+      tmEn.foot.join(",") === "#/terms,#/privacy",
+    JSON.stringify({ h1: tmEn.h1, mail: tmEn.mail, foot: tmEn.foot }),
+  );
+  await pg.goto(G + "/?splash=0&lang=ar#/terms");
+  await pg.waitForTimeout(700);
+  const tmAr = await pg.evaluate(() => ({
+    h1: (document.querySelector("#v-terms h1") || {}).textContent,
+    txt: document.querySelector("#v-terms").innerText,
+  }));
+  await pg.goto(G + "/?splash=0&lang=ar#/privacy");
+  await pg.waitForTimeout(700);
+  const pvAr = await pg.evaluate(() => document.querySelector("#v-privacy").innerText);
+  check(
+    "[terms] AR pages render: Arabic titles and sections",
+    tmAr.h1 === "شروط الاستخدام" && /فتوى شخصية/.test(tmAr.txt) &&
+      /ما لا نجمعه/.test(pvAr) && /الأطفال/.test(pvAr),
+    JSON.stringify({ h1: tmAr.h1 }),
+  );
+  await pg.goto(G + "/?splash=0&lang=en#/about");
+  await pg.waitForTimeout(700);
+  const abLinks = await pg.evaluate(() =>
+    Array.from(document.querySelectorAll('#v-about a[href="#/terms"], #v-about a[href="#/privacy"]')).map((a) => a.getAttribute("href")),
+  );
+  check(
+    "[terms] About page links to Terms and Privacy",
+    abLinks.join(",") === "#/terms,#/privacy",
+    JSON.stringify(abLinks),
+  );
+  await pg.context().close();
+
+  // Sign-up panel: agreement row, gating, and legal links.
+  pg = await page(browser);
+  let tCalls = await fakeTerms(pg, {});
+  await pg.goto(G + "/?splash=1&lang=en");
+  await pg.waitForTimeout(1200);
+  await pg.click("#signupBtn");
+  await pg.waitForTimeout(400);
+  const gate0 = await pg.evaluate(() => ({
+    row: !document.querySelector("#lgTermsRow").hidden,
+    disabled: document.querySelector("#lgSubmit").disabled,
+    links: Array.from(document.querySelectorAll(".lg-legal-link")).map((a) => a.getAttribute("href")),
+  }));
+  await pg.fill("#lgEmail", "new@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.fill("#lgConfirm", "secret-pass");
+  await pg.press("#lgConfirm", "Enter");
+  await pg.waitForTimeout(600);
+  const gate1 = await pg.evaluate(() => ({
+    notice: document.querySelector("#lgNotice").textContent,
+    splash: !document.querySelector("#splash").hidden,
+  }));
+  check(
+    "[terms] sign-up blocked until ticked: row + links shown, submit disabled, Enter shows notice, no signup call",
+    gate0.row && gate0.disabled && gate0.links.join(",") === "#/terms,#/privacy" &&
+      /tick the box/.test(gate1.notice) && gate1.splash &&
+      !tCalls.some((c) => /\/auth\/v1\/signup$/.test(c.url)),
+    JSON.stringify({ gate0, gate1, calls: tCalls.map((c) => c.url) }),
+  );
+  // Legal link leaves the opening and lands on the Terms page.
+  await pg.click('.lg-legal-link[data-legal="terms"]');
+  await pg.waitForTimeout(900);
+  const landed = await pg.evaluate(() => ({
+    splashHidden: document.querySelector("#splash").hidden,
+    termsOn: document.querySelector("#v-terms").classList.contains("on"),
+  }));
+  check(
+    "[terms] sign-up Terms link enters the site on the Terms page",
+    landed.splashHidden && landed.termsOn,
+    JSON.stringify(landed),
+  );
+  await pg.context().close();
+
+  // Acceptance recorded with the account (stubbed Supabase).
+  pg = await page(browser);
+  tCalls = await fakeTerms(pg, {});
+  await pg.goto(G + "/?splash=1&lang=en");
+  await pg.waitForTimeout(1200);
+  await pg.click("#signupBtn");
+  await pg.fill("#lgEmail", "new@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.fill("#lgConfirm", "secret-pass");
+  await pg.check("#lgTerms");
+  const enabled = await pg.evaluate(() => !document.querySelector("#lgSubmit").disabled);
+  await pg.click("#lgSubmit");
+  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, { timeout: 5000 });
+  await pg.waitForTimeout(600);
+  const accRec = await termsLocal(pg);
+  const profPost = tCalls.find((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST");
+  const barHidden = await pg.evaluate(() => {
+    const b = document.querySelector("#termsBar");
+    return !b || b.hidden;
+  });
+  check(
+    "[terms] ticked sign-up records acceptance locally and posts terms fields to profiles",
+    enabled && accRec["new@example.com"] && accRec["new@example.com"].version === TERMS_V &&
+      !!accRec["new@example.com"].at && profPost && profPost.body.terms_version === TERMS_V &&
+      !!profPost.body.terms_accepted_at && barHidden,
+    JSON.stringify({ accRec, profPost: profPost && profPost.body }),
+  );
+  await pg.context().close();
+
+  // Columns absent: the terms write fails, the plain row lands, sign-up works.
+  pg = await page(browser);
+  tCalls = await fakeTerms(pg, { profiles400Once: true });
+  await pg.goto(G + "/?splash=1&lang=en");
+  await pg.waitForTimeout(1200);
+  await pg.click("#signupBtn");
+  await pg.fill("#lgEmail", "new@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.fill("#lgConfirm", "secret-pass");
+  await pg.check("#lgTerms");
+  await pg.click("#lgSubmit");
+  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, { timeout: 5000 });
+  await pg.waitForTimeout(700);
+  const posts = tCalls.filter((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST");
+  const accRec2 = await termsLocal(pg);
+  check(
+    "[terms] pre-SQL fallback: terms write 400s, plain row retried, sign-up enters, device record kept",
+    posts.length === 2 && !!posts[0].body.terms_version && !posts[1].body.terms_version &&
+      accRec2["new@example.com"] && accRec2["new@example.com"].version === TERMS_V,
+    JSON.stringify({ posts: posts.map((c) => c.body), accRec2 }),
+  );
+  await pg.context().close();
+
+  // Confirm-email sign-up: acceptance kept on device, synced at first sign-in.
+  pg = await page(browser);
+  tCalls = await fakeTerms(pg, { checkmail: true });
+  await pg.goto(G + "/?splash=1&lang=en");
+  await pg.waitForTimeout(1200);
+  await pg.click("#signupBtn");
+  await pg.fill("#lgEmail", "new@example.com");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.fill("#lgConfirm", "secret-pass");
+  await pg.check("#lgTerms");
+  await pg.click("#lgSubmit");
+  await pg.waitForTimeout(700);
+  const cm = await pg.evaluate(() => document.querySelector("#lgNotice").textContent);
+  const accRec3 = await termsLocal(pg);
+  await pg.click("#lgModeToggle");
+  await pg.fill("#lgPass", "secret-pass");
+  await pg.click("#lgSubmit");
+  await pg.waitForFunction(() => document.querySelector("#splash").hidden, null, { timeout: 5000 });
+  await pg.waitForTimeout(500);
+  const syncPost = tCalls.find((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST" && c.body && c.body.terms_version === TERMS_V);
+  check(
+    "[terms] confirm-email sign-up keeps acceptance on device; first sign-in syncs it",
+    /Check your email/.test(cm) && accRec3["new@example.com"] &&
+      accRec3["new@example.com"].version === TERMS_V && !!syncPost,
+    JSON.stringify({ cm, accRec3, syncPost: syncPost && syncPost.body }),
+  );
+  await pg.context().close();
+
+  // Existing account: one-time bar, Not now gates account features only.
+  pg = await page(browser);
+  tCalls = await fakeTerms(pg, {});
+  await pg.goto(G + "/?splash=0&lang=en#/home");
+  await seed(pg, { "archive-v5-account": ACC() });
+  await seedSession(pg, ENTERED);
+  await pg.goto(G + "/#/home");
+  await pg.waitForTimeout(800);
+  const bar0 = await pg.evaluate(() => {
+    const b = document.querySelector("#termsBar");
+    return { shown: !!b && !b.hidden, agree: !!document.querySelector('[data-tb="agree"]'), later: !!document.querySelector('[data-tb="later"]') };
+  });
+  await pg.click('[data-tb="later"]');
+  await pg.waitForTimeout(400);
+  await pg.goto(G + "/#/library");
+  await pg.waitForTimeout(600);
+  const reading = await pg.evaluate(() => document.querySelector("#v-library").classList.contains("on"));
+  await pg.goto(G + "/#/account");
+  await pg.waitForTimeout(700);
+  const gated = await pg.evaluate(() => ({
+    gate: !!document.querySelector("#acTermsGate"),
+    stats: !!document.querySelector("#acStats"),
+    bar: (() => { const b = document.querySelector("#termsBar"); return !b || b.hidden; })(),
+  }));
+  await pg.click("#acTermsAgree");
+  await pg.waitForTimeout(800);
+  const restored = await pg.evaluate(() => ({
+    stats: !!document.querySelector("#acStats"),
+    gate: !!document.querySelector("#acTermsGate"),
+  }));
+  const accRec4 = await termsLocal(pg);
+  check(
+    "[terms] existing account: bar shows, Not now keeps reading open and gates Account, Agree restores it",
+    bar0.shown && bar0.agree && bar0.later && reading && gated.gate && !gated.stats && gated.bar &&
+      restored.stats && !restored.gate &&
+      accRec4["reader@example.com"] && accRec4["reader@example.com"].version === TERMS_V,
+    JSON.stringify({ bar0, reading, gated, restored, accRec4 }),
+  );
+  await pg.context().close();
+
+  // Existing account agreeing from the bar syncs acceptance to profiles.
+  pg = await page(browser);
+  tCalls = await fakeTerms(pg, {});
+  await pg.goto(G + "/?splash=0&lang=en#/home");
+  await seed(pg, { "archive-v5-account": ACC() });
+  await seedSession(pg, ENTERED);
+  await pg.goto(G + "/#/home");
+  await pg.waitForTimeout(800);
+  await pg.click('[data-tb="agree"]');
+  await pg.waitForTimeout(900);
+  const barSync = tCalls.find((c) => /\/rest\/v1\/profiles/.test(c.url) && c.method === "POST" && c.body && c.body.terms_version === TERMS_V);
+  const barGone = await pg.evaluate(() => {
+    const b = document.querySelector("#termsBar");
+    return !b || b.hidden;
+  });
+  check(
+    "[terms] bar Agree records acceptance and syncs terms fields to profiles",
+    !!barSync && barGone,
+    JSON.stringify({ barSync: barSync && barSync.body, calls: tCalls.map((c) => c.method + " " + c.url) }),
+  );
+  await pg.context().close();
+
+  // Acceptance recorded on another device is pulled from profiles.
+  pg = await page(browser);
+  tCalls = await fakeTerms(pg, { profilesGet: [{ terms_accepted_at: "2026-12-03T00:00:00.000Z", terms_version: TERMS_V }] });
+  await pg.goto(G + "/?splash=0&lang=en#/home");
+  await seed(pg, { "archive-v5-account": ACC({ user_id: "u-terms" }) });
+  await seedSession(pg, ENTERED);
+  await pg.goto(G + "/#/account");
+  await pg.waitForTimeout(1200);
+  const pulled = await pg.evaluate(() => ({
+    stats: !!document.querySelector("#acStats"),
+    bar: (() => { const b = document.querySelector("#termsBar"); return !b || b.hidden; })(),
+  }));
+  const accRec5 = await termsLocal(pg);
+  check(
+    "[terms] server acceptance pulls to this device: no bar, account features open",
+    pulled.stats && pulled.bar && accRec5["reader@example.com"] &&
+      accRec5["reader@example.com"].version === TERMS_V &&
+      accRec5["reader@example.com"].at === "2026-12-03T00:00:00.000Z",
+    JSON.stringify({ pulled, accRec5 }),
+  );
+  await pg.context().close();
+
   await browser.close();
   console.log("FAILURES:", fails);
   process.exit(fails ? 1 : 0);
