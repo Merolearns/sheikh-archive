@@ -1,0 +1,46 @@
+name: Uptime check
+
+# External uptime monitor for sheikhmoustafakamel.com (launch-readiness
+# item 5). Runs on GitHub's infrastructure, independent of the owner's
+# VM. A failed run emails the repository owner (GitHub Actions failure
+# notifications) — that is the alert path.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check home, favicon, catalog, custom 404
+        run: |
+          set -u
+          fail=0
+          check() {
+            url="$1"; want="$2"; marker="${3:-}"
+            for attempt in 1 2; do
+              code=$(curl -s -o /tmp/body -w "%{http_code}" --max-time 30 "$url" || echo 000)
+              if [ "$code" = "$want" ]; then
+                if [ -z "$marker" ] || grep -q "$marker" /tmp/body; then
+                  echo "OK  $code $url"
+                  return 0
+                fi
+                echo "MARKER MISSING $code $url (wanted: $marker)"
+              else
+                echo "attempt $attempt: got $code want $want $url"
+              fi
+              sleep 20
+            done
+            fail=1
+          }
+          check "https://sheikhmoustafakamel.com/" 200 "مكتبة فضيلة الشيخ"
+          check "https://sheikhmoustafakamel.com/favicon.ico" 200
+          check "https://sheikhmoustafakamel.com/assets/catalog.js" 200
+          check "https://sheikhmoustafakamel.com/no-such-page-check" 404 "هذه الصفحة غير موجودة"
+          exit $fail
