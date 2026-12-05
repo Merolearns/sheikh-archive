@@ -5531,6 +5531,7 @@ const G = "http://archive.test";
   await pg.fill("#lgEmail", "reader@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.fill("#lgConfirm", "secret-pass");
+  await pg.check("#lgTerms");
   await pg.click("#lgSubmit");
   await waitSplashHidden(pg);
   const og26 = await panelState(pg);
