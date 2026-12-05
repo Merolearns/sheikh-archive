@@ -4801,7 +4801,7 @@ const G = "http://archive.test";
       linkW: Math.round(l.width),
       oldButtons:
         !!document.querySelector("#signinBtn") ||
-        !!document.querySelector("#signupBtn"),
+        !!document.querySelector("#signupLink"),
       focus: document.activeElement.id,
       formHidden: document.querySelector("#lgForm").hidden,
     };
@@ -4916,6 +4916,7 @@ const G = "http://archive.test";
   await waitGuestFocus(pg);
   await pg.click("#signupLink");
   await waitGoogleShown(pg);
+  await pg.check("#lgTerms");
   await pg.click("#lgGoogle");
   await pg.waitForFunction(
     () => sessionStorage.getItem("archive-v5-oauth-return") !== null,
@@ -4952,6 +4953,7 @@ const G = "http://archive.test";
   await pg.click("#signupLink");
   await waitGoogleShown(pg);
   og6f.state.google = false;
+  await pg.check("#lgTerms");
   await pg.click("#lgGoogle");
   await pg.waitForTimeout(1500);
   const og6 = await panelState(pg);
@@ -4980,6 +4982,7 @@ const G = "http://archive.test";
   await pg.click("#signupLink");
   await waitGoogleShown(pg);
   const og7a = og7f.settings();
+  await pg.check("#lgTerms");
   await pg.click("#lgGoogle");
   await pg.waitForTimeout(800);
   check(
@@ -5774,7 +5777,7 @@ const G = "http://archive.test";
   let tCalls = await fakeTerms(pg, {});
   await pg.goto(G + "/?splash=1&lang=en");
   await pg.waitForTimeout(1200);
-  await pg.click("#signupBtn");
+  await pg.click("#signupLink");
   await pg.waitForTimeout(400);
   const gate0 = await pg.evaluate(() => ({
     row: !document.querySelector("#lgTermsRow").hidden,
@@ -5816,7 +5819,7 @@ const G = "http://archive.test";
   tCalls = await fakeTerms(pg, {});
   await pg.goto(G + "/?splash=1&lang=en");
   await pg.waitForTimeout(1200);
-  await pg.click("#signupBtn");
+  await pg.click("#signupLink");
   await pg.fill("#lgEmail", "new@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.fill("#lgConfirm", "secret-pass");
@@ -5845,7 +5848,7 @@ const G = "http://archive.test";
   tCalls = await fakeTerms(pg, { profiles400Once: true });
   await pg.goto(G + "/?splash=1&lang=en");
   await pg.waitForTimeout(1200);
-  await pg.click("#signupBtn");
+  await pg.click("#signupLink");
   await pg.fill("#lgEmail", "new@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.fill("#lgConfirm", "secret-pass");
@@ -5868,7 +5871,7 @@ const G = "http://archive.test";
   tCalls = await fakeTerms(pg, { checkmail: true });
   await pg.goto(G + "/?splash=1&lang=en");
   await pg.waitForTimeout(1200);
-  await pg.click("#signupBtn");
+  await pg.click("#signupLink");
   await pg.fill("#lgEmail", "new@example.com");
   await pg.fill("#lgPass", "secret-pass");
   await pg.fill("#lgConfirm", "secret-pass");
