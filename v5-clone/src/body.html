@@ -287,6 +287,21 @@
     document.addEventListener("keydown", function (e) {
       if (!window.__spAdopted && e.key === "Escape" && !sp.hidden) window.__spQueue.push("escape");
     });
+    // Press feedback before adoption: the app attaches its own pointerdown
+    // mirror only after the catalog arrives, so a touch press during the
+    // entrance window would show no shrink. Mirror it here from first
+    // paint; the later app listener adds the same class and is harmless.
+    var PRESS_SEL = 'button,a,[role="button"],.lcard,.scard,.card,.bk-card';
+    var clearPressed = function () {
+      document.querySelectorAll(".pressed").forEach(function (el) { el.classList.remove("pressed"); });
+    };
+    document.addEventListener("pointerdown", function (e) {
+      var el = e.target.closest && e.target.closest(PRESS_SEL);
+      if (el && !el.disabled && el.getAttribute("aria-disabled") !== "true") el.classList.add("pressed");
+    }, { passive: true });
+    document.addEventListener("pointerup", clearPressed, { passive: true });
+    document.addEventListener("pointercancel", clearPressed, { passive: true });
+    window.addEventListener("blur", clearPressed);
   })();
 </script>
 <audio id="recAudio" preload="none"></audio>
