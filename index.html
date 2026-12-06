@@ -125,8 +125,8 @@ a,button,[role="button"],.lcard,.scard,.card,.bk-card{touch-action:manipulation}
 a,button,input,select,textarea,[role="button"],label{transition:transform 180ms var(--e-out),box-shadow 200ms var(--e-out),filter 180ms var(--e-out)}
 :focus-visible{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
 :focus:not(:focus-visible){outline:none}
-button:active,a:active,[role="button"]:active{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2),0 12px 26px rgba(0,0,0,.30);transition-duration:90ms;transition-timing-function:ease-out}
-button[disabled]:active,a[aria-disabled="true"]:active{transform:none;filter:none;box-shadow:none}
+button:active,a:active,[role="button"]:active,button.pressed,a.pressed,[role="button"].pressed{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2),0 12px 26px rgba(0,0,0,.30);transition-duration:90ms;transition-timing-function:ease-out}
+button[disabled]:active,a[aria-disabled="true"]:active,button[disabled].pressed,a[aria-disabled="true"].pressed{transform:none;filter:none;box-shadow:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sr:focus-visible{position:fixed;top:10px;left:10px;z-index:300;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;background:var(--gold);color:#241c04;font-weight:600;padding:10px 16px;border-radius:8px;box-shadow:0 4px 24px rgba(0,0,0,.35)}
 .ltr{direction:ltr;unicode-bidi:isolate}
@@ -158,7 +158,7 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 /* ===== Buttons ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:500;font-size:15px;transition:transform var(--t-fast) var(--e-in),background-color var(--t-fast),border-color var(--t-fast),box-shadow var(--t-fast);white-space:nowrap;box-sizing:border-box}
 .btn:hover{border-color:var(--gold);transform:translateY(-2px)}
-.btn:active,.icon-btn:active,.star-btn:active,.seg button:active,.chipf:active{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2),0 12px 26px rgba(0,0,0,.30);transition-duration:var(--t-press);transition-timing-function:ease-out}
+.btn:active,.icon-btn:active,.star-btn:active,.seg button:active,.chipf:active,.btn.pressed,.icon-btn.pressed,.star-btn.pressed,.seg button.pressed,.chipf.pressed{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2),0 12px 26px rgba(0,0,0,.30);transition-duration:var(--t-press);transition-timing-function:ease-out}
 .btn.primary{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
 .btn.primary:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .btn.small{min-height:36px;padding:0 14px;font-size:14px}
@@ -664,8 +664,8 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-name{font-family:var(--font-head);font-weight:700;font-size:clamp(20px,min(5.4vw,3.6vh),32px);line-height:1.6;color:#F3DFA8;margin:0}
 .sp-enter{position:relative;margin-top:clamp(10px,2.4vh,22px);min-height:52px;padding:0 40px;border-radius:26px;border:0;background:none;color:#FFF6E3;font-size:19px;display:inline-flex;align-items:center;justify-content:center;transition:transform var(--t-fast) var(--e-in),box-shadow var(--t-fast),filter var(--t-fast)}
 .sp-enter:hover{transform:translateY(-2px)}
-.sp-enter:active{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px rgba(10,34,25,1),0 0 0 4px var(--gold-2),0 14px 30px rgba(0,0,0,.38);transition-duration:90ms;transition-timing-function:ease-out}
-.sp-enter:active .sp-fill{background:rgba(24,14,46,.92);box-shadow:inset 0 0 0 1px rgba(227,197,102,.85),0 0 0 4px rgba(227,197,102,.28),0 14px 30px rgba(0,0,0,.35)}
+.sp-enter:active,.sp-enter.pressed{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px rgba(10,34,25,1),0 0 0 4px var(--gold-2),0 14px 30px rgba(0,0,0,.38);transition-duration:90ms;transition-timing-function:ease-out}
+.sp-enter:active .sp-fill,.sp-enter.pressed .sp-fill{background:rgba(24,14,46,.92);box-shadow:inset 0 0 0 1px rgba(227,197,102,.85),0 0 0 4px rgba(227,197,102,.28),0 14px 30px rgba(0,0,0,.35)}
 .sp-bf{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#E3C566;stroke-width:1.4}
 .sp-fill{position:absolute;inset:0;border-radius:26px;background:rgba(24,14,46,.55);box-shadow:inset 0 0 0 1px rgba(227,197,102,.2)}
 .sp-enter:hover .sp-fill{background:rgba(24,14,46,.75)}
@@ -801,7 +801,7 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 /* ===== v4: motion inside the library (transform and opacity only; calm collapses all to final frames) ===== */
 .rise{animation-delay:calc(var(--i,0) * 70ms)}
 .pend{opacity:0;transform:translateY(8px)}
-.lcard:active,.scard:active,.card:active,.bk-card:active{transform:translateY(1px) scale(.97);filter:brightness(1.04) saturate(1.03);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold) 60%,transparent),0 18px 38px rgba(30,20,5,.28);transition-duration:var(--t-press);transition-timing-function:ease-out}
+.lcard:active,.scard:active,.card:active,.bk-card:active,.lcard.pressed,.scard.pressed,.card.pressed,.bk-card.pressed{transform:translateY(1px) scale(.97);filter:brightness(1.04) saturate(1.03);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold) 60%,transparent),0 18px 38px rgba(30,20,5,.28);transition-duration:var(--t-press);transition-timing-function:ease-out}
 /* "The Drawn Line": hairlines grow outward from the medallion, then the medallion draws itself */
 .medal::before{transform-origin:left}
 .medal::after{transform-origin:right}
@@ -1008,10 +1008,10 @@ html.calm .tx-bar{transition:none}
 @media (prefers-reduced-motion:reduce){.pend,.medal.pend::before,.medal.pend::after,.medal.pend .kh{opacity:1!important;transform:none!important}}
 /* Calm/reduced-motion: no press scale or brightness shift; the gold
    focus ring above stays fully visible (it just appears instantly). */
-html.calm button:active,html.calm a:active,html.calm [role="button"]:active,html.calm .btn:active,html.calm .icon-btn:active,html.calm .star-btn:active,html.calm .seg button:active,html.calm .chipf:active,html.calm .sp-enter:active,html.calm .lcard:active,html.calm .scard:active,html.calm .card:active,html.calm .bk-card:active{transform:none;filter:none;box-shadow:none}
-html.calm .sp-enter:active .sp-fill{box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}
+html.calm button:active,html.calm a:active,html.calm [role="button"]:active,html.calm .btn:active,html.calm .icon-btn:active,html.calm .star-btn:active,html.calm .seg button:active,html.calm .chipf:active,html.calm .sp-enter:active,html.calm .lcard:active,html.calm .scard:active,html.calm .card:active,html.calm .bk-card:active,html.calm button.pressed,html.calm a.pressed,html.calm [role="button"].pressed,html.calm .btn.pressed,html.calm .icon-btn.pressed,html.calm .star-btn.pressed,html.calm .seg button.pressed,html.calm .chipf.pressed,html.calm .sp-enter.pressed,html.calm .lcard.pressed,html.calm .scard.pressed,html.calm .card.pressed,html.calm .bk-card.pressed{transform:none;filter:none;box-shadow:none}
+html.calm .sp-enter:active .sp-fill,html.calm .sp-enter.pressed .sp-fill{box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}
 html.calm :focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
-@media (prefers-reduced-motion:reduce){button:active,a:active,[role="button"]:active,.btn:active,.icon-btn:active,.star-btn:active,.seg button:active,.chipf:active,.sp-enter:active,.lcard:active,.scard:active,.card:active,.bk-card:active{transform:none;filter:none;box-shadow:none}.sp-enter:active .sp-fill{box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}}
+@media (prefers-reduced-motion:reduce){button:active,a:active,[role="button"]:active,.btn:active,.icon-btn:active,.star-btn:active,.seg button:active,.chipf:active,.sp-enter:active,.lcard:active,.scard:active,.card:active,.bk-card:active,button.pressed,a.pressed,[role="button"].pressed,.btn.pressed,.icon-btn.pressed,.star-btn.pressed,.seg button.pressed,.chipf.pressed,.sp-enter.pressed,.lcard.pressed,.scard.pressed,.card.pressed,.bk-card.pressed{transform:none;filter:none;box-shadow:none}.sp-enter:active .sp-fill,.sp-enter.pressed .sp-fill{box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}}
 /* Books (item 4): v4 card grid and page header; only the parts list is new. */
 .bk-chips{justify-content:center;margin-bottom:10px}
 .bk-cats{margin-bottom:12px}
@@ -7554,6 +7554,27 @@ a.bk-cat:hover{border-color:var(--gold);color:var(--ink)}
   $("#calmBox").addEventListener("change", (e) => setCalm(e.target.checked));
   $("#dlgClose").addEventListener("click", () => $("#dlg").close());
   window.addEventListener("hashchange", navigate);
+  // Press feedback mirror: :active alone is input-dependent (short
+  // taps and synthetic touch may never engage it, and a touch press
+  // can lag behind scroll determination). pointerdown marks the
+  // pressed element instantly for mouse, touch and pen; the CSS
+  // .pressed rules mirror the :active treatment. Keyboard presses
+  // still use :active. Calm/reduced-motion CSS disables both.
+  const PRESS_SEL = 'button,a,[role="button"],.lcard,.scard,.card,.bk-card';
+  const clearPressed = () =>
+    $$(".pressed").forEach((el) => el.classList.remove("pressed"));
+  document.addEventListener(
+    "pointerdown",
+    (e) => {
+      const el = e.target.closest && e.target.closest(PRESS_SEL);
+      if (el && !el.disabled && el.getAttribute("aria-disabled") !== "true")
+        el.classList.add("pressed");
+    },
+    { passive: true },
+  );
+  document.addEventListener("pointerup", clearPressed, { passive: true });
+  document.addEventListener("pointercancel", clearPressed, { passive: true });
+  window.addEventListener("blur", clearPressed);
   window.addEventListener("pagehide", saveProgress);
   window.addEventListener("resize", inkTabs);
 
