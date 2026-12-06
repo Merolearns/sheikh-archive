@@ -104,11 +104,12 @@ img{display:block;max-width:100%}
    keyboard focus gets an animated gold ring that follows each
    element's own corner radius; presses animate subtly. */
 *{-webkit-tap-highlight-color:transparent}
+a,button,[role="button"],.lcard,.scard,.card,.bk-card{touch-action:manipulation}
 a,button,input,select,textarea,[role="button"],label{transition:transform 180ms var(--e-out),box-shadow 200ms var(--e-out),filter 180ms var(--e-out)}
 :focus-visible{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
 :focus:not(:focus-visible){outline:none}
-button:active,a:active,[role="button"]:active{transform:scale(.97);filter:brightness(1.07)}
-button[disabled]:active,a[aria-disabled="true"]:active{transform:none;filter:none}
+button:active,a:active,[role="button"]:active{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2),0 12px 26px rgba(0,0,0,.30);transition-duration:90ms;transition-timing-function:ease-out}
+button[disabled]:active,a[aria-disabled="true"]:active{transform:none;filter:none;box-shadow:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sr:focus-visible{position:fixed;top:10px;left:10px;z-index:300;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;background:var(--gold);color:#241c04;font-weight:600;padding:10px 16px;border-radius:8px;box-shadow:0 4px 24px rgba(0,0,0,.35)}
 .ltr{direction:ltr;unicode-bidi:isolate}
@@ -140,7 +141,7 @@ html.vt-theme::view-transition-old(root){animation-name:vtOut}
 /* ===== Buttons ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:500;font-size:15px;transition:transform var(--t-fast) var(--e-in),background-color var(--t-fast),border-color var(--t-fast),box-shadow var(--t-fast);white-space:nowrap;box-sizing:border-box}
 .btn:hover{border-color:var(--gold);transform:translateY(-2px)}
-.btn:active,.icon-btn:active,.star-btn:active,.seg button:active{transform:scale(.96);transition-duration:var(--t-press)}
+.btn:active,.icon-btn:active,.star-btn:active,.seg button:active,.chipf:active{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2),0 12px 26px rgba(0,0,0,.30);transition-duration:var(--t-press);transition-timing-function:ease-out}
 .btn.primary{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
 .btn.primary:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .btn.small{min-height:36px;padding:0 14px;font-size:14px}
@@ -644,9 +645,10 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-orn::after{background:linear-gradient(to left,transparent,rgba(227,197,102,.75))}
 .sp-orn .kh{width:22px;height:22px}
 .sp-name{font-family:var(--font-head);font-weight:700;font-size:clamp(20px,min(5.4vw,3.6vh),32px);line-height:1.6;color:#F3DFA8;margin:0}
-.sp-enter{position:relative;margin-top:clamp(10px,2.4vh,22px);min-height:52px;padding:0 40px;border-radius:26px;border:0;background:none;color:#FFF6E3;font-size:19px;display:inline-flex;align-items:center;justify-content:center;transition:transform var(--t-fast) var(--e-in)}
+.sp-enter{position:relative;margin-top:clamp(10px,2.4vh,22px);min-height:52px;padding:0 40px;border-radius:26px;border:0;background:none;color:#FFF6E3;font-size:19px;display:inline-flex;align-items:center;justify-content:center;transition:transform var(--t-fast) var(--e-in),box-shadow var(--t-fast),filter var(--t-fast)}
 .sp-enter:hover{transform:translateY(-2px)}
-.sp-enter:active{transform:scale(.96)}
+.sp-enter:active{transform:translateY(1px) scale(.94);filter:brightness(1.1) saturate(1.05);box-shadow:0 0 0 2px rgba(10,34,25,1),0 0 0 4px var(--gold-2),0 14px 30px rgba(0,0,0,.38);transition-duration:90ms;transition-timing-function:ease-out}
+.sp-enter:active .sp-fill{background:rgba(24,14,46,.92);box-shadow:inset 0 0 0 1px rgba(227,197,102,.85),0 0 0 4px rgba(227,197,102,.28),0 14px 30px rgba(0,0,0,.35)}
 .sp-bf{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#E3C566;stroke-width:1.4}
 .sp-fill{position:absolute;inset:0;border-radius:26px;background:rgba(24,14,46,.55);box-shadow:inset 0 0 0 1px rgba(227,197,102,.2)}
 .sp-enter:hover .sp-fill{background:rgba(24,14,46,.75)}
@@ -764,17 +766,17 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 @keyframes travel{0%{offset-distance:0%;opacity:0}6%{opacity:var(--o)}94%{opacity:var(--o)}100%{offset-distance:100%;opacity:0}}
 .bird .bob{animation:bob var(--b) ease-in-out infinite alternate}
 .bird svg{display:block;width:var(--w);height:auto;overflow:visible;fill:var(--c)}
-.bird .wn,.bird .wf{transform-box:view-box;transform-origin:0 0;animation:flap var(--f) linear infinite}
+.bird .wn,.bird .wf{transform-box:fill-box;transform-origin:82% 98%;animation:flap var(--f) linear infinite}
 .bird .wf{animation-name:flapFar;animation-delay:calc(var(--f) * -.1)}
-.bird .hand{transform-box:view-box;transform-origin:0 0;animation:wrist var(--f) linear infinite}
+.bird .hand{transform-box:fill-box;transform-origin:85% 100%;animation:wrist var(--f) linear infinite}
 .bird .bd{animation:lift var(--f) linear infinite}
 .bird.glide .wn,.bird.glide .wf,.bird.glide .hand,.bird.glide .bd{animation-play-state:paused}
 .bird.glide .bob{animation:rock 7s ease-in-out infinite alternate}
 @keyframes bob{from{transform:translateY(-4px)}to{transform:translateY(4px)}}
 @keyframes rock{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
 /* downstroke (wing up to wing down) takes 40% of the beat: faster than the upstroke */
-@keyframes flap{0%{transform:rotate(-4deg) scaleY(1);animation-timing-function:cubic-bezier(.5,0,.6,1)}40%{transform:rotate(14deg) scaleY(-.62);animation-timing-function:cubic-bezier(.4,0,.5,1)}100%{transform:rotate(-4deg) scaleY(1)}}
-@keyframes flapFar{0%{transform:rotate(-8deg) scaleY(.92);animation-timing-function:cubic-bezier(.5,0,.6,1)}40%{transform:rotate(10deg) scaleY(-.5);animation-timing-function:cubic-bezier(.4,0,.5,1)}100%{transform:rotate(-8deg) scaleY(.92)}}
+@keyframes flap{0%{transform:rotate(-6deg) scaleY(1);animation-timing-function:cubic-bezier(.5,0,.6,1)}40%{transform:rotate(18deg) scaleY(-.7);animation-timing-function:cubic-bezier(.4,0,.5,1)}100%{transform:rotate(-6deg) scaleY(1)}}
+@keyframes flapFar{0%{transform:rotate(-10deg) scaleY(.92);animation-timing-function:cubic-bezier(.5,0,.6,1)}40%{transform:rotate(14deg) scaleY(-.58);animation-timing-function:cubic-bezier(.4,0,.5,1)}100%{transform:rotate(-10deg) scaleY(.92)}}
 @keyframes wrist{0%{transform:rotate(-6deg)}20%{transform:rotate(10deg)}40%{transform:rotate(16deg)}70%{transform:rotate(-14deg)}100%{transform:rotate(-6deg)}}
 @keyframes lift{0%{transform:translateY(1.2px)}40%{transform:translateY(-2px)}100%{transform:translateY(1.2px)}}
 
@@ -782,7 +784,7 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 /* ===== v4: motion inside the library (transform and opacity only; calm collapses all to final frames) ===== */
 .rise{animation-delay:calc(var(--i,0) * 70ms)}
 .pend{opacity:0;transform:translateY(8px)}
-.lcard:active,.scard:active,.card:active{transform:scale(.97);transition-duration:var(--t-press)}
+.lcard:active,.scard:active,.card:active,.bk-card:active{transform:translateY(1px) scale(.97);filter:brightness(1.04) saturate(1.03);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold) 60%,transparent),0 18px 38px rgba(30,20,5,.28);transition-duration:var(--t-press);transition-timing-function:ease-out}
 /* "The Drawn Line": hairlines grow outward from the medallion, then the medallion draws itself */
 .medal::before{transform-origin:left}
 .medal::after{transform-origin:right}
@@ -989,8 +991,10 @@ html.calm .tx-bar{transition:none}
 @media (prefers-reduced-motion:reduce){.pend,.medal.pend::before,.medal.pend::after,.medal.pend .kh{opacity:1!important;transform:none!important}}
 /* Calm/reduced-motion: no press scale or brightness shift; the gold
    focus ring above stays fully visible (it just appears instantly). */
-html.calm button:active,html.calm a:active,html.calm [role="button"]:active,html.calm .btn:active,html.calm .lcard:active,html.calm .scard:active,html.calm .card:active{transform:none;filter:none}
-@media (prefers-reduced-motion:reduce){button:active,a:active,[role="button"]:active,.btn:active,.lcard:active,.scard:active,.card:active{transform:none;filter:none}}
+html.calm button:active,html.calm a:active,html.calm [role="button"]:active,html.calm .btn:active,html.calm .icon-btn:active,html.calm .star-btn:active,html.calm .seg button:active,html.calm .chipf:active,html.calm .sp-enter:active,html.calm .lcard:active,html.calm .scard:active,html.calm .card:active,html.calm .bk-card:active{transform:none;filter:none;box-shadow:none}
+html.calm .sp-enter:active .sp-fill{box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}
+html.calm :focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}
+@media (prefers-reduced-motion:reduce){button:active,a:active,[role="button"]:active,.btn:active,.icon-btn:active,.star-btn:active,.seg button:active,.chipf:active,.sp-enter:active,.lcard:active,.scard:active,.card:active,.bk-card:active{transform:none;filter:none;box-shadow:none}.sp-enter:active .sp-fill{box-shadow:inset 0 0 0 1px rgba(227,197,102,.45)}:focus-visible{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold-2)}}
 /* Books (item 4): v4 card grid and page header; only the parts list is new. */
 .bk-chips{justify-content:center;margin-bottom:10px}
 .bk-cats{margin-bottom:12px}

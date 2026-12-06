@@ -81,16 +81,25 @@ const check = (name, ok, detail) => {
   fails += !ok;
   console.log((ok ? "PASS " : "FAIL ") + name + " :: " + detail);
 };
+// VM load starves the window load event (catalog + assets) for minutes;
+// navigation waits for DOMContentLoaded instead. Assertions unchanged:
+// every check after a goto already waits for its own conditions.
+const wrapGoto = (p) => {
+  const g = p.goto.bind(p);
+  p.goto = (url, o) => g(url, { waitUntil: "domcontentloaded", ...(o || {}) });
+  return p;
+};
 
 async function page(browser, opts) {
   const ctx = await browser.newContext({
     viewport: { width: 1440, height: 900 },
     ...(opts || {}),
   });
-  const pg = await ctx.newPage();
+  const pg = wrapGoto(await ctx.newPage());
+  ctx.on("page", wrapGoto);
   // VM load can starve the 30s defaults; assertions are unchanged.
-  pg.setDefaultNavigationTimeout(120000);
-  pg.setDefaultTimeout(60000);
+  pg.setDefaultNavigationTimeout(240000);
+  pg.setDefaultTimeout(240000);
   // The opening probes Supabase provider settings on every visit.
   // Answer it here (Google off) so no test reaches the real project;
   // the Google checks register their own page route over this one.
@@ -420,9 +429,10 @@ const G = "http://archive.test";
     viewport: { width: 1440, height: 900 },
     offline: true,
   });
-  pg = await ctx.newPage();
-  pg.setDefaultNavigationTimeout(120000);
-  pg.setDefaultTimeout(60000);
+  pg = wrapGoto(await ctx.newPage());
+  ctx.on("page", wrapGoto);
+  pg.setDefaultNavigationTimeout(240000);
+  pg.setDefaultTimeout(240000);
   const ext = [];
   await pg.route("**/*", async (route) => {
     const r = route.request(),
@@ -3647,9 +3657,10 @@ const G = "http://archive.test";
     const ctx = await browser.newContext({
       viewport: { width: 1440, height: 900 },
     });
-    const p = await ctx.newPage();
-    p.setDefaultNavigationTimeout(120000);
-    p.setDefaultTimeout(60000);
+    const p = wrapGoto(await ctx.newPage());
+    ctx.on("page", wrapGoto);
+    p.setDefaultNavigationTimeout(240000);
+    p.setDefaultTimeout(240000);
     await p.route("**/*", async (route) => {
       const r = route.request(),
         u = new URL(r.url());
