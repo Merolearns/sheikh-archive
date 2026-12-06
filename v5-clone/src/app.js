@@ -5190,6 +5190,27 @@
   $("#calmBox").addEventListener("change", (e) => setCalm(e.target.checked));
   $("#dlgClose").addEventListener("click", () => $("#dlg").close());
   window.addEventListener("hashchange", navigate);
+  // Press feedback mirror: :active alone is input-dependent (short
+  // taps and synthetic touch may never engage it, and a touch press
+  // can lag behind scroll determination). pointerdown marks the
+  // pressed element instantly for mouse, touch and pen; the CSS
+  // .pressed rules mirror the :active treatment. Keyboard presses
+  // still use :active. Calm/reduced-motion CSS disables both.
+  const PRESS_SEL = 'button,a,[role="button"],.lcard,.scard,.card,.bk-card';
+  const clearPressed = () =>
+    $$(".pressed").forEach((el) => el.classList.remove("pressed"));
+  document.addEventListener(
+    "pointerdown",
+    (e) => {
+      const el = e.target.closest && e.target.closest(PRESS_SEL);
+      if (el && !el.disabled && el.getAttribute("aria-disabled") !== "true")
+        el.classList.add("pressed");
+    },
+    { passive: true },
+  );
+  document.addEventListener("pointerup", clearPressed, { passive: true });
+  document.addEventListener("pointercancel", clearPressed, { passive: true });
+  window.addEventListener("blur", clearPressed);
   window.addEventListener("pagehide", saveProgress);
   window.addEventListener("resize", inkTabs);
 
