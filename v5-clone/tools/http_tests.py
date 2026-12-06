@@ -121,8 +121,15 @@ check(
     s == 200
     and h["Content-Type"] == "text/javascript; charset=utf-8"
     and b == cat
-    and b.count(b'"media":') == CAT_VIDEOS,
-    f"{s} {h['Content-Type']} {len(b)} bytes, {b.count(b'\"media\":')} media entries (catalog has {CAT_VIDEOS})",
+    # P1 hosted projection: no offline media/thumbnail paths ship; every
+    # video keeps its identity fields and capped subtitle presence.
+    and b.count(b'"media":') == 0
+    and b.count(b'"thumbnail":') == 0
+    and all(
+        "id" in v and "title" in v and len(v.get("subtitles", [])) <= 3
+        for v in _cat_data["videos"]
+    ),
+    f"{s} {h['Content-Type']} {len(b)} bytes, {b.count(b'\"media\":')} media entries (hosted projection of {CAT_VIDEOS} videos)",
 )
 hosted = (TR / "Preview/archive-hosted.html").read_bytes()
 ver = hosted.split(b'name="catalog-version" content="')[1].split(b'"')[0]
@@ -131,6 +138,18 @@ check(
     "GET versioned catalog.js?v=",
     s == 200 and b == cat and ver in cat[:120],
     f"{s} version {ver.decode()}",
+)
+forms = (TR / "Preview/assets/search-forms.js").read_bytes()
+s, h, b = req("/Preview/assets/search-forms.js")
+check(
+    "GET search-forms.js (camel_tools forms for every video, series, book)",
+    s == 200
+    and h["Content-Type"] == "text/javascript; charset=utf-8"
+    and b == forms
+    and b"window.SEARCH_FORMS" in b
+    and b"PdZxP4bf1fw" in b
+    and b.count(b'"videos"') >= 1,
+    f"{s} {h['Content-Type']} {len(b)} bytes",
 )
 s, h, b = req("/Preview/archive-hosted.html")
 check(
@@ -175,7 +194,10 @@ check(
     "admin: view + overrides + held book present, no service key",
     'id="v-admin"' in html
     and "const ADMIN_OVERRIDES =" in html
-    and '"book-06"' in html
+    # The held books ship in ADMIN_HELD (book-38/book-66, "Proud To Be
+    # Muslims"); the pre-diet check matched a "book-06" example inside an
+    # admin.js comment, which P2 minification strips.
+    and '"book-38"' in html
     and "Proud To Be Muslims" in html
     and "window.__adminRender" in html
     and "service_role" not in html

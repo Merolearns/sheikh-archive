@@ -44,6 +44,17 @@ PLAYBACK = re.compile(
 PLAYBACK_CONCAT = re.compile(
     r"""frameEl\.src\s*=\s*"https://www\.youtube-nocookie\.com/embed/"\s*\+\s*[A-Za-z_$][\w$]*\s*\+\s*ytQuery;\s*// network-guard: youtube-playback"""
 )
+# Minified form of the same assignment (P2 build minification renames locals
+# and strips the marker comment): an element .src assigned the exact embed
+# prefix concatenated with two identifiers, allowed only when the exact
+# fixed query construction literal is present in the same script chunk.
+# Any other embed URL form still fails.
+PLAYBACK_CONCAT_MIN = re.compile(
+    r"""\.src\s*=\s*"https://www\.youtube-nocookie\.com/embed/"\s*\+\s*[A-Za-z_$][\w$]*\s*\+\s*[A-Za-z_$][\w$]*"""
+)
+PLAYBACK_QUERY_MIN = re.compile(
+    r'"\?rel=0&autoplay=1&enablejsapi=1&cc_load_policy=1&cc_lang_pref="'
+)
 PLAYBACK_QUERY = re.compile(
     r"""const ytQuery\s*=\s*"\?rel=0&autoplay=1&enablejsapi=1&cc_load_policy=1&cc_lang_pref="\s*\+\s*\(st\.lang === "ar" \? "ar" : "en"\)\s*\+\s*"&origin="\s*\+\s*encodeURIComponent\(location\.origin\)\s*\+\s*\(startAt > 5 \? "&start=" \+ Math\.floor\(startAt\) : ""\);"""
 )
@@ -130,6 +141,11 @@ class Scanner(HTMLParser):
                 for r in (PLAYBACK_CONCAT, PLAYBACK_QUERY, YTIMG_CONCAT)
                 for m in r.finditer(value)
             ]
+            + (
+                [(m.start(), m.end()) for m in PLAYBACK_CONCAT_MIN.finditer(value)]
+                if PLAYBACK_QUERY_MIN.search(value)
+                else []
+            )
             if javascript
             else []
         )

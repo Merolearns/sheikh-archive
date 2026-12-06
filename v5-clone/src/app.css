@@ -27,9 +27,9 @@
 }
 [data-theme="emerald"]{
   --bg:#0A2219;--bg2:#0E2C21;--bg3:#123628;--bg4:#174130;
-  --ink:#F4EEDD;--ink2:#CBC2A4;--ink3:#93A593;
+  --ink:#F4EEDD;--ink2:#CBC2A4;--ink3:#97A897;
   --line:rgba(201,162,39,.34);--line-soft:rgba(244,238,221,.09);
-  --brand:#1E7A52;--brand-ink:#FFF9E8;--brand-deep:#0B3D2E;
+  --brand:#208056;--brand-ink:#FFF9E8;--brand-deep:#0B3D2E;
   --gold:#C9A227;--gold-2:#E3C566;
   --card-shadow:0 14px 34px rgba(0,0,0,.42);
   --pattern-op:.07;--thumb-bg:#0d2a20;--scrim:rgba(4,18,12,.78);
@@ -37,17 +37,17 @@
 }
 [data-theme="parchment"]{
   --bg:#F7F3EA;--bg2:#FFFDF8;--bg3:#EFE7D4;--bg4:#E6DBC1;
-  --ink:#1F2A25;--ink2:#46564C;--ink3:#6F7C72;
+  --ink:#1F2A25;--ink2:#46564C;--ink3:#576159;
   --line:rgba(140,109,31,.45);--line-soft:rgba(31,42,37,.10);
   --brand:#0B3D2E;--brand-ink:#F7F3EA;--brand-deep:#0B3D2E;
-  --gold:#8C6D1F;--gold-2:#8C6D1F;
+  --gold:#775D1A;--gold-2:#775D1A;
   --card-shadow:0 10px 26px rgba(60,50,20,.13);
   --pattern-op:.07;--thumb-bg:#E6DBC1;--scrim:rgba(20,28,24,.72);
   --hero-a:#FBF7EE;--hero-b:#F3ECDC;--hero-c:#EEE5CF;
 }
 [data-theme="midnight"]{
   --bg:#0A1628;--bg2:#0F1F38;--bg3:#15294A;--bg4:#1B3255;
-  --ink:#EDF1F7;--ink2:#B7C3D6;--ink3:#8593AA;
+  --ink:#EDF1F7;--ink2:#B7C3D6;--ink3:#8E9BB0;
   --line:rgba(201,162,39,.32);--line-soft:rgba(237,241,247,.09);
   --brand:#2F6FB3;--brand-ink:#F2F6FC;--brand-deep:#0A1628;
   --gold:#C9A227;--gold-2:#E3C566;
@@ -57,17 +57,17 @@
 }
 [data-theme="sand"]{
   --bg:#EFE8D8;--bg2:#FAF6EC;--bg3:#E5D9C0;--bg4:#DACBA9;
-  --ink:#2B2118;--ink2:#56473A;--ink3:#7E6D5C;
+  --ink:#2B2118;--ink2:#56473A;--ink3:#615446;
   --line:rgba(122,90,30,.42);--line-soft:rgba(43,33,24,.10);
   --brand:#9C4221;--brand-ink:#FBF4EA;--brand-deep:#5E2813;
-  --gold:#7E6020;--gold-2:#7E6020;
+  --gold:#6A511B;--gold-2:#6A511B;
   --card-shadow:0 10px 26px rgba(90,70,30,.15);
   --pattern-op:.07;--thumb-bg:#DACBA9;--scrim:rgba(40,26,14,.72);
   --hero-a:#F4EDDF;--hero-b:#EBE2CE;--hero-c:#E6D8BC;
 }
 [data-theme="sunset"]{
   --bg:#1E1433;--bg2:#2A1D3F;--bg3:#35264A;--bg4:#403055;
-  --ink:#FDF6EC;--ink2:#E0CDB8;--ink3:#AE97A0;
+  --ink:#FDF6EC;--ink2:#E0CDB8;--ink3:#B19BA3;
   --line:rgba(232,201,106,.32);--line-soft:rgba(253,246,236,.09);
   --brand:#B45309;--brand-ink:#FFF7EC;--brand-deep:#3B1F2A;
   --gold:#E8C96A;--gold-2:#F0D88E;
@@ -79,7 +79,7 @@
   --bg:#000;--bg2:#0E0E10;--bg3:#18181B;--bg4:#222226;
   --ink:#FFF;--ink2:#D4D4D0;--ink3:#A0A09A;
   --line:rgba(201,162,39,.45);--line-soft:rgba(255,255,255,.12);
-  --brand:#2E8B6A;--brand-ink:#FFF;--brand-deep:#000;
+  --brand:#2B8364;--brand-ink:#FFF;--brand-deep:#000;
   --gold:#C9A227;--gold-2:#E3C566;
   --card-shadow:none;
   --pattern-op:.06;--thumb-bg:#111;--scrim:rgba(0,0,0,.82);
@@ -623,6 +623,43 @@ a.card:hover{transform:translateY(-3px);border-color:var(--line);box-shadow:var(
 #splash.gone{opacity:0;pointer-events:none}
 #splash[hidden]{display:none}
 #splash.pre .sp-stage{visibility:hidden}
+
+/* P0 first paint: the entrance runs as CSS from the parse-time .ready class, with the same
+   sequence and timings splash() used to start after boot (verse, citation, ornament, name,
+   language, button draw, labels, fill). splash() adopts this running entrance; it does not
+   restart it. Under .calm-early (calm preference or reduced motion, decided parse-time)
+   none of these rules apply, so the opening is its final frame at once. */
+#splash.ready:not(.calm-early) .art{animation:spArt 900ms cubic-bezier(0,0,.2,1) both}
+#splash.ready:not(.calm-early) .scrim{animation:spScrim 700ms cubic-bezier(.45,0,.2,1) 1500ms both}
+#splash.ready:not(.calm-early) .arch-l,#splash.ready:not(.calm-early) .arch-r{animation:spDraw 900ms cubic-bezier(.45,0,.2,1) 300ms both}
+#splash.ready:not(.calm-early) .arch-il,#splash.ready:not(.calm-early) .arch-ir{animation:spDraw 900ms cubic-bezier(.45,0,.2,1) 460ms both}
+#splash.ready:not(.calm-early) .base{animation:spDraw 700ms cubic-bezier(.45,0,.2,1) 300ms both}
+#splash.ready:not(.calm-early) .sq1{animation:spDraw 400ms cubic-bezier(.45,0,.2,1) 1200ms both}
+#splash.ready:not(.calm-early) .sq2{animation:spDraw 400ms cubic-bezier(.45,0,.2,1) 1400ms both}
+#splash.ready:not(.calm-early) .ring{animation:spDraw 500ms cubic-bezier(.45,0,.2,1) 1300ms both}
+#splash.ready:not(.calm-early) .dot{animation:spFade 200ms cubic-bezier(.45,0,.2,1) 1700ms both}
+#splash.ready:not(.calm-early) .fl-l,#splash.ready:not(.calm-early) .fl-r{animation:spDraw 650ms cubic-bezier(.45,0,.2,1) 1250ms both}
+#splash.ready:not(.calm-early) #spVerse{animation:spRise14 750ms cubic-bezier(0,0,.2,1) 1800ms both}
+#splash.ready:not(.calm-early) #spCite{animation:spFade 400ms cubic-bezier(0,0,.2,1) 2150ms both}
+#splash.ready:not(.calm-early) #spOrn{animation:spFade 400ms cubic-bezier(0,0,.2,1) 2200ms both}
+#splash.ready:not(.calm-early) #spName{animation:spRise8 500ms cubic-bezier(0,0,.2,1) 2300ms both}
+#splash.ready:not(.calm-early) #spLang{animation:spFade 350ms cubic-bezier(0,0,.2,1) 2700ms both}
+#splash.ready:not(.calm-early) .sp-bf .d{animation:spDraw 500ms cubic-bezier(.45,0,.2,1) 2700ms both}
+#splash.ready:not(.calm-early) .sp-lbl{animation:spFade 350ms cubic-bezier(0,0,.2,1) 2850ms both}
+#splash.ready:not(.calm-early) .sp-fade-late{animation:spFade 350ms cubic-bezier(0,0,.2,1) 2850ms both}
+#splash.ready:not(.calm-early) .sp-fill{animation:spFade 250ms cubic-bezier(0,0,.2,1) 3150ms both}
+/* The entrance clock starts at the go mark (emitted after the app scripts):
+   until then every entrance animation holds its first frame, so the fade is
+   never spent while the parser or boot owns the main thread. The doubled
+   ID outranks the ID-targeted entrance rules above (#spVerse and kin),
+   whose shorthand would otherwise keep them running. */
+#splash#splash.ready:not(.calm-early):not(.go) *{animation-play-state:paused}
+@keyframes spDraw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes spFade{from{opacity:0}to{opacity:1}}
+@keyframes spRise14{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes spRise8{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes spArt{from{opacity:.55}to{opacity:1}}
+@keyframes spScrim{from{opacity:.32}to{opacity:0}}
 /* the opening covers the site from the first paint; the library behind it stays out of sight until the opening leaves */
 body:has(#splash:not([hidden]):not(.gone)) #main,
 body:has(#splash:not([hidden]):not(.gone)) header.top,
@@ -669,15 +706,15 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 .sp-enter.sp-guest-main:hover .sp-fill{background:rgba(24,14,46,.88)}
 .sp-side{width:min(100%,380px);text-align:end;margin-top:6px}
 .sp-side[hidden]{display:none}
-.sp-side button{background:none;border:0;color:#EBD9B6;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;font-size:14px;line-height:20px;padding:12px 4px;height:44px;min-height:44px;box-sizing:border-box}
+.sp-side button{background:rgba(11,8,32,.65);border:0;border-radius:10px;color:#EBD9B6;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;font-size:14px;line-height:20px;padding:12px 4px;height:44px;min-height:44px;box-sizing:border-box}
 .sp-side button[hidden]{display:none}
 @media (max-width:600px){.sp-side{text-align:center}.sp-in>.sp-enter.sp-guest-main{height:56px;min-height:56px;font-size:19px}}
 #splash.lg-open #spOrn,#splash.lg-open #spName,#splash.lg-open #spLang{display:none}
 .sp-lang{display:flex;gap:8px;justify-content:center;margin-top:clamp(8px,1.8vh,16px)}
-.sp-lang button{min-height:34px;height:34px;white-space:nowrap;min-width:84px;padding:0 14px;border-radius:17px;border:1px solid rgba(227,197,102,.55);background:transparent;color:#EBD9B6;font-size:14px;cursor:pointer;transition:background var(--t-fast),color var(--t-fast)}
+.sp-lang button{min-height:34px;height:34px;white-space:nowrap;min-width:84px;padding:0 14px;border-radius:17px;border:1px solid rgba(227,197,102,.55);background:rgba(11,8,32,.55);color:#EBD9B6;font-size:14px;cursor:pointer;transition:background var(--t-fast),color var(--t-fast)}
 .sp-lang button[lang="ar"]{font-family:var(--font-ar)}
 .sp-lang button[lang="en"]{font-family:var(--font-lat)}
-.sp-lang button[aria-pressed="true"]{background:rgba(227,197,102,.22);color:#FFF6E3}
+.sp-lang button[aria-pressed="true"]{background:rgba(11,8,32,.72);border-color:#E3C566;color:#FFF6E3}
 #splash.lg-open .sp-cite{margin-bottom:clamp(8px,2vh,16px)}
 @media (max-width:600px){#splash.lg-open .sp-cite{display:none}#lgForm,#lgResetForm{gap:6px}}
 /* Short landscape phones: the page width follows the height, so the
@@ -705,7 +742,7 @@ body:has(#splash:not([hidden]):not(.gone)) a.sr{visibility:hidden}
 }
 .sp-enter.sp-alt{margin-top:10px}
 .sp-enter.sp-alt .sp-fill{background:transparent;box-shadow:inset 0 0 0 1px rgba(227,197,102,.55)}
-#lgForm,#lgResetForm{margin-top:14px;width:min(100%,360px);display:flex;flex-direction:column;gap:10px}
+#lgForm,#lgResetForm{margin-top:14px;width:min(100%,360px);display:flex;flex-direction:column;gap:10px;background:rgba(11,8,32,.55);border:1px solid rgba(227,197,102,.35);border-radius:16px;padding:14px;box-sizing:border-box}
 #lgForm[hidden],#lgResetForm[hidden]{display:none}
 /* Panel scroll guard: the panel is the only scroll box, never the
    page column, so the nowrap verse above it cannot clip sideways.
@@ -1035,14 +1072,14 @@ a.bk-cat:hover{border-color:var(--gold);color:var(--ink)}
    Buttons get dark-green text: the theme ink is light in dark themes and
    would vanish on the cream panel. */
 .bk-card{background:#FDFBF5;border:1px solid #DDD2B8}
-.bk-card:hover,.bk-card:focus-within{border-color:#B3925C;box-shadow:0 14px 34px rgba(60,50,20,.16)}
-.bk-card .arch{outline-color:#B3925C}
+.bk-card:hover,.bk-card:focus-within{border-color:#8A6D3B;box-shadow:0 14px 34px rgba(60,50,20,.16)}
+.bk-card .arch{outline-color:#8A6D3B}
 .bk-card:hover .arch{outline-color:#8A6D3B}
 .bk-card .eyebrow{color:#8A6D3B}
 .bk-card .stitle{font-family:var(--font-ruqaa);color:#123526}
 .bk-card .lmeta{color:#6E665A}
 .bk-card .lmeta .pill{border-color:#DDD2B8;color:#8A6D3B;background:transparent}
-.bk-card .btn{color:#123526;border-color:#B3925C}
+.bk-card .btn{color:#123526;border-color:#8A6D3B}
 .bk-card .btn:hover{border-color:#8A6D3B}
 #v-books .page-h h1{font-family:var(--font-ruqaa)}
 /* Book detail page in the Q&A palette: cream header panel, green Ruqaa

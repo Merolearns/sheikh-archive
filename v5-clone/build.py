@@ -163,6 +163,257 @@ def mp3_seconds(b):
     return _mp3_walk(b)
 
 
+# ---- Payload diet (Dec 4, 2026): hosted projection, minification, fonts, portrait ----
+MINIFY = "--no-minify" not in sys.argv
+TERSER_RESERVED = [
+    "BOOKS", "CURATION", "ADMIN_OVERRIDES", "ADMIN_HELD", "DATA",
+    "CATALOG_VERSION", "renderChunked", "__adminRender", "__archiveApp",
+    "SEARCH_FORMS_V", "BOOK_CATS", "BOOK_TAGS",
+]
+
+
+def _terser_module():
+    """Locate the terser package: TERSER_PATH, a local node_modules, the
+    user npm prefix, or the global npm root. Returns a path or None."""
+    cands = []
+    if os.environ.get("TERSER_PATH"):
+        cands.append(pathlib.Path(os.environ["TERSER_PATH"]))
+    cands.append(V5P / "node_modules" / "terser")
+    cands.append(pathlib.Path.home() / ".claude-npm" / "lib" / "node_modules" / "terser")
+    try:
+        r = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True, timeout=30)
+        if r.returncode == 0 and r.stdout.strip():
+            cands.append(pathlib.Path(r.stdout.strip()) / "terser")
+    except Exception:
+        pass
+    for c in cands:
+        if (c / "package.json").exists():
+            return c
+    return None
+
+
+def minify_js(code, name):
+    """Terser minification with no top-level mangling. Cross-script globals
+    are reserved; string contents are untouched, so the em-dash and
+    placeholder guards see the same UI text. --no-minify skips this."""
+    if not MINIFY:
+        return code
+    mod = _terser_module()
+    if mod is None:
+        sys.exit(
+            "terser not found (needed for P2 minification). Install it "
+            "(npm install terser@5.51.4) or set TERSER_PATH, or build with --no-minify."
+        )
+    driver = (
+        "const fs=require('fs');const {minify}=require(process.argv[1]);"
+        "(async()=>{const code=fs.readFileSync(0,'utf8');"
+        "const out=await minify(code,{compress:true,"
+        "mangle:{toplevel:false,reserved:process.argv.slice(2)},"
+        "format:{comments:false}});"
+        "if(out.error){console.error(out.error);process.exit(1);}"
+        "process.stdout.write(out.code);})();"
+    )
+    r = subprocess.run(
+        ["node", "-e", driver, str(mod)] + TERSER_RESERVED,
+        input=code, capture_output=True, text=True, timeout=300,
+    )
+    if r.returncode:
+        sys.exit(f"terser failed on {name}:\n" + r.stderr)
+    return r.stdout
+
+
+def minify_css(css):
+    """Conservative CSS minification: comments out, whitespace collapsed,
+    punctuation tightened. Quoted strings are protected verbatim."""
+    if not MINIFY:
+        return css
+    strings = []
+
+    def keep(m):
+        strings.append(m.group(0))
+        return f"\x00{len(strings) - 1}\x00"
+
+    css = re.sub(r'''"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*''', keep, css)
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};,>])\s*", r"\1", css)
+    css = re.sub(r":\s+", ":", css)
+    css = re.sub(r";}", "}", css)
+    css = css.strip()
+    for i, s in enumerate(strings):
+        css = css.replace(f"\x00{i}\x00", s)
+    return css
+
+
+def minify_body_scripts(body):
+    """Minify the inline scripts inside body.html (the splash guard and the
+    P0 early wiring). Scripts with a src are left alone."""
+    if not MINIFY:
+        return body
+
+    def rep(m):
+        return "<script>" + minify_js(m.group(1), "body inline script") + "</script>"
+
+    return re.sub(r"<script>(.*?)</script>", rep, body, flags=re.S)
+
+
+def cap_subtitles(subs):
+    """First ar, first en, first und subtitle entries, in original order.
+    The monster lists (up to 156 tracks, mostly und duplicates) collapse to
+    at most three presence entries; the player filters by language, so no
+    behavior changes."""
+    kept, seen = [], set()
+    for s in subs or []:
+        if not isinstance(s, dict):
+            continue
+        lang = s.get("lang")
+        if lang in ("ar", "en", "und") and lang not in seen:
+            seen.add(lang)
+            kept.append({"lang": lang, "label": s.get("label", "")})
+    return kept
+
+
+def project_hosted(base):
+    """The hosted catalog projection (P1): thumbnail, media, and playlist
+    cover paths name offline-archive files that are not on the site (the
+    app derives stills from the video ID), and subtitle entries keep only
+    language presence (the transcript files are not in the hosted bundle).
+    The single-file flavor keeps the full reconciled catalog."""
+    out = {"playlists": [], "videos": []}
+    for p in base["playlists"]:
+        q = {k: v for k, v in p.items() if k != "cover"}
+        out["playlists"].append(q)
+    for v in base["videos"]:
+        w = {k: val for k, val in v.items() if k not in ("thumbnail", "media")}
+        w["subtitles"] = cap_subtitles(v.get("subtitles"))
+        out["videos"].append(w)
+    return out
+
+
+# P5: safe-range subsetting keeps every glyph the site can render (Latin,
+# Arabic blocks, presentation forms, punctuation) and drops the rest.
+FONT_SAFE_UNICODES = (
+    "U+0000-00FF,U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,"
+    "U+FE70-FEFF,U+2000-206F,U+2070-209F,U+20A0-20BF,U+2100-214F,"
+    "U+2190-21FF,U+2200-22FF,U+25A0-25FF,U+2600-26FF,U+2700-27BF,"
+    "U+FE00-FE0F,U+FF00-FFEF"
+)
+# Splash glyphs for the critical subsets: the verse, citation, name, and
+# every splash label in both languages (the panel opens on the splash, so
+# its labels are first-paint text too).
+SPLASH_TEXT = (
+    "وَقُل رَّبِّ زِدْنِي عِلْمًا ۝١١٤ سورة طه، الآية ١١٤ Ta Ha 20:114 "
+    "فضيلة الشيخ الدكتور مصطفى كامل العربية English "
+    "المتابعة كضيف إنشاء حساب تسجيل الدخول المتابعة باستخدام Google أو "
+    "البريد الإلكتروني كلمة المرور تأكيد كلمة المرور ليس لديك حساب؟ أنشئ حسابًا "
+    "نسيت كلمة المرور؟ رجوع إعادة إرسال رسالة التأكيد تعيين كلمة مرور جديدة "
+    "كلمة المرور الجديدة تأكيد كلمة المرور الجديدة تعيين كلمة المرور "
+    "Continue as a guest Create account Sign In Continue with Google or "
+    "Email Address Password Confirm Password No account yet? Create one "
+    "Forgot your password? Back Resend confirmation email Set a new password "
+    "New password Confirm new password Set New Password "
+    "إنشاء حساب جديد لديك حساب؟ سجّل الدخول "
+    "أوافق على شروط الاستخدام و الخصوصية . I agree to the Terms of Use and the Privacy page."
+)
+CRITICAL_FONTS = (
+    ("amiri-quran-400.woff2", "Amiri Quran", 400,
+     "وَقُل رَّبِّ زِدْنِي عِلْمًا ۝١١٤"),
+    ("amiri-700.woff2", "Amiri", 700,
+     "فضيلة الشيخ الدكتور مصطفى كامل تسجيل الدخول إنشاء حساب جديد"),
+    ("noto-sans-arabic-400.woff2", "Noto Sans Arabic", 400, SPLASH_TEXT),
+)
+
+
+def _unicode_range(codepoints):
+    cps = sorted(codepoints)
+    parts, start, prev = [], None, None
+    for cp in cps:
+        if start is None:
+            start = prev = cp
+        elif cp == prev + 1:
+            prev = cp
+        else:
+            parts.append(f"U+{start:04X}" if start == prev else f"U+{start:04X}-{prev:04X}")
+            start = prev = cp
+    if start is not None:
+        parts.append(f"U+{start:04X}" if start == prev else f"U+{start:04X}-{prev:04X}")
+    return ",".join(parts)
+
+
+def diet_fonts(pv):
+    """Replace the shipped fonts with safe-range subsets and add critical
+    splash subsets. Returns (head markup, stats) where the markup declares
+    the critical faces (unicode-range limited to splash glyphs, declared
+    before the full faces so the splash paints from the small files) and
+    preloads them. Full faces still cover every other glyph."""
+    try:
+        from fontTools import subset as ft_subset
+        from fontTools.ttLib import TTFont
+    except ImportError:
+        sys.exit(
+            "fontTools not found (needed for P5 font subsetting). "
+            "Install it (pip install fonttools brotli) and rebuild."
+        )
+    fonts_dir = pv / "assets" / "fonts"
+    stats = {}
+    splash_cps = {ord(ch) for ch in SPLASH_TEXT}
+    for f in sorted(fonts_dir.glob("*.woff2")):
+        before = f.stat().st_size
+        font = TTFont(str(f))
+        opts = ft_subset.Options(flavor="woff2", layout_features="*")
+        sub = ft_subset.Subsetter(options=opts)
+        sub.populate(unicodes=ft_subset.parse_unicodes(FONT_SAFE_UNICODES))
+        sub.subset(font)
+        tmp = f.with_suffix(".tmp.woff2")
+        font.save(str(tmp))
+        tmp.replace(f)
+        stats[f.name] = (before, f.stat().st_size)
+    crit_css = []
+    crit_stats = {}
+    for fname, family, weight, face_text in CRITICAL_FONTS:
+        src = fonts_dir / fname
+        font = TTFont(str(src))
+        cmap = font.getBestCmap()
+        want = sorted(cp for cp in {ord(ch) for ch in face_text} if cp in cmap)
+        opts = ft_subset.Options(flavor="woff2", layout_features="*")
+        sub = ft_subset.Subsetter(options=opts)
+        sub.populate(unicodes=want)
+        sub.subset(font)
+        out = fonts_dir / ("crit-" + fname)
+        font.save(str(out))
+        crit_stats[out.name] = out.stat().st_size
+        crit_css.append(
+            f"@font-face{{font-family:'{family}';src:url('Preview/assets/fonts/crit-{fname}') "
+            f"format('woff2');font-weight:{weight};font-display:swap;"
+            f"unicode-range:{_unicode_range(want)}}}"
+        )
+    preloads = "".join(
+        f'<link rel="preload" href="Preview/assets/fonts/crit-{fname}" as="font" type="font/woff2" crossorigin>\n'
+        for fname, _fam, _w, _txt in CRITICAL_FONTS
+    )
+    head = preloads + "<style>" + "".join(crit_css) + "</style>\n"
+    return head, stats, crit_stats
+
+
+def diet_portrait(pv):
+    """P6: the header shows the portrait at 44 CSS px; ship 256x256 WebP
+    with a 256x256 JPEG fallback (body.html carries the picture element)."""
+    img_dir = pv / "assets" / "img"
+    src = img_dir / "sheikh-portrait.jpg"
+    before = src.stat().st_size
+    try:
+        from PIL import Image
+    except ImportError:
+        print("portrait: Pillow not found, shipping the original JPEG (P6 skipped)")
+        return before, before, 0
+    im = Image.open(src).convert("RGB")
+    im.thumbnail((256, 256), Image.LANCZOS)
+    im.save(img_dir / "sheikh-portrait.webp", "WEBP", quality=82, method=6)
+    im.save(src, "JPEG", quality=85, optimize=True)
+    return before, src.stat().st_size, (img_dir / "sheikh-portrait.webp").stat().st_size
+
+
+
 def data_literal(html):
     j = html.find("{", html.find("const DATA ="))
     obj, end = json.JSONDecoder().raw_decode(html[j:])
@@ -314,14 +565,24 @@ def held_books():
     return out
 
 
-def shell(head_extra, data_script):
-    css = (SRC / "app.css").read_text(encoding="utf-8")
-    admin_css = (SRC / "admin.css").read_text(encoding="utf-8")
-    admin_js = (SRC / "admin.js").read_text(encoding="utf-8")
+def shell(head_extra, data_script, hosted=False, forms_v=""):
+    css = minify_css((SRC / "app.css").read_text(encoding="utf-8"))
+    admin_css = minify_css((SRC / "admin.css").read_text(encoding="utf-8"))
+    admin_js = minify_js((SRC / "admin.js").read_text(encoding="utf-8"), "admin.js")
     overrides = admin_overrides()
-    body = (SRC / "body.html").read_text(encoding="utf-8")
-    app = (SRC / "app.js").read_text(encoding="utf-8")
-    renderer = (V5P / "render" / "chunked-render.js").read_text(encoding="utf-8")
+    body = minify_body_scripts((SRC / "body.html").read_text(encoding="utf-8"))
+    app_src = (SRC / "app.js").read_text(encoding="utf-8")
+    if hosted:
+        # The hosted bundle ships the recitation files, so the server
+        # status check is replaced before minification (the literal block
+        # no longer exists once Terser has run).
+        assert app_src.count(STATUS_FETCH) == 1, "recitation status block not found"
+        app_src = app_src.replace(STATUS_FETCH, STATUS_SHIPPED)
+    app = minify_js(app_src, "app.js")
+    renderer = minify_js(
+        (V5P / "render" / "chunked-render.js").read_text(encoding="utf-8"),
+        "chunked-render.js",
+    )
     curation = json.dumps(
         json.loads((SRC / "content.json").read_text(encoding="utf-8")),
         ensure_ascii=False,
@@ -347,6 +608,7 @@ def shell(head_extra, data_script):
         + "</style>\n</head>\n<body>\n"
         + body
         + data_script
+        + f'<script>const SEARCH_FORMS_V = "{forms_v}";</script>\n'
         + "<script>const BOOKS = "
         + books_literal()[0]
         + ";</script>\n"
@@ -370,7 +632,11 @@ def shell(head_extra, data_script):
         + admin_js
         + "\n</script>\n<script>\n"
         + app
-        + "</script>\n</body>\n</html>\n"
+        # P0 go mark: the app scripts have parsed and run, so the main
+        # thread is free; release the splash entrance clock now (it holds
+        # its first frame under .ready until this mark). The catalog
+        # loader anchors its post-entrance execution to __spGoAt.
+        + '</script>\n<script>window.__spGoAt=performance.now();var __sp=document.getElementById("splash");if(__sp)__sp.classList.add("go");</script>\n</body>\n</html>\n'
     )
 
 
@@ -412,13 +678,16 @@ STATUS_SHIPPED = """    Promise.resolve()
 
 def preview_bundle(pv, out):
     html = (pv / "archive-hosted.html").read_text(encoding="utf-8")
-    assert html.count(STATUS_FETCH) == 1, "recitation status block not found"
-    html = html.replace(STATUS_FETCH, STATUS_SHIPPED)
-    html = re.sub(r'src="Preview/catalog\.js\?v=', 'src="assets/catalog.js?v=', html)
+    # The recitation status replacement now happens in shell() before
+    # minification; the shipped block is present and the fetch block gone.
+    assert "rec_ready" in html and STATUS_FETCH not in html, (
+        "hosted recitation status replacement missing"
+    )
+    html = html.replace("Preview/catalog.js?v=", "assets/catalog.js?v=")
     html = html.replace("Preview/assets/", "assets/")
     left = re.findall(r"Preview/[^\s\"')]*", html)
     assert not left, f"preview: unrewritten paths {left[:5]}"
-    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js|ico|png|webmanifest)", html)):
+    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|webp|mp3|json|js|ico|png|webmanifest)", html)):
         assert (pv / ref.replace("assets/catalog.js", "catalog.js").replace("assets/", "assets/", 1)).exists() or (
             pv / ref
         ).exists(), f"preview: {ref} has no file"
@@ -444,23 +713,54 @@ def preview_bundle(pv, out):
     # build; the app shows the installed-app note when a file is not there.
     # Still assert every referenced PDF exists on disk, so a missing download
     # fails the build loudly instead of shipping a dead Read button.
-    books_src = V5P.parent / "v5" / "books-from-sheikh"
+    # Path-B (fresh clone): the workspace keeps the sheikh PDFs under
+    # v5/books-from-sheikh, the GitHub repo keeps them under books/ at
+    # the repo root; search both so a clean clone builds with no setup.
+    books_dirs = [V5P.parent / "v5" / "books-from-sheikh", V5P.parent / "books"]
     _s = (V5P / "books" / "books-data.js").read_text(encoding="utf-8")
     _src_books = json.loads(_s[_s.index("{") : _s.rindex("}") + 1])["books"]
+    # Held books ship no public Read button, so their files are warned
+    # about, not asserted: book-66's PDF is not in the repo at all, and
+    # asserting it would make every fresh clone unbuildable.
     want = sorted(
-        {pathlib.Path(f).name for b in _src_books for f in b["files"] if f.endswith(".pdf")}
+        {
+            pathlib.Path(f).name
+            for b in _src_books
+            if b["id"] not in BOOKS_HELD
+            for f in b["files"]
+            if f.endswith(".pdf")
+        }
     )
-    by_name = {p.name: p for p in books_src.rglob("*.pdf")}
+    want_held = sorted(
+        {
+            pathlib.Path(f).name
+            for b in _src_books
+            if b["id"] in BOOKS_HELD
+            for f in b["files"]
+            if f.endswith(".pdf")
+        }
+    )
+    by_name = {}
+    for d in books_dirs:
+        if d.is_dir():
+            for p in d.rglob("*.pdf"):
+                by_name.setdefault(p.name, p)
     missing = [n for n in want if n not in by_name]
     assert not missing, f"preview: book PDFs missing {missing[:5]}"
     for n in want:
         assert by_name[n].stat().st_size > 0, f"preview: book {n} empty"
-    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|mp3|json|js|ico|png|webmanifest)", html)):
+    held_missing = [n for n in want_held if n not in by_name]
+    if held_missing:
+        print(f"preview: held book PDFs not on disk (no public link ships): {held_missing}")
+    for ref in set(re.findall(r"assets/[\w./-]+\.(?:woff2|svg|jpg|webp|mp3|json|js|ico|png|webmanifest)", html)):
         assert (new / ref).stat().st_size > 0, f"preview: {ref} missing or empty"
     for root_name in ("404.html", "favicon.ico", "terms.html", "privacy.html"):
         assert (new / root_name).stat().st_size > 0, f"preview: {root_name} missing or empty"
     for name, _sha, _s, _tol in RECITERS:
         assert (new / "assets" / name).stat().st_size > 0, f"preview: reciter file {name} missing or empty"
+    assert (new / "assets" / "search-forms.js").stat().st_size > 0, (
+        "preview: search-forms.js missing or empty"
+    )
     if out.exists():
         shutil.rmtree(out)
     os.rename(new, out)
@@ -653,6 +953,82 @@ def books_literal():
     return json.dumps(works, ensure_ascii=False, separators=(",", ":")), len(works), len(files)
 
 
+def search_forms(base):
+    """Arabic search forms asset (camel_tools rules, tools/search_normalize.py).
+
+    Generated at build time from the same sources the build already
+    reads, keyed by catalog id, so the asset can never go stale against
+    the catalog. Admin overrides are applied to copies first, mirroring
+    the in-memory mutations app.js makes at startup (added videos and
+    series, replaced titles), and book forms come from the shipped
+    works list, so held and hidden books get no form. The hosted
+    catalog projection keeps id, title and titleEn, so these forms join
+    cleanly under both flavors. Returns (asset_text, version, counts).
+    """
+    import copy
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "search_normalize", V5P / "tools" / "search_normalize.py"
+    )
+    sn = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sn)
+    ov = admin_overrides()
+    videos = copy.deepcopy(base["videos"])
+    playlists = copy.deepcopy(base["playlists"])
+    vo = ov.get("videos", {})
+    so = ov.get("series", {})
+    for vid, o in vo.items():
+        if o.get("new"):
+            videos.append(
+                {
+                    "id": vid,
+                    "title": o.get("title") or o.get("titleEn") or "",
+                    "titleEn": o.get("titleEn") or "",
+                }
+            )
+    for pid, o in so.items():
+        if o.get("new"):
+            playlists.append(
+                {
+                    "id": pid,
+                    "title": o.get("title") or o.get("titleEn") or "",
+                    "titleEn": o.get("titleEn") or "",
+                }
+            )
+    for p in playlists:
+        o = so.get(p["id"])
+        if o:
+            if o.get("title"):
+                p["title"] = o["title"]
+            if o.get("titleEn"):
+                p["titleEn"] = o["titleEn"]
+    for v in videos:
+        o = vo.get(v["id"])
+        if o and o.get("title"):
+            v["title"] = o["title"]
+    works = json.loads(books_literal()[0])
+    forms = sn.build_forms(videos, playlists, works)
+    assert set(forms["videos"]) == {v["id"] for v in videos}, (
+        "search forms: video ids do not match the shipped catalog"
+    )
+    assert set(forms["series"]) == {p["id"] for p in playlists}, (
+        "search forms: series ids do not match the shipped catalog"
+    )
+    assert set(forms["books"]) == {b["id"] for b in works}, (
+        "search forms: book ids do not match the shipped works"
+    )
+    literal = json.dumps(forms, ensure_ascii=False, separators=(",", ":"))
+    version = hashlib.sha256(literal.encode()).hexdigest()[:12]
+    text = (
+        f"/* Archive search forms, version {version}, engine {sn.ENGINE}. "
+        "Generated by build.py; do not edit. */\n"
+        "window.SEARCH_FORMS = " + literal + ";\n"
+    )
+    counts = {k: len(v) for k, v in forms.items()}
+    return text, version, counts, sn.ENGINE
+
+
 def check_catalog_overrides(ov, base):
     """Series and video overrides name catalog entries, or are marked new
     with a valid YouTube ID; every series item is a known or added video."""
@@ -750,6 +1126,18 @@ def main():
     PV = new_out / "Preview"
     (PV / "docs").mkdir(parents=True)
     shutil.copytree(SRC / "assets", PV / "assets")
+    crit_head, font_stats, crit_stats = diet_fonts(PV)
+    p_before, p_jpg, p_webp = diet_portrait(PV)
+    print(
+        "fonts: safe-range subsets "
+        + ", ".join(f"{k} {a}->{b}" for k, (a, b) in sorted(font_stats.items()))
+    )
+    print(
+        "fonts: critical splash subsets "
+        + ", ".join(f"{k} {v}" for k, v in sorted(crit_stats.items()))
+        + f" (total {sum(crit_stats.values())} bytes)"
+    )
+    print(f"portrait: {p_before} -> jpg {p_jpg} + webp {p_webp} bytes (256x256)")
     shutil.copy2(V4 / "Preview/archive_server.py", PV / "archive_server.py")
     # The v4 server enables the Listen control when recitation.mp3 is
     # present; the four rotating reciter files take its place.
@@ -774,21 +1162,49 @@ def main():
         shutil.copy2(V4 / f, OUT / f)
     shutil.copy2(V5P / "server-contract.md", PV / "docs/server-contract.md")
 
+    # P1: the hosted bundle ships the projection; the single-file flavor
+    # keeps the reconciled literal byte-identical. The hosted version
+    # hashes the projected literal, so any projection change re-versions.
+    projected = project_hosted(base)
+    proj_literal = json.dumps(projected, ensure_ascii=False, separators=(",", ":"))
+    hosted_version = hashlib.sha256(
+        ("hosted-projection-v1" + proj_literal).encode()
+    ).hexdigest()[:12]
     catalog = (
-        f"/* Archive catalog v5,  version {version}. Generated by build.py; do not edit. */\n"
-        f'const CATALOG_VERSION = "{version}";\n'
-        "const DATA = " + literal + ";\n"
+        f"/* Archive catalog v5,  version {hosted_version}. Generated by build.py; do not edit. */\n"
+        f'const CATALOG_VERSION = "{hosted_version}";\n'
+        "const DATA = " + proj_literal + ";\n"
     )
     (PV / "catalog.js").write_text(catalog, encoding="utf-8")
+    forms_text, forms_v, forms_counts, forms_engine = search_forms(base)
+    (PV / "assets" / "search-forms.js").write_text(forms_text, encoding="utf-8")
     single = shell(
-        "",
+        crit_head,
         f'<script>const CATALOG_VERSION = "{version}";\nconst DATA = '
         + literal
         + ";</script>\n",
+        forms_v=forms_v,
     )
     hosted = shell(
-        f'<meta name="catalog-version" content="{version}">\n<meta name="archive-flavor" content="hosted">\n',
-        f'<script src="Preview/catalog.js?v={version}"></script>\n',
+        f'<meta name="catalog-version" content="{hosted_version}">\n<meta name="archive-flavor" content="hosted">\n'
+        + crit_head,
+        # P0: the catalog downloads at once (preload) but executes only
+        # after the splash entrance finishes (3400ms from the parse-time
+        # ready mark), so its parse task never competes with the verse
+        # fade or the first frames. Skipped-splash loads (no ready mark)
+        # execute it immediately. The app gate waits for the
+        # archive-catalog event; guest taps queue in the meantime.
+        f'<link rel="preload" as="script" href="Preview/catalog.js?v={hosted_version}">\n'
+        "<script>(function(){var done=false;function go(){if(done)return;"
+        "if(window.__spGoAt&&performance.now()<window.__spGoAt+3400){setTimeout(go,window.__spGoAt+3400-performance.now());return;}done=true;"
+        'var s=document.createElement("script");'
+        f's.src="Preview/catalog.js?v={hosted_version}";'
+        's.onload=function(){document.dispatchEvent(new Event("archive-catalog"));};'
+        "document.head.appendChild(s);}"
+        "var wait=window.__spReadyAt?Math.max(0,window.__spReadyAt+3400-performance.now()):0;"
+        "setTimeout(go,wait);setTimeout(go,8000);})();</script>\n",
+        hosted=True,
+        forms_v=forms_v,
     )
     (PV / "archive.html").write_text(single, encoding="utf-8")
     (PV / "archive-hosted.html").write_text(hosted, encoding="utf-8")
@@ -800,18 +1216,46 @@ def main():
     shutil.copy2(SRC / "privacy.html", PV / "privacy.html")
 
     # ---- verify ----
-    for name in ("archive.html", "catalog.js"):
-        text = (PV / name).read_text(encoding="utf-8")
-        built, lit = data_literal(text)
-        assert lit == literal, f"{name}: DATA literal is not byte-identical to the reconciled catalog"
-        assert built == base, f"{name}: DATA is not deep-equal to the reconciled catalog"
-        assert text.count('"media":') == n_videos, (
-            f"{name}: {text.count(chr(34) + 'media' + chr(34) + ':')} media entries"
-        )
-        assert len(built["videos"]) == n_videos and len(built["playlists"]) == n_playlists
-        assert sum(len(p["items"]) for p in built["playlists"]) == n_entries
+    # Single-file flavor: byte-identical to the reconciled catalog, as before.
+    text = (PV / "archive.html").read_text(encoding="utf-8")
+    built, lit = data_literal(text)
+    assert lit == literal, "archive.html: DATA literal is not byte-identical to the reconciled catalog"
+    assert built == base, "archive.html: DATA is not deep-equal to the reconciled catalog"
+    assert text.count('"media":') == n_videos, (
+        f"archive.html: {text.count(chr(34) + 'media' + chr(34) + ':')} media entries"
+    )
+    assert len(built["videos"]) == n_videos and len(built["playlists"]) == n_playlists
+    assert sum(len(p["items"]) for p in built["playlists"]) == n_entries
+    # Hosted flavor (P1): the projection guard replaces byte-identity. The
+    # shipped catalog must equal the projection of the reconciled catalog,
+    # carry no offline file paths, and keep every count.
+    text = (PV / "catalog.js").read_text(encoding="utf-8")
+    built, lit = data_literal(text)
+    assert lit == proj_literal, "catalog.js: DATA literal is not the hosted projection"
+    assert built == projected, "catalog.js: DATA is not deep-equal to the hosted projection"
+    assert all("media" not in v and "thumbnail" not in v for v in built["videos"]), (
+        "catalog.js: hosted projection still carries media/thumbnail paths"
+    )
+    assert all(
+        all(set(s) <= {"lang", "label"} for s in v["subtitles"]) and len(v["subtitles"]) <= 3
+        for v in built["videos"]
+    ), "catalog.js: hosted subtitles are not capped presence entries"
+    assert len(built["videos"]) == n_videos and len(built["playlists"]) == n_playlists
+    assert sum(len(p["items"]) for p in built["playlists"]) == n_entries
     print(
-        f"catalog from audit/catalog-reconciled.js (v4 core deep-equal except titleEn, plus {len(ledger.get('videos', {}))} sync-added videos, version {version}): {n_videos} media entries, {n_playlists} playlists, {n_entries} memberships"
+        f"catalog from audit/catalog-reconciled.js (v4 core deep-equal except titleEn, plus {len(ledger.get('videos', {}))} sync-added videos, version {version}, hosted projection {hosted_version}): {n_videos} videos, {n_playlists} playlists, {n_entries} memberships"
+    )
+    forms_path = PV / "assets" / "search-forms.js"
+    assert forms_path.stat().st_size > 0, "search-forms.js missing or empty"
+    r = subprocess.run(
+        ["node", "--check", str(forms_path)], capture_output=True, text=True
+    )
+    if r.returncode:
+        sys.exit("JS syntax error in search-forms.js:\n" + r.stderr)
+    print(
+        f"search forms: {forms_counts['videos']} videos, {forms_counts['series']} series, "
+        f"{forms_counts['books']} books, engine {forms_engine}, version {forms_v}, "
+        f"{forms_path.stat().st_size} bytes, node --check OK"
     )
 
     ids = {v["id"] for v in base["videos"]}

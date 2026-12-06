@@ -39,7 +39,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#/home" aria-label="مكتبة الشيخ الدكتور مصطفى كامل">
-      <img class="brand-photo" src="Preview/assets/img/sheikh-portrait.jpg" alt="">
+      <picture><source srcset="Preview/assets/img/sheikh-portrait.webp" type="image/webp"><img class="brand-photo" src="Preview/assets/img/sheikh-portrait.jpg" alt="" width="44" height="44"></picture>
       <span class="brand-txt">
         <span class="brand-ar" lang="ar" dir="rtl">مكتبة الشيخ مصطفى كامل</span>
         <span class="brand-sub" data-t="brand_sub"></span>
@@ -132,7 +132,11 @@
     var ocAge = oc && oc.at ? Date.now() - Date.parse(oc.at) : NaN;
     var ocFresh = ocAge >= -60000 && ocAge < 600000;
     var oauth = !!oc && ((h.get("access_token") && h.get("refresh_token") && h.get("type") !== "recovery") || (h.get("error") && ocFresh));
-    if (skip && !oauth && !(h.get("type") === "recovery" && h.get("access_token"))) document.getElementById("splash").hidden = true;
+    var sp = document.getElementById("splash");
+    if (skip && !oauth && !(h.get("type") === "recovery" && h.get("access_token"))) sp.hidden = true;
+    // The stage itself is revealed by the script after the splash markup below:
+    // revealing it here, before its children are parsed, could paint a stage
+    // with no verse or buttons in it on a slow parse.
   })();
 </script>
   <img class="art" src="Preview/assets/img/sunset.svg" alt="">
@@ -174,54 +178,54 @@
         <button class="sp-enter sp-guest-main" id="enterBtn" type="button">
           <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
           <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_guest_main"></span>
+          <span class="sp-lbl" data-t="lg_guest_main">المتابعة كضيف</span>
         </button>
         <div class="sp-side sp-fade-late" id="spSide">
-          <button type="button" id="signupLink" data-t="lg_signup_link"></button>
+          <button type="button" id="signupLink" data-t="lg_signup_link">إنشاء حساب</button>
         </div>
         <div id="lgForm" hidden>
-          <p id="lgTitle" data-t="lg_signin_title" style="color:#F3DFA8;font-family:var(--font-head);font-weight:700;font-size:19px;line-height:1.6;margin:0;text-align:center"></p>
+          <p id="lgTitle" data-t="lg_signin_title" style="color:#F3DFA8;font-family:var(--font-head);font-weight:700;font-size:19px;line-height:1.6;margin:0;text-align:center">تسجيل الدخول</p>
           <button type="button" id="lgGoogle" hidden>
             <svg class="g-mark" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
-            <span data-t="lg_google"></span>
+            <span data-t="lg_google">المتابعة باستخدام Google</span>
           </button>
-          <div class="lg-or" id="lgOr" hidden aria-hidden="true"><span data-t="lg_or"></span></div>
-          <label for="lgEmail" data-t="lg_email_l"></label>
+          <div class="lg-or" id="lgOr" hidden aria-hidden="true"><span data-t="lg_or">أو</span></div>
+          <label for="lgEmail" data-t="lg_email_l">البريد الإلكتروني</label>
           <input type="email" id="lgEmail" autocomplete="username" inputmode="email" spellcheck="false" aria-describedby="lgNotice">
-          <label for="lgPass" data-t="lg_pass_l"></label>
+          <label for="lgPass" data-t="lg_pass_l">كلمة المرور</label>
           <input type="password" id="lgPass" autocomplete="current-password" spellcheck="false" aria-describedby="lgNotice">
-          <label for="lgConfirm" id="lgConfirmL" data-t="lg_confirm_l" hidden></label>
+          <label for="lgConfirm" id="lgConfirmL" data-t="lg_confirm_l" hidden>تأكيد كلمة المرور</label>
           <input type="password" id="lgConfirm" autocomplete="new-password" spellcheck="false" aria-describedby="lgNotice" hidden>
           <div id="lgTermsRow" hidden>
-            <label class="lg-terms" for="lgTerms"><input type="checkbox" id="lgTerms" aria-describedby="lgNotice"><span><span data-t="lg_terms_a"></span> <a href="#/terms" class="lg-legal-link" data-legal="terms" data-t="tm_title"></a><span data-t="lg_terms_b"></span> <a href="#/privacy" class="lg-legal-link" data-legal="privacy" data-t="pv_title"></a><span data-t="lg_terms_c"></span></span></label>
+            <label class="lg-terms" for="lgTerms"><input type="checkbox" id="lgTerms" aria-describedby="lgNotice"><span><span data-t="lg_terms_a">أوافق على</span> <a href="#/terms" class="lg-legal-link" data-legal="terms" data-t="tm_title">شروط الاستخدام</a><span data-t="lg_terms_b"> و</span> <a href="#/privacy" class="lg-legal-link" data-legal="privacy" data-t="pv_title">الخصوصية</a><span data-t="lg_terms_c">.</span></span></label>
           </div>
           <button class="sp-enter" id="lgSubmit" type="button">
             <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
             <span class="sp-fill" aria-hidden="true"></span>
-            <span class="sp-lbl" data-t="lg_submit"></span>
+            <span class="sp-lbl" data-t="lg_submit">تسجيل الدخول</span>
           </button>
           <div id="lgLinks" style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
-            <button type="button" id="lgModeToggle" data-t="lg_to_signup" style="background:none;border:0;color:#EBD9B6;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:6px 0;text-align:start"></button>
-            <button type="button" id="lgForgot" data-t="lg_forgot" style="background:none;border:0;color:#EBD9B6;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:6px 0;text-align:end"></button>
+            <button type="button" id="lgModeToggle" data-t="lg_to_signup" style="background:none;border:0;color:#EBD9B6;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:6px 0;text-align:start">ليس لديك حساب؟ أنشئ حسابًا</button>
+            <button type="button" id="lgForgot" data-t="lg_forgot" style="background:none;border:0;color:#EBD9B6;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:6px 0;text-align:end">نسيت كلمة المرور؟</button>
           </div>
           <button class="sp-enter sp-alt" id="lgBack" type="button">
             <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
             <span class="sp-fill" aria-hidden="true"></span>
-            <span class="sp-lbl" data-t="lg_back"></span>
+            <span class="sp-lbl" data-t="lg_back">رجوع</span>
           </button>
           <p id="lgNotice" role="status" hidden></p>
-          <button type="button" id="lgResend" data-t="lg_resend" hidden style="background:none;border:0;color:#EBD9B6;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:6px 0;text-align:start"></button>
+          <button type="button" id="lgResend" data-t="lg_resend" hidden style="background:none;border:0;color:#EBD9B6;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:6px 0;text-align:start">إعادة إرسال رسالة التأكيد</button>
         </div>
         <div id="lgResetForm" hidden>
-          <p data-t="lg_reset_title" style="color:#EBD9B6;font-size:15px;line-height:1.6;margin:0"></p>
-          <label for="lgNewPass" data-t="lg_new_pass_l"></label>
+          <p data-t="lg_reset_title" style="color:#EBD9B6;font-size:15px;line-height:1.6;margin:0">تعيين كلمة مرور جديدة</p>
+          <label for="lgNewPass" data-t="lg_new_pass_l">كلمة المرور الجديدة</label>
           <input type="password" id="lgNewPass" autocomplete="new-password" spellcheck="false" aria-describedby="lgResetNotice">
-          <label for="lgNewConfirm" data-t="lg_new_pass_c_l"></label>
+          <label for="lgNewConfirm" data-t="lg_new_pass_c_l">تأكيد كلمة المرور الجديدة</label>
           <input type="password" id="lgNewConfirm" autocomplete="new-password" spellcheck="false" aria-describedby="lgResetNotice">
           <button class="sp-enter" id="lgResetSubmit" type="button">
             <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
             <span class="sp-fill" aria-hidden="true"></span>
-            <span class="sp-lbl" data-t="lg_reset_submit"></span>
+            <span class="sp-lbl" data-t="lg_reset_submit">تعيين كلمة المرور</span>
           </button>
           <p id="lgResetNotice" role="status" hidden></p>
         </div>
@@ -229,4 +233,60 @@
     </div>
   </div>
 </div>
+
+<script>
+  // P0 early wiring: the stage is already visible and animating (see the guard above).
+  // This script runs right after the splash markup, still during parsing: it puts the
+  // splash labels in the stored language and queues guest / sign-up / language /
+  // Escape actions until splash() in app.js adopts them, so an early tap is never lost
+  // and never waits for the catalog. splash() replays the queue in order.
+  (function () {
+    var sp = document.getElementById("splash");
+    if (!sp || sp.hidden) return;
+    // P0: show the stage now that its markup exists, still during parsing and
+    // before the catalog or app.js arrive. The CSS entrance holds its first
+    // frame (paused) until the go mark the build emits after the app scripts,
+    // so the verse fade runs with a free main thread instead of competing
+    // with the parse. Calm is decided with the same inputs app.js calm()
+    // uses (stored calm flag, ?calm=1, reduced motion), so the calm final
+    // frame is instant. The 4s fallback releases the entrance even if the
+    // go script never runs.
+    var qs = new URLSearchParams(location.search);
+    var calmEarly = qs.get("calm") === "1";
+    try { calmEarly = calmEarly || JSON.parse(localStorage.getItem("archive-v3-calm")) === true; } catch (_) {}
+    try { calmEarly = calmEarly || matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (_) {}
+    sp.classList.remove("pre");
+    sp.classList.add("ready");
+    if (calmEarly) sp.classList.add("calm-early");
+    window.__spReadyAt = performance.now();
+    window.__spQueue = [];
+    setTimeout(function () { sp.classList.add("go"); }, 4000);
+    var lang = "ar";
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      var stored = JSON.parse(localStorage.getItem("archive-v2-lang"));
+      lang = q === "en" || q === "ar" ? q : stored === "en" ? "en" : "ar";
+    } catch (_) {}
+    if (lang === "en") {
+      var EN = { lg_guest_main: "Continue as a guest", lg_signup_link: "Create account", lg_signin_title: "Sign In", lg_google: "Continue with Google", lg_or: "or", lg_email_l: "Email Address", lg_pass_l: "Password", lg_confirm_l: "Confirm Password", lg_terms_a: "I agree to the", tm_title: "Terms of Use", lg_terms_b: " and the", pv_title: "Privacy", lg_terms_c: " page.", lg_submit: "Sign In", lg_to_signup: "No account yet? Create one", lg_forgot: "Forgot your password?", lg_back: "Back", lg_resend: "Resend confirmation email", lg_reset_title: "Set a new password", lg_new_pass_l: "New password", lg_new_pass_c_l: "Confirm new password", lg_reset_submit: "Set New Password" };
+      sp.querySelectorAll("[data-t]").forEach(function (el) {
+        if (EN[el.dataset.t]) { el.textContent = EN[el.dataset.t]; el.setAttribute("lang", "en"); el.setAttribute("dir", "ltr"); }
+      });
+      sp.lang = "en"; sp.dir = "ltr";
+    }
+    sp.querySelectorAll("#spLang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    sp.addEventListener("click", function (e) {
+      if (window.__spAdopted) return;
+      var t = e.target;
+      if (t.closest("#enterBtn")) window.__spQueue.push("guest");
+      else if (t.closest("#signupLink")) window.__spQueue.push("signup");
+      else if (t.closest("#spLang button")) window.__spQueue.push("lang:" + t.closest("#spLang button").dataset.lang);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (!window.__spAdopted && e.key === "Escape" && !sp.hidden) window.__spQueue.push("escape");
+    });
+  })();
+</script>
 <audio id="recAudio" preload="none"></audio>

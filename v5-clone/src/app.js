@@ -1,4 +1,9 @@
-(function () {
+// P0: on the hosted flavor the catalog script is deferred, so this file can
+// run before DATA exists. The app body is a named function; the gate at the
+// end of the file starts it at once when DATA is already here (single-file
+// flavor) and otherwise waits for DOMContentLoaded, which fires after the
+// deferred catalog has executed. First paint never waits for either.
+function __archiveApp() {
   "use strict";
 
   /* ---------- Catalog (DATA comes from catalog.js, verbatim) and the library's curation ---------- */
@@ -1720,34 +1725,152 @@
   const calm = () =>
     st.calm || matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Arabic-aware search: drop diacritics and tatweel, unify alef/ya/ta-marbuta forms and digits
-  function norm(s) {
+  // Arabic-aware search. Titles carry build-time search forms (camel_tools
+  // rules 1-9, tools/search_normalize.py) in assets/search-forms.js, loaded
+  // lazily on first search use. The query is canonicalized the same way
+  // here, then matched token by token: every query token must appear inside
+  // some title token, so skipped words, reordering and punctuation between
+  // words still match. Until the forms asset arrives, pools fall back to
+  // runtime canonicalization of the titles, so search never waits on it.
+  function canon(s) {
     return String(s || "")
+      .normalize("NFKC")
       .toLowerCase()
-      .replace(/[ً-ٰٟۖ-ۭـ]/g, "")
+      .replace(
+        /[\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u08D3-\u08E1\u0640\u0674\uFE0F\u08E2]/g,
+        "",
+      )
       .replace(/[إأآٱ]/g, "ا")
       .replace(/ى/g, "ي")
       .replace(/ة/g, "ه")
       .replace(/ؤ/g, "و")
       .replace(/ئ/g, "ي")
+      .replace(/ی/g, "ي")
+      .replace(/ک/g, "ك")
       .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660))
+      .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
+      .replace(/['’‘ʼ`]/g, "")
+      .replace(/[^\p{L}\p{M}\p{N}]+/gu, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
-  const vNorm = new Map(
-    VIDEOS.map((v) => [v.id, norm(v.title + " " + v.titleEn)]),
-  );
-  const pNorm = new Map(
-    PLAYLISTS.map((p) => [
-      p.id,
-      norm(
-        p.title +
-          " " +
-          p.titleEn +
-          (p.id === IMAD_PL ? " العقيدة " + S.ar.imad + " " + S.en.imad : ""),
-      ),
-    ]),
-  );
+  const norm = canon;
+  const hamzaDrop = (t) => t.replace(/ء/g, "").replace(/يي+/g, "ي");
+  // One pool per item: the token set the matcher scans, plus the joined
+  // canonical strings for whole-phrase ranking. Asset tokens and runtime
+  // tokens are unioned, so an admin-renamed title stays findable by its
+  // new spelling even before the next build refreshes the asset.
+  function poolOf(form, runtimeText) {
+    const runtime = canon(runtimeText);
+    const toks = new Set(runtime ? runtime.split(" ") : []);
+    let joined = runtime;
+    if (form) {
+      if (form[0]) form[0].split(" ").forEach((t) => t && toks.add(t));
+      if (form[1]) form[1].split(" ").forEach((t) => t && toks.add(t));
+      joined = (form[0] + " " + runtime).trim();
+    }
+    [...toks].forEach((t) => {
+      const hd = hamzaDrop(t);
+      if (hd && hd !== t) toks.add(hd);
+    });
+    return { tokens: [...toks], joined };
+  }
+  let vPool = new Map();
+  let pPool = new Map();
+  let bPool = new Map();
+  let searchRepaint = null;
+  function buildPools() {
+    const F = window.SEARCH_FORMS || {};
+    vPool = new Map(
+      VIDEOS.map((v) => [
+        v.id,
+        poolOf((F.videos || {})[v.id], v.title + " " + v.titleEn),
+      ]),
+    );
+    pPool = new Map(
+      PLAYLISTS.map((p) => [
+        p.id,
+        poolOf(
+          (F.series || {})[p.id],
+          p.title +
+            " " +
+            p.titleEn +
+            (p.id === IMAD_PL ? " العقيدة " + S.ar.imad + " " + S.en.imad : ""),
+        ),
+      ]),
+    );
+    bPool = new Map(
+      BOOKS.map((b) => [
+        b.id,
+        poolOf(
+          (F.books || {})[b.id],
+          (b.ar || "") +
+            " " +
+            (b.en || "") +
+            " " +
+            (b.author_ar || "") +
+            " " +
+            (b.author_en || ""),
+        ),
+      ]),
+    );
+  }
+  buildPools();
+  // Token-AND match: every query token (or its hamza-drop variant) must
+  // appear inside some title token. Returns 2 for a whole-phrase hit, 1
+  // for a token hit, 0 for no hit.
+  function searchScore(qTokens, phrase, pool) {
+    if (!qTokens.length) return 1;
+    if (!pool) return 0;
+    if (phrase && pool.joined.includes(phrase)) return 2;
+    const ok = qTokens.every((qt) => {
+      const hd = hamzaDrop(qt);
+      return pool.tokens.some(
+        (tok) => tok.includes(qt) || (hd !== qt && tok.includes(hd)),
+      );
+    });
+    return ok ? 1 : 0;
+  }
+  const qTokensOf = (qq) => (qq ? qq.split(" ").filter(Boolean) : []);
+  const matchVideo = (v, qq, qTokens) =>
+    searchScore(qTokens, qq, vPool.get(v.id)) > 0;
+  const matchPlaylist = (p, qq, qTokens) =>
+    searchScore(qTokens, qq, pPool.get(p.id)) > 0;
+  const matchBook = (b, qq, qTokens) =>
+    searchScore(qTokens, qq, bPool.get(b.id)) > 0;
+  let formsPromise = null;
+  function loadForms() {
+    if (formsPromise) return formsPromise;
+    const v =
+      typeof SEARCH_FORMS_V !== "undefined" && SEARCH_FORMS_V
+        ? SEARCH_FORMS_V
+        : typeof CATALOG_VERSION !== "undefined"
+          ? CATALOG_VERSION
+          : "";
+    const paths = [
+      "Preview/assets/search-forms.js?v=" + v,
+      "assets/search-forms.js?v=" + v,
+    ];
+    formsPromise = new Promise((resolve) => {
+      const tryNext = (i) => {
+        if (i >= paths.length) return resolve(false);
+        const el = document.createElement("script");
+        el.src = paths[i];
+        el.onload = () => {
+          buildPools();
+          if (searchRepaint) searchRepaint();
+          resolve(true);
+        };
+        el.onerror = () => {
+          el.remove();
+          tryNext(i + 1);
+        };
+        document.head.appendChild(el);
+      };
+      tryNext(0);
+    });
+    return formsPromise;
+  }
   // A playlist's lessons are the items present in this catalogue; counts and times come from these.
   // Lesson numbers are the series order: the channel numbers its lessons
   // ("14 - 2 - …", "١٤-٢ - …", "Lesson 13 - …", "Chapter 131 …"), while the
@@ -1846,7 +1969,10 @@
     (!v.duration || progOf(v.id) < v.duration - 10);
   const hasText = (v) =>
     (v.subtitles || []).some(
-      (s) => s && (s.lang === "ar" || s.lang === "en") && (s.src || s.readSrc),
+      (s) =>
+        s &&
+        (s.lang === "ar" || s.lang === "en") &&
+        (s.src || s.readSrc || HOSTED),
     );
   function seriesPct(p) {
     let n = 0;
@@ -2613,6 +2739,7 @@
       "</div></section></div>";
     $("#heroSearch").addEventListener("submit", (e) => {
       e.preventDefault();
+      loadForms();
       const q = e.target.q.value.trim();
       go("#/library?scope=all" + (q ? "&q=" + encodeURIComponent(q) : ""));
     });
@@ -3053,12 +3180,14 @@
       '<div id="libRes"></div></div></div>';
     const input = $("#libSearch input");
     const paint = (quiet) => {
-      const qq = norm(input.value);
+      const qq = canon(input.value);
+      const qTokens = qTokensOf(qq);
+      if (qq) loadForms();
       const res = $("#libRes");
       if (isSeries) {
         let list = PLAYLISTS.filter(
           (p) =>
-            (!qq || pNorm.get(p.id).includes(qq)) &&
+            (!qq || matchPlaylist(p, qq, qTokens)) &&
             (!pillar || pillarOf(p.id) === pillar),
         );
         const col = new Intl.Collator(st.lang === "en" ? "en" : "ar", {
@@ -3080,7 +3209,7 @@
           list = list.slice().sort((a, b) => last(b).localeCompare(last(a)));
         }
         const hits = qq
-          ? VIDEOS.filter((v) => vNorm.get(v.id).includes(qq)).length
+          ? VIDEOS.filter((v) => matchVideo(v, qq, qTokens)).length
           : 0;
         const lessonsHref =
           "#/library?scope=all&q=" + encodeURIComponent(input.value.trim());
@@ -3144,7 +3273,7 @@
         }
       } else {
         const list = sortVideos(
-          libVideos(scope).filter((v) => !qq || vNorm.get(v.id).includes(qq)),
+          libVideos(scope).filter((v) => !qq || matchVideo(v, qq, qTokens)),
           sort,
         );
         if (!$(".grid", res))
@@ -3167,6 +3296,7 @@
         } else mountList(grid, list, (v) => lessonCard(v), 1500, quiet);
       }
     };
+    searchRepaint = () => paint(true);
     paint();
     paintBanner();
     let timer;
@@ -3192,6 +3322,7 @@
     // Feldman #7 + #10: typing repaints the list at once with no entrance
     // stagger; only the URL sync still waits 200ms.
     input.addEventListener("input", () => {
+      loadForms();
       paint(true);
       clearTimeout(timer);
       timer = setTimeout(sync, 200);
@@ -3277,8 +3408,10 @@
       });
     };
     const paint = (quiet) => {
-      const qq = inSeries ? norm(input.value) : "";
-      const hit = items.filter((v) => !qq || vNorm.get(v.id).includes(qq));
+      const qq = inSeries ? canon(input.value) : "";
+      const qTokens = qTokensOf(qq);
+      if (qq) loadForms();
+      const hit = items.filter((v) => !qq || matchVideo(v, qq, qTokens));
       const list = sort === "order" ? hit : sortVideos(hit, sort);
       const grid = $("#plGrid");
       if (list.length) mountList(grid, list, (v) => lessonCard(v, p.id), 1500, quiet);
@@ -3295,10 +3428,12 @@
           "</div>";
       }
     };
+    searchRepaint = () => paint(true);
     scopeLine();
     paint();
     // Feldman #7 + #10: typing repaints at once, no 200ms wait, no entrance stagger.
     input.addEventListener("input", () => {
+      loadForms();
       if (!inSeries) return;
       paint(true);
     });
@@ -3824,6 +3959,12 @@
   }
   // On a playback error, ask the server whether the file exists before blaming the format.
   async function probeError(v, p) {
+    if (!v.media) {
+      showError(
+        `<p${L()}><b>${esc(t("err_format"))}</b></p><div class="acts"${L()}><a class="btn small" href="${p ? "#/playlist/" + encodeURIComponent(p.id) : "#/library"}">${esc(t(p ? "back_series" : "back_lib"))}</a></div>`,
+      );
+      return;
+    }
     let code = 0;
     try {
       code = (await fetch(v.media, { method: "HEAD", cache: "no-store" }))
@@ -4072,7 +4213,7 @@
           capDone = true;
           stopCapTimer();
           const catalogHasSubs = (cur.v.subtitles || []).some(
-            (s) => s && (s.src || s.readSrc),
+            (s) => s && (s.src || s.readSrc || HOSTED),
           );
           // fix6: the catalog says this lesson HAS captions, the embed
           // turns them on by default (cc_load_policy=1), and playback
@@ -4151,7 +4292,7 @@
     if (mode === "yt") {
       video.pause();
       Rec.stop();
-      const id = ytIdOf(cur.v.media);
+      const id = ytIdOf(cur.v.media) || cur.v.id;
       if (!id) {
         showNotice(`<p>${esc(t("pb_yt_no"))}</p>`);
         return;
@@ -4505,29 +4646,29 @@
     // #/books?lang=en&cat=fiqh. An unknown cat falls back to all subjects.
     const inLang = (b) =>
       !lang || (lang === "en" ? !!b.en : b.lang === "ar" || b.lang === "ar-en");
-    const list = BOOKS.filter((b) => inLang(b) && (!cat || b.cat === cat)).sort(
-      (a, b) =>
-        // Sort by the title actually shown on the card, so a translated book
-        // sits with the other books in its own language, not beside its twin.
-        bcol.compare(bookShown(a) || "", bookShown(b) || ""),
-    );
-    const href = (l, c) => {
+    // Book search (camel_tools forms, same matcher as the library): the
+    // query composes with the language and subject filters, and every
+    // chip link carries it, so #/books?lang=en&cat=fiqh&q=... deep links
+    // keep all three. Subject counts stay under the language filter.
+    const href = (l, c, qq) => {
       const p = new URLSearchParams();
       if (l) p.set("lang", l);
       if (c) p.set("cat", c);
+      if (qq) p.set("q", qq);
       const qs = p.toString();
       return "#/books" + (qs ? "?" + qs : "");
     };
     const chip = (k, label) =>
-      `<a class="chipf${k === lang ? " on" : ""}" href="${href(k, cat)}"${k === lang ? ' aria-current="true"' : ""}>${label}</a>`;
+      `<a class="chipf${k === lang ? " on" : ""}" data-bk-lang="${k}" href="${href(k, cat, q.get("q") || "")}"${k === lang ? ' aria-current="true"' : ""}>${label}</a>`;
     // Subject counts are computed under the current language filter, so a
     // chip never promises books the language tab would hide.
     const catCount = (id) => BOOKS.filter((b) => inLang(b) && b.cat === id).length;
     const catChip = (id, label, n) =>
-      `<a class="chipf${id === cat ? " on" : ""}" href="${href(lang, id)}"${id === cat ? ' aria-current="true"' : ""}><span${L()}>${esc(label)}</span><span class="bk-n">${nf(n)}</span></a>`;
+      `<a class="chipf${id === cat ? " on" : ""}" data-bk-cat="${id}" href="${href(lang, id, q.get("q") || "")}"${id === cat ? ' aria-current="true"' : ""}><span${L()}>${esc(label)}</span><span class="bk-n">${nf(n)}</span></a>`;
     $("#v-books").innerHTML =
       '<div class="wrap" style="padding:40px 24px 50px">' +
       `<header class="page-h">${kh()}<h1${L()}>${esc(t("bk_title"))}</h1><p${L()}>${esc(t("bk_lede"))}</p></header>` +
+      `<div class="lib-bar"><form class="search" role="search" id="bkSearch">${icon("i-search")}<input type="search" name="q" dir="auto" value="${esc(q.get("q") || "")}" placeholder="${esc(t("search_ph"))}" aria-label="${esc(t("search_ph"))}"></form></div>` +
       `<div class="chips bk-chips" role="group" aria-label="${esc(t("bk_nav"))}">` +
       chip("", `<span${L()}>${esc(t("bk_all"))}</span>`) +
       chip("ar", '<span lang="ar">العربية</span>') +
@@ -4535,11 +4676,68 @@
       `</div><div class="chips bk-chips bk-cats" role="group" aria-label="${esc(t("bk_cat_all"))}">` +
       catChip("", t("bk_cat_all"), BOOKS.filter(inLang).length) +
       BOOK_CATS.map((c) => catChip(c.id, bookCatLabel(c), catCount(c.id))).join("") +
-      `</div><p class="muted cnt"${L()}>${esc(count("book", list.length))}${catObj ? " · " + esc(bookCatLabel(catObj)) : ""}</p>` +
-      (list.length
-        ? '<div class="grid" id="bkGrid"></div></div>'
-        : emptyBox(esc(t("bk_none")), btnA("#/books", t("bk_show_all"), true), "books") + "</div>");
-    if (list.length) mountList($("#bkGrid"), list, bookCard);
+      `</div><p class="muted cnt" id="bkCnt"${L()}></p>` +
+      '<div id="bkResults"></div></div>';
+    const input = $("#bkSearch input");
+    const paint = (quiet) => {
+      const qq = canon(input.value);
+      const qTokens = qTokensOf(qq);
+      if (qq) loadForms();
+      const list = BOOKS.filter(
+        (b) => inLang(b) && (!cat || b.cat === cat) && (!qq || matchBook(b, qq, qTokens)),
+      ).sort((a, b) =>
+        // Sort by the title actually shown on the card, so a translated book
+        // sits with the other books in its own language, not beside its twin.
+        bcol.compare(bookShown(a) || "", bookShown(b) || ""),
+      );
+      $("#bkCnt").textContent =
+        count("book", list.length) + (catObj ? " · " + bookCatLabel(catObj) : "");
+      const box = $("#bkResults");
+      const oldGrid = $("#bkGrid", box);
+      if (oldGrid && oldGrid._stop) oldGrid._stop();
+      if (!list.length) {
+        box.innerHTML = emptyBox(
+          esc(t("bk_none")),
+          btnA("#/books", t("bk_show_all"), true),
+          "books",
+        );
+      } else {
+        box.innerHTML = '<div class="grid" id="bkGrid"></div>';
+        mountList($("#bkGrid", box), list, bookCard, 1500, quiet);
+      }
+    };
+    searchRepaint = () => paint(true);
+    paint();
+    let timer;
+    const sync = () => {
+      const qq = input.value.trim();
+      const p = new URLSearchParams();
+      if (lang) p.set("lang", lang);
+      if (cat) p.set("cat", cat);
+      if (qq) p.set("q", qq);
+      const qs = p.toString();
+      history.replaceState(null, "", "#/books" + (qs ? "?" + qs : ""));
+      route.q = p;
+      // Keep every chip link carrying the live query.
+      $$("[data-bk-lang]").forEach((a) => {
+        a.href = href(a.dataset.bkLang, cat, qq);
+      });
+      $$("[data-bk-cat]").forEach((a) => {
+        a.href = href(lang, a.dataset.bkCat, qq);
+      });
+    };
+    input.addEventListener("input", () => {
+      loadForms();
+      paint(true);
+      clearTimeout(timer);
+      timer = setTimeout(sync, 200);
+    });
+    $("#bkSearch").addEventListener("submit", (e) => {
+      e.preventDefault();
+      clearTimeout(timer);
+      paint();
+      sync();
+    });
   }
   function renderBook(id) {
     const b = bookById.get(id);
@@ -5287,7 +5485,23 @@
       const el = document.querySelector(s);
       if (el) el.inert = true;
     });
-    const anims = [];
+    // P0: the entrance already started at first paint as CSS under the
+    // parse-time .ready class (same sequence and timings). Adopt those
+    // animations instead of restarting them: anims carries the CSS
+    // animations so enter() can still finish them and the sheen and the
+    // guest-button focus still wait for the entrance to complete. The
+    // WAAPI set below stays only as the fallback for a document where
+    // the parse-time guard did not run.
+    const adopted = sp.classList.contains("ready");
+    const anims = adopted
+      ? sp
+          .getAnimations({ subtree: true })
+          .filter((a) =>
+            ["spDraw", "spFade", "spRise14", "spRise8", "spArt", "spScrim"].includes(
+              a.animationName,
+            ),
+          )
+      : [];
     const A = (sel, kf, delay, duration, easing) => {
       $$(sel, sp).forEach((el) =>
         anims.push(
@@ -5302,7 +5516,7 @@
     };
     const draw = [{ strokeDashoffset: 100 }, { strokeDashoffset: 0 }];
     const fade = [{ opacity: 0 }, { opacity: 1 }];
-    if (!calm()) {
+    if (!calm() && !adopted) {
       // Birds start first, independent of the entrance sequence.
       birds.forEach((el) => el.classList.add("go"));
       A(
@@ -5349,6 +5563,12 @@
       A(".sp-lbl", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-fade-late", fade, 2850, 350, "cubic-bezier(0,0,.2,1)");
       A(".sp-fill", fade, 3150, 250, "cubic-bezier(0,0,.2,1)");
+      Promise.all(anims.map((a) => a.finished))
+        .then(() => $(".sp-gold", sp).classList.add("sheen"))
+        .catch(() => {});
+    }
+    if (adopted && !calm()) {
+      birds.forEach((el) => el.classList.add("go"));
       Promise.all(anims.map((a) => a.finished))
         .then(() => $(".sp-gold", sp).classList.add("sheen"))
         .catch(() => {});
@@ -5468,6 +5688,18 @@
     );
     $("#lgForgot").addEventListener("click", forgotPass);
     $("#lgResend").addEventListener("click", resendConfirm);
+    // P0: replay taps queued before boot (guest, sign-up, language, Escape),
+    // in order, now that every handler above is wired.
+    window.__spAdopted = true;
+    (window.__spQueue || []).splice(0).forEach((a) => {
+      if (a === "guest") enter(true);
+      else if (a === "escape") enter(false);
+      else if (a === "signup") openLgForm("signup");
+      else if (a.indexOf("lang:") === 0) {
+        setLang(a.slice(5));
+        syncSplashLang();
+      }
+    });
     // Password-reset landing (see the checkRecoveryHash call at the top
     // of splash()). Only a #access_token=...&type=recovery hash triggers
     // this; normal boot and guest/sign-in flows never reach it.
@@ -6214,4 +6446,16 @@
     booted = true;
     splash();
   })();
+}
+(function () {
+  var tries = 0;
+  var started = false;
+  var start = function () {
+    if (started) return;
+    if (typeof DATA !== "undefined") { started = true; __archiveApp(); return; }
+    if (++tries <= 300) setTimeout(start, 100);
+  };
+  document.addEventListener("archive-catalog", start);
+  if (typeof DATA !== "undefined" || document.readyState !== "loading") start();
+  else document.addEventListener("DOMContentLoaded", start, { once: true });
 })();
