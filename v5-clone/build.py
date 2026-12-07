@@ -204,12 +204,17 @@ def minify_js(code, name):
             "terser not found (needed for P2 minification). Install it "
             "(npm install terser@5.51.4) or set TERSER_PATH, or build with --no-minify."
         )
+    # X4: preserve the network-guard marker comment through
+    # minification. The guard allows the minified YouTube playback
+    # assignment only when the marker follows it, exactly like the
+    # source form; stripping it forced an unmarked exemption that
+    # broke the guard's own test. Every other comment still goes.
     driver = (
         "const fs=require('fs');const {minify}=require(process.argv[1]);"
         "(async()=>{const code=fs.readFileSync(0,'utf8');"
         "const out=await minify(code,{compress:true,"
         "mangle:{toplevel:false,reserved:process.argv.slice(2)},"
-        "format:{comments:false}});"
+        "format:{comments:/network-guard: youtube-playback/}});"
         "if(out.error){console.error(out.error);process.exit(1);}"
         "process.stdout.write(out.code);})();"
     )
@@ -1077,6 +1082,44 @@ def check_catalog_overrides(ov, base):
         assert not dup, f"series {pid}: itemsAdd restates items already in the series: {dup[:5]}"
 
 
+def validate_qa_snapshot(path):
+    """E5-1 build assertion for assets/qa-snapshot.json.
+
+    The Q&A views are not built yet, so main() calls this only
+    when the snapshot file is present in the assembled Preview/;
+    once the committed snapshot lands, every build validates it.
+    The byte limit is strict: under 1,048,576 bytes.
+    """
+    raw = pathlib.Path(path).read_bytes()
+    assert len(raw) < 1048576, (
+        f"qa-snapshot.json is {len(raw)} bytes, at or over the "
+        "1048576 byte budget"
+    )
+    text = raw.decode("utf-8")
+    for private in ("asker_contact", "asker_name", "ip_hash", "answer_ar_raw"):
+        assert private not in text, f"qa-snapshot.json carries {private}"
+    snap = json.loads(text)
+    assert set(snap) == {
+        "generated_at", "intake_open", "wait_days",
+        "categories", "items", "total_published",
+    }, "qa-snapshot.json top-level keys drifted from the contract"
+    slugs = [c["slug"] for c in snap["categories"]]
+    assert len(slugs) == 15 and len(set(slugs)) == 15, (
+        "qa-snapshot.json must carry the 15 categories with unique slugs"
+    )
+    for item in snap["items"]:
+        assert re.fullmatch(r"QA-[A-Z0-9]{5}", item["public_code"]), (
+            f"qa-snapshot.json bad public_code {item['public_code']!r}"
+        )
+    assert re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", snap["generated_at"]
+    ), "qa-snapshot.json generated_at is not ISO 8601 UTC"
+    return (
+        f"qa-snapshot.json {len(raw)} bytes, {len(snap['items'])} items, "
+        f"generated_at {snap['generated_at']}"
+    )
+
+
 def main():
     rec_text = (V5P / "audit" / "catalog-reconciled.js").read_text(encoding="utf-8")
     base, literal = data_literal(rec_text)
@@ -1321,6 +1364,12 @@ def main():
         )
     )
     print("launchers byte-identical to v4; server identical except the reciter status check")
+
+    # E5-1: validate the Q&A snapshot whenever one is present in
+    # the assembled Preview/ (absent until the Q&A views land).
+    qa_snap_path = PV / "assets" / "qa-snapshot.json"
+    if qa_snap_path.exists():
+        print(validate_qa_snapshot(qa_snap_path))
 
     cfg_path = PV / "assets" / "supabase-config.json"
     if not cfg_path.exists():

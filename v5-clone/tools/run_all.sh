@@ -4,6 +4,10 @@ set -u
 V4=$(cd "$(dirname "$0")/.." && pwd)
 TR=$V4/testroot
 cd "$V4" || exit 1
+# X4 gate: the network-guard unit tests run first and a red guard
+# suite fails the run before BUILD can count as green.
+python3 -m unittest guard/test_network_guard.py > "$TR/guard-tests.out" 2>&1 || { echo "GUARD TESTS FAILED"; tail "$TR/guard-tests.out"; exit 1; }
+echo "GUARD: $(grep -E '^Ran [0-9]+ test' "$TR/guard-tests.out") OK"
 python3 build.py > "$TR/build.out" 2>&1 || { echo "BUILD FAILED"; tail "$TR/build.out"; exit 1; }
 # Sync testroot via hardlinks into a fresh dir, then swap: never delete the
 # good copy before the new one exists (Nov 21 2026 quota wipe). The previous

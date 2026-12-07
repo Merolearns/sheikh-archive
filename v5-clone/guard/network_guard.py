@@ -44,13 +44,16 @@ PLAYBACK = re.compile(
 PLAYBACK_CONCAT = re.compile(
     r"""frameEl\.src\s*=\s*"https://www\.youtube-nocookie\.com/embed/"\s*\+\s*[A-Za-z_$][\w$]*\s*\+\s*ytQuery;\s*// network-guard: youtube-playback"""
 )
-# Minified form of the same assignment (P2 build minification renames locals
-# and strips the marker comment): an element .src assigned the exact embed
-# prefix concatenated with two identifiers, allowed only when the exact
-# fixed query construction literal is present in the same script chunk.
-# Any other embed URL form still fails.
+# Minified form of the same assignment (P2 build minification renames
+# locals; build.py preserves the marker comment through terser, X4):
+# an element .src assigned the exact embed prefix concatenated with
+# two identifiers, allowed only when the marker follows the statement
+# (terser may turn the separating semicolon into a comma) and the
+# exact fixed query construction literal is present in the same
+# script chunk. The unmarked form fails, exactly like the source
+# form. Any other embed URL form still fails.
 PLAYBACK_CONCAT_MIN = re.compile(
-    r"""\.src\s*=\s*"https://www\.youtube-nocookie\.com/embed/"\s*\+\s*[A-Za-z_$][\w$]*\s*\+\s*[A-Za-z_$][\w$]*"""
+    r"""\.src\s*=\s*"https://www\.youtube-nocookie\.com/embed/"\s*\+\s*[A-Za-z_$][\w$]*\s*\+\s*[A-Za-z_$][\w$]*\s*[,;]\s*// network-guard: youtube-playback"""
 )
 PLAYBACK_QUERY_MIN = re.compile(
     r'"\?rel=0&autoplay=1&enablejsapi=1&cc_load_policy=1&cc_lang_pref="'

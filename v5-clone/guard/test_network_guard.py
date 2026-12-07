@@ -3,10 +3,12 @@ import sys
 import unittest
 from pathlib import Path
 
-from network_guard import YOUTUBE_EMBED, YOUTUBE_WATCH, scan_text
-
-
 HERE = Path(__file__).resolve().parent
+# Allow `python3 -m unittest guard/test_network_guard.py` from the
+# v5-clone root (tools/run_all.sh) as well as from inside guard/.
+sys.path.insert(0, str(HERE))
+
+from network_guard import YOUTUBE_EMBED, YOUTUBE_WATCH, scan_text
 
 
 class NetworkGuardTests(unittest.TestCase):
@@ -134,6 +136,26 @@ class NetworkGuardTests(unittest.TestCase):
         )
         self.assertTrue(
             scan_text(statement.replace('id +', '"https://evil.example/x" +'), ".js")
+        )
+
+    def test_minified_playback_concat_form_is_allowed_only_when_marked(self):
+        # X4: build.py preserves the marker through terser (which may
+        # turn the separating semicolon into a comma). The marked
+        # minified form passes; the same statement without the marker
+        # fails even though the fixed query literal is present.
+        marked = (
+            'const e="?rel=0&autoplay=1&enablejsapi=1&cc_load_policy=1'
+            '&cc_lang_pref="+("ar"===a.lang?"ar":"en");'
+            'o.src="https://www.youtube-nocookie.com/embed/"+n+e,'
+            '// network-guard: youtube-playback\n'
+            'o.style.display="block";'
+        )
+        self.assertEqual(scan_text(marked, ".js"), [])
+        self.assertTrue(
+            scan_text(marked.replace(",// network-guard: youtube-playback", ";"), ".js")
+        )
+        self.assertTrue(
+            scan_text(marked.replace("youtube-nocookie", "youtube"), ".js")
         )
 
     def test_youtube_iframe_api_url_is_allowed_only_as_script_assignment(self):
