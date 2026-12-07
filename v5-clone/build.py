@@ -64,8 +64,8 @@ RECITERS = (
     ),
     (
         "recitation-hassansaleh.mp3",
-        "4cf86c8156528b5d5bc5bf7c17edbe4e5cf5fb696174c87ba31c855335ce59b0",
-        19.82,
+        "893968fafd1cb817db87278f94961d547a0da994e7c94a6bc6b0bc0c8cb59505",
+        23.47,
         0.6,
     ),
 )

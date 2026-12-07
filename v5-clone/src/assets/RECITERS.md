@@ -6,7 +6,11 @@ El-Minshawi, Abdul Basit Abdus-Samad, Mahmoud Khalil Al-Husary,
 Mustafa Ismail, Hassan Saleh. All five are murattal recitations of
 the complete ayah, verified by transcription (faster-whisper,
 Arabic): each file contains the full ayah and nothing else. The
-first four were verified on 2026-12-01; Hassan Saleh on 2026-12-02.
+first four were verified on 2026-12-01. The Hassan Saleh file
+shipped 2026-12-02 was cut from the wrong word start and omitted
+the first four words; it was re-cut and re-verified on 2026-12-06
+(review defect C1-1). A fluent-listener check of the long
+melisma on one word in that recording is still owed.
 
 The first four retrieved 2026-12-01; Hassan Saleh retrieved
 2026-12-02. Loudness matched with two-pass ffmpeg loudnorm
@@ -58,14 +62,21 @@ below are the shipped files.
 - Reciter: Hassan Saleh (murattal)
 - Source: https://cdn.mp3quran.net/audio/hassan-saleh/r1/020.mp3
   (full surah 20, mp3quran.net reciter 286, murattal moshaf 299)
-- Derivation: ayah 114 segment cut at 970.80 s to 990.62 s of the
-  surah file. Boundaries from the mp3quran ayat_timing for read 299
-  (ayah 114 at 966.88 s to 990.02 s) refined with whisper word
-  alignment (ayah 114 words at 970.54 s to 990.52 s) and a waveform
-  energy profile (pause midpoints 970.80 s and 990.62 s), then
-  loudness-matched and re-encoded as above. Retrieved 2026-12-02.
-- Shipped: 318327 bytes, 19.82 s, 128 kbps
-- SHA-256: 4cf86c8156528b5d5bc5bf7c17edbe4e5cf5fb696174c87ba31c855335ce59b0
+- Derivation: ayah 114 segment cut at 967.15 s to 990.62 s of the
+  surah file (re-cut 2026-12-06). The 2026-12-02 cut started at
+  970.80 s, the start of the fifth word, and dropped the opening
+  four words. The new start sits in the pause before the ayah
+  (waveform energy minimum at 967.20-967.25 s, speech onset
+  967.30 s); the end is unchanged. Verified by transcription
+  (faster-whisper small, Arabic, word timestamps): first word is
+  the ayah opening, no word of ayah 113 at the head, no word of
+  ayah 115 at the tail. One word carries an 8.2 s melisma
+  (9.36-17.52 s in the shipped file); the energy profile shows
+  continuous vocalization through that span. Loudness-matched
+  (two-pass loudnorm, measured input -11.04 LUFS) and re-encoded.
+  Retrieved 2026-12-02.
+- Shipped: 376841 bytes, 23.47 s, 128 kbps
+- SHA-256: 893968fafd1cb817db87278f94961d547a0da994e7c94a6bc6b0bc0c8cb59505
 
 ## Licensing note
 

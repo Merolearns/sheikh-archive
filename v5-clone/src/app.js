@@ -5151,6 +5151,13 @@ function __archiveApp() {
       if (consumed) advance();
       else consumed = true;
     }
+    function holdForReturn() {
+      // Google sign-in leaves this document and returns as a new
+      // open, which would select and store a second step for one
+      // entry. Rewind the stored index so the returning document
+      // selects this same reciter (review defect A3-1).
+      store(K.reciter, sel);
+    }
     a.addEventListener("play", ui);
     a.addEventListener("pause", ui);
     a.addEventListener("ended", ui);
@@ -5185,7 +5192,7 @@ function __archiveApp() {
         ui();
         paintBanner();
       });
-    return { play, stop, ui, enterPlay, onSignIn };
+    return { play, stop, ui, enterPlay, onSignIn, holdForReturn };
   })();
 
   /* ---------- Chrome: language, theme, calm motion ---------- */
@@ -6264,6 +6271,7 @@ function __archiveApp() {
       });
       lgShow("lg_google_wait");
       $("#lgGoogle").disabled = true;
+      Rec.holdForReturn();
       location.assign(
         String(cfg.url).replace(/\/$/, "") +
           "/auth/v1/authorize?provider=google&prompt=select_account&redirect_to=" +
