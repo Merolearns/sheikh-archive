@@ -2368,5 +2368,33 @@
   "status": "saved",
   "origin": "recompressed-20261204 ghostscript-ebook from 8af3c8850cf17e9826157dc2fa4dea85833c224ec613e880dfbc78ef4455981a",
   "bytes": 4594911
+ },
+ {
+  "name": "____________1_______727_.pdf",
+  "sha256": "99c3dcb6bdff8e5f88ae0bc30c7c09829b42625f22f615483bf28aecb846ed2e",
+  "status": "saved",
+  "origin": "browser-download-20261206T112741.515609835Z-1-____________1_______727_.pdf",
+  "bytes": 9833539
+ },
+ {
+  "name": "Sifat_al-Safwa_Part_One_English__1097_.pdf",
+  "sha256": "8b64ca89c57317eeda79f6b4a666b96ed368428e2a88d59bf1f633950d272f86",
+  "status": "saved",
+  "origin": "browser-download-20261206T113121.216285158Z-2-Sifat_al-Safwa_Part_One_English__1097_.pdf",
+  "bytes": 5509633
+ },
+ {
+  "name": "____________2_______909_.pdf",
+  "sha256": "e7ceb99d7bf1386e2603714c4cbc4e33f4635b3d3f7aa8128fd63bd231751599",
+  "status": "saved",
+  "origin": "browser-download-20261206T114411.395851693Z-4-____________2_______909_.pdf",
+  "bytes": 11912648
+ },
+ {
+  "name": "____________2_______2256_.pdf",
+  "sha256": "17362393b9c64e85891c4ee088ec996c48c6987c3f09a51361821f6ba5bb0c42",
+  "status": "saved",
+  "origin": "browser-download-20261206T113434.823105899Z-3-____________2_______2256_.pdf",
+  "bytes": 18562049
  }
 ]

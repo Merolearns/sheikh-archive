@@ -2,8 +2,8 @@
  "generated": "2026-11-29T21:34:03.933403+00:00",
  "source": "52 book-candidate files in v5/books-from-sheikh (46 PDF + 2 DOCX + 4 Anta Tasalu PDFs); titles from each file's own first page; pages verified (pypdf / app.xml / LibreOffice render)",
  "counts": {
-  "files_total": 310,
-  "listed": 200,
+  "files_total": 314,
+  "listed": 204,
   "review_groups": 29,
   "review_files": 107,
   "cover_assets": 2
@@ -3906,6 +3906,82 @@
    "companion": "book-95",
    "scan": false,
    "notes": "Arabic edition; latest of two versions (17 pp, sent Nov 17, 2026); bilingual edition is book-95. Credit follows the 17 pp title page (the Sheikh alone); the superseded 16 pp also named Dr. Salah al-Sawi — co-credit question queued for the Sheikh. Listed Dec 4, 2026 under latest-wins (review-02)."
+  },
+  {
+   "id": "book-201",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الأول (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 727,
+   "format": "pdf",
+   "files": [
+    "____________1_______727_.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-202",
+   "scan": false,
+   "notes": "Sifat al-Safwa Part One, Arabic edition, 727 pp. Received Dec 6, 2026 fetch; title-page credit: الراجي عفو ربه مصطفى كامل. One of 15 (5 titles x 3 versions); remaining versions pending-fetch at publish time."
+  },
+  {
+   "id": "book-202",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الأول (تحقيق وشرح)",
+   "title_en": "Sifat al-Safwa by Imam Ibn al-Jawzi Part One (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 1097,
+   "format": "pdf",
+   "files": [
+    "Sifat_al-Safwa_Part_One_English__1097_.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-201",
+   "scan": false,
+   "notes": "Sifat al-Safwa Part One, English edition, 1097 pp. Received Dec 6, 2026 fetch; title-page credit: الراجي عفو ربه مصطفى كامل. One of 15 (5 titles x 3 versions); remaining versions pending-fetch at publish time."
+  },
+  {
+   "id": "book-203",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الثاني (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 909,
+   "format": "pdf",
+   "files": [
+    "____________2_______909_.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-204",
+   "scan": false,
+   "notes": "Sifat al-Safwa Part Two, Arabic edition, 909 pp. Received Dec 6, 2026 fetch; title-page credit: الراجي عفو ربه مصطفى كامل. One of 15 (5 titles x 3 versions); remaining versions pending-fetch at publish time."
+  },
+  {
+   "id": "book-204",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الثاني (تحقيق وشرح)",
+   "title_en": "Sifat al-Safwa by Imam Ibn al-Jawzi Part Two (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 2256,
+   "format": "pdf",
+   "files": [
+    "____________2_______2256_.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover_file": null,
+   "companion": "book-203",
+   "scan": false,
+   "notes": "Sifat al-Safwa Part Two, combined Arabic/English edition, 2256 pp. Received Dec 6, 2026 fetch; title-page credit: الراجي عفو ربه مصطفى كامل. One of 15 (5 titles x 3 versions); remaining versions pending-fetch at publish time."
   }
  ],
  "review": [

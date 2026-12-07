@@ -1244,7 +1244,7 @@ const G = "http://archive.test";
   await pg.goto(G + "/?splash=0#/books");
   await pg.waitForTimeout(1500);
   // The grid paints the first 100 cards; the rest load behind "Show more"
-  // (chunked renderer). 195 works now, so click through before counting.
+  // (chunked renderer). 199 works now, so click through before counting.
   await pg.evaluate(() => {
     let btn;
     while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
@@ -1265,13 +1265,13 @@ const G = "http://archive.test";
     side: null,
   }));
   check(
-    "books: 195 works listed, no title+pages twice",
-    bl.cards === 195 && new Set(bl.titles).size === bl.titles.length,
+    "books: 199 works listed, no title+pages twice",
+    bl.cards === 199 && new Set(bl.titles).size === bl.titles.length,
     `cards=${bl.cards} unique=${new Set(bl.titles).size}`,
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
   await pg.waitForTimeout(800);
-  // Same chunked first paint as above: 133 English cards now, so click
+  // Same chunked first paint as above: 135 English cards now, so click
   // through before counting.
   await pg.evaluate(() => {
     let btn;
@@ -1284,7 +1284,7 @@ const G = "http://archive.test";
   );
   // English tab: 55 English books + 78 bilingual (ar-en) editions.
   // (Nov 29, 2026: +38 English and +26 bilingual from the daily fetch.)
-  check("books: language filter English", en === 133, "cards=" + en);
+  check("books: language filter English", en === 135, "cards=" + en);
 
   // Subjects (Dec 4, 2026 taxonomy): chip counts sum to the works total,
   // each subject filters to exactly its books, deep links combine with
@@ -1306,14 +1306,14 @@ const G = "http://archive.test";
   });
   check(
     "books subjects: 13 chips (all + 12), counts sum to works total",
-    cats.chipCount === 13 && cats.chipSum === cats.total && cats.total === 195,
+    cats.chipCount === 13 && cats.chipSum === cats.total && cats.total === 199,
     `chips=${cats.chipCount} sum=${cats.chipSum} total=${cats.total}`,
   );
   check(
     "books subjects: category counts match the audit exactly",
     cats.data.worship === 33 && cats.data.quran === 24 && cats.data.seerah === 21 &&
       cats.data.fiqh === 20 && cats.data.dawa === 19 && cats.data.hadith === 18 &&
-      cats.data.prophets === 17 && cats.data.tazkiya === 16 && cats.data.aqidah === 15 &&
+      cats.data.prophets === 21 && cats.data.tazkiya === 16 && cats.data.aqidah === 15 &&
       cats.data.death === 6 && cats.data.family === 5 && cats.data.qa === 1,
     JSON.stringify(cats.data),
   );
@@ -1427,6 +1427,8 @@ const G = "http://archive.test";
     return {
       b05: by("b05")?.pages, b18: by("b18")?.pages, b64: by("b64")?.pages,
       b199: by("b199")?.pages, b200: by("b200")?.pages,
+      b201: by("b201")?.pages, b202: by("b202")?.pages, b203: by("b203")?.pages, b204: by("b204")?.pages,
+      b201cat: by("b201")?.cat, b204lang: by("b204")?.lang,
       b09title: by("b09")?.ar, b01ms: by("b01")?.src_ms?.pages,
       b64file: by("b64")?.parts?.[0]?.file || "",
     };
@@ -1434,6 +1436,8 @@ const G = "http://archive.test";
   check(
     "books: replaced books carry latest page counts (Manners 131, Shaaban 155, Taraweeh 270, Kahf 138, Betrayal 17)",
     pages.b05 === 131 && pages.b18 === 155 && pages.b64 === 270 && pages.b199 === 138 && pages.b200 === 17 &&
+      pages.b201 === 727 && pages.b202 === 1097 && pages.b203 === 909 && pages.b204 === 2256 &&
+      pages.b201cat === "prophets" && pages.b204lang === "ar-en" &&
       pages.b09title === "خطب الإيمان والتوحيد والقدر" && pages.b01ms === 819 && pages.b64file.endsWith("-2.pdf"),
     JSON.stringify(pages),
   );
@@ -1732,7 +1736,7 @@ const G = "http://archive.test";
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
   await pg.waitForTimeout(1000);
-  // Same chunked first paint: 133 English cards now, click through first.
+  // Same chunked first paint: 135 English cards now, click through first.
   await pg.evaluate(() => {
     let btn;
     while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
@@ -1744,7 +1748,7 @@ const G = "http://archive.test";
   );
   check(
     "EN books: English tab lists the bilingual books",
-    enBkTab === 133,
+    enBkTab === 135,
     "cards=" + enBkTab,
   );
   await pg.context().close();

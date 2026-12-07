@@ -116,7 +116,7 @@ const G = "http://archive.test";
   );
   await pg.context().close();
 
-  // 3. Admin: link appears, page renders, 195 books, book-06 at 43 pages (latest edition),
+  // 3. Admin: link appears, page renders, 199 books, book-06 at 43 pages (latest edition),
   // book-38 held with no author shown
   pg = await page(browser, ADMIN);
   await pg.goto(G + "/?splash=0#/admin");
@@ -139,8 +139,8 @@ const G = "http://archive.test";
     };
   });
   check(
-    "admin: link present, page renders, 195 books listed",
-    a1.link && a1.adminOn && a1.books === 195,
+    "admin: link present, page renders, 199 books listed",
+    a1.link && a1.adminOn && a1.books === 199,
     `link=${a1.link} books=${a1.books}`,
   );
   // The page-count cell, not the whole row: the row also shows the committed

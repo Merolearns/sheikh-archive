@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04",
- "source": "audit classification.tsv (195 works); Arabic subcategory/tag labels translated from the audit English labels in build_categories.py",
+ "generated": "2026-12-06",
+ "source": "audit classification.tsv (195 works) + Dec 6, 2026 Sifat al-Safwa additions book-201..204 (prophets/companions); Arabic subcategory/tag labels translated from the audit English labels in build_categories.py",
  "rule": "one primary category per work (audit taxonomy, 12 primaries); subcategory + tags carry form/secondary subjects; all language editions and parts of a work share the primary",
  "categories": [
   {
@@ -163,7 +163,7 @@
    "en": "Prophets, Companions & History",
    "ar": "الأنبياء والصحابة",
    "definition_en": "Prophets stories (including Moses), Companions sermons, those given glad tidings of Paradise, and the ethics of victory in the Companions generation.",
-   "works": 17,
+   "works": 21,
    "subcategories": [
     {
      "id": "companions",
@@ -2635,6 +2635,50 @@
    ],
    "confidence": "high",
    "work": "b200"
+  },
+  "book-201": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b201"
+  },
+  "book-202": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b202"
+  },
+  "book-203": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b203"
+  },
+  "book-204": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b204"
   }
  },
  "held": {

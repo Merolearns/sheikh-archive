@@ -1,10 +1,10 @@
 /* Books data — generated mechanically from books-audit/books-inventory.json.
    Do not hand-edit: regenerate with books-audit/build-books-data.py. */
 window.BOOKS = {
- "generated": "2026-12-05T08:42:08.361860+00:00",
+ "generated": "2026-12-07T04:11:02.543132+00:00",
  "counts": {
-  "files_total": 310,
-  "listed": 200,
+  "files_total": 314,
+  "listed": 204,
   "review_groups": 29,
   "review_files": 107,
   "cover_assets": 2
@@ -5197,6 +5197,114 @@ window.BOOKS = {
     "betrayal",
     "prevention",
     "treatment"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-201",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الأول (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 727,
+   "format": "pdf",
+   "files": [
+    "books/files/____________1_______727_.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-202",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-202",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الأول (تحقيق وشرح)",
+   "title_en": "Sifat al-Safwa by Imam Ibn al-Jawzi Part One (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 1097,
+   "format": "pdf",
+   "files": [
+    "books/files/Sifat_al-Safwa_Part_One_English__1097_.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-201",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-203",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الثاني (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 909,
+   "format": "pdf",
+   "files": [
+    "books/files/____________2_______909_.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-204",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-204",
+   "title_ar": "صفة الصفوة للإمام ابن الجوزي الجزء الثاني (تحقيق وشرح)",
+   "title_en": "Sifat al-Safwa by Imam Ibn al-Jawzi Part Two (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 2256,
+   "format": "pdf",
+   "files": [
+    "books/files/____________2_______2256_.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-203",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
    ],
    "confidence": "high"
   }
