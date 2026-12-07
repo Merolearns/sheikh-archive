@@ -491,7 +491,7 @@ function __archiveApp() {
       sh_series_t: "فهرس سلاسله في هذه المكتبة",
       sh_bio_t: "سيرته",
       sh_bio:
-        "الشيخ الدكتور مصطفى سليمان كامل، حاصل على إجازة في حفظ القرآن الكريم وتجويده برواية حفص عن عاصم، ورواية قالون عن نافع، وإجازة في الحديث رواية ودراية. تخرج في كلية الشريعة والقانون بقسم القانون من جامعة الأزهر الشريف عام ١٩٩٢م، وقد أتم حفظ كتاب الله وهو في الحادية عشرة من عمره. حصل على درجة الماجستير في الفقه المقارن في الزواج برؤية مقاصدية عام ٢٠١٣م، ثم نال درجة الدكتوراه في الفقه المقارن بأطروحة عنوانها «الفرقة بين الزوجين في الشريعة الإسلامية وقانون الأسرة الأمريكي في ولاية كاليفورنيا». خطب ودرّس في المساجد قبل تخرجه، وعمل محاميًا في مصر من عام ١٩٩٢م إلى عام ١٩٩٤م، ثم إمامًا وخطيبًا بوزارة الأوقاف المصرية من عام ١٩٩٤م إلى عام ١٩٩٩م، ثم أُحيل إلى عمل إداري هناك، وعمل بتدريس اللغة العربية والعلوم الشرعية. جاء إلى الولايات المتحدة الأمريكية عام ٢٠٠٣م، وعمل بمسجد الأنصار في كاليفورنيا، وهو إلى يومنا هذا إمام المركز الإسلامي.",
+        "الشيخ الدكتور مصطفى سليمان كامل، حاصل على إجازة في حفظ القرآن الكريم وتجويده برواية حفص عن عاصم، ورواية قالون عن نافع، وإجازة في الحديث رواية ودراية. تخرج في كلية الشريعة والقانون بقسم القانون من جامعة الأزهر الشريف عام ١٩٩٢م، وقد أتم حفظ كتاب الله وهو في الحادية عشرة من عمره. حصل على درجة الماجستير في الفقه المقارن في الزواج برؤية مقاصدية عام ٢٠١٣م، ثم نال درجة الدكتوراه في الفقه المقارن بأطروحة عنوانها «الفرقة بين الزوجين في الشريعة الإسلامية وقانون الأسرة الأمريكي في ولاية كاليفورنيا». خطب ودرّس في المساجد قبل تخرجه، وعمل محاميًا في مصر من عام ١٩٩٢م إلى عام ١٩٩٤م، ثم إمامًا وخطيبًا بوزارة الأوقاف المصرية من عام ١٩٩٤م إلى عام ١٩٩٩م، وعمل بتدريس اللغة العربية والعلوم الشرعية. جاء إلى الولايات المتحدة الأمريكية عام ٢٠٠٣م، وعمل بمسجد الأنصار في كاليفورنيا، وهو إلى يومنا هذا إمام المركز الإسلامي.",
       lg_guest: "دخول كضيف",
       lg_guest_main: "المتابعة كضيف",
       lg_signup_link: "إنشاء حساب",
@@ -968,7 +968,7 @@ function __archiveApp() {
       sh_series_t: "Index of his series in this library",
       sh_bio_t: "His life and work",
       sh_bio:
-        "Sheikh Dr. Moustafa Suleiman Kamel holds ijazas in Quran memorization and tajweed according to the riwaya of Hafs an Asim and Qalun an Nafi, as well as an ijaza in hadith narration and understanding. He graduated from Al-Azhar University in 1992 with a degree in Sharia and Law, having completed his memorization of the Quran at the age of eleven. In 2013, he earned a Master's degree in comparative fiqh on marriage from a maqasid perspective, followed by a PhD in comparative fiqh with a dissertation entitled \"Dissolution of Marriage between Spouses in Islamic Sharia and American Family Law in California\". Before his graduation he preached and taught in mosques. He worked as a lawyer in Egypt from 1992 to 1994, then served as an Imam and Khatib for the Egyptian Ministry of Awqaf from 1994 to 1999, before being moved to administrative work there, and he taught Arabic language and the Islamic sciences. He came to the United States in 2003 and worked at Masjid Al-Ansar in California, where he remains to this day the Imam of the Islamic Center.",
+        "Sheikh Dr. Moustafa Suleiman Kamel holds ijazas in Quran memorization and tajweed according to the riwaya of Hafs an Asim and Qalun an Nafi, as well as an ijaza in hadith narration and understanding. He graduated from Al-Azhar University in 1992 with a degree in Sharia and Law, having completed his memorization of the Quran at the age of eleven. In 2013, he earned a Master's degree in comparative fiqh on marriage from a maqasid perspective, followed by a PhD in comparative fiqh with a dissertation entitled \"Dissolution of Marriage between Spouses in Islamic Sharia and American Family Law in California\". Before his graduation he preached and taught in mosques. He worked as a lawyer in Egypt from 1992 to 1994, then served as an Imam and Khatib for the Egyptian Ministry of Awqaf from 1994 to 1999, and he taught Arabic language and the Islamic sciences. He came to the United States in 2003 and worked at Masjid Al-Ansar in California, where he remains to this day the Imam of the Islamic Center.",
       lg_guest: "Enter as Guest",
       lg_guest_main: "Continue as a guest",
       lg_signup_link: "Create account",
@@ -1218,6 +1218,36 @@ function __archiveApp() {
     rm_add: "أضف تذكيرًا",
     rm_del: "احذف",
     rm_empty: "لا توجد تذكيرات بعد.",
+    sy_title: "مزامنة التقدم",
+    sy_loading: "جارٍ تحميل تقدمك...",
+    sy_unsaved: "تعذّر حفظ التقدم على هذا الجهاز. حرّر مساحة، ثم أعد التحميل.",
+    sy_local_only: "يُحفظ التقدم على هذا الجهاز فقط في هذا المتصفح. تحتاج المزامنة إلى متصفح أحدث.",
+    sy_expired: "سجّل الدخول مجددًا لمزامنة التقدم. تقدمك على هذا الجهاز محفوظ.",
+    sy_checking: "جارٍ التحقق من حسابك. ستستأنف المزامنة بعد لحظة.",
+    sy_import_waiting: "تقدم من هذا الجهاز جاهز للاستيراد إلى حسابك.",
+    sy_invalid: "تعذّرت مزامنة بعض التقدم. راجعه في حسابك.",
+    sy_future: "حُفظ بعض التقدم بنسخة أحدث من الموقع. حدّث الموقع لمزامنته.",
+    sy_paused: "المزامنة متوقفة الآن. تقدمك على هذا الجهاز محفوظ.",
+    sy_syncing: "جارٍ مزامنة التقدم.",
+    sy_synced: "تمت مزامنة التقدم.",
+    sy_guest_saved: "يُحفظ تقدمك على هذا الجهاز. سجّل الدخول لمزامنته بين أجهزتك.",
+    sy_privacy: "تقدمك خاص بحسابك: لا يقرأه عبر الموقع إلا أجهزة حسابك، ولا توجد في الموقع أي صفحة تعرض تقدمك للإدارة. يبقى وصول مشغّل الموقع إلى قاعدة البيانات مميزًا بحكم المنصة.",
+    sy_import_offer: "وجدنا تقدمًا محفوظًا على هذا الجهاز قبل تسجيل دخولك. هل تريد إضافته إلى حسابك؟",
+    sy_evidence_offer: "وجدنا تقدمًا محفوظًا على هذا الجهاز من نسخة أقدم من الموقع. هل تريد إضافته إلى حسابك؟",
+    sy_import_btn: "إضافة إلى حسابي",
+    sy_not_now: "ليس الآن",
+    sy_review_title: "تقدم يحتاج إلى مراجعة:",
+    sy_review_group: "مجموعة تغييرات مرتبطة",
+    sy_review_hint: "لن تُرسل هذه العناصر مجددًا من تلقاء نفسها. غيّر العنصر بنفسك لينشأ إجراء جديد، أو انتظر مراجعة المشغّل للمجموعات المرتبطة.",
+    sy_reason_generic: "لم يقبل الخادم هذا التغيير",
+    sy_reason_value: "قيمة غير صالحة",
+    sy_reason_version: "إصدار غير صالح",
+    sy_reason_group: "مجموعة تغييرات غير مكتملة",
+    sy_reason_group_review: "تحتاج إلى مراجعة المشغّل",
+    sy_reason_position: "موضع تشغيل غير صالح",
+    sy_reason_quiz: "نتيجة اختبار غير صالحة",
+    sy_reason_watch: "وقت مشاهدة غير صالح",
+    sy_reason_future: "حُفظ بنسخة أحدث من الموقع",
   });
   Object.assign(S.en, {
     ac_title: "My account",
@@ -1258,6 +1288,36 @@ function __archiveApp() {
     rm_add: "Add reminder",
     rm_del: "Delete",
     rm_empty: "No reminders yet.",
+    sy_title: "Progress sync",
+    sy_loading: "Loading your progress...",
+    sy_unsaved: "Progress could not be saved on this device. Free up space, then reload.",
+    sy_local_only: "Progress is saved on this device only in this browser. Sync needs a newer browser.",
+    sy_expired: "Sign in again to sync progress. Your progress on this device is saved.",
+    sy_checking: "Checking your account. Sync will resume in a moment.",
+    sy_import_waiting: "Progress from this device is ready to import to your account.",
+    sy_invalid: "Some progress could not sync. Review it in your account.",
+    sy_future: "Some progress was saved by a newer version of the site. Update to sync it.",
+    sy_paused: "Sync is paused right now. Your progress on this device is saved.",
+    sy_syncing: "Syncing progress.",
+    sy_synced: "Progress synced.",
+    sy_guest_saved: "Your progress is saved on this device. Sign in to sync it across your devices.",
+    sy_privacy: "Your progress is private to your account: only your own devices can read it through the site, and no admin view of progress exists in the site. The site operator database access stays privileged by the platform.",
+    sy_import_offer: "We found progress saved on this device from before you signed in. Add it to your account?",
+    sy_evidence_offer: "We found progress saved on this device by an older version of the site. Add it to your account?",
+    sy_import_btn: "Add to my account",
+    sy_not_now: "Not now",
+    sy_review_title: "Progress that needs review:",
+    sy_review_group: "A linked set of changes",
+    sy_review_hint: "These items are never resent on their own. Change the item yourself to make a new action, or wait for operator review of linked sets.",
+    sy_reason_generic: "the server did not accept this change",
+    sy_reason_value: "an invalid value",
+    sy_reason_version: "an invalid version",
+    sy_reason_group: "an incomplete set of linked changes",
+    sy_reason_group_review: "needs operator review",
+    sy_reason_position: "an invalid playback position",
+    sy_reason_quiz: "an invalid quiz result",
+    sy_reason_watch: "invalid watch time",
+    sy_reason_future: "saved by a newer version of the site",
   });
 
   /* ---------- Storage: one wrapper, every key versioned. v1/v2 keys kept so the owner's data carries over. ---------- */
@@ -1286,6 +1346,7 @@ function __archiveApp() {
     terms: "archive-v5-terms",
     termsNo: "archive-v5-terms-declined",
   };
+  var SY = null; // progress sync engine instance, wired after st init
   // Terms and Privacy version shown at sign-up and on the legal pages.
   // Bump this string (and the legal_updated wording) whenever the
   // approved legal text changes: account holders are asked again.
@@ -1300,6 +1361,10 @@ function __archiveApp() {
     }
   }
   function store(k, v) {
+    if (SY && SY.isSync() && SY.isSyncKey(k)) {
+      SY.safetyNet(k, v);
+      return;
+    }
     try {
       localStorage.setItem(k, JSON.stringify(v));
     } catch (_) {}
@@ -1318,24 +1383,5786 @@ function __archiveApp() {
       return d;
     }
   }
+  const SYNC_MODE = !!(
+    navigator.locks && typeof navigator.locks.request === "function"
+  );
   const st = {
     lang: load(K.lang, "ar") === "en" ? "en" : "ar",
     theme: THEMES.includes(load(K.theme, "")) ? load(K.theme, "") : "emerald",
-    fav: load(K.fav, {}),
-    prog: load(K.prog, {}),
-    done: load(K.done, {}),
-    recent: load(K.recent, []),
-    path: load(K.path, {}),
+    fav: SYNC_MODE ? {} : load(K.fav, {}),
+    prog: SYNC_MODE ? {} : load(K.prog, {}),
+    done: SYNC_MODE ? {} : load(K.done, {}),
+    recent: SYNC_MODE ? [] : load(K.recent, []),
+    path: SYNC_MODE ? {} : load(K.path, {}),
     calm: !!load(K.calm, false),
     sort: load(K.sort, {}),
-    days: load(K.days, {}),
+    days: SYNC_MODE ? {} : load(K.days, {}),
   };
+
+/* ---------- Progress sync v8 (design-v8.md, client-implementation-plan.md) ----------
+   One module, hand-rolled REST, no SDK. Ships gate-closed: the client
+   probes progress_now and queues actions locally until the operator
+   opens the rollout gate. Guest mode makes no progress network calls.
+   Browsers without Web Locks run local-only, exactly as before. */
+var SyncV8 = (function () {
+  "use strict";
+
+  var LOCK_NAME = "archive-progress-sync-v3";
+  var BUILD_ID = "8.0.0";
+  var KINDS = ["fav", "prog", "done", "recent", "path", "days", "quiz", "watch"];
+  var MAX_VER = 9007199254740991;
+  var K8 = {
+    device: "archive-v8-device",
+    owner: "archive-v8-owner",
+    session: "archive-v8-session",
+    journal: "archive-v8-journal",
+    importJournal: "archive-v8-import-journal",
+    index: "archive-v8-index",
+    guest: "archive-v8-acct-guest",
+    quarantine: "archive-v8-acct-quarantine",
+    evidence: "archive-v8-evidence",
+    legacySnapshot: "archive-v8-legacy-snapshot",
+    acct: function (uid) {
+      return "archive-v8-acct-" + uid;
+    },
+    tab: "archive-v8-tab",
+  };
+
+  function isObj(x) {
+    return !!x && typeof x === "object" && !Array.isArray(x);
+  }
+  function isInt(x) {
+    return typeof x === "number" && isFinite(x) && Math.floor(x) === x;
+  }
+  // SQL char_length counts Unicode code points; JS .length counts
+  // UTF-16 units and overcounts astral characters. Bounds that
+  // mirror SQL char_length checks use code-point counts.
+  function charLen(s) {
+    return Array.from(String(s)).length;
+  }
+  var utf8Encoder = null;
+  function utf8Len(s) {
+    try {
+      if (!utf8Encoder) utf8Encoder = new TextEncoder();
+      return utf8Encoder.encode(String(s)).length;
+    } catch (_) {
+      return String(s).length * 3;
+    }
+  }
+  // Exact PostgreSQL pg_column_size(jsonb) for the value the wire
+  // will carry, mirroring the SQL size bound byte for byte so the
+  // client accepts exactly what SQL accepts. Layout (calibrated
+  // against the rig database): 4-byte varlena header + 4-byte
+  // container header + 4-byte JEntries (2 per object key, 1 per
+  // array element) + key bytes in jsonb key order (length, then
+  // bytes) + value data in the same order. Strings store raw
+  // UTF-8 bytes; booleans and null store nothing; numerics store
+  // the full numeric datum (4-byte varlena + 2-byte short or
+  // 6-byte long header + 2 bytes per base-10000 digit); numeric
+  // and container values are padded to 4-byte alignment relative
+  // to their container start.
+  function pgNumericSize(n) {
+    var s = String(n);
+    var exp = 0;
+    var eAt = s.indexOf("e");
+    if (eAt < 0) eAt = s.indexOf("E");
+    var mantissa = s;
+    if (eAt >= 0) {
+      mantissa = s.slice(0, eAt);
+      exp = parseInt(s.slice(eAt + 1), 10) || 0;
+    }
+    var dot = mantissa.indexOf(".");
+    var intPart = dot < 0 ? mantissa : mantissa.slice(0, dot);
+    var fracPart = dot < 0 ? "" : mantissa.slice(dot + 1);
+    intPart = intPart.replace(/^[+-]/, "");
+    var dscale = Math.max(0, fracPart.length - exp);
+    var digs = (intPart + fracPart).replace(/^0+/, "");
+    if (!digs) return 6; // numeric zero: varlena + short header
+    var exp10 = exp - fracPart.length;
+    var trimmed = digs.replace(/0+$/, "");
+    exp10 += digs.length - trimmed.length;
+    digs = trimmed;
+    var shift = ((exp10 % 4) + 4) % 4;
+    if (shift) {
+      for (var z = 0; z < shift; z++) digs += "0";
+      exp10 -= shift;
+    }
+    var ndigits = Math.ceil(digs.length / 4);
+    var weight = ndigits - 1 + exp10 / 4;
+    var shortForm = dscale <= 63 && weight >= -64 && weight <= 63;
+    return 4 + (shortForm ? 2 : 6) + 2 * ndigits;
+  }
+  function pgJsonbValueArea(x, offset, depth) {
+    // Returns {bytes, end} for one value stored at container
+    // offset `offset`, including alignment padding.
+    if (depth > 512) return null;
+    if (x === null || typeof x === "boolean") return { bytes: 0, end: offset };
+    if (typeof x === "number") {
+      if (!isFinite(x)) return null;
+      var pad = (4 - (offset % 4)) % 4;
+      var sz = pad + pgNumericSize(x);
+      return { bytes: sz, end: offset + sz };
+    }
+    if (typeof x === "string") {
+      var sl = utf8Len(x);
+      return { bytes: sl, end: offset + sl };
+    }
+    var csz = pgJsonbContainerSize(x, depth + 1);
+    if (csz == null) return null;
+    var cpad = (4 - (offset % 4)) % 4;
+    return { bytes: cpad + csz, end: offset + cpad + csz };
+  }
+  function pgJsonbContainerSize(x, depth) {
+    if (depth > 512) return null;
+    if (Array.isArray(x)) {
+      var total = 4 + 4 * x.length;
+      var off = total;
+      for (var i = 0; i < x.length; i++) {
+        var a = pgJsonbValueArea(x[i], off, depth);
+        if (!a) return null;
+        total += a.bytes;
+        off = a.end;
+      }
+      return total;
+    }
+    if (isObj(x)) {
+      var keys = Object.keys(x).filter(function (k) {
+        return x[k] !== undefined;
+      });
+      keys.sort(function (ka, kb) {
+        var la = utf8Len(ka);
+        var lb = utf8Len(kb);
+        if (la !== lb) return la - lb;
+        // jsonb orders equal-length keys by raw bytes, which is
+        // code-point order; UTF-16 unit order differs for astral
+        // keys, so compare code points.
+        var pa = Array.from(ka);
+        var pb = Array.from(kb);
+        for (var ci = 0; ci < Math.min(pa.length, pb.length); ci++) {
+          var da = pa[ci].codePointAt(0) - pb[ci].codePointAt(0);
+          if (da) return da;
+        }
+        return pa.length - pb.length;
+      });
+      var sum = 4 + 8 * keys.length;
+      var j;
+      for (j = 0; j < keys.length; j++) sum += utf8Len(keys[j]);
+      var ooff = sum;
+      for (j = 0; j < keys.length; j++) {
+        var av = pgJsonbValueArea(x[keys[j]], ooff, depth);
+        if (!av) return null;
+        sum += av.bytes;
+        ooff = av.end;
+      }
+      return sum;
+    }
+    return null;
+  }
+  function pgJsonbSize(x) {
+    if (!isObj(x) && !Array.isArray(x)) {
+      var a = pgJsonbValueArea(x, 4, 0);
+      if (!a) return Infinity;
+      return 4 + 4 + 4 + a.bytes;
+    }
+    var c = pgJsonbContainerSize(x, 0);
+    if (c == null) return Infinity;
+    return 4 + c;
+  }
+  function clone(x) {
+    return x == null ? x : JSON.parse(JSON.stringify(x));
+  }
+  function stableStringify(x) {
+    if (x === null || typeof x !== "object") return JSON.stringify(x);
+    if (Array.isArray(x))
+      return "[" + x.map(stableStringify).join(",") + "]";
+    var keys = Object.keys(x).sort();
+    var parts = [];
+    for (var i = 0; i < keys.length; i++) {
+      if (x[keys[i]] === undefined) continue;
+      parts.push(JSON.stringify(keys[i]) + ":" + stableStringify(x[keys[i]]));
+    }
+    return "{" + parts.join(",") + "}";
+  }
+  function deepEqual(a, b) {
+    return stableStringify(a) === stableStringify(b);
+  }
+  function hashText(s) {
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
+    return ("00000000" + h.toString(16)).slice(-8);
+  }
+  function uuid() {
+    try {
+      if (crypto && typeof crypto.randomUUID === "function")
+        return crypto.randomUUID();
+    } catch (_) {}
+    var b = new Uint8Array(16);
+    crypto.getRandomValues(b);
+    b[6] = (b[6] & 15) | 64;
+    b[8] = (b[8] & 63) | 128;
+    var hex = "";
+    for (var i = 0; i < 16; i++)
+      hex += ("0" + b[i].toString(16)).slice(-2);
+    return (
+      hex.slice(0, 8) + "-" + hex.slice(8, 12) + "-" + hex.slice(12, 16) +
+      "-" + hex.slice(16, 20) + "-" + hex.slice(20)
+    );
+  }
+  function jwtSub(token) {
+    try {
+      var parts = String(token || "").split(".");
+      if (parts.length < 2) return null;
+      var b64 = parts[1].replace(/-/g, "+").replace(/_/g, "/");
+      while (b64.length % 4) b64 += "=";
+      var payload = JSON.parse(atob(b64));
+      return payload && typeof payload.sub === "string" ? payload.sub : null;
+    } catch (_) {
+      return null;
+    }
+  }
+  function itemKey(kind, itemId) {
+    return kind + ":" + itemId;
+  }
+  function newItem() {
+    return {
+      state: "clean",
+      next_ver: 1,
+      srv: null,
+      pending: null,
+      inflight: null,
+      next: null,
+      held_remote: null,
+      seq: 0,
+      import_snapshot: null,
+    };
+  }
+  function newBucket(uid, deviceId) {
+    var guest = uid === "guest";
+    return {
+      v: 1,
+      uid: uid,
+      bucket: { fav: {}, prog: {}, done: {}, recent: [], path: {}, days: {}, quiz: {} },
+      meta: {
+        seq: 0,
+        counters_restored: guest,
+        counters_origin: guest ? deviceId || null : null,
+        items: {},
+        cursor: null,
+        last_full: null,
+        inflight_batch: null,
+        imported_snapshots: [],
+        import_declined: null,
+        incarnation: 1,
+        consumed_snapshots: [],
+        watch_import_uuids: [],
+        group_intents: {},
+        import_queued: null,
+        quarantined_probed_cycle: -1,
+        settlement_cycle: 0,
+        contact_budget: null,
+      },
+      watch: {
+        device_id: deviceId || "",
+        hw: 0,
+        confirmed: 0,
+        sent: null,
+        others: {},
+        unresolved_old: null,
+      },
+      invalid: [],
+      clean: true,
+      saved_at: 0,
+    };
+  }
+  function canonicalRow(row) {
+    if (!isObj(row)) return null;
+    return {
+      value: clone(row.value),
+      deleted: !!row.deleted,
+      item_version: row.item_version,
+      origin_device: row.origin_device || "",
+      fence_epoch:
+        row.fence_epoch === undefined ? null : row.fence_epoch,
+      updated_at: row.updated_at || null,
+    };
+  }
+  // Client-side mirror of the SQL payload validation (design-v8 section
+  // 2.4). Returns "ok", "future" (payload v above 3), or a reason code.
+  function validatePayload(kind, itemId, value, deleted, originDevice) {
+    if (KINDS.indexOf(kind) < 0) return "invalid_kind";
+    if (typeof itemId !== "string" || charLen(itemId) < 1 || charLen(itemId) > 128)
+      return "invalid_item_id";
+    if (!isObj(value)) return "invalid_value_size";
+    // SQL bounds pg_column_size(v_value) <= 1024 (progress-sync-v8
+    // apply validation); mirror it with the binary-size estimate
+    // so no locally accepted payload can settle invalid on size.
+    if (pgJsonbSize(value) > 1024) return "invalid_value_size";
+    // SQL bounds char_length(origin) to 1..64 before any payload
+    // combo check; mirror the same bound and order.
+    if (originDevice !== undefined &&
+        (typeof originDevice !== "string" || charLen(originDevice) < 1 || charLen(originDevice) > 64))
+      return "invalid_origin";
+    if (typeof deleted !== "boolean") return "invalid_deleted_type";
+    var v = value.v;
+    if (typeof v === "number" && v > 3) return "future";
+    if (v !== 2 && v !== 3) return "invalid_payload_version";
+    if (kind === "fav" || kind === "path" || kind === "days" || kind === "done") {
+      if (typeof value.on !== "boolean") return "invalid_on";
+      if (deleted !== (value.on === false)) return "invalid_deleted_combo";
+    }
+    if (kind === "done" && value.epoch !== undefined) {
+      if (!isInt(value.epoch) || value.epoch < 0 || value.epoch > 2147483647)
+        return "invalid_done_epoch";
+    }
+    if (kind === "prog") {
+      if (typeof value.sec !== "number" || !isFinite(value.sec) || value.sec < 0 || value.sec > 360000)
+        return "invalid_prog_sec";
+      if (value.epoch !== undefined && (!isInt(value.epoch) || value.epoch < 0 || value.epoch > 2147483647))
+        return "invalid_prog_epoch";
+      if (value.replay !== undefined && typeof value.replay !== "boolean")
+        return "invalid_replay_type";
+      if (value.cutoff !== undefined && typeof value.cutoff !== "boolean")
+        return "invalid_deleted_combo";
+      if (deleted) {
+        if (value.cutoff !== true || value.sec !== 0) return "invalid_deleted_combo";
+      } else if (value.cutoff === true) return "invalid_deleted_combo";
+    }
+    if (kind === "recent") {
+      if (deleted) return "invalid_deleted_combo";
+      if (!isInt(value.seq) || value.seq < 0 || value.seq > MAX_VER)
+        return "invalid_recent_seq";
+    }
+    if (kind === "quiz") {
+      if (deleted) return "invalid_deleted_combo";
+      if (!isInt(value.score) || value.score < 0 || value.score > 1000)
+        return "invalid_quiz_score";
+      if (!isInt(value.total) || value.total < 0 || value.total > 1000 || value.total < value.score)
+        return "invalid_quiz_total";
+      if (typeof value.pass !== "boolean") return "invalid_quiz_pass";
+      if (typeof value.at !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value.at))
+        return "invalid_quiz_at";
+    }
+    if (kind === "watch") {
+      if (deleted) return "invalid_deleted_combo";
+      if (typeof value.sec !== "number" || !isFinite(value.sec) || value.sec < 0 || value.sec > 1000000000)
+        return "invalid_watch_sec";
+      if (originDevice !== undefined && itemId !== originDevice)
+        return "invalid_watch_item_origin";
+    }
+    return "ok";
+  }
+  function validatePulledRow(row, boundUid) {
+    if (!isObj(row)) return "invalid_row_shape";
+    if (row.user_id !== boundUid) return "uid_mismatch";
+    // Versions are JSON integers in [0, 2^53-1] under the SQL
+    // contract (progress_safe_ver). An oversized or non-safe
+    // integer here would poison next_ver past the outgoing bound
+    // and strand every later edit as locally invalid, so reject
+    // it as evidence instead of merging it.
+    if (!isInt(row.item_version) || row.item_version < 0 || row.item_version > MAX_VER)
+      return "invalid_item_version";
+    if (typeof row.origin_device !== "string" || charLen(row.origin_device) < 1 || charLen(row.origin_device) > 64)
+      return "invalid_origin";
+    // fence_epoch feeds epoch minting (fence+1); SQL derives it
+    // from done epochs bounded at 2147483647. An out-of-range
+    // fence would mint epochs the payload validator rejects.
+    if (row.fence_epoch !== undefined && row.fence_epoch !== null &&
+        (!isInt(row.fence_epoch) || row.fence_epoch < 0 || row.fence_epoch > 2147483647))
+      return "invalid_fence_epoch";
+    return validatePayload(row.kind, row.item_id, row.value, row.deleted, row.origin_device);
+  }
+  // Pure watch arithmetic for device-id regeneration (design-v8
+  // section 6). Returns the new watch state; never double counts.
+  function watchRegen(watch, newDeviceId) {
+    var w = clone(watch);
+    var oldId = w.device_id;
+    if (!oldId || oldId === newDeviceId) return w;
+    var others = clone(w.others || {});
+    var unresolved = null;
+    var hwNew;
+    if (w.sent) {
+      unresolved = {
+        old_device_id: oldId,
+        sent_sec: w.sent.sec,
+        sent_ver: w.sent.ver,
+        sent_mutation_id: w.sent.mutation_id,
+        hw_at_loss: w.hw,
+        confirmed_at_loss: w.confirmed,
+      };
+      hwNew = w.hw - w.sent.sec;
+      delete others[oldId];
+    } else if (w.hw > w.confirmed) {
+      hwNew = w.hw - w.confirmed;
+      others[oldId] = Math.max(others[oldId] || 0, w.confirmed);
+    } else {
+      hwNew = 0;
+      others[oldId] = Math.max(others[oldId] || 0, w.confirmed);
+    }
+    return {
+      device_id: newDeviceId,
+      hw: hwNew,
+      confirmed: 0,
+      sent: null,
+      others: others,
+      unresolved_old: unresolved,
+    };
+  }
+  function watchDisplayTotal(watch, pendingDelta) {
+    var total = (watch.hw || 0) + (pendingDelta || 0);
+    var oldId = watch.unresolved_old ? watch.unresolved_old.old_device_id : null;
+    if (watch.unresolved_old) total += watch.unresolved_old.sent_sec;
+    var others = watch.others || {};
+    for (var id in others) {
+      if (id === oldId) continue;
+      total += others[id] || 0;
+    }
+    return total;
+  }
+
+  function create(ctx) {
+    var K = ctx.K;
+    var st = ctx.st;
+    var SYNC_KEYS = {};
+    SYNC_KEYS[K.fav] = "fav";
+    SYNC_KEYS[K.prog] = "prog";
+    SYNC_KEYS[K.done] = "done";
+    SYNC_KEYS[K.recent] = "recent";
+    SYNC_KEYS[K.path] = "path";
+    SYNC_KEYS[K.days] = "days";
+    SYNC_KEYS[K.quiz] = "quiz";
+    SYNC_KEYS[K.watch] = "watch";
+    var locksOk = !!(
+      typeof navigator !== "undefined" &&
+      navigator.locks &&
+      typeof navigator.locks.request === "function"
+    );
+    var mode = locksOk ? "sync" : "local";
+    var ready = false;
+    var binding = null; // {uid, generation}
+    var bucket = null; // in-memory authoritative bucket for the binding
+    var deviceId = "";
+    var tabId = "";
+    var writersStopped = false;
+    var writeFailed = false;
+    var writeDetail = "";
+    var reconcileNeeded = false;
+    var installPending = false;
+    // True between a boot-rebind binding switch and the
+    // completion of import recovery + materialization for the
+    // new target. While set, no writer (drain, dispatch, pull,
+    // probe, sequence, refresh) may touch the target bucket, so
+    // target progress cannot materialize ahead of recovery
+    // through a timer or visibility path racing the rebind.
+    var rebindPending = false;
+    var seqRunning = false;
+    var gateState = "unknown"; // unknown | open | closed
+    var gateDetail = "";
+    var lastPullOk = false;
+    var lastServerNow = null;
+    var lastProbeMono = 0;
+    var hiddenAtMono = 0;
+    var intents = [];
+    var drainScheduled = false;
+    var drainPromise = null;
+    var flushTimer = null;
+    var flushDueMono = 0;
+    var lastFlushMono = 0;
+    var flushInFlight = false;
+    var flushContinuation = false;
+    // Generation of the dispatch that armed the current
+    // continuation. A settlement callback that captured the
+    // continuation must only expedite while that same
+    // dispatch's continuation is still armed: if an
+    // intervening dispatch consumed it (the needPull
+    // backstop firing before the pull returns), the old
+    // callback would otherwise expedite new work from a
+    // different dispatch past its debounced cadence
+    // (Codex re-review).
+    var flushContinuationGen = 0;
+    var backoffAttempt = 0;
+    var backoffDueMono = 0;
+    var pullInFlight = false;
+    var refreshInFlight = false;
+    var watchPendingDelta = 0;
+    var watchPersistTimer = null;
+    var watchResendDue = false;
+    var settlementCycle = 0;
+    var importRunning = false;
+    var cfgPromise = null;
+    var baseline = null;
+    var debug = {
+      safetyNet: 0,
+      gateState: "unknown",
+      binding: null,
+      mode: mode,
+      rpcLog: [],
+      statusDetail: "",
+    };
+    try {
+      window.__SYNC_DEBUG__ = debug;
+    } catch (_) {}
+    var localFallback = false;
+    function isLocalMode() {
+      return mode !== "sync" || localFallback;
+    }
+
+    function t(k, vars) {
+      return ctx.t(k, vars);
+    }
+    function esc(s) {
+      return ctx.esc(s);
+    }
+    function nowMono() {
+      return typeof performance !== "undefined" ? performance.now() : Date.now();
+    }
+    // Cross-tab comparable monotonic epoch: timeOrigin is
+    // fixed at navigation, so a wall-clock jump while tabs
+    // are open does not move this clock.
+    function monoEpochNow() {
+      return typeof performance !== "undefined" && isFinite(performance.timeOrigin)
+        ? performance.timeOrigin + performance.now()
+        : Date.now();
+    }
+    function setDetail(d) {
+      gateDetail = d || "";
+      debug.statusDetail = gateDetail;
+    }
+
+    /* ---------- verified storage ---------- */
+    function rawGet(key) {
+      try {
+        return localStorage.getItem(key);
+      } catch (_) {
+        return null;
+      }
+    }
+    function writeRawVerified(key, str) {
+      for (var attempt = 0; attempt < 2; attempt++) {
+        try {
+          localStorage.setItem(key, str);
+          if (localStorage.getItem(key) === str) return true;
+        } catch (e) {
+          if (attempt === 0 && isQuotaError(e)) evictCleanBucket(key);
+        }
+      }
+      return false;
+    }
+    function isQuotaError(e) {
+      return !!e && (e.name === "QuotaExceededError" || e.code === 22 || e.code === 1014);
+    }
+    function writeVerified(key, obj) {
+      var str = stableStringify(obj);
+      if (writeRawVerified(key, str)) {
+        if (bucket && key === bucketKeyFor(binding ? binding.uid : "guest")) {
+          writeFailed = false;
+          writeDetail = "";
+        }
+        return true;
+      }
+      writeFailed = true;
+      writeDetail = "write_failed:" + key;
+      return false;
+    }
+    function removeVerified(key) {
+      for (var attempt = 0; attempt < 2; attempt++) {
+        try {
+          localStorage.removeItem(key);
+          if (localStorage.getItem(key) === null) return true;
+        } catch (_) {}
+      }
+      writeFailed = true;
+      writeDetail = "remove_failed:" + key;
+      return false;
+    }
+    function parseRaw(raw) {
+      if (raw == null) return { absent: true };
+      try {
+        return { value: JSON.parse(raw) };
+      } catch (_) {
+        return { corrupt: true, raw: raw };
+      }
+    }
+    function preserveEvidence(key, raw, reason) {
+      var cur = parseRaw(rawGet(K8.evidence));
+      var ev = cur.value && cur.value.v === 1 && Array.isArray(cur.value.entries)
+        ? cur.value
+        : { v: 1, entries: [], dropped: 0 };
+      ev.entries.push({ key: key, raw: String(raw), at: Date.now(), reason: reason || "corrupt" });
+      var total = stableStringify(ev).length;
+      while (ev.entries.length > 20 || total > 200000) {
+        ev.entries.shift();
+        ev.dropped = (ev.dropped || 0) + 1;
+        total = stableStringify(ev).length;
+        if (!ev.entries.length) break;
+      }
+      writeRawVerified(K8.evidence, stableStringify(ev));
+      return ev;
+    }
+    function loadVerified(key, shapeFn) {
+      var raw = rawGet(key);
+      if (raw == null) return { absent: true };
+      var parsed = parseRaw(raw);
+      if (parsed.corrupt) {
+        preserveEvidence(key, raw, "parse");
+        return { corrupt: true, raw: raw };
+      }
+      if (shapeFn && !shapeFn(parsed.value)) {
+        preserveEvidence(key, raw, "shape");
+        return { corrupt: true, raw: raw };
+      }
+      return { value: parsed.value };
+    }
+    function shapeOwner(o) {
+      return isObj(o) && o.v === 1 && typeof o.owner === "string" && isInt(o.generation) && o.generation >= 0;
+    }
+    function shapeSessionRec(o) {
+      return (
+        isObj(o) && o.v === 1 && typeof o.uid === "string" && isInt(o.generation) &&
+        isObj(o.session) && typeof o.session.access_token === "string"
+      );
+    }
+    function shapeBucket(o) {
+      return (
+        isObj(o) && o.v === 1 && typeof o.uid === "string" && isObj(o.bucket) &&
+        isObj(o.meta) && isObj(o.meta.items) && isObj(o.watch) && Array.isArray(o.invalid)
+      );
+    }
+    function shapeJournal(o) {
+      return (
+        isObj(o) && o.v === 1 && typeof o.phase === "string" && isObj(o.from) && isObj(o.to) &&
+        typeof o.from.owner === "string" && typeof o.to.owner === "string"
+      );
+    }
+    function shapeImportJournal(o) {
+      return (
+        isObj(o) && o.v === 1 && typeof o.snapshot_uuid === "string" &&
+        typeof o.target_uid === "string" && isObj(o.source) && isObj(o.merged)
+      );
+    }
+    function bucketKeyFor(uid) {
+      if (uid === "guest" || uid === "quarantine") return K8.guest;
+      return K8.acct(uid);
+    }
+    function readOwner() {
+      var r = loadVerified(K8.owner, shapeOwner);
+      return r.value || null;
+    }
+    function readSessionRec() {
+      var r = loadVerified(K8.session, shapeSessionRec);
+      return r.value || null;
+    }
+    function readMirror() {
+      var raw = rawGet(K.acct);
+      if (raw == null) return { absent: true, session: null };
+      var p = parseRaw(raw);
+      if (p.corrupt || !isObj(p.value)) return { corrupt: true, session: null };
+      if (p.value.mode !== "email" || !p.value.access_token)
+        return { absent: true, session: null };
+      return { session: p.value };
+    }
+    function readIndex() {
+      var r = loadVerified(K8.index, function (o) {
+        return isObj(o) && o.v === 1 && Array.isArray(o.accounts);
+      });
+      return r.value || { v: 1, accounts: [], last_used: {} };
+    }
+    function touchIndex(uid) {
+      if (!uid || uid === "guest" || uid === "quarantine") return true;
+      var idx = readIndex();
+      if (idx.accounts.indexOf(uid) < 0) idx.accounts.push(uid);
+      idx.last_used = idx.last_used || {};
+      idx.last_used[uid] = Date.now();
+      return writeVerified(K8.index, idx);
+    }
+    function bucketIsClean(b) {
+      if (!b || !b.clean) {
+        // fall through to item checks; clean flag alone is not proof
+      }
+      var items = (b && b.meta && b.meta.items) || {};
+      for (var k in items) {
+        var it = items[k];
+        if (it.state === "dirty" || it.state === "sent" || it.state === "invalid") return false;
+        if (it.pending || it.inflight || it.next) return false;
+      }
+      if (b.meta && b.meta.inflight_batch) return false;
+      if (b.watch && (b.watch.sent || b.watch.unresolved_old)) return false;
+      if (b.invalid && b.invalid.length) return false;
+      return true;
+    }
+    function evictCleanBucket(excludeKey) {
+      try {
+        var idx = readIndex();
+        var accounts = (idx.accounts || []).slice().sort(function (a, b2) {
+          return ((idx.last_used || {})[a] || 0) - ((idx.last_used || {})[b2] || 0);
+        });
+        for (var i = 0; i < accounts.length; i++) {
+          var uid = accounts[i];
+          if (binding && uid === binding.uid) continue;
+          var key = K8.acct(uid);
+          if (key === excludeKey) continue;
+          var r = loadVerified(key, shapeBucket);
+          if (!r.value) continue;
+          if (!bucketIsClean(r.value)) continue;
+          try {
+            localStorage.removeItem(key);
+          } catch (_) {}
+          idx.accounts = idx.accounts.filter(function (x) {
+            return x !== uid;
+          });
+          if (idx.last_used) delete idx.last_used[uid];
+          writeRawVerified(K8.index, stableStringify(idx));
+          return true;
+        }
+      } catch (_) {}
+      return false;
+    }
+    function ensureDevice() {
+      var r = loadVerified(K8.device, function (o) {
+        return isObj(o) && o.v === 1 && typeof o.device_id === "string" && o.device_id.length >= 8;
+      });
+      if (r.value) {
+        deviceId = r.value.device_id;
+        return deviceId;
+      }
+      deviceId = uuid();
+      writeVerified(K8.device, { v: 1, device_id: deviceId, created_at: Date.now() });
+      return deviceId;
+    }
+    function ensureTab() {
+      try {
+        var raw = sessionStorage.getItem(K8.tab);
+        var p = parseRaw(raw);
+        if (p.value && p.value.tab_id) {
+          tabId = p.value.tab_id;
+          return tabId;
+        }
+      } catch (_) {}
+      tabId = uuid();
+      try {
+        sessionStorage.setItem(K8.tab, JSON.stringify({ tab_id: tabId }));
+      } catch (_) {}
+      return tabId;
+    }
+
+    /* ---------- lock ---------- */
+    function withLock(fn, timeoutMs) {
+      if (isLocalMode()) return Promise.resolve(fn({ owner: null, stale: false }));
+      var opts = { mode: "exclusive" };
+      var ctrl = null;
+      var timer = null;
+      if (timeoutMs) {
+        ctrl = new AbortController();
+        opts.signal = ctrl.signal;
+        timer = setTimeout(function () {
+          try {
+            ctrl.abort();
+          } catch (_) {}
+        }, timeoutMs);
+      }
+      return navigator.locks
+        .request(LOCK_NAME, opts, function () {
+          if (timer) clearTimeout(timer);
+          var owner = readOwner();
+          var stale = !!(
+            binding &&
+            owner &&
+            (owner.owner !== binding.uid || owner.generation !== binding.generation)
+          );
+          return fn({ owner: owner, stale: stale });
+        })
+        .catch(function (e) {
+          if (timer) clearTimeout(timer);
+          throw e;
+        });
+    }
+
+    /* ---------- bucket display ---------- */
+    function getItem(b, kind, itemId, create) {
+      var key = itemKey(kind, itemId);
+      var it = b.meta.items[key];
+      if (!it && create) {
+        it = newItem();
+        b.meta.items[key] = it;
+      }
+      return it || null;
+    }
+    function fenceOf(b, itemId) {
+      var prog = getItem(b, "prog", itemId, false);
+      if (prog && prog.srv && prog.srv.fence_epoch != null)
+        return prog.srv.fence_epoch;
+      var done = getItem(b, "done", itemId, false);
+      if (done && done.srv && isObj(done.srv.value) && isInt(done.srv.value.epoch))
+        return done.srv.value.epoch;
+      if (prog && prog.srv) return null;
+      return null;
+    }
+    function effectiveAction(it) {
+      if (!it) return null;
+      if (it.next) return it.next;
+      if (it.pending) return it.pending;
+      if (it.inflight) return it.inflight;
+      return null;
+    }
+    function displayPayload(it) {
+      var act = effectiveAction(it);
+      if (act) return { value: act.value, deleted: act.deleted };
+      if (it && it.srv) return { value: it.srv.value, deleted: it.srv.deleted };
+      return null;
+    }
+    function rebuildDisplay(b) {
+      var maps = { fav: {}, prog: {}, done: {}, recent: [], path: {}, days: {}, quiz: {} };
+      var recentSeq = [];
+      var items = b.meta.items;
+      // done first: a done lesson shows resume 0 whatever prog holds.
+      for (var key in items) {
+        var it = items[key];
+        var kind = key.slice(0, key.indexOf(":"));
+        var itemId = key.slice(key.indexOf(":") + 1);
+        if (kind !== "done") continue;
+        var dp = displayPayload(it);
+        if (dp && !dp.deleted && dp.value && dp.value.on === true) maps.done[itemId] = 1;
+      }
+      for (var key2 in items) {
+        var it2 = items[key2];
+        var kind2 = key2.slice(0, key2.indexOf(":"));
+        var itemId2 = key2.slice(key2.indexOf(":") + 1);
+        var p = displayPayload(it2);
+        if (!p) continue;
+        if (kind2 === "fav") {
+          if (!p.deleted && p.value && p.value.on === true) maps.fav[itemId2] = true;
+        } else if (kind2 === "path") {
+          if (!p.deleted && p.value && p.value.on === true) maps.path[itemId2] = 1;
+        } else if (kind2 === "days") {
+          if (!p.deleted && p.value && p.value.on === true) maps.days[itemId2] = 1;
+        } else if (kind2 === "prog") {
+          if (maps.done[itemId2]) continue;
+          if (p.deleted) continue;
+          var fence = fenceOf(b, itemId2);
+          var epoch = p.value && isInt(p.value.epoch) ? p.value.epoch : 0;
+          if (fence != null && !(epoch > fence)) continue;
+          var sec = p.value ? +p.value.sec || 0 : 0;
+          if (sec > 0) maps.prog[itemId2] = sec;
+        } else if (kind2 === "quiz") {
+          if (!p.deleted && p.value)
+            maps.quiz[itemId2] = {
+              score: p.value.score,
+              total: p.value.total,
+              pass: !!p.value.pass,
+              at: p.value.at,
+            };
+        } else if (kind2 === "recent") {
+          var seq = p.value && isInt(p.value.seq) ? p.value.seq : it2.seq || 0;
+          recentSeq.push({ id: itemId2, seq: seq });
+        }
+      }
+      recentSeq.sort(function (a, b2) {
+        if (b2.seq !== a.seq) return b2.seq - a.seq;
+        return a.id < b2.id ? -1 : a.id > b2.id ? 1 : 0;
+      });
+      maps.recent = recentSeq.slice(0, 40).map(function (x) {
+        return x.id;
+      });
+      b.bucket = maps;
+      b.clean = bucketIsClean(b);
+      return maps;
+    }
+    function syncStFromBucket() {
+      if (!bucket) return;
+      rebuildDisplay(bucket);
+      st.fav = clone(bucket.bucket.fav);
+      st.prog = clone(bucket.bucket.prog);
+      st.done = clone(bucket.bucket.done);
+      st.recent = bucket.bucket.recent.slice();
+      st.path = clone(bucket.bucket.path);
+      st.days = clone(bucket.bucket.days);
+      baseline = snapshotDisplay();
+    }
+    function snapshotDisplay() {
+      if (!bucket) return null;
+      return {
+        fav: clone(bucket.bucket.fav),
+        prog: clone(bucket.bucket.prog),
+        done: clone(bucket.bucket.done),
+        recent: bucket.bucket.recent.slice(),
+        path: clone(bucket.bucket.path),
+        days: clone(bucket.bucket.days),
+        quiz: clone(bucket.bucket.quiz),
+        watch: watchTotal(),
+      };
+    }
+    function persistBucket() {
+      if (!bucket || !binding) return false;
+      bucket.saved_at = Date.now();
+      rebuildDisplay(bucket);
+      var ok = writeVerified(bucketKeyFor(binding.uid), bucket);
+      if (ok) {
+        baseline = snapshotDisplay();
+        syncStMapsOnly();
+      }
+      return ok;
+    }
+    function syncStMapsOnly() {
+      st.fav = clone(bucket.bucket.fav);
+      st.prog = clone(bucket.bucket.prog);
+      st.done = clone(bucket.bucket.done);
+      st.recent = bucket.bucket.recent.slice();
+      st.path = clone(bucket.bucket.path);
+      st.days = clone(bucket.bucket.days);
+    }
+    function loadBucketFor(uid) {
+      var key = bucketKeyFor(uid);
+      var r = loadVerified(key, shapeBucket);
+      if (r.value) {
+        var b = r.value;
+        if (b.uid !== uid && !(uid === "quarantine" && b.uid === "guest")) {
+          preserveEvidence(key, rawGet(key), "uid_mismatch");
+          b = newBucket(uid === "quarantine" ? "guest" : uid, deviceId);
+        }
+        normalizeBucket(b, uid);
+        return b;
+      }
+      var fresh = newBucket(uid === "quarantine" ? "guest" : uid, deviceId);
+      return fresh;
+    }
+    function normalizeBucket(b, uid) {
+      var fresh = newBucket(b.uid || uid, deviceId);
+      b.bucket = isObj(b.bucket) ? b.bucket : fresh.bucket;
+      for (var k in fresh.bucket) if (b.bucket[k] === undefined) b.bucket[k] = fresh.bucket[k];
+      b.meta = isObj(b.meta) ? b.meta : fresh.meta;
+      for (var m in fresh.meta) if (b.meta[m] === undefined) b.meta[m] = fresh.meta[m];
+      b.watch = isObj(b.watch) ? b.watch : fresh.watch;
+      for (var w in fresh.watch) if (b.watch[w] === undefined) b.watch[w] = fresh.watch[w];
+      if (!Array.isArray(b.invalid)) b.invalid = [];
+      if (!b.watch.device_id) b.watch.device_id = deviceId;
+      return b;
+    }
+    function handleDeviceChange(b) {
+      if (!b.watch.device_id) {
+        // No watch identity survived, but the counters anchor
+        // may still name the device that presented frozen
+        // actions: backfill missing origins from it before the
+        // anchor resets, so replays keep their first identity.
+        if (b.meta.counters_origin && b.meta.counters_origin !== deviceId) {
+          var anchor = b.meta.counters_origin;
+          var aitems = (b.meta && b.meta.items) || {};
+          Object.keys(aitems).forEach(function (key) {
+            var ait = aitems[key];
+            ["pending", "inflight", "next"].forEach(function (slot) {
+              var a = ait[slot];
+              if (a && !a.origin) a.origin = anchor;
+            });
+          });
+          (b.invalid || []).forEach(function (entry) {
+            (entry.members || []).forEach(function (m) {
+              if (m && !m.origin) m.origin = anchor;
+            });
+          });
+        }
+        b.watch.device_id = deviceId;
+        // A bucket with no watch device id can still carry
+        // counters anchored to another device; dispatch would
+        // stay blocked on the origin mismatch with no reset.
+        if (b.uid !== "guest" && b.meta.counters_origin && b.meta.counters_origin !== deviceId) {
+          b.meta.counters_restored = false;
+          b.meta.counters_origin = null;
+        }
+        return;
+      }
+      if (b.watch.device_id === deviceId) return;
+      // Frozen mutation identity includes origin. Actions minted
+      // before origin stamping (or by any path that omitted it)
+      // are backfilled with the OLD device id here, before the
+      // watch identity rotates, so a sync_disabled replay after
+      // device-key regeneration presents the exact identity it
+      // was first dispatched with instead of reconstructing
+      // origin from the new device id.
+      var oldDeviceId = b.watch.device_id;
+      var items = (b.meta && b.meta.items) || {};
+      Object.keys(items).forEach(function (key) {
+        var it = items[key];
+        ["pending", "inflight", "next"].forEach(function (slot) {
+          var a = it[slot];
+          if (a && !a.origin) a.origin = oldDeviceId;
+        });
+      });
+      (b.invalid || []).forEach(function (entry) {
+        (entry.members || []).forEach(function (m) {
+          if (m && !m.origin) m.origin = oldDeviceId;
+        });
+      });
+      b.watch = watchRegen(b.watch, deviceId);
+      if (b.uid !== "guest") {
+        b.meta.counters_restored = false;
+        b.meta.counters_origin = null;
+      }
+      watchResendDue = false;
+    }
+
+    /* ---------- intents and entry points ---------- */
+    function sessionEpochFor(id, bOpt) {
+      var b = bOpt || bucket;
+      if (isLocalMode() || !b) return 0;
+      var fence = fenceOf(b, id);
+      var doneOn = !!(b.bucket.done && b.bucket.done[id]);
+      var progItem = getItem(b, "prog", id, false);
+      var progPayload = progItem ? displayPayload(progItem) : null;
+      var progEpoch =
+        progPayload && progPayload.value && isInt(progPayload.value.epoch)
+          ? progPayload.value.epoch
+          : null;
+      var progEffective =
+        progPayload && !progPayload.deleted && (fence == null || (progEpoch != null && progEpoch > fence));
+      if (doneOn) return fence == null ? 0 : fence + 1;
+      if (progEffective && progEpoch != null) return progEpoch;
+      if (fence == null) return 0;
+      return fence + 1;
+    }
+    function isReplayStart(id) {
+      return !!(bucket && bucket.bucket.done && bucket.bucket.done[id]);
+    }
+    function enqueueIntent(intent) {
+      // Coalesce same (kind,item) within one drain cycle; an explicit
+      // entry-point intent wins over a safety-net diff for the same item.
+      for (var i = 0; i < intents.length; i++) {
+        var cur = intents[i];
+        if (cur.kind === intent.kind && cur.item_id === intent.item_id && !cur.group && !intent.group) {
+          if (cur.explicit && !intent.explicit) return;
+          intents[i] = intent;
+          scheduleDrain();
+          scheduleFlush();
+          return;
+        }
+      }
+      intents.push(intent);
+      scheduleDrain();
+      // Arm the flush debounce at commit time (plan 6.2 anchors
+      // it to the last action commit), not only at drain end:
+      // a slow drain must not let the timer fire mid-burst and
+      // split one burst into an apply per commit.
+      scheduleFlush();
+    }
+    function scheduleDrain() {
+      if (drainScheduled) return;
+      drainScheduled = true;
+      setTimeout(function () {
+        drainScheduled = false;
+        drainIntents();
+      }, 0);
+    }
+    function applyIntentToBucket(b, intent) {
+      var it = getItem(b, intent.kind, intent.item_id, true);
+      if (it.state === "future" && !intent.force) {
+        setDetail("future_item_held:" + intent.kind + ":" + intent.item_id);
+        return false;
+      }
+      // Version space exhausted (next_ver at the MAX_VER+1
+      // sentinel after a bound-version row): hold the item as
+      // future-owned instead of minting a version the outgoing
+      // validator would settle invalid on every attempt.
+      if (it.next_ver > MAX_VER && !intent.force) {
+        it.state = "future";
+        setDetail("future_item_held:" + intent.kind + ":" + intent.item_id);
+        return false;
+      }
+      var seq = ++b.meta.seq;
+      var ver = it.next_ver++;
+      var value = clone(intent.value);
+      if (intent.kind === "recent") value = { v: 3, seq: seq };
+      var action = {
+        value: value,
+        deleted: !!intent.deleted,
+        ver: ver,
+        mutation_id: uuid(),
+        group: intent.group || null,
+        // Origin is part of the mutation identity: stamp it at
+        // creation so a frozen replay presents the same origin
+        // even after device-key regeneration (Codex re-review).
+        origin: deviceId,
+        seq: seq,
+      };
+      // Standing group intent rides the intent into the drain:
+      // the drain applies onto the latest durable bucket, so an
+      // intent written only to the in-memory bucket by the
+      // commit path would be dropped on reload and repair would
+      // fall back to replaying old payloads (plan 6.2).
+      if (intent.group && intent.group_intent) {
+        b.meta.group_intents = b.meta.group_intents || {};
+        if (!b.meta.group_intents[intent.group]) {
+          b.meta.group_intents[intent.group] = {
+            type: intent.group_intent.type || "generic",
+            item_id: intent.group_intent.item_id || null,
+            epoch: intent.group_intent.epoch != null ? intent.group_intent.epoch : null,
+            repairs: 0,
+            members: intent.group_intent.members || null,
+          };
+        }
+      }
+      if (intent.importSnapshot) it.import_snapshot = intent.importSnapshot;
+      // A frozen pending action was already dispatched once and
+      // returned by a validated non-application (sync_disabled,
+      // deferred, retryable, group_aborted). It must replay with
+      // its exact mutation, version, and sequence position, so a
+      // newer edit queues behind it as next, exactly as it would
+      // behind a sent action, instead of overwriting it.
+      if (it.state === "sent" || (it.pending && it.pending.frozen)) {
+        // Overwriting a queued next that belongs to a group
+        // supersedes that group on the next layer too: with
+        // a completion in flight, a second completion queues
+        // done+cutoff as next, and a reopen overwriting only
+        // done.next would orphan the cutoff, which the
+        // completeness filter then withholds forever (Codex
+        // re-review blocker). Withdraw sibling nexts of the
+        // superseded group so no member is stranded.
+        var nextGroup = it.next && it.next.group;
+        if (nextGroup && nextGroup !== action.group)
+          dissolveNextGroup(b, nextGroup, intent.kind, intent.item_id);
+        it.next = action;
+      } else {
+        // Overwriting a queued group member with a newer action
+        // supersedes the whole group intent: dissolve the group
+        // so no sibling is ever presented alone. Siblings revert
+        // to their server state (or promote a queued next).
+        var oldGroup = it.pending && it.pending.group;
+        if (oldGroup && oldGroup !== action.group)
+          dissolveGroup(b, oldGroup, intent.kind, intent.item_id);
+        it.pending = action;
+        it.state = "dirty";
+      }
+      it.seq = seq;
+      return true;
+    }
+    // Dissolve a queued group whose member was superseded by a
+    // newer action on one item: every other member's queued group
+    // action is withdrawn (a queued next promotes in its place),
+    // and the standing intent is dropped. Frozen or sent groups
+    // never dissolve; their members queue behind them instead.
+    function dissolveGroup(b, gid, exceptKind, exceptId) {
+      var items = b.meta.items;
+      for (var key in items) {
+        var kind = key.slice(0, key.indexOf(":"));
+        var itemId = key.slice(key.indexOf(":") + 1);
+        if (kind === exceptKind && itemId === exceptId) continue;
+        var it = items[key];
+        if (!it.pending || it.pending.group !== gid) continue;
+        if (it.next) {
+          it.pending = it.next;
+          it.next = null;
+          it.state = "dirty";
+        } else {
+          it.pending = null;
+          it.state = "clean";
+        }
+      }
+      if (b.meta.group_intents) delete b.meta.group_intents[gid];
+    }
+    // Withdraw every queued next belonging to a superseded
+    // next-layer group (the member being overwritten is
+    // replaced by the caller). Siblings keep their sent or
+    // pending state; the standing intent is dropped when no
+    // pending or inflight member of the group remains.
+    function dissolveNextGroup(b, gid, exceptKind, exceptId) {
+      var items = b.meta.items;
+      var stillActive = false;
+      for (var key in items) {
+        var kind = key.slice(0, key.indexOf(":"));
+        var itemId = key.slice(key.indexOf(":") + 1);
+        var it = items[key];
+        if ((it.pending && it.pending.group === gid) || (it.inflight && it.inflight.group === gid))
+          stillActive = true;
+        if (kind === exceptKind && itemId === exceptId) continue;
+        if (it.next && it.next.group === gid) it.next = null;
+      }
+      if (!stillActive && b.meta.group_intents) delete b.meta.group_intents[gid];
+    }
+    function drainIntents() {
+      if (isLocalMode() || !ready) return Promise.resolve(false);
+      // During a boot rebind the target bucket must not be
+      // written before import recovery completes; intents stay
+      // queued and drain once materialization finishes.
+      if (rebindPending) return Promise.resolve(false);
+      if (drainPromise) return drainPromise;
+      // The batch belongs to the account bound when the drain
+      // starts. A boot rebind can switch the binding while this
+      // drain waits for the lock; every write below must stay
+      // under the captured account, never the retry-time one.
+      var drainUid = binding.uid;
+      drainPromise = withLock(function (lock) {
+        var batch = intents;
+        intents = [];
+        if (!batch.length && !watchPendingDelta) {
+          drainPromise = null;
+          return false;
+        }
+        if (lock.stale || !binding || binding.uid !== drainUid) {
+          // Preserve this tab edits under its own bound account, then reload.
+          var boundBucket = loadBucketFor(drainUid);
+          handleDeviceChange(boundBucket);
+          batch.forEach(function (intent) {
+            applyIntentToBucket(boundBucket, intent);
+          });
+          if (watchPendingDelta) {
+            boundBucket.watch.hw += watchPendingDelta;
+            watchPendingDelta = 0;
+          }
+          rebuildDisplay(boundBucket);
+          boundBucket.saved_at = Date.now();
+          writeVerified(bucketKeyFor(drainUid), boundBucket);
+          drainPromise = null;
+          reloadAfterDrain();
+          return true;
+        }
+        // Apply onto the latest durable bucket state.
+        var fresh = loadBucketFor(binding.uid);
+        handleDeviceChange(fresh);
+        // Keep in-memory watch increments already credited.
+        var watchDelta = watchPendingDelta;
+        watchPendingDelta = 0;
+        if (watchDelta) fresh.watch.hw += watchDelta;
+        batch.forEach(function (intent) {
+          applyIntentToBucket(fresh, intent);
+        });
+        bucket = fresh;
+        var ok = persistBucket();
+        drainPromise = null;
+        if (!ok) {
+          // The durable write failed, so nothing from this batch
+          // is durable yet. Retry by re-applying the batch onto
+          // the then-latest durable bucket under the lock -
+          // persisting this tab's in-memory bucket wholesale
+          // could erase another tab's commit that landed after
+          // the failed write. Re-minting is safe: the first
+          // mint never reached durable storage.
+          var retryBatch = batch;
+          var retryWatchDelta = watchDelta;
+          var retryDrain = function () {
+            // A boot rebind may be mid-flight: the captured
+            // account's bucket must not be written until its
+            // import recovery completes, and the batch must
+            // never land in the account bound at retry time.
+            if (rebindPending) {
+              setTimeout(retryDrain, 2000);
+              return;
+            }
+            withLock(function () {
+              var b2 = loadBucketFor(drainUid);
+              handleDeviceChange(b2);
+              if (retryWatchDelta) b2.watch.hw += retryWatchDelta;
+              retryBatch.forEach(function (intent) {
+                applyIntentToBucket(b2, intent);
+              });
+              rebuildDisplay(b2);
+              b2.saved_at = Date.now();
+              var ok2 = writeVerified(bucketKeyFor(drainUid), b2);
+              if (binding && binding.uid === drainUid) {
+                bucket = b2;
+                if (ok2) {
+                  syncDisplayFromBucket();
+                  scheduleFlush();
+                }
+              }
+            }).catch(function () {});
+          };
+          setTimeout(retryDrain, 3000);
+        }
+        scheduleFlush();
+        scheduleWatchPersist();
+        // The drain just changed durable local state; re-render
+        // from st so the DOM cannot keep a pre-drain snapshot
+        // (a render racing the drain otherwise leaves toggles
+        // showing the old value until the flush ack lands).
+        notifyUi();
+        return ok;
+      }).catch(function () {
+        drainPromise = null;
+        return false;
+      }).then(function (res) {
+        // Intents enqueued while this drain was in flight were
+        // not part of its batch; drain them now instead of
+        // stranding them until the next enqueue.
+        drainPromise = null;
+        if (intents.length) scheduleDrain();
+        return res;
+      });
+      return drainPromise;
+    }
+    function optimisticDisplay(intent) {
+      if (!bucket) return;
+      var id = intent.item_id;
+      if (intent.kind === "fav") {
+        if (intent.deleted) delete st.fav[id];
+        else st.fav[id] = true;
+      } else if (intent.kind === "prog") {
+        if (!intent.deleted) st.prog[id] = intent.value.sec;
+      } else if (intent.kind === "done") {
+        if (intent.deleted) delete st.done[id];
+        else {
+          st.done[id] = 1;
+          delete st.prog[id];
+        }
+      } else if (intent.kind === "recent") {
+        st.recent = [id].concat(st.recent.filter(function (x) { return x !== id; })).slice(0, 40);
+      } else if (intent.kind === "path") {
+        st.path[id] = intent.deleted ? 0 : 1;
+      } else if (intent.kind === "days") {
+        if (intent.deleted) delete st.days[id];
+        else st.days[id] = 1;
+      } else if (intent.kind === "quiz") {
+        bucket.bucket.quiz[id] = {
+          score: intent.value.score,
+          total: intent.value.total,
+          pass: !!intent.value.pass,
+          at: intent.value.at,
+        };
+      }
+    }
+    function commitFav(id, on) {
+      if (isLocalMode()) {
+        if (on) st.fav[id] = true;
+        else delete st.fav[id];
+        ctx.storeRaw(K.fav, st.fav);
+        return;
+      }
+      var intent = {
+        kind: "fav", item_id: id, explicit: true,
+        value: { v: 3, on: !!on }, deleted: !on,
+      };
+      optimisticDisplay(intent);
+      enqueueIntent(intent);
+    }
+    function commitProg(id, sec, epoch, replay) {
+      if (isLocalMode()) {
+        st.prog[id] = sec;
+        ctx.storeRaw(K.prog, st.prog);
+        return true;
+      }
+      var fence = bucket ? fenceOf(bucket, id) : null;
+      var doneOn = !!(bucket && bucket.bucket.done[id]);
+      if (doneOn && !replay && fence != null && !(epoch > fence)) return false;
+      if (doneOn && !replay && fence == null) return false;
+      var value = { v: 3, sec: sec, epoch: epoch || 0 };
+      if (replay) value.replay = true;
+      var intent = { kind: "prog", item_id: id, explicit: true, value: value, deleted: false };
+      optimisticDisplay(intent);
+      enqueueIntent(intent);
+      return true;
+    }
+    function commitDone(id, on, epochHint) {
+      if (isLocalMode()) {
+        if (on) {
+          st.done[id] = 1;
+          delete st.prog[id];
+        } else delete st.done[id];
+        ctx.storeRaw(K.done, st.done);
+        ctx.storeRaw(K.prog, st.prog);
+        return;
+      }
+      if (!bucket) return;
+      if (on) {
+        var epoch = epochHint != null ? epochHint : sessionEpochFor(id);
+        var gid = uuid();
+        bucket.meta.group_intents[gid] = { type: "completion", item_id: id, epoch: epoch, repairs: 0, members: 2 };
+        var doneIntent = {
+          kind: "done", item_id: id, explicit: true, group: gid,
+          group_intent: { type: "completion", item_id: id, epoch: epoch, members: 2 },
+          value: { v: 3, on: true, epoch: epoch }, deleted: false,
+        };
+        var cutoffIntent = {
+          kind: "prog", item_id: id, explicit: true, group: gid,
+          group_intent: { type: "completion", item_id: id, epoch: epoch, members: 2 },
+          value: { v: 3, sec: 0, cutoff: true, epoch: epoch }, deleted: true,
+        };
+        optimisticDisplay(doneIntent);
+        enqueueIntent(doneIntent);
+        enqueueIntent(cutoffIntent);
+      } else {
+        var fence = fenceOf(bucket, id);
+        var intent = {
+          kind: "done", item_id: id, explicit: true,
+          value: { v: 3, on: false, epoch: fence == null ? 0 : fence }, deleted: true,
+        };
+        optimisticDisplay(intent);
+        enqueueIntent(intent);
+      }
+    }
+    function commitRecent(id) {
+      if (isLocalMode()) {
+        st.recent = [id].concat(st.recent.filter(function (x) { return x !== id; })).slice(0, 40);
+        ctx.storeRaw(K.recent, st.recent);
+        return;
+      }
+      var intent = { kind: "recent", item_id: id, explicit: true, value: { v: 3, seq: 0 }, deleted: false };
+      optimisticDisplay(intent);
+      enqueueIntent(intent);
+    }
+    function commitPath(step, on) {
+      if (isLocalMode()) {
+        st.path[step] = on ? 1 : 0;
+        ctx.storeRaw(K.path, st.path);
+        return;
+      }
+      var intent = {
+        kind: "path", item_id: String(step), explicit: true,
+        value: { v: 3, on: !!on }, deleted: !on,
+      };
+      optimisticDisplay(intent);
+      enqueueIntent(intent);
+    }
+    function commitDay(day, on) {
+      if (isLocalMode()) {
+        if (on) st.days[day] = 1;
+        else delete st.days[day];
+        ctx.storeRaw(K.days, st.days);
+        return;
+      }
+      var intent = {
+        kind: "days", item_id: String(day), explicit: true,
+        value: { v: 3, on: !!on }, deleted: !on,
+      };
+      optimisticDisplay(intent);
+      enqueueIntent(intent);
+    }
+    function commitResetDays() {
+      if (isLocalMode()) {
+        st.days = {};
+        ctx.storeRaw(K.days, st.days);
+        return;
+      }
+      if (!bucket) return;
+      var gid = uuid();
+      bucket.meta.group_intents[gid] = { type: "reset", repairs: 0, members: 40 };
+      st.days = {};
+      for (var d = 1; d <= 40; d++) {
+        enqueueIntent({
+          kind: "days", item_id: String(d), explicit: true, group: gid,
+          group_intent: { type: "reset", members: 40 },
+          value: { v: 3, on: false }, deleted: true,
+        });
+      }
+    }
+    function quizAll() {
+      if (isLocalMode()) return ctx.load(K.quiz, {});
+      if (!bucket) return {};
+      rebuildDisplay(bucket);
+      return clone(bucket.bucket.quiz);
+    }
+    function quizOf(level) {
+      var all = quizAll();
+      return all[level] || null;
+    }
+    function commitQuiz(level, result) {
+      if (isLocalMode()) {
+        var all = ctx.load(K.quiz, {});
+        all[level] = result;
+        ctx.storeRaw(K.quiz, all);
+        return;
+      }
+      var intent = {
+        kind: "quiz", item_id: String(level), explicit: true,
+        value: {
+          v: 3, score: result.score, total: result.total,
+          pass: !!result.pass, at: result.at,
+        },
+        deleted: false,
+      };
+      optimisticDisplay(intent);
+      enqueueIntent(intent);
+    }
+    // Local-only mode has no sync bucket, so watch seconds land in
+    // the legacy scalar. Coalesce those writes to the same 4-second
+    // cadence as sync mode instead of writing storage on every
+    // credited timeupdate; boundary flushes persist immediately.
+    var localWatchPending = 0;
+    var localWatchTimer = null;
+    function flushLocalWatch() {
+      if (localWatchTimer) {
+        clearTimeout(localWatchTimer);
+        localWatchTimer = null;
+      }
+      if (!localWatchPending) return;
+      var total = (ctx.load(K.watch, 0) || 0) + localWatchPending;
+      localWatchPending = 0;
+      ctx.storeRaw(K.watch, total);
+    }
+    function watchCredit(dt) {
+      if (!(dt > 0)) return;
+      if (isLocalMode()) {
+        localWatchPending += dt;
+        if (!localWatchTimer)
+          localWatchTimer = setTimeout(function () {
+            localWatchTimer = null;
+            flushLocalWatch();
+          }, 4000);
+        return;
+      }
+      watchPendingDelta += dt;
+      scheduleWatchPersist();
+    }
+    function watchTotal() {
+      if (isLocalMode()) return (ctx.load(K.watch, 0) || 0) + localWatchPending;
+      if (!bucket) return 0;
+      return watchDisplayTotal(bucket.watch, watchPendingDelta);
+    }
+    function scheduleWatchPersist() {
+      if (isLocalMode() || watchPersistTimer) return;
+      watchPersistTimer = setTimeout(function () {
+        watchPersistTimer = null;
+        persistWatch();
+      }, 4000);
+    }
+    function persistWatch() {
+      if (isLocalMode() || !ready) return Promise.resolve(false);
+      if (!watchPendingDelta) return Promise.resolve(true);
+      return drainIntents();
+    }
+    function boundaryFlush() {
+      if (isLocalMode()) {
+        flushLocalWatch();
+        return;
+      }
+      persistWatch();
+      scheduleFlush(true, true);
+    }
+
+    /* ---------- store() safety net ---------- */
+    function isSyncKey(k) {
+      return Object.prototype.hasOwnProperty.call(SYNC_KEYS, k);
+    }
+    function safetyNet(k, v) {
+      if (isLocalMode() || !ready || !bucket) return false;
+      var kind = SYNC_KEYS[k];
+      var base = baseline || snapshotDisplay();
+      var made = 0;
+      var emit = function (intent) {
+        intent.explicit = false;
+        debug.safetyNet++;
+        made++;
+        enqueueIntent(intent);
+      };
+      if (kind === "fav" || kind === "done" || kind === "path" || kind === "days") {
+        var nextMap = isObj(v) ? v : {};
+        var baseMap = base[kind] || {};
+        var seen = {};
+        Object.keys(nextMap).forEach(function (id) {
+          seen[id] = true;
+          var on = !!nextMap[id];
+          var was = !!baseMap[id];
+          if (on === was) return;
+          if (kind === "fav") emit({ kind: kind, item_id: id, value: { v: 3, on: on }, deleted: !on });
+          else if (kind === "done")
+            emit({ kind: kind, item_id: id, value: { v: 3, on: on, epoch: fenceOf(bucket, id) || 0 }, deleted: !on });
+          else emit({ kind: kind, item_id: id, value: { v: 3, on: on }, deleted: !on });
+        });
+        Object.keys(baseMap).forEach(function (id) {
+          if (seen[id]) return;
+          if (kind === "done")
+            emit({ kind: kind, item_id: id, value: { v: 3, on: false, epoch: fenceOf(bucket, id) || 0 }, deleted: true });
+          else emit({ kind: kind, item_id: id, value: { v: 3, on: false }, deleted: true });
+        });
+      } else if (kind === "prog") {
+        var nextProg = isObj(v) ? v : {};
+        Object.keys(nextProg).forEach(function (id) {
+          if ((base.prog || {})[id] === nextProg[id]) return;
+          emit({
+            kind: "prog", item_id: id,
+            value: { v: 3, sec: +nextProg[id] || 0, epoch: sessionEpochFor(id) },
+            deleted: false,
+          });
+        });
+      } else if (kind === "recent") {
+        var nextRecent = Array.isArray(v) ? v : [];
+        var baseRecent = base.recent || [];
+        nextRecent.forEach(function (id, idx) {
+          if (baseRecent[idx] === id) return;
+          if (baseRecent.indexOf(id) >= 0 && idx > 0) return;
+          emit({ kind: "recent", item_id: String(id), value: { v: 3, seq: 0 }, deleted: false });
+        });
+      } else if (kind === "quiz") {
+        var nextQuiz = isObj(v) ? v : {};
+        Object.keys(nextQuiz).forEach(function (level) {
+          if (deepEqual((base.quiz || {})[level], nextQuiz[level])) return;
+          var q = nextQuiz[level] || {};
+          emit({
+            kind: "quiz", item_id: level,
+            value: { v: 3, score: q.score, total: q.total, pass: !!q.pass, at: q.at },
+            deleted: false,
+          });
+        });
+      } else if (kind === "watch") {
+        var delta = (+v || 0) - (base.watch || 0);
+        if (delta > 0) {
+          debug.safetyNet++;
+          made++;
+          watchCredit(delta);
+        }
+      }
+      return made > 0;
+    }
+
+    /* ---------- transport ---------- */
+    function supaCfg(showFn) {
+      if (cfgPromise) {
+        return cfgPromise.then(function (cfg) {
+          if (!cfg) {
+            cfgPromise = null;
+            if (showFn) showFn("lg_noconfig");
+          }
+          return cfg;
+        });
+      }
+      cfgPromise = (async function () {
+        var paths = [
+          "data:application/json;base64,eyJhbm9uS2V5IjoiZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKemRYQmhZbUZ6WlNJc0luSmxaaUk2SW1wb2VtVnFkbWgzZG1GdllYZG5ZMk4wYUdGeklpd2ljbTlzWlNJNkltRnViMjRpTENKcFlYUWlPakUzT1RVeU1qZ3lPRGtzSW1WNGNDSTZNakV4TURnd05ESTRPWDAuQURZckpiR2k3aGdXa1RTeURycXI0dWZ4QjMtVDZ0UDBoaEgySV9oZXZ0MCIsInVybCI6Imh0dHBzOi8vamh6ZWp2aHd2YW9hd2djY3RoYXMuc3VwYWJhc2UuY28ifQ==",
+          "Preview/assets/supabase-config.json",
+        ];
+        for (var i = 0; i < paths.length; i++) {
+          try {
+            var r = await fetch(paths[i], { cache: "no-store" });
+            if (!r.ok) continue;
+            var cfg = await r.json();
+            if (cfg && cfg.url && cfg.anonKey) return cfg;
+          } catch (_) {}
+        }
+        return null;
+      })();
+      return cfgPromise.then(function (cfg) {
+        if (!cfg) {
+          cfgPromise = null;
+          if (showFn) showFn("lg_noconfig");
+        }
+        return cfg;
+      });
+    }
+    // Mirror of the app-level postProfileRow: plain insert (the
+    // ON CONFLICT forms are denied by RLS for non-admin users),
+    // 409 means the trigger already wrote the row, and a Terms
+    // body patches its fields onto the existing row. Best
+    // effort only: a failed write never blocks sign-in.
+    function recordProfile(cfg, d, email, termsRec) {
+      try {
+        if (!cfg || !d || !d.user || !d.user.id || !d.access_token) return;
+        var base = String(cfg.url).replace(/\/$/, "");
+        var headers = {
+          apikey: cfg.anonKey,
+          Authorization: "Bearer " + d.access_token,
+          "Content-Type": "application/json",
+        };
+        var plain = { id: d.user.id, email: email };
+        var post = function (body) {
+          return fetch(base + "/rest/v1/profiles", {
+            method: "POST",
+            headers: Object.assign({}, headers, { Prefer: "return=minimal" }),
+            body: JSON.stringify(body),
+          }).then(function (r) {
+            if (r.ok) return true;
+            if (r.status !== 409) return false;
+            if (body.terms_accepted_at == null && body.terms_version == null)
+              return true;
+            return fetch(
+              base + "/rest/v1/profiles?id=eq." + encodeURIComponent(body.id),
+              {
+                method: "PATCH",
+                headers: Object.assign({}, headers, {
+                  Prefer: "return=minimal",
+                }),
+                body: JSON.stringify({
+                  terms_accepted_at: body.terms_accepted_at,
+                  terms_version: body.terms_version,
+                }),
+              },
+            )
+              .then(function (r2) {
+                return r2.ok;
+              })
+              .catch(function () {
+                return false;
+              });
+          });
+        };
+        if (!termsRec) {
+          post(plain).catch(function () {});
+          return;
+        }
+        post({
+          id: d.user.id,
+          email: email,
+          terms_accepted_at: termsRec.at,
+          terms_version: termsRec.version,
+        })
+          .then(function (ok) {
+            if (!ok) return post(plain);
+          })
+          .catch(function () {});
+      } catch (_) {}
+    }
+    function rpc(name, body, token, opts) {
+      opts = opts || {};
+      return supaCfg(function () {}).then(async function (cfg) {
+        if (!cfg) return { kind: "noconfig" };
+        var ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+        var timer = ctrl
+          ? setTimeout(function () {
+              try {
+                ctrl.abort();
+              } catch (_) {}
+            }, 20000)
+          : null;
+        var entry = { rpc: name, at: Date.now(), uid: jwtSub(token) || null, outcome: "" };
+        debug.rpcLog.push(entry);
+        if (debug.rpcLog.length > 200) debug.rpcLog.shift();
+        try {
+          var res = await fetch(
+            String(cfg.url).replace(/\/$/, "") + "/rest/v1/rpc/" + name,
+            {
+              method: "POST",
+              headers: {
+                apikey: cfg.anonKey,
+                Authorization: "Bearer " + token,
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(body || {}),
+              keepalive: !!opts.keepalive,
+              signal: ctrl ? ctrl.signal : undefined,
+            },
+          );
+          if (timer) clearTimeout(timer);
+          // Anchor server time from the HTTP Date header on
+          // every response: a 404 (RPC not yet exposed)
+          // carries no server_now in its body, and without
+          // an anchor the probe throttle and budget day
+          // fall back to wall time across reloads, admitting
+          // early probes under a wall jump and pinning a
+          // capped budget day forever (Codex re-review).
+          // Body server_now, when present, still wins via
+          // the callers' noteServerNow on the parsed JSON.
+          try {
+            var dateHdr = res.headers && res.headers.get("date");
+            if (dateHdr) noteServerNow({ now: dateHdr });
+          } catch (_) {}
+          var text = "";
+          try {
+            text = await res.text();
+          } catch (_) {}
+          var json = null;
+          try {
+            json = text ? JSON.parse(text) : null;
+          } catch (_) {}
+          entry.outcome = "http" + res.status;
+          if (res.status === 200) {
+            if (!isObj(json)) return { kind: "unknown", status: 200 };
+            return { kind: "ok", status: 200, json: json };
+          }
+          if (res.status === 401) return { kind: "unauthorized", status: 401, json: json };
+          if (res.status === 404) return { kind: "notexposed", status: 404, json: json };
+          if (res.status === 403) return { kind: "authfault", status: 403, json: json };
+          if (res.status === 400) {
+            var code = json && (json.code || json.sqlstate) ? String(json.code || json.sqlstate) : "";
+            return { kind: "badrequest", status: 400, code: code, json: json };
+          }
+          return { kind: "unknown", status: res.status, json: json };
+        } catch (e) {
+          if (timer) clearTimeout(timer);
+          entry.outcome = "transport";
+          return { kind: "unknown", status: 0 };
+        }
+      });
+    }
+    function verifySession(cfg, accessToken, candidateUid) {
+      // 200 with matching id verifies. A candidate uid comes from the
+      // stored user_id or the JWT sub hint; with neither, the id the
+      // server returns for this token is the candidate (the server
+      // issued it for this token, so equality is still server-proved).
+      return fetch(String(cfg.url).replace(/\/$/, "") + "/auth/v1/user", {
+        headers: { Authorization: "Bearer " + accessToken, apikey: cfg.anonKey },
+      })
+        .then(async function (res) {
+          if (res.status === 401 || res.status === 403)
+            return { state: "rejected" };
+          if (!res.ok) return { state: "inconclusive" };
+          var d = await res.json().catch(function () {
+            return null;
+          });
+          var vid = d && (d.id || (d.user && d.user.id));
+          if (!vid) return { state: "inconclusive" };
+          var candidate = candidateUid || jwtSub(accessToken) || vid;
+          if (vid !== candidate) return { state: "rejected", uid: vid };
+          return { state: "verified", uid: vid, email: d.email || (d.user && d.user.email) || null };
+        })
+        .catch(function () {
+          return { state: "inconclusive" };
+        });
+    }
+    function candidateUidOf(session) {
+      if (!session) return null;
+      return session.user_id || jwtSub(session.access_token) || null;
+    }
+
+    /* ---------- journaled transitions ---------- */
+    function stopWriters() {
+      writersStopped = true;
+      try {
+        ctx.stopWriters();
+      } catch (_) {}
+    }
+    // Engine-initiated reloads (credential refusal, auth fault,
+    // cross-tab transition) must not discard undrained intents:
+    // a commit whose drain has not landed yet lives only in
+    // intents[], and a reload 30ms after the refusal loses it
+    // (A15 r27: fav intent never reached the bucket). Drain
+    // first: the drain preserves this tab's edits under its
+    // own bound account bucket, stale-lock path included.
+    // Then reload. A drain that cannot run (rebind pending,
+    // no binding) falls through to the reload unchanged.
+    function reloadAfterDrain() {
+      var go = function () {
+        setTimeout(function () {
+          ctx.reload();
+        }, 30);
+      };
+      if (!binding || isLocalMode() || !ready) {
+        go();
+        return;
+      }
+      try {
+        Promise.resolve(drainIntents())
+          .then(function () {
+            if (intents.length) return drainIntents();
+          })
+          .then(go, go);
+      } catch (_) {
+        go();
+      }
+    }
+    function installSessionRecords(toOwner, toGen, toSession) {
+      if (toSession) {
+        if (!writeVerified(K8.session, { v: 1, uid: toOwner, generation: toGen, session: toSession }))
+          return false;
+        if (!writeVerified(K.acct, toSession)) return false;
+      } else {
+        if (!removeVerified(K8.session)) return false;
+        if (!removeVerified(K.acct)) return false;
+      }
+      return true;
+    }
+    function restoreSessionRecords(fromOwner, fromGen, fromSession) {
+      if (fromSession) {
+        var a = writeVerified(K8.session, { v: 1, uid: fromOwner, generation: fromGen, session: fromSession });
+        var b = writeVerified(K.acct, fromSession);
+        return a && b;
+      }
+      var c = removeVerified(K8.session);
+      var d = removeVerified(K.acct);
+      return c && d;
+    }
+    function writeOwner(owner, generation, authState) {
+      return writeVerified(K8.owner, {
+        v: 1,
+        owner: owner,
+        generation: generation,
+        build: BUILD_ID,
+        auth_state: authState || "ok",
+      });
+    }
+    // Runs inside the lock. Returns {ok} or {ok:false, stage}.
+    function transitionLocked(toOwner, toSession, authState) {
+      var ownerRec = readOwner();
+      var fromOwner = ownerRec ? ownerRec.owner : "guest";
+      var fromGen = ownerRec ? ownerRec.generation : 0;
+      var sessRec = readSessionRec();
+      var fromSession = sessRec ? sessRec.session : null;
+      var toGen = fromGen + 1;
+      var journal = {
+        v: 1,
+        id: uuid(),
+        phase: "intent",
+        from: { owner: fromOwner, generation: fromGen, session: fromSession },
+        to: { owner: toOwner, generation: toGen, session: toSession || null, auth_state: authState || "ok" },
+      };
+      if (!writeVerified(K8.journal, journal)) return { ok: false, stage: "intent" };
+      // Outgoing bucket: apply queued intents, then save durably.
+      var outBucket = loadBucketFor(fromOwner);
+      handleDeviceChange(outBucket);
+      var batch = intents;
+      intents = [];
+      batch.forEach(function (intent) {
+        applyIntentToBucket(outBucket, intent);
+      });
+      if (watchPendingDelta) {
+        outBucket.watch.hw += watchPendingDelta;
+        watchPendingDelta = 0;
+      }
+      rebuildDisplay(outBucket);
+      outBucket.saved_at = Date.now();
+      if (!writeVerified(bucketKeyFor(fromOwner), outBucket)) {
+        removeVerified(K8.journal);
+        return { ok: false, stage: "outgoing" };
+      }
+      journal.phase = "outgoing-saved";
+      if (!writeVerified(K8.journal, journal)) {
+        removeVerified(K8.journal);
+        return { ok: false, stage: "outgoing-saved" };
+      }
+      if (!installSessionRecords(toOwner, toGen, toSession)) {
+        var restored = restoreSessionRecords(fromOwner, fromGen, fromSession);
+        if (restored) {
+          removeVerified(K8.journal);
+          return { ok: false, stage: "session" };
+        }
+        // Restore failed: hold in the expired state for the from owner.
+        writeOwner(fromOwner, fromGen, "expired");
+        removeVerified(K8.journal);
+        return { ok: false, stage: "session-restore" };
+      }
+      journal.phase = "session-installed";
+      if (!writeVerified(K8.journal, journal)) {
+        var restored2 = restoreSessionRecords(fromOwner, fromGen, fromSession);
+        if (restored2) removeVerified(K8.journal);
+        return { ok: false, stage: "session-installed" };
+      }
+      if (!writeOwner(toOwner, toGen, authState || "ok")) {
+        var restored3 = restoreSessionRecords(fromOwner, fromGen, fromSession);
+        if (restored3) {
+          removeVerified(K8.journal);
+          return { ok: false, stage: "owner" };
+        }
+        // Roll forward instead: retry the owner commit once.
+        if (!writeOwner(toOwner, toGen, authState || "ok")) {
+          return { ok: false, stage: "owner-hold", hold: true };
+        }
+      }
+      journal.phase = "owner-committed";
+      writeVerified(K8.journal, journal);
+      removeVerified(K8.journal);
+      touchIndex(toOwner);
+      return { ok: true, generation: toGen };
+    }
+    function runTransition(toOwner, toSession, authState) {
+      // Capture the final playback position while the writers are
+      // still live: saveProgress() refuses to run once writers stop,
+      // so stopping first would silently drop the last position.
+      // The captured intent joins the queue that transitionLocked
+      // folds into the outgoing bucket under the outgoing binding.
+      try {
+        ctx.captureFinal();
+      } catch (_) {}
+      stopWriters();
+      return withLock(function () {
+        return transitionLocked(toOwner, toSession, authState);
+      }).then(function (res) {
+        if (res && res.ok) {
+          binding = { uid: toOwner, generation: res.generation };
+          debug.binding = binding;
+        }
+        return res;
+      });
+    }
+    function recoverJournalLocked() {
+      var r = loadVerified(K8.journal, shapeJournal);
+      if (r.absent) return { ok: true };
+      if (r.corrupt) {
+        removeVerified(K8.journal);
+        return { ok: true, corrupt: true };
+      }
+      var j = r.value;
+      if (j.phase === "intent") {
+        removeVerified(K8.journal);
+        return { ok: true };
+      }
+      if (j.phase === "owner-committed") {
+        removeVerified(K8.journal);
+        return { ok: true };
+      }
+      if (j.phase === "outgoing-saved" || j.phase === "session-installed") {
+        if (!installSessionRecords(j.to.owner, j.to.generation, j.to.session)) {
+          var restored = restoreSessionRecords(j.from.owner, j.from.generation, j.from.session);
+          if (restored) {
+            removeVerified(K8.journal);
+            return { ok: true };
+          }
+          return { ok: false, hold: true };
+        }
+        if (!writeOwner(j.to.owner, j.to.generation, j.to.auth_state || "ok")) {
+          var restored2 = restoreSessionRecords(j.from.owner, j.from.generation, j.from.session);
+          if (restored2) {
+            removeVerified(K8.journal);
+            return { ok: true };
+          }
+          if (!writeOwner(j.to.owner, j.to.generation, j.to.auth_state || "ok"))
+            return { ok: false, hold: true };
+        }
+        removeVerified(K8.journal);
+        touchIndex(j.to.owner);
+        return { ok: true };
+      }
+      // Unknown phase: treat as intent, discard.
+      removeVerified(K8.journal);
+      return { ok: true };
+    }
+
+    /* ---------- credential binding ---------- */
+    function mirrorMatches(sessRec) {
+      var mirror = readMirror();
+      if (!sessRec) return !mirror.session && !mirror.corrupt;
+      if (!mirror.session) return false;
+      var m = mirror.session;
+      var s = sessRec.session;
+      if (m.access_token !== s.access_token) return false;
+      // Strict binding (plan 5.2): expires_at must be the same
+      // number, never a string-coerced lookalike, and the mirror
+      // must name the bound uid (stored user_id, else JWT sub
+      // hint). A mirror with no uid hint is a mismatch, not a pass.
+      if (typeof s.expires_at !== "number" || m.expires_at !== s.expires_at) return false;
+      var mUid = m.user_id || jwtSub(m.access_token);
+      if (!mUid || mUid !== sessRec.uid) return false;
+      return true;
+    }
+    // Inside the lock. Returns {token, uid, generation} or null.
+    function captureDispatchLocked() {
+      if (!binding || binding.uid === "guest" || binding.uid === "quarantine") return null;
+      var owner = readOwner();
+      if (!owner || owner.owner !== binding.uid || owner.generation !== binding.generation) {
+        // Owner drift (another tab transitioned): refuse the
+        // dispatch and reconcile via reload instead of stranding
+        // dirty work on a superseded binding.
+        reconcileNeeded = true;
+        stopWriters();
+        reloadAfterDrain();
+        return null;
+      }
+      if (owner.auth_state === "expired") return null;
+      var sessRec = readSessionRec();
+      if (!sessRec || sessRec.uid !== binding.uid || sessRec.generation !== binding.generation) return null;
+      if (!mirrorMatches(sessRec)) {
+        reconcileNeeded = true;
+        stopWriters();
+        reloadAfterDrain();
+        return null;
+      }
+      return { token: sessRec.session.access_token, uid: binding.uid, generation: binding.generation };
+    }
+    function canDispatch() {
+      return !!(
+        !isLocalMode() && ready && binding &&
+        binding.uid !== "guest" && binding.uid !== "quarantine" &&
+        !reconcileNeeded && !installPending && !rebindPending && !seqRunning &&
+        bucket && bucket.meta.counters_restored &&
+        bucket.meta.counters_origin === deviceId &&
+        gateState === "open"
+      );
+    }
+
+    /* ---------- timers, backoff, gate probe ---------- */
+    var pullTimer = null;
+    var pullRetryTimer = null;
+    var probeTimer = null;
+    var refreshTimer = null;
+    var restartStreak = 0;
+    var importResumePending = false;
+    var legacyTimer = null;
+    var reconcileTimer = null;
+    function parseServerTime(s) {
+      var ms = Date.parse(String(s || ""));
+      return isFinite(ms) ? ms : null;
+    }
+    var lastServerNowWall = null;
+    var lastServerNowMono = null;
+    // True only after an actual server response in this tab
+    // carried server_now. A restored anchor or wall time is
+    // not server-verified: neither may roll the probe budget
+    // day on its own (a forward-clock reload would otherwise
+    // replenish a capped budget within one real day).
+    var serverVerifiedThisTab = false;
+    function noteServerNow(json) {
+      if (!json) return;
+      var ms = parseServerTime(json.server_now || json.now);
+      if (ms != null) {
+        serverVerifiedThisTab = true;
+        lastServerNow = ms;
+        lastServerNowWall = Date.now();
+        lastServerNowMono = nowMono();
+        // Persist the anchor per account as {s, w}: the
+        // server time and the wall time at which it was
+        // observed. A reload restores the estimate at s
+        // WITHOUT advancing by wall elapsed time: wall time
+        // across a reload is unverified, and advancing by it
+        // let a forward-clock reload roll a capped budget
+        // day and replenish the probe budget within one real
+        // day (Codex re-review). The budget day instead
+        // rolls on server-verified time in this tab or on
+        // durably accrued monotonic time (see probeGate).
+        try {
+          if (binding && binding.uid)
+            localStorage.setItem(
+              "archive-v8-server-now:" + binding.uid,
+              JSON.stringify({ s: ms, w: Date.now() })
+            );
+        } catch (_) {}
+      }
+    }
+    // Server clock estimate that advances with monotonic time:
+    // a capped probe makes no request, so a frozen lastServerNow
+    // would pin the budget day forever and stall gate discovery
+    // in a continuously open tab (Codex re-review blocker).
+    // Advancing by wall-clock delta let a forward wall jump
+    // replenish the daily probe budget without server contact,
+    // so elapsed time is measured on the monotonic clock; a
+    // wall jump in either direction cannot move the estimate.
+    function serverNowEstimate() {
+      if (lastServerNow == null && binding && binding.uid) {
+        try {
+          var raw = localStorage.getItem("archive-v8-server-now:" + binding.uid);
+          var rec = null;
+          try { rec = JSON.parse(raw); } catch (_) {}
+          if (rec && isFinite(rec.s) && rec.s > 0) {
+            lastServerNow = rec.s;
+            lastServerNowWall = Date.now();
+            lastServerNowMono = nowMono();
+          } else {
+            var saved = +raw;
+            if (isFinite(saved) && saved > 0) {
+              lastServerNow = saved;
+              lastServerNowMono = nowMono();
+            }
+          }
+        } catch (_) {}
+      }
+      if (lastServerNow == null) return Date.now();
+      if (lastServerNowMono == null) return lastServerNow;
+      return lastServerNow + Math.max(0, nowMono() - lastServerNowMono);
+    }
+    function backoffDelay() {
+      var base = Math.min(300000, 5000 * Math.pow(2, Math.min(backoffAttempt, 6)));
+      return Math.round(base * (0.8 + Math.random() * 0.4));
+    }
+    function armBackoff(extraMs) {
+      var d = backoffDelay();
+      if (extraMs && extraMs > d) d = extraMs;
+      backoffAttempt++;
+      backoffDueMono = nowMono() + d;
+      return d;
+    }
+    function clearBackoff() {
+      backoffAttempt = 0;
+      backoffDueMono = 0;
+    }
+    function authExpiredNow() {
+      var o = readOwner();
+      return !!(o && o.auth_state === "expired");
+    }
+    function notifyUi() {
+      try {
+        if (ctx.onSyncUi) ctx.onSyncUi();
+      } catch (_) {}
+    }
+    function schedulePullTimer() {
+      if (pullTimer) clearTimeout(pullTimer);
+      pullTimer = setTimeout(function () {
+        pullTimer = null;
+        if (isLocalMode() || !ready) return;
+        if (typeof document !== "undefined" && document.hidden) {
+          schedulePullTimer();
+          return;
+        }
+        if (gateState === "open") pullAndMerge({ reason: "periodic" });
+        else if (gateState === "unknown") probeGate("periodic");
+        schedulePullTimer();
+      }, 300000);
+    }
+    // A failed pull must retry on the backoff cadence, not
+    // wait for the 300s periodic timer: armBackoff alone only
+    // gates flushes, so one transport-failed periodic pull
+    // left convergence (adopting a concurrent device's newer
+    // row) waiting a full extra period (final21 full A8:
+    // periodic pull transport at +302s, no retry inside the
+    // 360s convergence window).
+    function schedulePullRetry(ms) {
+      if (pullRetryTimer) clearTimeout(pullRetryTimer);
+      pullRetryTimer = setTimeout(function () {
+        pullRetryTimer = null;
+        if (isLocalMode() || !ready) return;
+        if (gateState === "open") pullAndMerge({ reason: "retry" });
+      }, ms);
+    }
+    function scheduleProbeTimer(ms) {
+      if (probeTimer) clearTimeout(probeTimer);
+      probeTimer = setTimeout(function () {
+        probeTimer = null;
+        probeGate("timer");
+      }, ms || 86400000);
+    }
+    function scheduleRefreshTimer() {
+      if (refreshTimer) clearTimeout(refreshTimer);
+      if (isLocalMode() || !binding || binding.uid === "guest") return;
+      // While the gate is closed there is no sync traffic to keep a
+      // token warm for: proactive refresh waits until a probe opens
+      // the gate (which re-arms this timer) or a 401 forces one.
+      if (gateState === "closed") return;
+      var rec = readSessionRec();
+      if (!rec || !rec.session || !rec.session.expires_at) return;
+      var dueIn = rec.session.expires_at * 1000 - Date.now() - 300000;
+      if (dueIn <= 0) {
+        refreshSession("proactive");
+        return;
+      }
+      refreshTimer = setTimeout(function () {
+        refreshTimer = null;
+        refreshSession("proactive");
+      }, Math.min(dueIn, 3600000));
+    }
+    var probeInFlight = false;
+    // True once this tab has admitted a probe. Until then
+    // the boot gate in probeGate applies: the first
+    // non-sign-in probe of a boot waits out 30 monotonic
+    // seconds whenever a durable probe stamp exists, so
+    // spacing across a reload is at least 30 real seconds
+    // even when the restored server estimate advanced by
+    // wall elapsed time (a forward wall jump during the
+    // reload cannot admit an early probe).
+    var probeAdmittedThisTab = false;
+    // First observation of the durable probe stamp in this
+    // tab. A tab cannot prove spacing from the stamp alone:
+    // anchorless stamps are wall time, and a forward wall
+    // jump passes the durable check one real second after
+    // another tab's probe, even in a tab that admitted an
+    // earlier probe itself. Holding admission until 30
+    // monotonic seconds after first observing a stamp this
+    // tab did not write proves spacing (that probe predates
+    // the observation); a newer stamp from another tab
+    // restarts the observation, and this tab's own admission
+    // records its stamp as observed.
+    var probeStampSeen = { stamp: 0, mono: 0, uid: null };
+    // Monotonic accrual anchor for the probe budget day:
+    // the durable budget record carries obs_est (estimate at
+    // first observation of its day) and obs_accrued_ms
+    // (monotonic time accrued since, across boots and tabs).
+    // The day rolls only on server-verified time in this tab
+    // or when accrued monotonic time proves the midnight
+    // after obs_est really passed, so neither an open-tab
+    // wall jump nor a forward-clock reload can replenish a
+    // capped budget, while a capped anchorless account still
+    // rolls after at most the remaining active time instead
+    // of pinning forever.
+    var accrualAnchor = { uid: null, day: null, mono: 0 };
+    // Disabled-mode contact budget (plan 6.5): at most 100 sync
+    // contacts per account-day assumed. While the gate is closed
+    // or unknown the only contacts are probes (apply, pull, and
+    // high-water are gated off, refresh is gated off), so probes
+    // are counted durably per account-day and capped below the
+    // assumed bound, whatever the trigger: timer, visibility
+    // return, Account render, sign-in, or reconnect.
+    var PROBE_DAY_CAP = 90;
+    function probeBudgetDay() {
+      return new Date(serverNowEstimate()).toISOString().slice(0, 10);
+    }
+    function msToNextUtcDay() {
+      var est = serverNowEstimate();
+      var now = new Date(est);
+      var next = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1);
+      return Math.min(86400000, Math.max(60000, next - est + 1000));
+    }
+    function probeGate(reason) {
+      if (isLocalMode() || !ready || !binding) return Promise.resolve(false);
+      if (probeInFlight) return Promise.resolve(false);
+      // An open gate needs no discovery probe; Account renders in
+      // particular must not turn into probe traffic while open.
+      if (gateState === "open") return Promise.resolve(false);
+      // The monotonic throttle covers every trigger except a
+      // fresh sign-in: a reason list here let visibility and
+      // reconnect probes fall through to the durable layer,
+      // whose wall stamp a forward clock jump passes early
+      // (Codex re-review: second visibility probe admitted
+      // after one real second under a +60s jump).
+      if (
+        reason !== "sign-in" &&
+        lastProbeMono && nowMono() - lastProbeMono < 30000
+      ) {
+        // A suppressed probe must not vanish: rearm the timer for
+        // the rest of the throttle window so reconnect liveness
+        // never depends on an unrelated later trigger. Elapsed
+        // time is monotonic within the tab: a wall-clock jump in
+        // either direction can neither pass this check early nor
+        // stretch the remainder, and once 30 real seconds have
+        // passed the durable layer below always runs (and
+        // normalizes a future last_wall) instead of this layer
+        // rearming forever under a backward jump.
+        scheduleProbeTimer(30000 - (nowMono() - lastProbeMono) + 250);
+        return Promise.resolve(false);
+      }
+      if (binding.uid === "guest" || binding.uid === "quarantine")
+        return Promise.resolve(false);
+      if (reconcileNeeded || installPending || rebindPending) return Promise.resolve(false);
+      probeInFlight = true;
+      return withLock(function () {
+        var cap = captureDispatchLocked();
+        if (!cap) return null;
+        // Always reload inside the lock: the cached bucket can
+        // be stale against another tab's commit, and persisting
+        // it back (throttle/cap exits included) would erase
+        // that tab's saved edit and roll back the probe count
+        // (Codex re-review blocker, Dec 5). The budget write
+        // below only ever persists this freshly loaded bucket,
+        // and only when the budget record actually changed; it
+        // never routes through persistBucket, so it cannot sync
+        // stale display maps over this tab's optimistic state.
+        var b = loadBucketFor(binding.uid);
+        var estNow = serverNowEstimate();
+        var day = new Date(estNow).toISOString().slice(0, 10);
+        var bud = b.meta.contact_budget;
+        var rollRetryMs = 0;
+        var budChanged = false;
+        if (bud && bud.day) {
+          if (bud.obs_day !== bud.day || !isFinite(bud.obs_est)) {
+            bud.obs_day = bud.day;
+            bud.obs_est = estNow;
+            bud.obs_accrued_ms = 0;
+            bud.obs_last_mono = monoEpochNow();
+            budChanged = true;
+            accrualAnchor = { uid: binding.uid, day: bud.day, mono: nowMono() };
+          } else {
+            // Accrue real elapsed time: in-tab delta from the
+            // anchor, or this boot's monotonic age on first
+            // observation after a reload. Repeated reloads
+            // accrue only the real time each boot was alive.
+            var delta = (accrualAnchor.uid === binding.uid && accrualAnchor.day === bud.day)
+              ? Math.max(0, nowMono() - accrualAnchor.mono)
+              : nowMono();
+            // Cap by monotonic-epoch elapsed since the last
+            // accrual persist so concurrent tabs cannot
+            // accrue the same real interval twice. No slack
+            // (credited once per tab per nudge) and no wall
+            // clock (a forward jump between serialized tab
+            // writes would inflate the cap and let the
+            // second tab re-credit overlapping time).
+            if (isFinite(bud.obs_last_mono)) {
+              delta = Math.min(delta, Math.max(0, monoEpochNow() - bud.obs_last_mono));
+            } else {
+              // Pre-final31 record: credit zero this interval
+              // but persist the initial monotonic stamp, or
+              // every retry reloads the old shape and accrual
+              // never starts.
+              delta = 0;
+              budChanged = true;
+            }
+            bud.obs_last_mono = monoEpochNow();
+            if (delta > 0) {
+              bud.obs_accrued_ms = (bud.obs_accrued_ms || 0) + delta;
+              budChanged = true;
+            }
+            accrualAnchor = { uid: binding.uid, day: bud.day, mono: nowMono() };
+          }
+        }
+        var rollObsEst = estNow;
+        var rollAccrued = 0;
+        if (bud && bud.day) {
+          var obsDate = new Date(bud.obs_est);
+          var proofMidnight =
+            Date.UTC(obsDate.getUTCFullYear(), obsDate.getUTCMonth(), obsDate.getUTCDate() + 1);
+          var remainAtObs = proofMidnight - bud.obs_est;
+          var accruedProof = (bud.obs_accrued_ms || 0) >= remainAtObs;
+          if (accruedProof) {
+            // Accrued proof rolls even when a restored anchor
+            // keeps the estimate on the budget day across
+            // short boots: the proof itself establishes that
+            // the midnight after obs_est really passed, so
+            // the roll target is that midnight's day (or the
+            // estimate day, if later).
+            // The proof instant (obs_est + accrued) may span
+            // several midnights. Roll to its day and carry
+            // the excess accrual into the new day with
+            // obs_est at its midnight: storing the old
+            // anchored estimate here made the next proof
+            // re-establish the same midnight, stranding a
+            // second capped day (Codex re-review).
+            var proofInstant = bud.obs_est + (bud.obs_accrued_ms || 0);
+            var proofDate = new Date(proofInstant);
+            var proofDay = proofDate.toISOString().slice(0, 10);
+            if (proofDay >= day) {
+              day = proofDay;
+              rollObsEst = Date.UTC(proofDate.getUTCFullYear(), proofDate.getUTCMonth(), proofDate.getUTCDate());
+              rollAccrued = proofInstant - rollObsEst;
+            }
+          } else if (bud.day < day && !serverVerifiedThisTab) {
+            rollRetryMs = Math.min(86400000, Math.max(1000, remainAtObs - (bud.obs_accrued_ms || 0) + 250));
+            day = bud.day;
+          } else if (bud.probes >= PROBE_DAY_CAP && !serverVerifiedThisTab) {
+            // Capped with a frozen anchored estimate: retry
+            // when accrual proof completes, not at the
+            // estimate's (possibly never-reached) midnight.
+            rollRetryMs = Math.min(86400000, Math.max(1000, remainAtObs - (bud.obs_accrued_ms || 0) + 250));
+          }
+        }
+        // The durable day only ever rolls forward: tabs estimate
+        // server time from different anchors, so near midnight
+        // one tab can compute an earlier day than the durable
+        // record. Rolling backward would reset the shared count
+        // and re-arm the full budget; a durable day ahead of
+        // this tab's estimate keeps counting instead. A roll
+        // preserves last_wall and gen: resetting the stamp
+        // would bypass the boot/stamp spacing gates for the
+        // first probe of the new day.
+        if (!bud || (bud.day && bud.day < day)) {
+          bud = {
+            day: day, probes: 0,
+            last_wall: (bud && bud.last_wall) || 0,
+            gen: bud ? bud.gen : undefined,
+            obs_day: day, obs_est: rollObsEst, obs_accrued_ms: rollAccrued, obs_last_mono: monoEpochNow(),
+          };
+          budChanged = true;
+          accrualAnchor = { uid: binding.uid, day: day, mono: nowMono() };
+        } else if (!bud.day) {
+          bud.day = day;
+          bud.obs_day = day;
+          bud.obs_est = estNow;
+          bud.obs_accrued_ms = 0;
+          bud.obs_last_mono = monoEpochNow();
+          budChanged = true;
+          accrualAnchor = { uid: binding.uid, day: day, mono: nowMono() };
+        }
+        function persistBudget() {
+          if (!budChanged) return true;
+          b.meta.contact_budget = bud;
+          b.saved_at = Date.now();
+          rebuildDisplay(b);
+          var okB = writeVerified(bucketKeyFor(binding.uid), b);
+          if (okB) bucket = b;
+          return okB;
+        }
+        // Durable 30s probe throttle: the in-memory throttle
+        // resets on every boot, so a reload burst (boot probe
+        // per navigation) minted a probe per boot against a
+        // closed gate (A22: 7 probes across sign-in + 5
+        // reloads). The last-probe wall time persists in the
+        // contact budget; a fresh sign-in bypasses it.
+        // A fresh sign-in bypasses the throttle, but sign-in
+        // reloads into boot-install, so the bypass keys on the
+        // binding generation recorded at the last probe: a new
+        // generation (fresh sign-in) probes immediately, while
+        // same-generation reload bursts stay throttled.
+        var freshSignIn = reason === "sign-in" || bud.gen !== binding.generation;
+        // The durable throttle measures in server-estimate
+        // time, not wall time: the estimate advances only by
+        // monotonic elapsed time from a persisted server
+        // anchor, so a wall jump in either direction can
+        // neither pass the throttle early nor stall it, and
+        // same-tab spacing measured here equals the real
+        // elapsed time the in-memory layer already proved
+        // (no second 30s window after a backward jump).
+        // last_wall keeps its field name; its value is now
+        // an estimate-time stamp. A stamp ahead of the
+        // estimate (legacy wall stamp, anchor-restore gap,
+        // corrupt record) is normalized to the estimate and
+        // persisted, bounding any stall to one window.
+        if (bud.last_wall && bud.last_wall > estNow) {
+          bud.last_wall = estNow;
+          budChanged = true;
+        }
+        // Record the stamp observation before any throttle
+        // return, so the stamp gate below measures from the
+        // first sighting instead of stacking a second window
+        // after the boot/durable gates expire.
+        if (!freshSignIn && bud.last_wall &&
+            (probeStampSeen.stamp !== bud.last_wall || probeStampSeen.uid !== binding.uid)) {
+          probeStampSeen = { stamp: bud.last_wall, mono: nowMono(), uid: binding.uid };
+        }
+        if (!freshSignIn && bud.last_wall && estNow - bud.last_wall < 30000) {
+          persistBudget();
+          return { throttled: 30000 - (estNow - bud.last_wall) + 250 };
+        }
+        // Boot gate: the restored estimate advances by
+        // wall elapsed time across a reload, so the
+        // estimate check above cannot by itself prove 30
+        // real seconds passed since the last probe of the
+        // previous boot (a forward wall jump during the
+        // reload inflates the elapsed estimate). Until
+        // this tab admits its first probe, hold every
+        // non-sign-in probe until 30 monotonic seconds
+        // after boot whenever a durable stamp exists:
+        // the previous probe necessarily predates boot,
+        // so spacing is at least 30 real seconds. The
+        // timer rearm keeps discovery live; a fresh
+        // sign-in bypasses as before.
+        if (!freshSignIn && bud.last_wall && !probeAdmittedThisTab && nowMono() < 30000) {
+          persistBudget();
+          return { throttled: 30000 - nowMono() + 250 };
+        }
+        // Stamp-observation gate (see probeStampSeen): the
+        // boot gate only covers a first probe attempted
+        // inside 30s of boot. Any tab first observing another
+        // tab's stamp here cannot trust the durable check
+        // above under an anchorless wall jump, so hold
+        // admission for 30 monotonic seconds from that
+        // observation.
+        if (!freshSignIn && bud.last_wall) {
+          if (nowMono() - probeStampSeen.mono < 30000) {
+            persistBudget();
+            return { throttled: 30000 - (nowMono() - probeStampSeen.mono) + 250 };
+          }
+        }
+        if (bud.probes >= PROBE_DAY_CAP) {
+          persistBudget();
+          return { budgetCapped: true, retryMs: rollRetryMs || msToNextUtcDay() };
+        }
+        bud.probes++;
+        probeAdmittedThisTab = true;
+        bud.last_wall = estNow;
+        probeStampSeen = { stamp: estNow, mono: nowMono(), uid: binding.uid };
+        bud.gen = binding.generation;
+        budChanged = true;
+        // The budget increment must be durable before the RPC:
+        // probing on a failed write would let every tab (and
+        // every retry) spend budget no durable record counts.
+        if (!persistBudget()) return { budgetWriteFailed: true };
+        return cap;
+      }).then(function (cap) {
+        if (cap && cap.budgetWriteFailed) {
+          probeInFlight = false;
+          setDetail("probe_budget_write_failed");
+          scheduleProbeTimer(30000);
+          return false;
+        }
+        if (cap && cap.throttled) {
+          probeInFlight = false;
+          scheduleProbeTimer(cap.throttled);
+          return false;
+        }
+        if (cap && cap.budgetCapped) {
+          probeInFlight = false;
+          setDetail("probe_budget_capped");
+          scheduleProbeTimer(cap.retryMs || msToNextUtcDay());
+          return false;
+        }
+        if (!cap) {
+          probeInFlight = false;
+          return false;
+        }
+        lastProbeMono = nowMono();
+        return rpc("progress_now", {}, cap.token).then(function (res) {
+          probeInFlight = false;
+          if (res.kind === "ok") {
+            noteServerNow(res.json);
+            if (res.json.sync_enabled === true) {
+              var wasClosed = gateState !== "open";
+              gateState = "open";
+              debug.gateState = "open";
+              setDetail("");
+              clearBackoff();
+              scheduleProbeTimer(86400000);
+              scheduleRefreshTimer();
+              if (bucket && (!bucket.meta.counters_restored || bucket.meta.counters_origin !== deviceId || bucket.meta.seq_generation !== binding.generation)) {
+                runSignInSequence("probe-open");
+              } else {
+                pullAndMerge({ reason: "probe-open" }).then(function () {
+                  scheduleFlush();
+                });
+              }
+              if (wasClosed) notifyUi();
+              return true;
+            }
+            gateState = "closed";
+            debug.gateState = "closed";
+            setDetail("gate_closed");
+            scheduleProbeTimer(86400000);
+            notifyUi();
+            return false;
+          }
+          if (res.kind === "unauthorized") {
+            refreshSession("probe-401");
+            return false;
+          }
+          if (res.kind === "notexposed" || res.kind === "noconfig") {
+            gateState = "closed";
+            debug.gateState = "closed";
+            setDetail("rpc_not_exposed");
+            scheduleProbeTimer(3600000);
+            notifyUi();
+            return false;
+          }
+          if (res.kind === "authfault") {
+            reconcileNeeded = true;
+            setDetail("auth_fault");
+            reloadAfterDrain();
+            return false;
+          }
+          setDetail("probe_unknown");
+          // The retry must land outside the 30-second throttle
+          // window; a 16-24s retry would be suppressed on arrival.
+          scheduleProbeTimer(Math.max(31000, Math.min(3600000, backoffDelay() * 4)));
+          return false;
+        });
+      }).catch(function () {
+        probeInFlight = false;
+        return false;
+      });
+    }
+
+    /* ---------- flush: build, dispatch, settlement ---------- */
+    var lastCommitMono = 0;
+    function hasDirtyWork(b) {
+      if (!b) return false;
+      var items = b.meta.items;
+      for (var k in items) {
+        var it = items[k];
+        // Future items are excluded from flush; counting
+        // their queued work as dirty rearms a dispatch that
+        // can never send it, forever.
+        if (it.state === "future") continue;
+        if (it.state === "dirty" || it.state === "sent") return true;
+        if (it.pending || it.inflight) return true;
+      }
+      if (b.watch) {
+        // A future watch item is server-governed: its frozen
+        // snapshot is not eligible work while future holds
+        // (a pull re-evaluates it), so it must not keep the
+        // bucket dirty or the no-send path rearms forever.
+        var witD = getItem(b, "watch", b.watch.device_id || deviceId, false);
+        var watchFuture = witD && (witD.state === "future" || witD.next_ver > MAX_VER);
+        if (!watchFuture && (b.watch.sent || b.watch.hw > b.watch.confirmed)) return true;
+      }
+      if (b.watch && b.watch.unresolved_old && watchResendDue) {
+        var owitD = getItem(b, "watch", b.watch.unresolved_old.old_device_id, false);
+        if (!(owitD && (owitD.state === "future" || owitD.next_ver > MAX_VER))) return true;
+      }
+      return false;
+    }
+    function hasSentWork(b) {
+      if (!b) return false;
+      var items = b.meta.items;
+      for (var k in items) if (items[k].state === "sent" || items[k].inflight) return true;
+      if (b.watch && b.watch.sent) return true;
+      return false;
+    }
+    var flushArmedMono = 0;
+    var flushArmedExpedited = false;
+    function scheduleFlush(immediate, keepalive) {
+      if (isLocalMode() || !ready) return;
+      lastCommitMono = nowMono();
+      var now = nowMono();
+      var due;
+      if (immediate) {
+        due = Math.max(now, backoffDueMono, lastFlushMono ? lastFlushMono + 2000 : 0);
+      } else {
+        // Debounce with a max wait: the 5-second debounce is
+        // anchored to action commits, but repeated non-commit
+        // scheduleFlush calls (visibility returns, pull
+        // completions) must not defer the flush forever. The
+        // due time is capped at 30 seconds after the timer was
+        // first armed, matching the plan cadence of at most
+        // one flush per 30 seconds while work keeps arriving;
+        // backoff and spacing floors still dominate the cap.
+        due = now + 5000;
+        if (flushTimer && flushArmedMono) due = Math.min(due, flushArmedMono + 30000);
+        if (lastFlushMono) due = Math.max(due, lastFlushMono + 30000);
+        if (backoffDueMono) due = Math.max(due, backoffDueMono);
+        // Watch-only traffic stays at most once per minute.
+        if (bucket && !hasDirtyWork(bucket)) due = Math.max(due, now + 60000);
+        else if (bucket && bucket.watch && bucket.watch.hw > bucket.watch.confirmed) {
+          var onlyWatch = true;
+          var items = bucket.meta.items;
+          for (var k in items) {
+            if (items[k].state === "dirty" || items[k].state === "sent") onlyWatch = false;
+          }
+          if (onlyWatch && lastFlushMono) due = Math.max(due, lastFlushMono + 60000);
+        }
+      }
+      // An armed expedited due is a hard deadline: a debounced
+      // schedule must never replace an immediate continuation
+      // timer with a later one and postpone an owed chunk
+      // (Codex re-review). Ordinary armed dues get no such
+      // preservation: commits retain trailing debounce, each
+      // pushing the due to commit+5s up to the 30s max wait.
+      // Dispatch reads the fresh bucket, so commits landing
+      // before the expedited due are still included in it.
+      var armedExpedited = !!(flushTimer && flushArmedExpedited && flushDueMono);
+      if (armedExpedited && flushDueMono < due) due = flushDueMono;
+      flushArmedExpedited = !!immediate || armedExpedited;
+      flushDueMono = due;
+      if (!flushTimer) flushArmedMono = now;
+      if (flushTimer) clearTimeout(flushTimer);
+      flushTimer = setTimeout(function () {
+        flushTimer = null;
+        flushArmedMono = 0;
+        flushArmedExpedited = false;
+        dispatchFlush(!!keepalive);
+      }, Math.max(0, due - now));
+    }
+    function wireRow(e) {
+      var row = {
+        kind: e.kind,
+        item_id: e.item_id,
+        value: clone(e.value),
+        deleted: !!e.deleted,
+        ver: e.ver,
+        mutation_id: e.mutation_id,
+        // Identity is frozen at mint/presentation and validated
+        // before dispatch; the wire never reconstructs it from
+        // the current device id.
+        origin: e.origin,
+      };
+      if (e.group) row.group = e.group;
+      return row;
+    }
+    function buildUnits(b) {
+      var units = [];
+      var groupMap = {};
+      var items = b.meta.items;
+      function addEntry(e) {
+        if (e.group) {
+          if (!groupMap[e.group]) {
+            groupMap[e.group] = { group: e.group, entries: [], seq: e.seq || 0 };
+            units.push(groupMap[e.group]);
+          }
+          groupMap[e.group].entries.push(e);
+          if ((e.seq || 0) < groupMap[e.group].seq) groupMap[e.group].seq = e.seq || 0;
+        } else {
+          units.push({ group: null, entries: [e], seq: e.seq || 0 });
+        }
+      }
+      for (var key in items) {
+        var it = items[key];
+        var kind = key.slice(0, key.indexOf(":"));
+        var itemId = key.slice(key.indexOf(":") + 1);
+        if (kind === "watch") continue;
+        if (it.state === "future") continue;
+        if (it.inflight) {
+          addEntry({
+            kind: kind, item_id: itemId, value: clone(it.inflight.value),
+            deleted: !!it.inflight.deleted, ver: it.inflight.ver,
+            mutation_id: it.inflight.mutation_id, group: it.inflight.group || null,
+            // Presented identity is frozen: a record still
+            // missing its origin (no backfill source survived)
+            // must settle locally invalid, never replay under
+            // the current device id.
+            origin: it.inflight.origin || null, seq: it.inflight.seq || it.seq || 0, sent: true,
+          });
+        } else if (it.pending && it.state === "dirty") {
+          addEntry({
+            kind: kind, item_id: itemId, value: clone(it.pending.value),
+            deleted: !!it.pending.deleted, ver: it.pending.ver,
+            mutation_id: it.pending.mutation_id, group: it.pending.group || null,
+            // A frozen pending was presented once already, so
+            // it follows the same rule; a never-presented
+            // pending takes the current device as its mint
+            // identity (stamped durably at freeze).
+            origin: it.pending.origin || (it.pending.frozen ? null : deviceId),
+            seq: it.pending.seq || it.seq || 0, sent: false,
+          });
+        }
+      }
+      // Watch snapshot: re-push the frozen sent snapshot, or mint one.
+      var w = b.watch;
+      var witS = getItem(b, "watch", w.device_id || deviceId, false);
+      var sentFuture = witS && (witS.state === "future" || witS.next_ver > MAX_VER);
+      if (w.sent && !sentFuture) {
+        addEntry({
+          kind: "watch", item_id: w.device_id || deviceId,
+          value: { v: 3, sec: w.sent.sec }, deleted: false,
+          ver: w.sent.ver, mutation_id: w.sent.mutation_id,
+          group: null, origin: w.device_id || deviceId,
+          seq: w.sent.seq || 0, sent: true, watch: true,
+        });
+      } else if (w.hw > w.confirmed && b.meta.watch_invalid_sec !== w.hw) {
+        var wit = getItem(b, "watch", deviceId, true);
+        // A watch item at the version bound is future: the
+        // server row governs and no new watch write may mint
+        // past MAX_VER (Codex re-review).
+        if (wit.state === "future" || wit.next_ver > MAX_VER) {
+          // fall through without minting
+        } else
+        addEntry({
+          kind: "watch", item_id: deviceId,
+          value: { v: 3, sec: w.hw }, deleted: false,
+          ver: wit.next_ver, mutation_id: uuid(),
+          group: null, origin: deviceId,
+          seq: b.meta.seq + 1, sent: false, watch: true, mintWatch: true,
+        });
+      }
+      // Unresolved old watch resend under the old identity.
+      // A future old watch item means the server row governs
+      // that identity: the frozen replay is not eligible
+      // while future holds, and the resend stops counting
+      // as dirty work until a pull re-evaluates it (the
+      // pull merge re-arms watchResendDue when the pulled
+      // row falls short of the replayed seconds).
+      var oldWit = w.unresolved_old ? getItem(b, "watch", w.unresolved_old.old_device_id, false) : null;
+      if (oldWit && (oldWit.state === "future" || oldWit.next_ver > MAX_VER)) watchResendDue = false;
+      if (w.unresolved_old && watchResendDue) {
+        var u = w.unresolved_old;
+        addEntry({
+          kind: "watch", item_id: u.old_device_id,
+          value: { v: 3, sec: u.sent_sec }, deleted: false,
+          ver: u.sent_ver, mutation_id: u.sent_mutation_id,
+          group: null, origin: u.old_device_id,
+          seq: b.meta.seq + 2, sent: true, watch: true, resend: true,
+        });
+      }
+      // Quarantined-group settlement probe, once per settlement
+      // cycle. The cycle counter is persisted in bucket meta: a
+      // boot-scoped counter resets on reload and can collide with
+      // the persisted probed cycle, suppressing the probe for a
+      // whole sign-in cycle.
+      if (b.meta.quarantined_probed_cycle !== (b.meta.settlement_cycle || 0)) {
+        (b.invalid || []).forEach(function (entry) {
+          if (!entry.group || !entry.quarantined || !entry.members) return;
+          entry.members.forEach(function (m) {
+            addEntry({
+              kind: m.kind, item_id: m.item_id, value: clone(m.value),
+              deleted: !!m.deleted, ver: m.ver, mutation_id: m.mutation_id,
+              group: m.group, origin: m.origin || null,
+              seq: b.meta.seq + 3, sent: true, probe: true, probeGroup: entry.group_id,
+            });
+          });
+        });
+      }
+      units.sort(function (a, b2) {
+        return a.seq - b2.seq;
+      });
+      // Group completeness: a group is presented whole or not at
+      // all. Hold a group while any member is still queued as
+      // next behind a sent or frozen predecessor, or while the
+      // dispatchable entries fall short of the standing intent's
+      // membership (a member held as future, for example). The
+      // held members stay queued; the group dispatches whole
+      // once every member is dispatchable.
+      var nextGroups = {};
+      for (var nk in items) {
+        var nx = items[nk].next;
+        if (nx && nx.group) nextGroups[nx.group] = true;
+      }
+      units = units.filter(function (u) {
+        if (!u.group) return true;
+        if (nextGroups[u.group]) return false;
+        var intent = (b.meta.group_intents || {})[u.group];
+        if (intent && intent.members && u.entries.length < intent.members) return false;
+        return true;
+      });
+      units.forEach(function (u) {
+        u.entries.sort(function (a, b2) {
+          return (a.seq || 0) - (b2.seq || 0);
+        });
+      });
+      return units;
+    }
+    // Outgoing validation (plan 6.2, SQL contract): a row the
+    // server would settle invalid must never be frozen or sent.
+    // Payload bounds mirror validatePayload; version, mutation,
+    // group, origin, and value-size bounds mirror the SQL checks.
+    function validateOutgoing(e) {
+      if (!isInt(e.ver) || e.ver < 1 || e.ver > MAX_VER) return "invalid_ver";
+      if (typeof e.mutation_id !== "string" || charLen(e.mutation_id) < 1 || charLen(e.mutation_id) > 64)
+        return "invalid_mutation_id";
+      if (e.group != null && (typeof e.group !== "string" || charLen(e.group) < 1 || charLen(e.group) > 64))
+        return "invalid_group";
+      if (typeof e.origin !== "string" || charLen(e.origin) < 1 || charLen(e.origin) > 64)
+        return "invalid_origin";
+      // validatePayload mirrors the SQL payload checks including
+      // the pg_column_size <= 1024 bound via the binary-size
+      // estimate; no separate text-length check remains.
+      var v = validatePayload(e.kind, e.item_id, e.value, !!e.deleted, e.origin);
+      if (v === "future") return "invalid_payload_version";
+      if (v !== "ok") return v;
+      return "ok";
+    }
+    // A locally invalid action settles exactly as a server invalid
+    // would: payload to the invalid list with its reason, display
+    // back to server state, queued next action promoted.
+    function localInvalidSingleton(b, e, reason) {
+      if (e.watch) {
+        if (b.watch.sent && b.watch.sent.mutation_id === e.mutation_id) b.watch.sent = null;
+        // A locally invalid old-watch replay settles
+        // terminally, exactly as a server invalid would:
+        // leaving unresolved_old and watchResendDue set made
+        // every later flush rebuild the same invalid replay,
+        // settle it again, and rearm on the still-dirty
+        // bucket forever (Codex re-review).
+        if (e.resend && b.watch.unresolved_old &&
+            b.watch.unresolved_old.sent_mutation_id === e.mutation_id) {
+          b.watch.unresolved_old = null;
+          watchResendDue = false;
+        }
+        b.meta.watch_invalid_sec = e.value && e.value.sec;
+        pushInvalid(b, {
+          kind: "watch", item_id: e.item_id, value: clone(e.value),
+          deleted: false, reason: reason, at_seq: e.seq || 0,
+          mutation_id: e.mutation_id,
+        });
+        return;
+      }
+      var it = getItem(b, e.kind, e.item_id, false);
+      if (it) {
+        it.inflight = null;
+        it.pending = null;
+        if (it.next) {
+          it.pending = it.next;
+          it.next = null;
+          it.state = "dirty";
+        } else {
+          it.state = "invalid";
+        }
+      }
+      pushInvalid(b, {
+        kind: e.kind, item_id: e.item_id, value: clone(e.value),
+        deleted: !!e.deleted, reason: reason, at_seq: e.seq || 0,
+        mutation_id: e.mutation_id,
+      });
+    }
+    function localInvalidGroup(b, u, reason) {
+      pushInvalid(b, {
+        group: true, group_id: u.group, quarantined: false,
+        reason: reason,
+        members: u.entries.map(function (e) {
+          return {
+            kind: e.kind, item_id: e.item_id, value: clone(e.value),
+            deleted: !!e.deleted, ver: e.ver,
+            mutation_id: e.mutation_id, group: u.group,
+            origin: e.origin || null,
+          };
+        }),
+        at_seq: b.meta.seq,
+      });
+      u.entries.forEach(function (e) {
+        var it = getItem(b, e.kind, e.item_id, false);
+        if (!it) return;
+        it.inflight = null;
+        it.pending = null;
+        if (it.next) {
+          it.pending = it.next;
+          it.next = null;
+          it.state = "dirty";
+        } else {
+          it.state = "invalid";
+        }
+      });
+      if (b.meta.group_intents) delete b.meta.group_intents[u.group];
+    }
+    function chunkUnits(units) {
+      var chunks = [];
+      var cur = [];
+      var n = 0;
+      units.forEach(function (u) {
+        if (n > 0 && n + u.entries.length > 200) {
+          chunks.push(cur);
+          cur = [];
+          n = 0;
+        }
+        cur.push(u);
+        n += u.entries.length;
+      });
+      if (cur.length) chunks.push(cur);
+      return chunks;
+    }
+    function dispatchFlush(keepalive) {
+      if (isLocalMode() || !ready || flushInFlight) return Promise.resolve(false);
+      if (!canDispatch()) {
+        if (gateState === "unknown") probeGate("flush");
+        // Counters restored under a different device origin
+        // (device-key regeneration that reached this bucket
+        // without a counters reset) block dispatch permanently:
+        // canDispatch stays false, no sequence is triggered by
+        // the probe-open or online checks, and periodic pulls
+        // never restore counters. Route it to the sign-in
+        // sequence, whose restoration re-anchors counters to
+        // this device; rearm below keeps the flush live until
+        // restoration lands.
+        if (bucket && bucket.meta.counters_restored && bucket.meta.counters_origin !== deviceId)
+          runSignInSequence("origin-mismatch");
+        // A consumed flush timer must not strand dirty work
+        // behind a transient blocker (sign-in sequence still
+        // running, counters unrestored, install/reconcile in
+        // flight): rearm so the flush retries when the
+        // blocker clears instead of waiting for the 300s
+        // periodic pull (seed-flush timeouts, A3/A15/A32).
+        // A closed gate is not transient: probe discovery
+        // owns rearming there.
+        if (bucket && hasDirtyWork(bucket) &&
+            (seqRunning || reconcileNeeded || installPending || rebindPending ||
+             !bucket.meta.counters_restored || bucket.meta.counters_origin !== deviceId ||
+             gateState === "unknown"))
+          // An owed chunk continuation keeps the immediate
+          // cadence through the blocker (the 2s spacing and
+          // backoff floors still pace it); other work rearms
+          // debounced.
+          scheduleFlush(flushContinuation);
+        return Promise.resolve(false);
+      }
+      flushInFlight = true;
+      lastFlushMono = nowMono();
+      var sentEntries = null;
+      var dispatchGen = null;
+      var heldInvalid = false;
+      return withLock(function () {
+        var cap = captureDispatchLocked();
+        if (!cap) return null;
+        dispatchGen = cap.generation;
+        var fresh = loadBucketFor(binding.uid);
+        handleDeviceChange(fresh);
+        // The counter gate must hold on the durable bucket
+        // dispatch actually sends from: handleDeviceChange can
+        // reset counters for a regenerated device key, and
+        // building units anyway would present versions minted
+        // against unrestored counters (Codex re-review).
+        if (!fresh.meta.counters_restored || fresh.meta.counters_origin !== deviceId) {
+          fresh.saved_at = Date.now();
+          writeVerified(bucketKeyFor(binding.uid), fresh);
+          bucket = fresh;
+          scheduleSequenceRetry();
+          return null;
+        }
+        if (watchPendingDelta) {
+          fresh.watch.hw += watchPendingDelta;
+          watchPendingDelta = 0;
+        }
+        var units = buildUnits(fresh);
+        // Validate before freezing: invalid units settle locally
+        // and never reach the wire; a group with any invalid
+        // member (or over the 200-row cap, which groups may not
+        // split across) is held whole, never sent in part.
+        // Probe and resend replays keep their presented identity
+        // but are validated like everything else: a row the
+        // server would settle invalid must never be sent, even
+        // as a settlement probe (Codex re-review). An invalid
+        // probe settles locally for this cycle: the group stays
+        // quarantined and the probe is not repeated until the
+        // next settlement cycle.
+        var sendable = [];
+        units.forEach(function (u) {
+          var reason = null;
+          if (u.entries.length > 200) {
+            reason = "invalid_group";
+          } else {
+            for (var i = 0; i < u.entries.length; i++) {
+              var e = u.entries[i];
+              var v = validateOutgoing(e);
+              if (v !== "ok") {
+                reason = v;
+                break;
+              }
+            }
+          }
+          if (!reason) {
+            sendable.push(u);
+            return;
+          }
+          heldInvalid = true;
+          if (u.entries[0] && u.entries[0].probe) {
+            fresh.meta.quarantined_probed_cycle = fresh.meta.settlement_cycle || 0;
+            setDetail("probe_invalid_held");
+          } else if (u.group) localInvalidGroup(fresh, u, reason);
+          else localInvalidSingleton(fresh, u.entries[0], reason);
+        });
+        if (heldInvalid) setDetail("outgoing_invalid_held");
+        var chunks = chunkUnits(sendable);
+        flushContinuation = chunks.length > 1;
+        if (flushContinuation) flushContinuationGen++;
+        if (!chunks.length) {
+          if (heldInvalid) {
+            rebuildDisplay(fresh);
+            fresh.saved_at = Date.now();
+            writeVerified(bucketKeyFor(binding.uid), fresh);
+          }
+          bucket = fresh;
+          return null;
+        }
+        sentEntries = [];
+        chunks[0].forEach(function (u) {
+          u.entries.forEach(function (e) {
+            sentEntries.push(e);
+          });
+        });
+        // Freeze payloads durably before any network call.
+        sentEntries.forEach(function (e) {
+          if (e.probe || e.resend) return;
+          if (e.watch) {
+            if (e.mintWatch) {
+              var wit = getItem(fresh, "watch", deviceId, true);
+              fresh.watch.sent = {
+                sec: e.value.sec, ver: e.ver, mutation_id: e.mutation_id,
+                seq: ++fresh.meta.seq,
+              };
+              e.seq = fresh.watch.sent.seq;
+              wit.next_ver = e.ver + 1;
+            }
+            return;
+          }
+          var it = getItem(fresh, e.kind, e.item_id, true);
+          if (!e.sent) {
+            if (!it.pending.origin) it.pending.origin = e.origin;
+            it.inflight = clone(it.pending);
+            it.pending = null;
+            it.state = "sent";
+          }
+        });
+        fresh.meta.inflight_batch = {
+          batch_id: uuid(),
+          generation: dispatchGen,
+          sent_wall_ms: Date.now(),
+          mutation_ids: sentEntries.map(function (e) {
+            return e.mutation_id;
+          }),
+        };
+        rebuildDisplay(fresh);
+        fresh.saved_at = Date.now();
+        if (!writeVerified(bucketKeyFor(binding.uid), fresh)) {
+          bucket = loadBucketFor(binding.uid);
+          return null;
+        }
+        bucket = fresh;
+        baseline = snapshotDisplay();
+        syncStMapsOnly();
+        return cap;
+      }).then(function (cap) {
+        if (!cap || !sentEntries || !sentEntries.length) {
+          flushInFlight = false;
+          notifyUi();
+          // A null capture (owner/session record still
+          // settling during sign-in install) must not strand
+          // dirty work either: rearm and let the next timer
+          // fire capture the settled credential.
+          if (bucket && hasDirtyWork(bucket)) scheduleFlush();
+          return false;
+        }
+        var rows = sentEntries.map(wireRow);
+        return rpc("progress_apply", { p_rows: rows }, cap.token, {
+          keepalive: !!keepalive,
+        }).then(function (res) {
+          // Hold the in-flight guard through settlement: clearing
+          // it at response time lets a flush timer capture the
+          // still-inflight batch and re-present the same frozen
+          // mutations before settlement adopts the ack (A8
+          // final19: duplicate fav dispatch after the held
+          // response released). Settlement's own tail schedules
+          // the next flush, so liveness does not depend on the
+          // timer that fires inside this window.
+          return handleApplyResult(res, sentEntries, dispatchGen).then(
+            function (out) {
+              flushInFlight = false;
+              // Settlement's notifyUi ran while the guard was
+              // still held, so it rendered "syncing"; render
+              // again now that the guard is clear or the
+              // status line stays at rank 9 until the next
+              // pull (A1/A2 final20).
+              notifyUi();
+              return out;
+            },
+            function (err) {
+              flushInFlight = false;
+              notifyUi();
+              throw err;
+            },
+          );
+        });
+      }).catch(function () {
+        flushInFlight = false;
+        notifyUi();
+        armBackoff();
+        scheduleFlush();
+        return false;
+      });
+    }
+    function validateApplyResponse(json, sentEntries) {
+      if (!isObj(json)) return false;
+      if (json.sync_disabled !== false) return false;
+      if (!Array.isArray(json.results)) return false;
+      if (json.results.length !== sentEntries.length) return false;
+      var known = {
+        applied: 1, duplicate: 1, stale: 1, fenced: 1, blocked_future: 1,
+        invalid: 1, group_aborted: 1, deferred: 1, retryable: 1,
+      };
+      for (var i = 0; i < sentEntries.length; i++) {
+        var r = json.results[i];
+        var e = sentEntries[i];
+        if (!isObj(r)) return false;
+        if (r.mutation_id !== e.mutation_id) return false;
+        // SQL echoes ver as null when the sent version itself was
+        // malformed; that invalid result must still settle instead
+        // of poisoning the whole response as unknown-outcome.
+        if (r.ver !== e.ver && !(r.ver === null && r.status === "invalid")) return false;
+        if (r.kind !== e.kind || r.item_id !== e.item_id) return false;
+        if (!known[r.status]) return false;
+        if (r.row != null) {
+          if (!isObj(r.row)) return false;
+          if (!binding || r.row.user_id !== binding.uid) return false;
+          // Same version bound as pulled rows: an oversized ack
+          // version must never reach the next_ver advance. A row
+          // beyond the SQL contract invalidates the response as
+          // unknown-outcome; the capped advance in adoptCanonical
+          // is the second line for rows at the bound itself.
+          if (!isInt(r.row.item_version) || r.row.item_version < 0 || r.row.item_version > MAX_VER) return false;
+          if (r.row.fence_epoch !== undefined && r.row.fence_epoch !== null &&
+              (!isInt(r.row.fence_epoch) || r.row.fence_epoch < 0 || r.row.fence_epoch > 2147483647)) return false;
+          var v = validatePayload(r.kind, r.item_id, r.row.value, r.row.deleted, r.row.origin_device);
+          if (v !== "ok" && v !== "future") return false;
+        }
+      }
+      return true;
+    }
+    function handleApplyResult(res, sentEntries, dispatchGen) {
+      // The continuation flag belongs to this dispatch's
+      // settlement only; non-settlement exits (gate closure,
+      // 401, unknown outcome) clear it so a later settlement
+      // cannot inherit a stale immediate-continuation.
+      var contFlag = flushContinuation;
+      flushContinuation = false;
+      if (res.kind === "ok" && isObj(res.json) && res.json.sync_disabled === true) {
+        // Validated non-application for the whole batch: return items
+        // to dirty with identical mutations and pause until a probe
+        // reports the gate open. Groups stay whole. Returned
+        // mutations are frozen: later edits queue behind them as
+        // next instead of overwriting the presented payload, and
+        // the frozen watch snapshot is kept, not re-minted, so the
+        // replay after reopening is byte-identical in identity,
+        // version, payload, and sequence position.
+        gateState = "closed";
+        debug.gateState = "closed";
+        setDetail("gate_closed");
+        return withLock(function () {
+          var b = loadBucketFor(binding.uid);
+          sentEntries.forEach(function (e) {
+            if (e.probe || e.resend) return;
+            if (e.watch) return;
+            var it = getItem(b, e.kind, e.item_id, false);
+            if (it && it.inflight && it.inflight.mutation_id === e.mutation_id) {
+              it.pending = it.inflight;
+              it.pending.frozen = true;
+              it.inflight = null;
+              it.state = "dirty";
+            }
+          });
+          b.meta.inflight_batch = null;
+          bucket = b;
+          persistBucket();
+        }).then(function () {
+          scheduleProbeTimer(86400000);
+          notifyUi();
+          return false;
+        });
+      }
+      if (res.kind === "unauthorized") {
+        setDetail("apply_401");
+        armBackoff();
+        refreshSession("apply-401");
+        return Promise.resolve(false);
+      }
+      if (res.kind === "authfault") {
+        reconcileNeeded = true;
+        setDetail("auth_fault");
+        reloadAfterDrain();
+        return Promise.resolve(false);
+      }
+      if (res.kind === "notexposed" || res.kind === "noconfig") {
+        gateState = "closed";
+        debug.gateState = "closed";
+        setDetail("rpc_not_exposed");
+        armBackoff();
+        scheduleProbeTimer(3600000);
+        notifyUi();
+        return Promise.resolve(false);
+      }
+      if (res.kind === "badrequest") {
+        setDetail("apply_badrequest:" + (res.code || res.status));
+        armBackoff(300000);
+        scheduleFlush();
+        return Promise.resolve(false);
+      }
+      if (res.kind !== "ok" || !validateApplyResponse(res.json, sentEntries)) {
+        setDetail("apply_unknown_outcome");
+        armBackoff();
+        scheduleFlush();
+        return Promise.resolve(false);
+      }
+      flushContinuation = contFlag;
+      return settleApply(res.json, sentEntries, dispatchGen);
+    }
+
+    function pushInvalid(b, entry) {
+      b.invalid = (b.invalid || []).filter(function (x) {
+        if (entry.group) return !(x.group && x.group_id === entry.group_id);
+        return !(x.kind === entry.kind && x.item_id === entry.item_id && !x.group);
+      });
+      b.invalid.push(entry);
+    }
+    function resolveInvalidFor(b, kind, itemId) {
+      b.invalid = (b.invalid || []).filter(function (x) {
+        return x.group || x.kind !== kind || x.item_id !== itemId;
+      });
+    }
+    function adoptCanonical(it, row) {
+      if (!row) {
+        if (it.held_remote) {
+          it.srv = it.held_remote;
+          it.held_remote = null;
+        }
+        return;
+      }
+      var canon = canonicalRow(row);
+      // A remote row pulled while this item was busy can be
+      // newer than the ack canonical (the ack reflects apply
+      // time; the pull cursor has already advanced past the
+      // remote row). Keep the newer of the two; discarding
+      // held_remote here would lose the remote row forever.
+      if (it.held_remote && canon) {
+        var hAt = it.held_remote.updated_at || "";
+        var cAt = canon.updated_at || "";
+        if (hAt > cAt || (hAt === cAt && it.held_remote.item_version > canon.item_version))
+          canon = it.held_remote;
+      }
+      it.srv = canon;
+      it.held_remote = null;
+      if (row.origin_device === deviceId && isInt(row.item_version)) {
+        // Cap at the MAX_VER+1 exhaustion sentinel: an ack row at
+        // or beyond the bound must not push next_ver to a value
+        // whose mint would settle invalid forever. At the
+        // sentinel the item is version-exhausted and future-held
+        // at commit time (applyIntentToBucket).
+        if (it.next_ver <= row.item_version)
+          it.next_ver = Math.min(MAX_VER + 1, row.item_version + 1);
+      }
+    }
+    function settleWatchEntry(b, e, r) {
+      var w = b.watch;
+      if (e.resend) {
+        if (r.status === "applied" || r.status === "duplicate" || r.status === "stale") {
+          var sec = r.row && r.row.value ? +r.row.value.sec || 0 : e.value.sec;
+          if (w.unresolved_old && w.unresolved_old.old_device_id === e.item_id) {
+            w.others[e.item_id] = Math.max(w.others[e.item_id] || 0, sec);
+            w.unresolved_old = null;
+            watchResendDue = false;
+          }
+        } else if (r.status === "deferred" || r.status === "retryable" || r.status === "group_aborted") {
+          watchResendDue = true;
+        } else if (r.status === "invalid") {
+          // A server invalid settles the replay terminally:
+          // resending the same frozen row would settle
+          // invalid again on every flush.
+          if (w.unresolved_old && w.unresolved_old.old_device_id === e.item_id) {
+            w.unresolved_old = null;
+            watchResendDue = false;
+          }
+          setDetail("watch_resend_invalid");
+        } else {
+          setDetail("watch_resend_" + r.status);
+        }
+        return;
+      }
+      if (r.row && isInt(r.row.item_version)) {
+        var wit2 = getItem(b, "watch", e.item_id, true);
+        if (wit2.next_ver <= r.row.item_version)
+          wit2.next_ver = Math.min(MAX_VER + 1, r.row.item_version + 1);
+      }
+      if (r.status === "applied" || r.status === "duplicate") {
+        var csec = r.row && r.row.value ? +r.row.value.sec || 0 : e.value.sec;
+        w.confirmed = Math.max(w.confirmed, csec);
+        w.sent = null;
+        if (w.hw < w.confirmed) w.hw = w.confirmed;
+        delete b.meta.watch_invalid_sec;
+      } else if (r.status === "stale" || r.status === "fenced" || r.status === "blocked_future") {
+        var ssec = r.row && r.row.value ? +r.row.value.sec || 0 : w.confirmed;
+        w.confirmed = Math.max(w.confirmed, ssec);
+        w.sent = null;
+        if (w.hw < w.confirmed) w.hw = w.confirmed;
+        if (r.status === "blocked_future") setDetail("watch_blocked_future");
+      } else if (r.status === "invalid") {
+        w.sent = null;
+        b.meta.watch_invalid_sec = e.value.sec;
+        pushInvalid(b, {
+          kind: "watch", item_id: e.item_id, value: clone(e.value),
+          deleted: false, reason: r.reason || "invalid", at_seq: e.seq || 0,
+          mutation_id: e.mutation_id,
+        });
+      } else {
+        // deferred / retryable / group_aborted: validated
+        // non-application, snapshot returns to unsent.
+        w.sent = null;
+      }
+    }
+    function rederiveGroup(b, gid, members) {
+      // Standing-intent repair (plan 6.2) has no repair-count
+      // stop: a deterministically blocked group re-derives whole
+      // under a fresh group id from current state, every time.
+      // The repairs counter is kept only as a diagnostic.
+      var intent = (b.meta.group_intents || {})[gid] || { type: "generic", repairs: 0 };
+      var repairs = (intent.repairs || 0) + 1;
+      var newGid = uuid();
+      b.meta.group_intents[newGid] = {
+        type: intent.type, item_id: intent.item_id,
+        epoch: intent.epoch, repairs: repairs,
+      };
+      delete b.meta.group_intents[gid];
+      var fresh = [];
+      if (intent.type === "completion" && intent.item_id) {
+        var epoch = sessionEpochFor(intent.item_id, b);
+        b.meta.group_intents[newGid].epoch = epoch;
+        fresh = [
+          { kind: "done", item_id: intent.item_id, value: { v: 3, on: true, epoch: epoch }, deleted: false },
+          { kind: "prog", item_id: intent.item_id, value: { v: 3, sec: 0, cutoff: true, epoch: epoch }, deleted: true },
+        ];
+      } else if (intent.type === "reset") {
+        for (var d = 1; d <= 40; d++)
+          fresh.push({ kind: "days", item_id: String(d), value: { v: 3, on: false }, deleted: true });
+      } else {
+        fresh = members.map(function (m) {
+          return {
+            kind: m.e.kind, item_id: m.e.item_id,
+            value: clone(m.e.value), deleted: !!m.e.deleted,
+          };
+        });
+      }
+      // A member whose version space is exhausted (server row at
+      // MAX_VER) can never present again: repair stops, the
+      // exhausted member is future-owned, and siblings settle to
+      // server state instead of minting past the bound.
+      var exhausted = fresh.some(function (f) {
+        var it0 = getItem(b, f.kind, f.item_id, true);
+        return it0.next_ver > MAX_VER;
+      });
+      if (exhausted) {
+        fresh.forEach(function (f) {
+          var it1 = getItem(b, f.kind, f.item_id, true);
+          it1.inflight = null;
+          it1.pending = null;
+          it1.state = it1.next_ver > MAX_VER ? "future" : "clean";
+        });
+        delete b.meta.group_intents[newGid];
+        setDetail("group_repair_version_exhausted");
+        return;
+      }
+      b.meta.group_intents[newGid].members = fresh.length;
+      fresh.forEach(function (f) {
+        var it = getItem(b, f.kind, f.item_id, true);
+        var seq = ++b.meta.seq;
+        var ver = it.next_ver++;
+        it.pending = {
+          value: clone(f.value), deleted: !!f.deleted, ver: ver,
+          mutation_id: uuid(), group: newGid, origin: deviceId, seq: seq,
+        };
+        it.inflight = null;
+        it.state = "dirty";
+        it.seq = seq;
+      });
+    }
+    function settleApply(json, sentEntries, dispatchGen) {
+      var needPull = false;
+      var retryAfter = 0;
+      var settledAny = false;
+      var retryableSeen = false;
+      var aloneRepair = false;
+      return withLock(function (lock) {
+        if (lock.stale || !binding || binding.generation !== dispatchGen) {
+          return { discarded: true };
+        }
+        var b = loadBucketFor(binding.uid);
+        handleDeviceChange(b);
+        var pairs = sentEntries.map(function (e, i) {
+          return { e: e, r: json.results[i] };
+        });
+        // Group analysis first: quarantined and deterministically
+        // blocked groups never settle member by member.
+        var groups = {};
+        pairs.forEach(function (p) {
+          if (p.e.group) {
+            if (!groups[p.e.group]) groups[p.e.group] = [];
+            groups[p.e.group].push(p);
+          }
+        });
+        var handledGroups = {};
+        Object.keys(groups).forEach(function (gid) {
+          var members = groups[gid];
+          var quarantined = members.some(function (p) {
+            return p.r.status === "invalid" && p.r.reason === "invalid_group_quarantined";
+          });
+          var isProbe = members.some(function (p) {
+            return p.e.probe;
+          });
+          if (isProbe) {
+            handledGroups[gid] = true;
+            var allOk = members.every(function (p) {
+              return p.r.status === "applied" || p.r.status === "duplicate";
+            });
+            if (allOk) {
+              b.invalid = (b.invalid || []).filter(function (x) {
+                return !(x.group && x.group_id === gid);
+              });
+              members.forEach(function (p) {
+                var it = getItem(b, p.e.kind, p.e.item_id, true);
+                adoptCanonical(it, p.r.row);
+                it.inflight = null;
+                it.pending = null;
+                it.state = it.next ? "dirty" : "clean";
+                if (it.next) {
+                  it.pending = it.next;
+                  it.next = null;
+                }
+              });
+              settledAny = true;
+            } else {
+              var undecided = members.some(function (p) {
+                return (
+                  p.r.status === "deferred" || p.r.status === "retryable" ||
+                  p.r.status === "group_aborted"
+                );
+              });
+              if (!undecided) b.meta.quarantined_probed_cycle = b.meta.settlement_cycle || 0;
+              setDetail("group_quarantined_probe_held");
+            }
+            return;
+          }
+          if (quarantined) {
+            handledGroups[gid] = true;
+            pushInvalid(b, {
+              group: true, group_id: gid, quarantined: true,
+              reason: "invalid_group_quarantined",
+              members: members.map(function (p) {
+                return {
+                  kind: p.e.kind, item_id: p.e.item_id, value: clone(p.e.value),
+                  deleted: !!p.e.deleted, ver: p.e.ver,
+                  mutation_id: p.e.mutation_id, group: gid,
+                  // The presented origin is part of the frozen
+                  // identity the settlement probe replays; record
+                  // it verbatim, never the current device id. A
+                  // missing origin stays missing so the probe
+                  // settles invalid instead of replaying under a
+                  // reconstructed identity.
+                  origin: p.e.origin || null,
+                };
+              }),
+              at_seq: b.meta.seq,
+            });
+            members.forEach(function (p) {
+              var it = getItem(b, p.e.kind, p.e.item_id, false);
+              if (it) {
+                it.inflight = null;
+                it.pending = null;
+                it.state = "invalid";
+                if (p.r.row) adoptCanonical(it, p.r.row);
+              }
+            });
+            delete b.meta.group_intents[gid];
+            b.meta.quarantined_probed_cycle = b.meta.settlement_cycle || 0;
+            needPull = true;
+            settledAny = true;
+            return;
+          }
+          var blocking = members.filter(function (p) {
+            return (
+              p.r.status === "stale" || p.r.status === "fenced" ||
+              p.r.status === "blocked_future" || p.r.status === "invalid"
+            );
+          });
+          var aloneOnly = blocking.length > 0 && blocking.every(function (p) {
+            return p.r.status === "invalid" && p.r.reason === "invalid_group_member_alone";
+          });
+          if (blocking.length) {
+            // An all-alone result is deterministically blocked too:
+            // the server holds no binding for this presentation, so
+            // returning members identically would retry the same
+            // alone presentation forever. Repair whole under a
+            // fresh group id instead, with backoff so a systemic
+            // cause cannot spin.
+            if (aloneOnly) aloneRepair = true;
+            handledGroups[gid] = true;
+            blocking.forEach(function (p) {
+              var it = getItem(b, p.e.kind, p.e.item_id, true);
+              if (p.r.row) adoptCanonical(it, p.r.row);
+              if (p.r.status === "invalid" && p.r.reason !== "invalid_group_member_alone") {
+                pushInvalid(b, {
+                  kind: p.e.kind, item_id: p.e.item_id, value: clone(p.e.value),
+                  deleted: !!p.e.deleted, reason: p.r.reason || "invalid",
+                  at_seq: p.e.seq || 0, mutation_id: p.e.mutation_id, group: gid,
+                });
+              }
+              if (p.r.status === "blocked_future") it.state = "future";
+              if (p.r.status === "stale" || p.r.status === "fenced") needPull = true;
+            });
+            rederiveGroup(b, gid, members);
+            settledAny = true;
+          }
+        });
+        pairs.forEach(function (p) {
+          var e = p.e;
+          var r = p.r;
+          if (e.group && handledGroups[e.group]) return;
+          if (r.retry_after_ms && isInt(r.retry_after_ms))
+            retryAfter = Math.max(retryAfter, r.retry_after_ms);
+          if (r.status === "deferred" || r.status === "retryable" || r.status === "group_aborted")
+            retryableSeen = true;
+          if (e.watch) {
+            settleWatchEntry(b, e, r);
+            settledAny = true;
+            return;
+          }
+          var it = getItem(b, e.kind, e.item_id, false);
+          if (!it) return;
+          if (it.inflight && it.inflight.mutation_id !== e.mutation_id && !e.probe) {
+            // A sibling tab already settled or superseded this
+            // mutation; the durable state governs.
+            return;
+          }
+          settledAny = true;
+          if (r.status === "applied" || r.status === "duplicate") {
+            adoptCanonical(it, r.row);
+            it.inflight = null;
+            if (it.next) {
+              it.pending = it.next;
+              it.next = null;
+              it.state = "dirty";
+            } else {
+              it.pending = null;
+              it.state = "clean";
+            }
+            resolveInvalidFor(b, e.kind, e.item_id);
+          } else if (r.status === "stale" || r.status === "fenced") {
+            adoptCanonical(it, r.row);
+            it.inflight = null;
+            if (it.next) {
+              it.pending = it.next;
+              it.next = null;
+              it.state = "dirty";
+            } else {
+              it.pending = null;
+              it.state = "clean";
+            }
+            needPull = true;
+          } else if (r.status === "blocked_future") {
+            adoptCanonical(it, r.row);
+            it.inflight = null;
+            it.pending = null;
+            it.state = "future";
+            pushInvalid(b, {
+              kind: e.kind, item_id: e.item_id, value: clone(e.value),
+              deleted: !!e.deleted, reason: "blocked_future",
+              at_seq: e.seq || 0, mutation_id: e.mutation_id, future_ref: true,
+            });
+          } else if (r.status === "invalid") {
+            if (r.reason === "invalid_group_member_alone" && e.group) {
+              // Never reissue alone: return the member to its group
+              // queue frozen and identically. Whole-group alone
+              // results are repaired above; this branch covers a
+              // lone alone member beside settled siblings.
+              it.pending = it.inflight;
+              if (it.pending) it.pending.frozen = true;
+              it.inflight = null;
+              it.state = "dirty";
+              retryableSeen = true;
+              setDetail("group_member_alone_returned");
+            } else {
+              if (r.row) adoptCanonical(it, r.row);
+              else if (it.held_remote) {
+                it.srv = it.held_remote;
+                it.held_remote = null;
+              }
+              it.inflight = null;
+              it.pending = null;
+              pushInvalid(b, {
+                kind: e.kind, item_id: e.item_id, value: clone(e.value),
+                deleted: !!e.deleted, reason: r.reason || "invalid",
+                at_seq: e.seq || 0, mutation_id: e.mutation_id,
+              });
+              if (it.next) {
+                it.pending = it.next;
+                it.next = null;
+                it.state = "dirty";
+              } else {
+                it.state = "invalid";
+              }
+            }
+          } else {
+            // group_aborted / deferred / retryable: identical
+            // return, frozen so later edits queue behind the
+            // presented mutation instead of replacing it.
+            if (it.inflight) {
+              it.pending = it.inflight;
+              it.pending.frozen = true;
+              it.inflight = null;
+            }
+            it.state = "dirty";
+          }
+          if (it.next_ver <= e.ver) it.next_ver = Math.min(MAX_VER + 1, e.ver + 1);
+          if (it.next_ver > MAX_VER && !it.pending && !it.inflight && !it.next)
+            it.state = "future";
+        });
+        b.meta.inflight_batch = null;
+        bucket = b;
+        var ok = persistBucket();
+        return {
+          ok: ok, needPull: needPull, retryAfter: retryAfter,
+          settledAny: settledAny, retryableSeen: retryableSeen,
+          aloneRepair: aloneRepair,
+        };
+      }).then(function (out) {
+        if (!out || out.discarded) {
+          flushContinuation = false;
+          return false;
+        }
+        // SQL retryable results carry no retry_after_ms, so the
+        // backoff path must arm on the status itself; otherwise a
+        // retryable-only settlement clears backoff and redispatches
+        // at the 2-second floor in a hot loop.
+        if (out.settledAny && !out.retryableSeen && !out.aloneRepair) clearBackoff();
+        if (out.retryAfter) armBackoff(out.retryAfter);
+        else if (out.retryableSeen || out.aloneRepair) armBackoff();
+        notifyUi();
+        // Queued import runs at the settlement boundary.
+        if (bucket && bucket.meta.import_queued && !hasSentWork(bucket)) {
+          var q = bucket.meta.import_queued;
+          bucket.meta.import_queued = null;
+          persistBucket();
+          runQueuedImport(q);
+        }
+        if (out.needPull) {
+          // A stale/fenced settlement still owes its unsent
+          // chunks the immediate continuation; pulling first
+          // must not demote them to the debounced cadence or
+          // leak the continuation flag (Codex re-review). Arm a
+          // debounced backstop immediately so a hung pull can
+          // never strand the chunks, then expedite to the
+          // immediate continuation when the pull lands.
+          var cont = flushContinuation;
+          var contGen = flushContinuationGen;
+          if (bucket && hasDirtyWork(bucket)) scheduleFlush();
+          pullAndMerge({ reason: "settled-stale" }).then(function () {
+            if (bucket && hasDirtyWork(bucket)) {
+              // The continuation flag stays set until a dispatch
+              // actually consumes it: if dispatch is blocked
+              // when the pull lands, the immediate cadence (and
+              // dispatchFlush's immediate rearm) still owns the
+              // chunks instead of demoting them to debounce.
+              // But the expedite is owed only to this dispatch's
+              // chunks: if the backstop (or any flush) already
+              // dispatched them while the pull was in flight,
+              // the continuation generation moved on and the
+              // dirty work now belongs to a later dispatch,
+              // whose own settlement owns its cadence.
+              if (cont && flushContinuation && flushContinuationGen === contGen) scheduleFlush(true);
+              else scheduleFlush();
+            }
+          });
+        } else if (bucket && hasDirtyWork(bucket)) {
+          // Unsent chunks of the dispatch that just settled
+          // continue immediately, paced past the server 2-second
+          // apply guard. Work that arrived during the flight is
+          // new work: it takes the debounced cadence, so a burst
+          // of commits cannot turn into an apply every 2 seconds.
+          // Scheduling is unconditional on dirty work: when
+          // dispatch is momentarily blocked (sequence running,
+          // counters restoring, gate transition), the armed
+          // timer plus dispatchFlush's rearm discipline owns
+          // liveness instead of stranding the work.
+          if (flushContinuation) {
+            scheduleFlush(true);
+          } else {
+            scheduleFlush();
+          }
+        } else {
+          flushContinuation = false;
+        }
+        return true;
+      });
+    }
+
+    /* ---------- pull and merge ---------- */
+    function fetchPullPages(startCursor, token) {
+      var rows = [];
+      var cursor = startCursor;
+      var finalCursor = null;
+      var serverNow = null;
+      function step(pageCount) {
+        if (pageCount > 200) return Promise.resolve({ failed: true, detail: "pull_page_cap" });
+        return rpc("progress_pull", {
+          p_cursor: cursor, p_limit: 500, p_origin: deviceId,
+        }, token).then(function (res) {
+          if (res.kind === "unauthorized") {
+            refreshSession("pull-401");
+            return { failed: true, detail: "pull_401" };
+          }
+          // 403 and 404 are distinct faults in the plan taxonomy,
+          // not generic failures: 403 reconciles the session, 404
+          // pauses sync behind the probe cadence.
+          if (res.kind === "authfault") return { authfault: true };
+          if (res.kind === "notexposed" || res.kind === "noconfig") return { notexposed: true };
+          if (res.kind === "badrequest") {
+            if (res.code === "22023") return { malformed: true };
+            return { failed: true, detail: "pull_badrequest" };
+          }
+          if (res.kind !== "ok" || !isObj(res.json)) {
+            return { failed: true, detail: "pull_unknown" };
+          }
+          var j = res.json;
+          noteServerNow(j);
+          if (j.server_now) serverNow = j.server_now;
+          if (j.sync_disabled === true) return { disabled: true, serverNow: serverNow };
+          if (j.sync_disabled !== false) return { failed: true, detail: "pull_shape" };
+          if (j.restart === true) return { restart: true, serverNow: serverNow };
+          if (!Array.isArray(j.rows) || typeof j.has_more !== "boolean")
+            return { failed: true, detail: "pull_shape" };
+          if (!isObj(j.cursor) || typeof j.cursor.xmax !== "string" || !Array.isArray(j.cursor.pending))
+            return { failed: true, detail: "pull_cursor_shape" };
+          for (var i = 0; i < j.rows.length; i++) {
+            var row = j.rows[i];
+            if (!isObj(row) || row.user_id !== binding.uid)
+              return { failed: true, detail: "pull_uid_mismatch" };
+            rows.push(row);
+          }
+          finalCursor = j.cursor;
+          if (j.has_more) {
+            if (!isObj(j.page_cursor)) return { failed: true, detail: "pull_page_cursor" };
+            cursor = j.page_cursor;
+            return step(pageCount + 1);
+          }
+          return { ok: true, rows: rows, cursor: finalCursor, serverNow: serverNow };
+        });
+      }
+      return step(0);
+    }
+    function mergePullRows(b, rows, completePull) {
+      var evidenceRows = [];
+      var futureSeen = false;
+      rows.forEach(function (row) {
+        var verdict = validatePulledRow(row, binding.uid);
+        if (verdict === "uid_mismatch") return;
+        if (verdict === "future") {
+          futureSeen = true;
+          var fit = getItem(b, row.kind, row.item_id, true);
+          fit.srv = canonicalRow(row);
+          fit.state = "future";
+          return;
+        }
+        if (verdict !== "ok") {
+          evidenceRows.push({ row: clone(row), reason: verdict });
+          return;
+        }
+        if (row.kind === "watch") {
+          var sec = +row.value.sec || 0;
+          if (row.item_id === deviceId) {
+            var wit3 = getItem(b, "watch", deviceId, true);
+            if (isInt(row.item_version) && row.item_version >= MAX_VER) {
+              // Out-of-range server version: never advance
+              // next_ver past the outgoing bound (later edits
+              // would settle invalid forever); the item is
+              // future-owned, displayed but never overwritten.
+              wit3.state = "future";
+            } else if (isInt(row.item_version) && wit3.next_ver <= row.item_version)
+              wit3.next_ver = row.item_version + 1;
+            b.watch.confirmed = Math.max(b.watch.confirmed, sec);
+            if (b.watch.hw < b.watch.confirmed) b.watch.hw = b.watch.confirmed;
+            if (b.watch.sent && sec >= b.watch.sent.sec) b.watch.sent = null;
+          } else if (b.watch.unresolved_old && row.item_id === b.watch.unresolved_old.old_device_id) {
+            if (isInt(row.item_version) && row.item_version >= MAX_VER) {
+              // A max-version old-device row is future-owned
+              // like any other out-of-range row: mark the
+              // item future and never rearm the frozen
+              // replay against it (the replay's version
+              // cannot advance past the bound, so resending
+              // it would settle stale forever).
+              var owit = getItem(b, "watch", row.item_id, true);
+              owit.srv = canonicalRow(row);
+              owit.state = "future";
+              b.watch.others[row.item_id] = Math.max(b.watch.others[row.item_id] || 0, sec);
+              watchResendDue = false;
+            } else if (sec >= b.watch.unresolved_old.sent_sec) {
+              b.watch.others[row.item_id] = Math.max(b.watch.others[row.item_id] || 0, sec);
+              b.watch.unresolved_old = null;
+              watchResendDue = false;
+            } else if (completePull) {
+              // A later lower-version row must not rearm the
+              // replay while the old item still carries the
+              // future marker from a max-version pull.
+              var owit3 = getItem(b, "watch", row.item_id, false);
+              if (!(owit3 && (owit3.state === "future" || owit3.next_ver > MAX_VER)))
+                watchResendDue = true;
+            }
+          } else {
+            b.watch.others[row.item_id] = Math.max(b.watch.others[row.item_id] || 0, sec);
+          }
+          return;
+        }
+        var it = getItem(b, row.kind, row.item_id, true);
+        // Any pulled row advances the local version counter past
+        // the server version, whoever wrote it: a later local
+        // commit must never reuse a version the server already
+        // holds (A25: a remote tombstone at ver2 left next_ver
+        // at 1, and the next local done commit reused ver1).
+        if (isInt(row.item_version) && row.item_version >= MAX_VER) {
+          // Out-of-range server version (Codex re-review
+          // blocker): advancing next_ver past MAX_VER would
+          // make every later local edit settle invalid.
+          // Treat the row as future-owned: displayed from
+          // srv, excluded from flush, never overwritten.
+          it.srv = canonicalRow(row);
+          it.held_remote = null;
+          it.state = "future";
+          return;
+        }
+        if (isInt(row.item_version)) {
+          if (it.next_ver <= row.item_version) it.next_ver = row.item_version + 1;
+        }
+        var canon = canonicalRow(row);
+        var busy = it.state === "dirty" || it.state === "sent" || it.pending || it.inflight || it.next;
+        if (busy) {
+          it.held_remote = canon;
+        } else if (it.state === "invalid") {
+          it.srv = canon;
+          it.held_remote = null;
+        } else if (it.state === "future") {
+          it.srv = canon;
+        } else {
+          it.srv = canon;
+          it.held_remote = null;
+          it.state = "clean";
+        }
+      });
+      if (completePull && b.watch.unresolved_old) {
+        var seen = rows.some(function (row) {
+          return row.kind === "watch" && b.watch.unresolved_old && row.item_id === b.watch.unresolved_old.old_device_id;
+        });
+        var owit2 = getItem(b, "watch", b.watch.unresolved_old.old_device_id, false);
+        if (!seen && !(owit2 && owit2.state === "future")) watchResendDue = true;
+      }
+      if (evidenceRows.length) {
+        evidenceRows.forEach(function (er) {
+          preserveEvidence("pull:" + er.row.kind + ":" + er.row.item_id, stableStringify(er.row), er.reason);
+        });
+        appendQuarantineEvidence({
+          source: "pull_invalid", observed_at: Date.now(),
+          rows: evidenceRows, hash: hashText(stableStringify(evidenceRows)),
+        });
+      }
+      return { futureSeen: futureSeen, evidence: evidenceRows.length };
+    }
+    function reconciliationDue(b) {
+      if (lastServerNow == null) return false;
+      if (!b.meta.last_full) return true;
+      var last = parseServerTime(b.meta.last_full);
+      if (last == null) return true;
+      return lastServerNow - last >= 86400000;
+    }
+    function pullAndMerge(opts) {
+      opts = opts || {};
+      if (isLocalMode() || !ready || pullInFlight) return Promise.resolve(false);
+      if (!binding || binding.uid === "guest" || binding.uid === "quarantine")
+        return Promise.resolve(false);
+      if (reconcileNeeded || installPending || rebindPending || seqRunning) return Promise.resolve(false);
+      if (gateState === "closed") return Promise.resolve(false);
+      pullInFlight = true;
+      var startCursor = null;
+      var wantFull = !!opts.full;
+      return withLock(function () {
+        var cap = captureDispatchLocked();
+        if (!cap) return null;
+        var b = loadBucketFor(binding.uid);
+        if (!wantFull && reconciliationDue(b)) wantFull = true;
+        startCursor = wantFull ? null : clone(b.meta.cursor);
+        return cap;
+      }).then(function (cap) {
+        if (!cap) {
+          pullInFlight = false;
+          return false;
+        }
+        return fetchPullPages(startCursor, cap.token).then(function (out) {
+          pullInFlight = false;
+          if (out.authfault) {
+            reconcileNeeded = true;
+            setDetail("auth_fault");
+            reloadAfterDrain();
+            return false;
+          }
+          if (out.notexposed) {
+            gateState = "closed";
+            debug.gateState = "closed";
+            setDetail("rpc_not_exposed");
+            scheduleProbeTimer(3600000);
+            notifyUi();
+            return false;
+          }
+          if (out.disabled) {
+            gateState = "closed";
+            debug.gateState = "closed";
+            setDetail("gate_closed");
+            scheduleProbeTimer(86400000);
+            notifyUi();
+            return false;
+          }
+          if (out.restart) {
+            restartStreak++;
+            return withLock(function () {
+              var b = loadBucketFor(binding.uid);
+              b.meta.cursor = null;
+              bucket = b;
+              persistBucket();
+            }).then(function () {
+              setDetail("pull_restart_pending_overflow");
+              var delay = restartStreak > 1 ? backoffDelay() : 1000;
+              if (restartStreak > 1) backoffAttempt++;
+              setTimeout(function () {
+                pullAndMerge({ full: true, reason: "restart" });
+              }, delay);
+              return false;
+            });
+          }
+          if (out.malformed) {
+            return withLock(function () {
+              var b = loadBucketFor(binding.uid);
+              b.meta.cursor = null;
+              bucket = b;
+              persistBucket();
+            }).then(function () {
+              setDetail("pull_cursor_malformed");
+              return pullAndMerge({ full: true, reason: "malformed-cursor" });
+            });
+          }
+          if (!out.ok) {
+            setDetail(out.detail || "pull_failed");
+            schedulePullRetry(armBackoff());
+            return false;
+          }
+          restartStreak = 0;
+          return withLock(function (lock) {
+            if (lock.stale) return false;
+            var b = loadBucketFor(binding.uid);
+            handleDeviceChange(b);
+            mergePullRows(b, out.rows, true);
+            b.meta.cursor = clone(out.cursor);
+            if (wantFull) b.meta.last_full = out.serverNow || new Date(lastServerNow || Date.now()).toISOString();
+            bucket = b;
+            var ok = persistBucket();
+            lastPullOk = ok;
+            return ok;
+          }).then(function (ok) {
+            if (ok) {
+              clearBackoff();
+              if (pullRetryTimer) { clearTimeout(pullRetryTimer); pullRetryTimer = null; }
+              notifyUi();
+              if (watchResendDue || (bucket && hasDirtyWork(bucket))) scheduleFlush();
+              if (bucket && bucket.meta.import_queued && !hasSentWork(bucket)) {
+                var q = bucket.meta.import_queued;
+                bucket.meta.import_queued = null;
+                persistBucket();
+                runQueuedImport(q);
+              }
+            }
+            return ok;
+          });
+        });
+      }).catch(function () {
+        pullInFlight = false;
+        setDetail("pull_failed");
+        schedulePullRetry(armBackoff());
+        return false;
+      });
+    }
+
+    /* ---------- high-water restoration and sign-in sequence ---------- */
+    function fetchHwPages(token) {
+      var entries = [];
+      var afterKind = null;
+      var afterItem = null;
+      function step(n) {
+        if (n > 100) return Promise.resolve({ failed: true, detail: "hw_page_cap" });
+        return rpc("progress_hw", {
+          p_origin: deviceId, p_after_kind: afterKind,
+          p_after_item: afterItem, p_limit: 1000,
+        }, token).then(function (res) {
+          if (res.kind === "unauthorized") {
+            refreshSession("hw-401");
+            return { failed: true, detail: "hw_401" };
+          }
+          if (res.kind === "authfault") return { authfault: true };
+          if (res.kind === "notexposed" || res.kind === "noconfig") return { notexposed: true };
+          if (res.kind !== "ok" || !isObj(res.json)) return { failed: true, detail: "hw_unknown" };
+          var j = res.json;
+          noteServerNow(j);
+          if (j.sync_disabled === true) return { disabled: true };
+          if (j.sync_disabled !== false || !Array.isArray(j.hw) || typeof j.has_more !== "boolean")
+            return { failed: true, detail: "hw_shape" };
+          for (var i = 0; i < j.hw.length; i++) {
+            var e = j.hw[i];
+            // High-water values obey the same version contract as
+            // pulled rows; an oversized entry fails restoration
+            // (retryable stall) instead of poisoning next_ver.
+            if (!isObj(e) || KINDS.indexOf(e.kind) < 0 || typeof e.item_id !== "string" || charLen(e.item_id) < 1 || charLen(e.item_id) > 128 || !isInt(e.high_water) || e.high_water < 0 || e.high_water > MAX_VER)
+              return { failed: true, detail: "hw_entry_shape" };
+            entries.push(e);
+          }
+          if (j.has_more) {
+            if (!isObj(j.next_after) || typeof j.next_after.kind !== "string")
+              return { failed: true, detail: "hw_next_after" };
+            afterKind = j.next_after.kind;
+            afterItem = j.next_after.item_id;
+            return step(n + 1);
+          }
+          return { ok: true, entries: entries };
+        });
+      }
+      return step(0);
+    }
+    function restoreCounters(b, hwEntries) {
+      var hwMap = {};
+      hwEntries.forEach(function (e) {
+        hwMap[itemKey(e.kind, e.item_id)] = e.high_water;
+      });
+      var items = b.meta.items;
+      Object.keys(items).forEach(function (key) {
+        var it = items[key];
+        var hw = hwMap[key] || 0;
+        var srvVer = it.srv && it.srv.origin_device === deviceId ? it.srv.item_version : 0;
+        var localNext = it.next_ver || 1;
+        // Cap at the MAX_VER+1 exhaustion sentinel, never at
+        // MAX_VER itself: clamping an exhausted counter down to
+        // MAX_VER would renumber live work onto the version the
+        // server already consumed. At the bound the version
+        // space is exhausted; the item is future-owned unless
+        // it carries live work (handled in the renumber pass).
+        it.next_ver = Math.min(MAX_VER + 1, Math.max(localNext, hw + 1, srvVer + 1));
+        if ((hw >= MAX_VER || srvVer >= MAX_VER) && !it.pending && !it.inflight && !it.next)
+          it.state = "future";
+      });
+      Object.keys(hwMap).forEach(function (key) {
+        if (!items[key]) {
+          var kind = key.slice(0, key.indexOf(":"));
+          var itemId = key.slice(key.indexOf(":") + 1);
+          var it = getItem(b, kind, itemId, true);
+          it.next_ver = Math.min(MAX_VER + 1, Math.max(it.next_ver, hwMap[key] + 1));
+          if (hwMap[key] >= MAX_VER) it.state = "future";
+        }
+      });
+      // Renumber never-dispatched dirty actions in sequence order;
+      // groups renumber whole or not at all.
+      var dirty = [];
+      Object.keys(items).forEach(function (key) {
+        var it = items[key];
+        // Frozen pendings were dispatched once already; renumbering
+        // would change the version under a presented mutation id.
+        if (it.state === "dirty" && it.pending && !it.inflight && !it.pending.frozen)
+          dirty.push({ key: key, it: it });
+      });
+      var dispatchedGroups = {};
+      Object.keys(items).forEach(function (key) {
+        var it = items[key];
+        if (it.inflight && it.inflight.group) dispatchedGroups[it.inflight.group] = true;
+        if (it.pending && it.pending.frozen && it.pending.group)
+          dispatchedGroups[it.pending.group] = true;
+      });
+      dirty.sort(function (a, b2) {
+        return (a.it.pending.seq || 0) - (b2.it.pending.seq || 0);
+      });
+      // Renumber only versions that would settle stale (at or
+      // below the restored high-water): an action minted before
+      // restoration with a version already above hw keeps its
+      // version. Groups renumber whole or not at all: if any
+      // member needs renumbering, every member renumbers.
+      var groupNeedsRenumber = {};
+      dirty.forEach(function (d) {
+        var g = d.it.pending.group;
+        if (!g || dispatchedGroups[g]) return;
+        if (d.it.pending.ver <= (hwMap[d.key] || 0)) groupNeedsRenumber[g] = true;
+      });
+      // A member whose version space is exhausted can never
+      // present again: its pending settles locally as invalid
+      // and the item becomes future-owned. A group with an
+      // exhausted member cannot present whole, so it dissolves:
+      // siblings return to clean (server state governs) and the
+      // standing intent is dropped.
+      var exhaustedGroups = {};
+      dirty.forEach(function (d) {
+        var g = d.it.pending.group;
+        if (g && dispatchedGroups[g]) return;
+        var needs = g
+          ? !!groupNeedsRenumber[g]
+          : d.it.pending.ver <= (hwMap[d.key] || 0);
+        if (needs && d.it.next_ver > MAX_VER && g) exhaustedGroups[g] = true;
+      });
+      dirty.forEach(function (d) {
+        var g = d.it.pending.group;
+        if (g && dispatchedGroups[g]) return;
+        var needs = g
+          ? !!groupNeedsRenumber[g]
+          : d.it.pending.ver <= (hwMap[d.key] || 0);
+        if (g && exhaustedGroups[g]) {
+          if (d.it.next_ver > MAX_VER) {
+            pushInvalid(b, {
+              kind: d.key.slice(0, d.key.indexOf(":")),
+              item_id: d.key.slice(d.key.indexOf(":") + 1),
+              value: clone(d.it.pending.value), deleted: !!d.it.pending.deleted,
+              reason: "invalid_ver", at_seq: d.it.pending.seq || 0,
+              mutation_id: d.it.pending.mutation_id,
+            });
+            d.it.pending = null;
+            d.it.state = "future";
+          } else {
+            d.it.pending = null;
+            d.it.state = "clean";
+          }
+          if (b.meta.group_intents) delete b.meta.group_intents[g];
+          return;
+        }
+        if (needs && d.it.next_ver > MAX_VER) {
+          pushInvalid(b, {
+            kind: d.key.slice(0, d.key.indexOf(":")),
+            item_id: d.key.slice(d.key.indexOf(":") + 1),
+            value: clone(d.it.pending.value), deleted: !!d.it.pending.deleted,
+            reason: "invalid_ver", at_seq: d.it.pending.seq || 0,
+            mutation_id: d.it.pending.mutation_id,
+          });
+          d.it.pending = null;
+          d.it.state = "future";
+          return;
+        }
+        if (needs) d.it.pending.ver = d.it.next_ver++;
+        else if (d.it.next_ver <= d.it.pending.ver) d.it.next_ver = d.it.pending.ver + 1;
+      });
+      b.meta.counters_restored = true;
+      b.meta.counters_origin = deviceId;
+    }
+    // Restoration liveness: a failed sign-in pull or high-water
+    // fetch must leave a scheduled route back to an eligible
+    // apply. One backoff-driven retry timer, re-guarded at fire
+    // time by the sequence entry checks, replaces the old
+    // arm-backoff-and-hope behavior that stranded queued work
+    // after offline boot or a failed restoration.
+    var seqRetryTimer = null;
+    function scheduleSequenceRetry() {
+      if (seqRetryTimer) return;
+      seqRetryTimer = setTimeout(function () {
+        seqRetryTimer = null;
+        runSignInSequence("retry");
+      }, Math.max(2000, backoffDelay()));
+    }
+    function runSignInSequence(reason) {
+      if (isLocalMode() || !ready || seqRunning) return Promise.resolve(false);
+      if (!binding || binding.uid === "guest" || binding.uid === "quarantine")
+        return Promise.resolve(false);
+      if (reconcileNeeded || installPending || rebindPending) return Promise.resolve(false);
+      // A closed gate gets a probe, never a sequence pull: the
+      // probe reopens the gate and runs the sequence. Only a
+      // genuine sign-in may bypass the durable 30s throttle; a
+      // restoration trigger (foreign counters on a dirty bucket)
+      // can recur on every flush cycle and must stay throttled
+      // instead of burning the daily budget in a burst.
+      if (gateState === "closed") {
+        probeGate(reason === "sign-in" ? "sign-in" : "sequence");
+        return Promise.resolve(false);
+      }
+      if (seqRetryTimer) {
+        clearTimeout(seqRetryTimer);
+        seqRetryTimer = null;
+      }
+      seqRunning = true;
+      var capRef = null;
+      return withLock(function () {
+        capRef = captureDispatchLocked();
+        return capRef;
+      }).then(function (cap) {
+        if (!cap) {
+          seqRunning = false;
+          armBackoff();
+          scheduleSequenceRetry();
+          return false;
+        }
+        return fetchPullPages(null, cap.token).then(function (pullOut) {
+          if (pullOut.authfault) {
+            seqRunning = false;
+            reconcileNeeded = true;
+            setDetail("auth_fault");
+            reloadAfterDrain();
+            return false;
+          }
+          if (pullOut.notexposed) {
+            gateState = "closed";
+            debug.gateState = "closed";
+            setDetail("rpc_not_exposed");
+            seqRunning = false;
+            scheduleProbeTimer(3600000);
+            notifyUi();
+            return false;
+          }
+          if (pullOut.disabled) {
+            gateState = "closed";
+            debug.gateState = "closed";
+            setDetail("gate_closed");
+            seqRunning = false;
+            scheduleProbeTimer(86400000);
+            notifyUi();
+            return false;
+          }
+          if (pullOut.restart || pullOut.malformed) {
+            seqRunning = false;
+            setDetail("sequence_pull_restart");
+            armBackoff();
+            setTimeout(function () {
+              runSignInSequence("retry");
+            }, backoffDelay());
+            return false;
+          }
+          if (!pullOut.ok) {
+            seqRunning = false;
+            setDetail(pullOut.detail || "sequence_pull_failed");
+            armBackoff();
+            scheduleSequenceRetry();
+            return false;
+          }
+          return fetchHwPages(cap.token).then(function (hwOut) {
+            if (hwOut.authfault) {
+              seqRunning = false;
+              reconcileNeeded = true;
+              setDetail("auth_fault");
+              reloadAfterDrain();
+              return false;
+            }
+            if (hwOut.notexposed) {
+              gateState = "closed";
+              debug.gateState = "closed";
+              setDetail("rpc_not_exposed");
+              seqRunning = false;
+              scheduleProbeTimer(3600000);
+              notifyUi();
+              return false;
+            }
+            if (hwOut.disabled) {
+              gateState = "closed";
+              debug.gateState = "closed";
+              seqRunning = false;
+              scheduleProbeTimer(86400000);
+              notifyUi();
+              return false;
+            }
+            if (!hwOut.ok) {
+              seqRunning = false;
+              setDetail(hwOut.detail || "sequence_hw_failed");
+              armBackoff();
+              scheduleSequenceRetry();
+              return false;
+            }
+            return withLock(function (lock) {
+              if (lock.stale) return false;
+              var b = loadBucketFor(binding.uid);
+              handleDeviceChange(b);
+              mergePullRows(b, pullOut.rows, true);
+              b.meta.cursor = clone(pullOut.cursor);
+              b.meta.last_full = pullOut.serverNow || new Date(lastServerNow || Date.now()).toISOString();
+              restoreCounters(b, hwOut.entries);
+              b.meta.seq_generation = binding.generation;
+              bucket = b;
+              var ok = persistBucket();
+              lastPullOk = ok;
+              return ok;
+            }).then(function (ok) {
+              seqRunning = false;
+              if (!ok) {
+                armBackoff();
+                scheduleSequenceRetry();
+                return false;
+              }
+              gateState = "open";
+              debug.gateState = "open";
+              clearBackoff();
+              settlementCycle = (bucket.meta.settlement_cycle || 0) + 1;
+              bucket.meta.settlement_cycle = settlementCycle;
+              persistBucket();
+              notifyUi();
+              // Counters just restored: an import accepted
+              // during the sequence queued itself waiting for
+              // this moment. Drain it here: the pull-success
+              // drain already passed (counters were still
+              // unrestored then) and no settlement may follow
+              // (A5 r52: queued import stranded, no apply).
+              if (bucket && bucket.meta.import_queued && !hasSentWork(bucket)) {
+                var iq = bucket.meta.import_queued;
+                bucket.meta.import_queued = null;
+                persistBucket();
+                runQueuedImport(iq);
+              }
+              if (importResumePending) {
+                importResumePending = false;
+                // Import recovery completes before the flush it
+                // feeds is scheduled, so merged actions are part
+                // of the same drain.
+                return recoverImport().then(function () {
+                  scheduleFlush();
+                  return true;
+                });
+              }
+              scheduleFlush();
+              return true;
+            });
+          });
+        });
+      }).catch(function () {
+        seqRunning = false;
+        return false;
+      });
+    }
+
+    /* ---------- refresh, install, sign-out, reconcile ---------- */
+    function sessionFromAuth(d, email, provider) {
+      var s = {
+        mode: "email",
+        email: email || (d.user && d.user.email) || "",
+        user_id: d.user && d.user.id ? d.user.id : undefined,
+        access_token: d.access_token,
+        refresh_token: d.refresh_token || "",
+        expires_at: d.expires_at
+          ? Number(d.expires_at)
+          : Math.floor(Date.now() / 1000) + (d.expires_in || 0),
+      };
+      if (provider) s.provider = provider;
+      if (!s.user_id) delete s.user_id;
+      return s;
+    }
+    function refreshSession(reason) {
+      if (isLocalMode() || !ready || refreshInFlight) return Promise.resolve(false);
+      if (!binding || binding.uid === "guest") return Promise.resolve(false);
+      if (rebindPending) return Promise.resolve(false);
+      // Disabled-mode traffic discipline: while the gate is
+      // closed, only a reactive refresh after an observed 401
+      // may run. Proactive and retry refreshes wait for the gate
+      // to reopen; the next probe's 401 re-triggers reactively.
+      if (gateState === "closed" && !/401/.test(String(reason || "")))
+        return Promise.resolve(false);
+      refreshInFlight = true;
+      var captured = null;
+      return withLock(function () {
+        var rec = readSessionRec();
+        var owner = readOwner();
+        if (!rec || !owner || rec.uid !== binding.uid || rec.generation !== binding.generation)
+          return null;
+        captured = {
+          uid: binding.uid, generation: binding.generation,
+          refresh_token: rec.session.refresh_token,
+          session: clone(rec.session),
+        };
+        return captured;
+      }).then(function (cap) {
+        if (!cap || !cap.refresh_token) {
+          refreshInFlight = false;
+          return false;
+        }
+        return supaCfg(function () {}).then(function (cfg) {
+          if (!cfg) {
+            refreshInFlight = false;
+            return false;
+          }
+          return fetch(String(cfg.url).replace(/\/$/, "") + "/auth/v1/token?grant_type=refresh_token", {
+            method: "POST",
+            headers: { apikey: cfg.anonKey, "Content-Type": "application/json" },
+            body: JSON.stringify({ refresh_token: cap.refresh_token }),
+          }).then(async function (res) {
+            var d = null;
+            try {
+              d = await res.json();
+            } catch (_) {}
+            refreshInFlight = false;
+            if (res.ok && d && d.access_token) {
+              var next = sessionFromAuth(
+                {
+                  access_token: d.access_token,
+                  refresh_token: d.refresh_token || cap.refresh_token,
+                  expires_in: d.expires_in,
+                  user: d.user || { id: cap.uid, email: cap.session.email },
+                },
+                cap.session.email,
+                cap.session.provider,
+              );
+              return withLock(function () {
+                var owner = readOwner();
+                if (!owner || owner.owner !== cap.uid || owner.generation !== cap.generation)
+                  return { ok: false, stale: true };
+                return transitionLocked(cap.uid, next, "ok");
+              }).then(function (out) {
+                if (out && out.ok) {
+                  binding = { uid: cap.uid, generation: out.generation };
+                  debug.binding = binding;
+                  bucket = loadBucketFor(cap.uid);
+                  syncStFromBucket();
+                  scheduleRefreshTimer();
+                  scheduleFlush();
+                  notifyUi();
+                  return true;
+                }
+                return false;
+              });
+            }
+            if (res.status === 400 || res.status === 401 || res.status === 403) {
+              return withLock(function () {
+                var owner = readOwner();
+                if (!owner || owner.owner !== cap.uid || owner.generation !== cap.generation)
+                  return { ok: false, stale: true };
+                return transitionLocked(cap.uid, cap.session, "expired");
+              }).then(function (out) {
+                if (out && out.ok) {
+                  binding = { uid: cap.uid, generation: out.generation };
+                  debug.binding = binding;
+                  setDetail("session_expired");
+                  notifyUi();
+                }
+                return false;
+              });
+            }
+            setDetail("refresh_inconclusive");
+            armBackoff();
+            if (refreshTimer) clearTimeout(refreshTimer);
+            refreshTimer = setTimeout(function () {
+              refreshTimer = null;
+              refreshSession("retry");
+            }, Math.max(5000, backoffDueMono - nowMono()));
+            return false;
+          }).catch(function () {
+            refreshInFlight = false;
+            setDetail("refresh_inconclusive");
+            armBackoff();
+            if (refreshTimer) clearTimeout(refreshTimer);
+            refreshTimer = setTimeout(function () {
+              refreshTimer = null;
+              refreshSession("retry");
+            }, Math.max(5000, backoffDueMono - nowMono()));
+            return false;
+          });
+        });
+      }).catch(function () {
+        refreshInFlight = false;
+        return false;
+      });
+    }
+    function installSession(cfg, d, email, provider, termsRec) {
+      if (isLocalMode()) return Promise.resolve({ ok: false, local: true });
+      if (!cfg || !d || !d.access_token) return Promise.resolve({ ok: false });
+      var candidate = (d.user && d.user.id) || jwtSub(d.access_token);
+      return verifySession(cfg, d.access_token, candidate).then(function (v) {
+        if (v.state !== "verified") return { ok: false, verify: v.state };
+        var session = sessionFromAuth(d, email || v.email, provider);
+        session.user_id = v.uid;
+        return runTransition(v.uid, session, "ok").then(function (out) {
+          if (!out || !out.ok) return { ok: false, stage: out && out.stage };
+          recordProfile(cfg, { user: { id: v.uid }, access_token: d.access_token }, session.email, termsRec);
+          try {
+            if (ctx.onSignedIn) ctx.onSignedIn(v.uid, session.email);
+          } catch (_) {}
+          return { ok: true, uid: v.uid, generation: out.generation, reload: true };
+        });
+      });
+    }
+    function signOut() {
+      if (isLocalMode()) return Promise.resolve({ ok: false, local: true });
+      return runTransition("guest", null, "ok").then(function (out) {
+        return { ok: !!(out && out.ok), reload: !!(out && out.ok) };
+      });
+    }
+    function resume() {
+      if (isLocalMode() || !ready || !binding) return Promise.resolve(false);
+      if (binding.uid === "guest") return Promise.resolve(false);
+      scheduleRefreshTimer();
+      var rec = readSessionRec();
+      if (rec && rec.session && rec.session.expires_at && rec.session.expires_at * 1000 - Date.now() < 300000 && !authExpiredNow()) {
+        return refreshSession("resume");
+      }
+      if (authExpiredNow()) {
+        notifyUi();
+        return Promise.resolve(false);
+      }
+      if (bucket && hasDirtyWork(bucket)) scheduleFlush(true);
+      return Promise.resolve(true);
+    }
+    // Rebind completion shared by the boot promise and the
+    // reconcile retry: after a transition commit, import
+    // recovery for the new target completes before its
+    // progress materializes (plan 4.1/8.2). rebindPending
+    // blocks every writer from touching the target bucket
+    // until recovery resolves; a failed recovery retries
+    // with the guard held instead of materializing
+    // unrecovered progress.
+    function completeBootRebind() {
+      var owner = readOwner();
+      if (!owner) return;
+      binding = { uid: owner.owner, generation: owner.generation };
+      debug.binding = binding;
+      rebindPending = true;
+      var materialize = function () {
+        recoverImport().then(function (res) {
+          if (!res || !res.ok) {
+            setDetail("rebind_recovery_retry");
+            setTimeout(materialize, 2000);
+            return;
+          }
+          bucket = loadBucketFor(owner.owner);
+          handleDeviceChange(bucket);
+          rebuildDisplay(bucket);
+          bucket.saved_at = Date.now();
+          writeVerified(bucketKeyFor(owner.owner), bucket);
+          rebindPending = false;
+          syncStFromBucket();
+          scheduleRefreshTimer();
+          if (intents.length) scheduleDrain();
+          if (bucket && hasDirtyWork(bucket)) scheduleFlush();
+          probeGate("boot-install");
+          notifyUi();
+          try {
+            if (ctx.onBootRebind) ctx.onBootRebind(owner);
+          } catch (_) {}
+        }).catch(function () {
+          setDetail("rebind_recovery_retry");
+          setTimeout(materialize, 2000);
+        });
+      };
+      materialize();
+    }
+    var reconcileRetryTimer = null;
+    function scheduleReconcileRetry() {
+      // An inconclusive verify (stalled auth fetch under load)
+      // must not strand the tab on the old binding forever:
+      // boot is the only reconcileExternal caller, so without
+      // a retry the tab stays installPending until a manual
+      // reload (A15 final15: binding stuck at A, mirror B).
+      if (reconcileRetryTimer) return;
+      reconcileRetryTimer = setTimeout(function () {
+        reconcileRetryTimer = null;
+        if (reconcileNeeded || installPending) {
+          // A retry that completes the transition must run the
+          // same rebind completion as the boot promise:
+          // recover imports for the new target, materialize
+          // its bucket, resume writers and refresh the UI.
+          // Dropping the success left the previous account's
+          // progress on screen under the new binding with
+          // writers stopped (Codex re-review blocker).
+          reconcileExternal().then(function (ok) {
+            if (ok) completeBootRebind();
+            else notifyUi();
+          });
+        }
+      }, 15000);
+    }
+    function reconcileExternal() {
+      if (isLocalMode() || !ready) return Promise.resolve(false);
+      if (reconcileRetryTimer) {
+        clearTimeout(reconcileRetryTimer);
+        reconcileRetryTimer = null;
+      }
+      var mirror = readMirror();
+      return supaCfg(function () {}).then(function (cfg) {
+        if (!cfg) {
+          installPending = true;
+          scheduleReconcileRetry();
+          return false;
+        }
+        if (!mirror.session) {
+          if (mirror.corrupt) {
+            preserveEvidence(K.acct, rawGet(K.acct), "mirror_corrupt");
+          }
+          if (binding && binding.uid !== "guest") {
+            return runTransition("guest", null, "ok").then(function (out) {
+              reconcileNeeded = false;
+              installPending = false;
+              return !!(out && out.ok);
+            });
+          }
+          reconcileNeeded = false;
+          installPending = false;
+          return false;
+        }
+        var candidate = candidateUidOf(mirror.session);
+        return verifySession(cfg, mirror.session.access_token, candidate).then(function (v) {
+          if (v.state === "verified") {
+            var session = clone(mirror.session);
+            session.user_id = v.uid;
+            // Normalize a numeric-string expiry from an older
+            // build so the strict mirror binding compares numbers.
+            if (session.expires_at != null && isFinite(Number(session.expires_at)))
+              session.expires_at = Number(session.expires_at);
+            if (!session.email && v.email) session.email = v.email;
+            return runTransition(v.uid, session, "ok").then(function (out) {
+              reconcileNeeded = false;
+              installPending = false;
+              return !!(out && out.ok);
+            });
+          }
+          if (v.state === "rejected") {
+            var owner = readOwner();
+            var mirrorUid = candidate || v.uid || null;
+            if (owner && owner.owner !== "guest" && mirrorUid === owner.owner) {
+              var rec = readSessionRec();
+              var keep = rec ? rec.session : clone(mirror.session);
+              return runTransition(owner.owner, keep, "expired").then(function (out) {
+                reconcileNeeded = false;
+                installPending = false;
+                return !!(out && out.ok);
+              });
+            }
+            preserveEvidence(K.acct, rawGet(K.acct), "unverifiable_session");
+            appendQuarantineEvidence({
+              source: "unverifiable_session", observed_at: Date.now(),
+              hash: hashText(String(rawGet(K.acct) || "")),
+            });
+            return runTransition("guest", null, "ok").then(function (out) {
+              reconcileNeeded = false;
+              installPending = false;
+              return !!(out && out.ok);
+            });
+          }
+          installPending = true;
+          setDetail("verify_inconclusive");
+          scheduleReconcileRetry();
+          return false;
+        });
+      });
+    }
+
+    /* ---------- quarantine store ---------- */
+    function loadQuarantine() {
+      var r = loadVerified(K8.quarantine, function (o) {
+        return isObj(o) && o.v === 1 && Array.isArray(o.entries);
+      });
+      return r.value || { v: 1, entries: [] };
+    }
+    function saveQuarantine(q) {
+      return writeVerified(K8.quarantine, q);
+    }
+    function appendQuarantineEvidence(entry) {
+      var q = loadQuarantine();
+      entry.id = entry.id || uuid();
+      q.entries.push(entry);
+      while (q.entries.length > 50) {
+        var idx = q.entries.findIndex(function (x) {
+          return x.dismissed || x.imported;
+        });
+        if (idx < 0) idx = 0;
+        q.entries.splice(idx, 1);
+      }
+      entry.saved = saveQuarantine(q);
+      return entry;
+    }
+
+    /* ---------- legacy observation ---------- */
+    var LEGACY_KINDS = ["fav", "prog", "done", "recent", "path", "days", "quiz", "watch"];
+    function readLegacyRaw() {
+      var raw = {};
+      LEGACY_KINDS.forEach(function (kind) {
+        raw[K[kind]] = rawGet(K[kind]);
+      });
+      return raw;
+    }
+    function parseLegacyValues(raw) {
+      var items = {};
+      var corrupt = [];
+      var watchSec = 0;
+      function parseKey(kind, fallback) {
+        var text = raw[K[kind]];
+        if (text == null) return fallback;
+        var p = parseRaw(text);
+        if (p.corrupt) {
+          corrupt.push(K[kind]);
+          return fallback;
+        }
+        return p.value == null ? fallback : p.value;
+      }
+      var fav = parseKey("fav", {});
+      if (isObj(fav)) Object.keys(fav).forEach(function (id) {
+        if (fav[id]) items[itemKey("fav", id)] = { value: { v: 3, on: true }, deleted: false, seq: 0 };
+      });
+      var prog = parseKey("prog", {});
+      if (isObj(prog)) Object.keys(prog).forEach(function (id) {
+        var sec = +prog[id] || 0;
+        if (sec > 0) items[itemKey("prog", id)] = { value: { v: 3, sec: sec, epoch: 0 }, deleted: false, seq: 0 };
+      });
+      var done = parseKey("done", {});
+      if (isObj(done)) Object.keys(done).forEach(function (id) {
+        if (done[id]) items[itemKey("done", id)] = { value: { v: 3, on: true, epoch: 0 }, deleted: false, seq: 0 };
+      });
+      var recent = parseKey("recent", []);
+      if (Array.isArray(recent)) recent.forEach(function (id, idx) {
+        items[itemKey("recent", String(id))] = {
+          value: { v: 3, seq: recent.length - idx }, deleted: false, seq: recent.length - idx,
+        };
+      });
+      var path = parseKey("path", {});
+      if (isObj(path)) Object.keys(path).forEach(function (step) {
+        var on = !!path[step];
+        items[itemKey("path", step)] = { value: { v: 3, on: on }, deleted: !on, seq: 0 };
+      });
+      var days = parseKey("days", {});
+      if (isObj(days)) Object.keys(days).forEach(function (d) {
+        if (days[d]) items[itemKey("days", d)] = { value: { v: 3, on: true }, deleted: false, seq: 0 };
+      });
+      var quiz = parseKey("quiz", {});
+      if (isObj(quiz)) Object.keys(quiz).forEach(function (level) {
+        var q = quiz[level];
+        if (isObj(q)) items[itemKey("quiz", level)] = {
+          value: { v: 3, score: q.score, total: q.total, pass: !!q.pass, at: q.at },
+          deleted: false, seq: 0,
+        };
+      });
+      var watch = parseKey("watch", 0);
+      watchSec = +watch || 0;
+      if (!(watchSec >= 0)) watchSec = 0;
+      return { items: items, watch_sec: watchSec, corrupt: corrupt };
+    }
+    function legacyObserveLocked() {
+      var raw = readLegacyRaw();
+      var hash = hashText(stableStringify(raw));
+      var snapRes = loadVerified(K8.legacySnapshot, function (o) {
+        return isObj(o) && o.v === 1 && typeof o.hash === "string" && isObj(o.values);
+      });
+      var snap = snapRes.value || null;
+      if (snap && snap.hash === hash) return { changed: false };
+      var now = parseLegacyValues(raw);
+      now.corrupt.forEach(function (key) {
+        preserveEvidence(key, raw[key], "legacy_corrupt");
+      });
+      var before = snap ? parseLegacyValues(snap.values) : { items: {}, watch_sec: 0 };
+      var diffItems = {};
+      Object.keys(now.items).forEach(function (key) {
+        if (!deepEqual(before.items[key], now.items[key])) diffItems[key] = clone(now.items[key]);
+      });
+      var corruptKinds = {};
+      LEGACY_KINDS.forEach(function (k) {
+        if (now.corrupt.indexOf(K[k]) >= 0) corruptKinds[k] = true;
+      });
+      Object.keys(before.items).forEach(function (key) {
+        if (now.items[key]) return;
+        var kind = key.slice(0, key.indexOf(":"));
+        // Absence under a corrupt key is not an observed removal:
+        // the key's items parse to empty, so diffing removals
+        // would mint tombstone evidence from unreadable data.
+        // The corrupt key itself is already recorded as evidence.
+        if (corruptKinds[kind]) return;
+        // Removed entries are evidence too (plan 8.1 diff is
+        // added/changed/removed). Recent and quiz are never
+        // tombstoned server-side, so their removals are recorded
+        // with a removed flag: import records them as no-ops
+        // instead of minting an invalid tombstone action.
+        if (kind === "recent" || kind === "quiz") {
+          diffItems[key] = {
+            value: clone(before.items[key].value), deleted: true,
+            removed: true, seq: 0,
+          };
+          return;
+        }
+        if (kind === "prog") {
+          diffItems[key] = { value: { v: 3, sec: 0, cutoff: true, epoch: 0 }, deleted: true, seq: 0 };
+        } else if (kind === "done") {
+          diffItems[key] = { value: { v: 3, on: false, epoch: 0 }, deleted: true, seq: 0 };
+        } else {
+          diffItems[key] = { value: { v: 3, on: false }, deleted: true, seq: 0 };
+        }
+      });
+      var watchDelta = now.watch_sec - (before.watch_sec || 0);
+      var hasDiff = Object.keys(diffItems).length > 0 || watchDelta > 0 || now.corrupt.length > 0;
+      if (hasDiff) {
+        var qEntry = appendQuarantineEvidence({
+          source: "legacy", observed_at: Date.now(), hash: hash,
+          diff: { items: diffItems, watch_sec: watchDelta > 0 ? watchDelta : 0 },
+          corrupt: now.corrupt, dismissed: false,
+        });
+        if (!qEntry.saved) return { changed: false, deferred: true };
+      }
+      writeVerified(K8.legacySnapshot, {
+        v: 1, hash: hash, values: raw, watch_scalar: now.watch_sec,
+      });
+      return { changed: hasDiff };
+    }
+    function scheduleLegacyObserve() {
+      if (legacyTimer) return;
+      legacyTimer = setTimeout(function () {
+        legacyTimer = null;
+        withLock(function () {
+          legacyObserveLocked();
+        }).then(function () {
+          notifyUi();
+        }).catch(function () {});
+      }, 500);
+    }
+
+    /* ---------- guest and legacy import ---------- */
+    // Content-hash canonical form, shared by every site that
+    // mints or verifies a source content_hash (guest source,
+    // evidence source, journal recovery) so the three can
+    // never drift apart. A recent item's content identity is
+    // its membership and relative order, so recent seq values
+    // normalize to rank positions (seq-descending); reopening
+    // an already-recent lesson (markRecent seq bump, same set
+    // and order) keeps the hash, while a new recent item or
+    // an order change still changes it. Source items keep raw
+    // seq for merge ordering; only the hash input is ranked.
+    function canonicalHashItems(items) {
+      var hashItems = {};
+      var recentKeys = Object.keys(items).filter(function (k) {
+        return k.slice(0, k.indexOf(":")) === "recent";
+      }).sort(function (a, b2) {
+        var sa = (items[a].value && items[a].value.seq) || 0;
+        var sb = (items[b2].value && items[b2].value.seq) || 0;
+        return sb - sa;
+      });
+      var recentRank = {};
+      recentKeys.forEach(function (k, i) {
+        recentRank[k] = i;
+      });
+      Object.keys(items).forEach(function (k) {
+        var it = items[k];
+        if (k in recentRank) {
+          hashItems[k] = {
+            value: { v: 3, seq: recentRank[k] },
+            deleted: !!it.deleted,
+          };
+        } else {
+          hashItems[k] = { value: clone(it.value), deleted: !!it.deleted };
+        }
+      });
+      return hashItems;
+    }
+    function sourceContentHash(source) {
+      return hashText(stableStringify({
+        items: canonicalHashItems(source.items || {}),
+        watch_sec: source.watch_sec, watch_hw: source.watch_hw,
+      }));
+    }
+    // Diagnostic surface for the browser rig: lets tests mint
+    // a journal through the same code the accept path uses.
+    debug.guestSourceFrom = guestSourceFrom;
+    debug.sourceContentHash = sourceContentHash;
+    debug.uuid = uuid;
+    function guestSourceFrom(b) {
+      var items = {};
+      var keys = Object.keys(b.meta.items).sort(function (a, b2) {
+        return (b.meta.items[a].seq || 0) - (b.meta.items[b2].seq || 0);
+      });
+      keys.forEach(function (key) {
+        var kind = key.slice(0, key.indexOf(":"));
+        if (kind === "watch") return;
+        var it = b.meta.items[key];
+        var p = displayPayload(it);
+        if (!p) return;
+        items[key] = { value: clone(p.value), deleted: !!p.deleted, seq: it.seq || 0 };
+      });
+      var source = {
+        items: items,
+        watch_sec: b.watch.hw || 0,
+        watch_hw: b.watch.hw || 0,
+      };
+      source.content_hash = sourceContentHash(source);
+      return source;
+    }
+    function guestOffer() {
+      if (!binding || binding.uid === "guest" || !bucket) return null;
+      var guest = loadBucketFor("guest");
+      var source = guestSourceFrom(guest);
+      var has = Object.keys(source.items).length > 0 || source.watch_sec > 0;
+      if (!has) return null;
+      var declined = bucket.meta.import_declined;
+      if (declined && declined.incarnation === guest.meta.incarnation && declined.content_hash === source.content_hash)
+        return null;
+      return { source: source, incarnation: guest.meta.incarnation };
+    }
+    function evidenceOffers() {
+      var q = loadQuarantine();
+      return q.entries.filter(function (e) {
+        return e.source === "legacy" && !e.dismissed && !e.imported && e.diff &&
+          (Object.keys(e.diff.items || {}).length > 0 || e.diff.watch_sec > 0);
+      });
+    }
+    function importBlockedBySent(b) {
+      return hasSentWork(b);
+    }
+    function runQueuedImport(q) {
+      if (!q) return;
+      if (q.kind === "evidence") acceptEvidenceImport(q.evidence_id);
+      else acceptGuestImport();
+    }
+    function acceptGuestImport() {
+      if (isLocalMode() || !binding || binding.uid === "guest" || importRunning)
+        return Promise.resolve(false);
+      return withLock(function () {
+        var target = loadBucketFor(binding.uid);
+        if (!target.meta.counters_restored) {
+          target.meta.import_queued = { kind: "guest" };
+          bucket = target;
+          persistBucket();
+          return { queued: true };
+        }
+        if (importBlockedBySent(target)) {
+          target.meta.import_queued = { kind: "guest" };
+          bucket = target;
+          persistBucket();
+          return { queued: true };
+        }
+        var guest = loadBucketFor("guest");
+        var source = guestSourceFrom(guest);
+        if (!Object.keys(source.items).length && !(source.watch_sec > 0)) return { empty: true };
+        var journal = {
+          v: 1, phase: "frozen", snapshot_uuid: uuid(),
+          incarnation: guest.meta.incarnation, target_uid: binding.uid,
+          source_kind: "guest", evidence_id: null,
+          source: source, merged: {}, consumed: false,
+        };
+        if (!writeVerified(K8.importJournal, journal)) return { failed: true };
+        return { journal: journal };
+      }).then(function (out) {
+        if (!out || out.queued || out.empty || out.failed) {
+          notifyUi();
+          return false;
+        }
+        return executeImport(out.journal);
+      });
+    }
+    function acceptEvidenceImport(evidenceId) {
+      if (isLocalMode() || !binding || binding.uid === "guest" || importRunning)
+        return Promise.resolve(false);
+      return withLock(function () {
+        var target = loadBucketFor(binding.uid);
+        if (!target.meta.counters_restored || importBlockedBySent(target)) {
+          target.meta.import_queued = { kind: "evidence", evidence_id: evidenceId };
+          bucket = target;
+          persistBucket();
+          return { queued: true };
+        }
+        var q = loadQuarantine();
+        var entry = q.entries.find(function (e) {
+          return e.id === evidenceId;
+        });
+        if (!entry || !entry.diff) return { empty: true };
+        var source = {
+          items: clone(entry.diff.items || {}),
+          watch_sec: entry.diff.watch_sec || 0,
+          watch_hw: entry.diff.watch_sec || 0,
+        };
+        source.content_hash = sourceContentHash(source);
+        var journal = {
+          v: 1, phase: "frozen", snapshot_uuid: uuid(),
+          incarnation: 0, target_uid: binding.uid,
+          source_kind: "legacy", evidence_id: evidenceId,
+          source: source, merged: {}, consumed: false,
+        };
+        if (!writeVerified(K8.importJournal, journal)) return { failed: true };
+        return { journal: journal };
+      }).then(function (out) {
+        if (!out || out.queued || out.empty || out.failed) {
+          notifyUi();
+          return false;
+        }
+        return executeImport(out.journal);
+      });
+    }
+    // Runs inside the lock; returns true when the journal fully
+    // merged and consumed. Split from executeImport so the boot
+    // gate can complete import recovery inside its own critical
+    // section, before progress materializes.
+    function executeImportLocked(journal) {
+      var target = loadBucketFor(journal.target_uid);
+      var keys = Object.keys(journal.source.items).sort(function (a, b2) {
+        return (journal.source.items[a].seq || 0) - (journal.source.items[b2].seq || 0);
+      });
+      for (var i = 0; i < keys.length; i++) {
+        var key = keys[i];
+        if (journal.merged[key]) continue;
+        var kind = key.slice(0, key.indexOf(":"));
+        var itemId = key.slice(key.indexOf(":") + 1);
+        var rec = journal.source.items[key];
+        var it = getItem(target, kind, itemId, true);
+        var outcome = "action";
+        if (rec.removed) {
+          // Legacy removal evidence for a never-tombstoned kind:
+          // recorded as merged with no server action.
+          outcome = "noop";
+        } else if (it.import_snapshot === journal.snapshot_uuid && (it.pending || it.inflight || it.srv)) {
+          outcome = "action";
+        } else if (kind === "prog" && target.bucket.done && target.bucket.done[itemId]) {
+          outcome = "noop";
+        } else if (it.srv && deepEqual(it.srv.value, rec.value) && it.srv.deleted === !!rec.deleted && !it.pending && !it.inflight) {
+          outcome = "noop";
+        } else if (it.next_ver > MAX_VER) {
+          // Version space exhausted: the server row at the bound
+          // governs; import records a no-op instead of minting
+          // past MAX_VER.
+          it.state = "future";
+          outcome = "noop";
+        } else {
+          var seq = ++target.meta.seq;
+          var ver = it.next_ver++;
+          var value = clone(rec.value);
+          if (kind === "recent") value = { v: 3, seq: seq };
+          var action = {
+            value: value, deleted: !!rec.deleted, ver: ver,
+            mutation_id: uuid(), group: null, origin: deviceId, seq: seq,
+          };
+          if (it.state === "sent" || (it.pending && it.pending.frozen)) it.next = action;
+          else {
+            var oldGroup = it.pending && it.pending.group;
+            if (oldGroup) dissolveGroup(target, oldGroup, kind, itemId);
+            it.pending = action;
+            it.state = "dirty";
+          }
+          it.seq = seq;
+          it.import_snapshot = journal.snapshot_uuid;
+        }
+        journal.merged[key] = outcome;
+        rebuildDisplay(target);
+        target.saved_at = Date.now();
+        if (!writeVerified(bucketKeyFor(journal.target_uid), target)) return false;
+        if (!writeVerified(K8.importJournal, journal)) return false;
+      }
+      if (!journal.merged.__watch) {
+        target.meta.watch_import_uuids = target.meta.watch_import_uuids || [];
+        if (target.meta.watch_import_uuids.indexOf(journal.snapshot_uuid) < 0) {
+          target.watch.hw += journal.source.watch_sec || 0;
+          target.meta.watch_import_uuids.push(journal.snapshot_uuid);
+        }
+        journal.merged.__watch = "action";
+        rebuildDisplay(target);
+        target.saved_at = Date.now();
+        if (!writeVerified(bucketKeyFor(journal.target_uid), target)) return false;
+        if (!writeVerified(K8.importJournal, journal)) return false;
+      }
+      // Consume only the frozen revision.
+      if (journal.source_kind === "guest") {
+        var guest = loadBucketFor("guest");
+        guest.meta.consumed_snapshots = guest.meta.consumed_snapshots || [];
+        if (guest.meta.consumed_snapshots.indexOf(journal.snapshot_uuid) < 0) {
+          Object.keys(journal.source.items).forEach(function (key) {
+            var git = guest.meta.items[key];
+            if (!git) return;
+            var cur = displayPayload(git);
+            var frozen = journal.source.items[key];
+            if (cur && deepEqual(cur.value, frozen.value) && cur.deleted === !!frozen.deleted && (git.seq || 0) === (frozen.seq || 0)) {
+              delete guest.meta.items[key];
+            }
+          });
+          guest.watch.hw = Math.max(0, (guest.watch.hw || 0) - (journal.source.watch_sec || 0));
+          guest.meta.consumed_snapshots.push(journal.snapshot_uuid);
+          guest.meta.incarnation = (guest.meta.incarnation || 1) + 1;
+          rebuildDisplay(guest);
+          guest.saved_at = Date.now();
+          if (!writeVerified(K8.guest, guest)) return false;
+        }
+      } else {
+        var q = loadQuarantine();
+        q.entries.forEach(function (e) {
+          if (e.id === journal.evidence_id) e.imported = true;
+        });
+        if (!saveQuarantine(q)) return false;
+      }
+      target = loadBucketFor(journal.target_uid);
+      target.meta.imported_snapshots = target.meta.imported_snapshots || [];
+      if (target.meta.imported_snapshots.indexOf(journal.snapshot_uuid) < 0)
+        target.meta.imported_snapshots.push(journal.snapshot_uuid);
+      rebuildDisplay(target);
+      target.saved_at = Date.now();
+      if (!writeVerified(bucketKeyFor(journal.target_uid), target)) return false;
+      journal.consumed = true;
+      journal.phase = "consumed";
+      if (!writeVerified(K8.importJournal, journal)) return false;
+      if (!removeVerified(K8.importJournal)) return false;
+      if (binding) {
+        bucket = loadBucketFor(binding.uid);
+        syncStFromBucket();
+      }
+      return true;
+    }
+    function executeImport(journal) {
+      if (importRunning) return Promise.resolve(false);
+      importRunning = true;
+      return withLock(function () {
+        return executeImportLocked(journal);
+      }).then(function (ok) {
+        importRunning = false;
+        notifyUi();
+        if (ok) scheduleFlush();
+        return ok;
+      }).catch(function () {
+        importRunning = false;
+        return false;
+      });
+    }
+    // Runs inside the lock. Validates the import journal and
+    // returns it when a merge may resume now; corrupt, consumed,
+    // and hash-mismatched journals are resolved durably here so
+    // no boot path exposes progress ahead of recovery.
+    function recoverImportLocked() {
+      var r = loadVerified(K8.importJournal, shapeImportJournal);
+      if (r.absent) return null;
+      if (r.corrupt) {
+        removeVerified(K8.importJournal);
+        return null;
+      }
+      var j = r.value;
+      var expect = sourceContentHash(j.source);
+      if (j.source.content_hash !== expect) {
+        preserveEvidence(K8.importJournal, rawGet(K8.importJournal), "import_hash_mismatch");
+        removeVerified(K8.importJournal);
+        return null;
+      }
+      if (j.consumed) {
+        removeVerified(K8.importJournal);
+        return null;
+      }
+      if (!binding || binding.uid !== j.target_uid) return null;
+      var target = loadBucketFor(j.target_uid);
+      if (!target.meta.counters_restored) {
+        importResumePending = true;
+        return null;
+      }
+      return j;
+    }
+    // Resolves {ok:true} when recovery is complete (no journal,
+    // journal resolved durably, merge deferred to the sequence
+    // boundary, or merge consumed) and {ok:false} when a
+    // resumable merge failed a durable write. Callers that
+    // materialize progress must retry on ok:false instead of
+    // exposing the target ahead of its import.
+    function recoverImport() {
+      return withLock(function () {
+        return recoverImportLocked();
+      }).then(function (j) {
+        if (j) return executeImport(j).then(function (ok) { return { ok: !!ok }; });
+        return { ok: true };
+      });
+    }
+    function declineGuestImport() {
+      if (!binding || binding.uid === "guest") return Promise.resolve(false);
+      return withLock(function () {
+        var guest = loadBucketFor("guest");
+        var source = guestSourceFrom(guest);
+        var target = loadBucketFor(binding.uid);
+        target.meta.import_declined = {
+          incarnation: guest.meta.incarnation, content_hash: source.content_hash,
+        };
+        bucket = target;
+        return persistBucket();
+      }).then(function (ok) {
+        notifyUi();
+        return ok;
+      });
+    }
+    function dismissEvidence(evidenceId) {
+      return withLock(function () {
+        var q = loadQuarantine();
+        q.entries.forEach(function (e) {
+          if (e.id === evidenceId) e.dismissed = true;
+        });
+        return saveQuarantine(q);
+      }).then(function (ok) {
+        notifyUi();
+        return ok;
+      });
+    }
+
+    /* ---------- boot gate ---------- */
+    function boot() {
+      if (mode === "sync") {
+        var bootMirror = readMirror();
+        var bootSessRec = readSessionRec();
+        if (bootMirror.session && !bootSessRec && !candidateUidOf(bootMirror.session)) {
+          localFallback = true;
+          debug.localFallback = true;
+          ready = true;
+          return Promise.resolve({ mode: "local", localFallback: true });
+        }
+      }
+      if (isLocalMode()) {
+        ready = true;
+        return Promise.resolve({ mode: "local" });
+      }
+      ensureTab();
+      var attempt = function () {
+        return withLock(function () {
+          ensureDevice();
+          var rec = recoverJournalLocked();
+          if (rec && rec.ok === false && rec.hold) return { hold: true };
+          var owner = readOwner();
+          if (!owner) {
+            if (!writeOwner("guest", 1, "ok")) return { hold: true };
+            owner = readOwner();
+          }
+          binding = { uid: owner.owner, generation: owner.generation };
+          debug.binding = binding;
+          var sessRec = readSessionRec();
+          var mirror = readMirror();
+          installPending = false;
+          reconcileNeeded = false;
+          if (owner.owner !== "guest" && owner.owner !== "quarantine") {
+            if (!sessRec || sessRec.uid !== owner.owner || sessRec.generation !== owner.generation) {
+              installPending = true;
+            } else if (!mirrorMatches(sessRec)) {
+              reconcileNeeded = true;
+            }
+          } else {
+            if (mirror.session) installPending = true;
+            else if (mirror.corrupt) reconcileNeeded = true;
+          }
+          legacyObserveLocked();
+          // Import-journal recovery completes inside the gate,
+          // before the authoritative bucket materializes and
+          // before ready: corrupt and consumed journals resolve
+          // durably, and a resumable merge finishes here when
+          // counters are already restored. When restoration is
+          // still owed, recovery defers the merge to the sign-in
+          // sequence boundary (plan 8.2 phase 2 precondition).
+          var importJournal = recoverImportLocked();
+          if (importJournal && !executeImportLocked(importJournal)) return { hold: true };
+          bucket = loadBucketFor(owner.owner);
+          handleDeviceChange(bucket);
+          rebuildDisplay(bucket);
+          var needProbe = false;
+          if (owner.owner !== "guest" && owner.owner !== "quarantine") {
+            // Gate state is in-memory and resets to unknown on
+            // every boot, so every account boot must probe:
+            // gating the probe on a generation stamp left warm
+            // boots unable to pull or flush until the 5-minute
+            // periodic timer fired. probeGate's throttle and
+            // durable per-day budget bound the traffic.
+            bucket.meta = bucket.meta || {};
+            bucket.meta.boot_probe_generation = owner.generation;
+            needProbe = true;
+          }
+          bucket.saved_at = Date.now();
+          writeVerified(bucketKeyFor(owner.owner), bucket);
+          touchIndex(owner.owner);
+          ready = true;
+          syncStFromBucket();
+          return {
+            mode: "sync", uid: owner.owner, generation: owner.generation,
+            authState: owner.auth_state || "ok",
+            installPending: installPending, reconcileNeeded: reconcileNeeded,
+            needProbe: needProbe,
+          };
+        }, 10000);
+      };
+      return attempt().then(function (out) {
+        if (out && out.hold) return { mode: "sync", blocked: true, hold: true };
+        installStorageListener();
+        schedulePullTimer();
+        scheduleRefreshTimer();
+        if (bucket && hasDirtyWork(bucket)) scheduleFlush(true);
+        if (out.installPending || out.reconcileNeeded) {
+          reconcileExternal().then(function (ok) {
+            if (ok) completeBootRebind();
+            else notifyUi();
+          });
+        } else if (out.needProbe) {
+          probeGate("boot-install");
+        }
+        return out;
+      }).catch(function (e) {
+        // Lock timeout: stay gated; the caller keeps the splash up
+        // and retries. Progress UI never renders un-gated.
+        return { mode: "sync", blocked: true, timeout: true };
+      });
+    }
+    var storageListenerInstalled = false;
+    function installStorageListener() {
+      if (storageListenerInstalled || typeof window === "undefined") return;
+      storageListenerInstalled = true;
+      window.addEventListener("storage", function (e) {
+        if (!e || !e.key) return;
+        if (e.key === K8.owner) {
+          var owner = readOwner();
+          if (binding && owner && (owner.owner !== binding.uid || owner.generation !== binding.generation)) {
+            stopWriters();
+            reloadAfterDrain();
+          }
+          return;
+        }
+        if (e.key === K8.journal) {
+          if (e.newValue) {
+            stopWriters();
+          } else if (writersStopped) {
+            var o2 = readOwner();
+            if (binding && o2 && o2.owner === binding.uid && o2.generation === binding.generation) {
+              writersStopped = false;
+              try {
+                if (ctx.resumeWriters) ctx.resumeWriters();
+              } catch (_) {}
+            }
+          }
+          return;
+        }
+        if (e.key === K.acct) {
+          if (reconcileTimer) return;
+          reconcileTimer = setTimeout(function () {
+            reconcileTimer = null;
+            withLock(function () {
+              var rec = readSessionRec();
+              // Owner drift: another tab may have completed the
+              // transition already, moving owner + session rec +
+              // mirror together; mirror-vs-rec then matches and
+              // only the owner-vs-binding comparison sees that
+              // this tab is bound to a superseded generation
+              // (A15: tab2 transitioned to B, main tab stayed A).
+              var ownerNow = readOwner();
+              if (binding && ownerNow && (ownerNow.owner !== binding.uid || ownerNow.generation !== binding.generation)) {
+                reconcileNeeded = true;
+                stopWriters();
+                reloadAfterDrain();
+              } else if (binding && binding.uid !== "guest" && !mirrorMatches(rec)) {
+                reconcileNeeded = true;
+                stopWriters();
+                reloadAfterDrain();
+              } else if (binding && binding.uid === "guest" && readMirror().session) {
+                installPending = true;
+                reloadAfterDrain();
+              }
+            }).catch(function () {});
+          }, 200);
+          return;
+        }
+        if (isSyncKey(e.key)) scheduleLegacyObserve();
+      });
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) {
+          hiddenAtMono = nowMono();
+          boundaryFlush();
+        } else {
+          onVisible();
+        }
+      });
+      // Reconnect wake-up: an unknown or closed gate probes
+      // (subject to the probe budget and throttle policy), an
+      // open gate with restoration owed reruns the sign-in
+      // sequence, and queued work flushes at the immediate
+      // 2-second spacing floor instead of waiting out a backoff
+      // armed while offline.
+      window.addEventListener("online", function () {
+        if (isLocalMode() || !ready || !binding || binding.uid === "guest" || binding.uid === "quarantine")
+          return;
+        if (reconcileNeeded || installPending) return;
+        if (gateState !== "open") {
+          probeGate("online");
+          return;
+        }
+        if (bucket && (!bucket.meta.counters_restored || bucket.meta.counters_origin !== deviceId || bucket.meta.seq_generation !== binding.generation)) {
+          runSignInSequence("online");
+        } else if (bucket && hasDirtyWork(bucket)) {
+          // Connectivity is back: the offline-armed backoff no
+          // longer describes the route, so expedite to the
+          // immediate spacing floor. A fresh failure re-arms it.
+          clearBackoff();
+          scheduleFlush(true);
+        } else {
+          pullAndMerge({ reason: "online" });
+        }
+      });
+    }
+    function onVisible() {
+      if (isLocalMode() || !ready || !binding || binding.uid === "guest") return;
+      var hiddenFor = hiddenAtMono ? nowMono() - hiddenAtMono : 0;
+      hiddenAtMono = 0;
+      scheduleRefreshTimer();
+      if (gateState === "closed" || gateState === "unknown") {
+        probeGate("visible");
+        return;
+      }
+      if (hiddenFor >= 300000) pullAndMerge({ reason: "visible" });
+      else if (bucket && reconciliationDue(bucket)) pullAndMerge({ reason: "visible-reconcile" });
+      if (bucket && hasDirtyWork(bucket)) scheduleFlush();
+    }
+    function onHidden() {
+      hiddenAtMono = nowMono();
+      boundaryFlush();
+    }
+
+    /* ---------- status and account UI ---------- */
+    var REASON_KEYS = {
+      invalid_row_shape: "sy_reason_generic",
+      invalid_deleted_type: "sy_reason_generic",
+      invalid_kind: "sy_reason_generic",
+      invalid_item_id: "sy_reason_generic",
+      invalid_value_size: "sy_reason_value",
+      invalid_payload_version: "sy_reason_version",
+      invalid_ver: "sy_reason_version",
+      invalid_mutation_id: "sy_reason_generic",
+      invalid_origin: "sy_reason_generic",
+      invalid_group: "sy_reason_group",
+      invalid_group_noncontiguous: "sy_reason_group",
+      invalid_group_membership: "sy_reason_group",
+      invalid_group_member_alone: "sy_reason_group",
+      invalid_group_quarantined: "sy_reason_group_review",
+      group_repair_exhausted: "sy_reason_group_review",
+      invalid_on: "sy_reason_value",
+      invalid_deleted_combo: "sy_reason_value",
+      invalid_prog_sec: "sy_reason_position",
+      invalid_prog_epoch: "sy_reason_position",
+      invalid_replay_type: "sy_reason_position",
+      invalid_recent_seq: "sy_reason_generic",
+      invalid_quiz_score: "sy_reason_quiz",
+      invalid_quiz_total: "sy_reason_quiz",
+      invalid_quiz_pass: "sy_reason_quiz",
+      invalid_quiz_at: "sy_reason_quiz",
+      invalid_watch_sec: "sy_reason_watch",
+      invalid_watch_item_origin: "sy_reason_watch",
+      invalid_done_epoch: "sy_reason_position",
+      mutation_id_reuse: "sy_reason_generic",
+      blocked_future: "sy_reason_future",
+    };
+    function reasonKey(reason) {
+      return REASON_KEYS[reason] || "sy_reason_generic";
+    }
+    function itemLabel(kind, itemId) {
+      try {
+        if (ctx.lessonTitle) {
+          var title = ctx.lessonTitle(kind, itemId);
+          if (title) return title;
+        }
+      } catch (_) {}
+      return itemId;
+    }
+    function syncStatus() {
+      if (isLocalMode()) return { rank: 2, key: "sy_local_only", detail: "" };
+      if (writeFailed) return { rank: 1, key: "sy_unsaved", detail: writeDetail };
+      if (binding && binding.uid !== "guest" && authExpiredNow())
+        return { rank: 3, key: "sy_expired", detail: gateDetail };
+      if (reconcileNeeded || installPending)
+        return { rank: 4, key: "sy_checking", detail: gateDetail };
+      if (binding && binding.uid !== "guest") {
+        if (guestOffer() || evidenceOffers().length)
+          return { rank: 5, key: "sy_import_waiting", detail: "" };
+      }
+      if (bucket && bucket.invalid && bucket.invalid.length)
+        return { rank: 6, key: "sy_invalid", detail: "" };
+      if (bucket) {
+        var items = bucket.meta.items;
+        for (var k in items) {
+          if (items[k].state === "future")
+            return { rank: 7, key: "sy_future", detail: "" };
+        }
+      }
+      if (gateState === "closed" && binding && binding.uid !== "guest")
+        return { rank: 8, key: "sy_paused", detail: gateDetail };
+      if (seqRunning || pullInFlight || flushInFlight || (bucket && hasDirtyWork(bucket)))
+        return { rank: 9, key: "sy_syncing", detail: gateDetail };
+      if (binding && binding.uid === "guest")
+        return { rank: 10, key: "sy_guest_saved", detail: "" };
+      if (lastPullOk && bucket && bucketIsClean(bucket))
+        return { rank: 10, key: "sy_synced", detail: "" };
+      return { rank: 9, key: "sy_syncing", detail: gateDetail };
+    }
+    function accountHtml() {
+      var status = syncStatus();
+      var html =
+        '<section class="block sy-block" id="acSync">' +
+        "<h2>" + esc(t("sy_title")) + "</h2>" +
+        '<p class="sy-status" role="status" data-sy-rank="' + status.rank + '">' +
+        esc(t(status.key)) + "</p>" +
+        '<p class="muted">' + esc(t("sy_privacy")) + "</p>";
+      if (!isLocalMode() && binding && binding.uid !== "guest") {
+        if (guestOffer()) {
+          html +=
+            '<div class="sy-import"><p>' + esc(t("sy_import_offer")) + "</p>" +
+            '<div class="acts"><button class="btn small" type="button" data-sy-import="guest">' +
+            esc(t("sy_import_btn")) + '</button>' +
+            '<button class="btn small" type="button" data-sy-decline="guest">' +
+            esc(t("sy_not_now")) + "</button></div></div>";
+        }
+        evidenceOffers().forEach(function (e) {
+          html +=
+            '<div class="sy-import"><p>' + esc(t("sy_evidence_offer")) + "</p>" +
+            '<div class="acts"><button class="btn small" type="button" data-sy-ev-import="' +
+            esc(e.id) + '">' + esc(t("sy_import_btn")) + "</button>" +
+            '<button class="btn small" type="button" data-sy-ev-dismiss="' +
+            esc(e.id) + '">' + esc(t("sy_not_now")) + "</button></div></div>";
+        });
+        if (bucket && bucket.invalid && bucket.invalid.length) {
+          html += '<div class="sy-invalid"><p>' + esc(t("sy_review_title")) + "</p><ul>";
+          bucket.invalid.forEach(function (entry) {
+            if (entry.group) {
+              html +=
+                "<li>" + esc(t("sy_review_group")) + " - " +
+                esc(t(reasonKey(entry.reason))) + "</li>";
+            } else {
+              html +=
+                "<li>" + esc(itemLabel(entry.kind, entry.item_id)) + " - " +
+                esc(t(reasonKey(entry.reason))) + "</li>";
+            }
+          });
+          html += "</ul><p class=\"muted\">" + esc(t("sy_review_hint")) + "</p></div>";
+        }
+      }
+      html += "</section>";
+      return html;
+    }
+    function handleAccountClick(e) {
+      var imp = e.target.closest("[data-sy-import]");
+      if (imp) {
+        acceptGuestImport();
+        return true;
+      }
+      var dec = e.target.closest("[data-sy-decline]");
+      if (dec) {
+        declineGuestImport();
+        return true;
+      }
+      var evi = e.target.closest("[data-sy-ev-import]");
+      if (evi) {
+        acceptEvidenceImport(evi.dataset.syEvImport);
+        return true;
+      }
+      var evd = e.target.closest("[data-sy-ev-dismiss]");
+      if (evd) {
+        dismissEvidence(evd.dataset.syEvDismiss);
+        return true;
+      }
+      return false;
+    }
+    function acctSession() {
+      if (isLocalMode()) return ctx.legacyAcctSession ? ctx.legacyAcctSession() : null;
+      if (!binding || binding.uid === "guest") return null;
+      var rec = readSessionRec();
+      if (rec && rec.uid === binding.uid && rec.generation === binding.generation)
+        return rec.session;
+      return null;
+    }
+    function flushNow(keepalive) {
+      return dispatchFlush(!!keepalive);
+    }
+    function pullNow(full) {
+      return pullAndMerge({ full: !!full, reason: "manual" });
+    }
+    function isSync() {
+      return !isLocalMode();
+    }
+    function isReady() {
+      return ready;
+    }
+    function writersOff() {
+      return writersStopped;
+    }
+
+    return {
+      mode: mode,
+      isSync: isSync,
+      isReady: isReady,
+      boot: boot,
+      commitFav: commitFav,
+      commitProg: commitProg,
+      commitDone: commitDone,
+      commitRecent: commitRecent,
+      commitPath: commitPath,
+      commitDay: commitDay,
+      commitResetDays: commitResetDays,
+      commitQuiz: commitQuiz,
+      quizAll: quizAll,
+      quizOf: quizOf,
+      watchCredit: watchCredit,
+      watchTotal: watchTotal,
+      watchFlush: boundaryFlush,
+      boundaryFlush: boundaryFlush,
+      sessionEpochFor: sessionEpochFor,
+      isReplayStart: isReplayStart,
+      safetyNet: safetyNet,
+      isSyncKey: isSyncKey,
+      supaCfg: supaCfg,
+      recordProfile: recordProfile,
+      installSession: installSession,
+      signOut: signOut,
+      resume: resume,
+      refreshSession: refreshSession,
+      probeGate: probeGate,
+      localFallback: function () {
+        return localFallback;
+      },
+      flushNow: flushNow,
+      pullNow: pullNow,
+      runSignInSequence: runSignInSequence,
+      status: syncStatus,
+      accountHtml: accountHtml,
+      handleAccountClick: handleAccountClick,
+      acceptGuestImport: acceptGuestImport,
+      acceptEvidenceImport: acceptEvidenceImport,
+      declineGuestImport: declineGuestImport,
+      dismissEvidence: dismissEvidence,
+      acctSession: acctSession,
+      onVisible: onVisible,
+      onHidden: onHidden,
+      writersOff: writersOff,
+      debug: debug,
+    };
+  }
+
+  return {
+    create: create,
+    K8: K8,
+    LOCK_NAME: LOCK_NAME,
+    _pure: {
+      stableStringify: stableStringify,
+      hashText: hashText,
+      uuid: uuid,
+      jwtSub: jwtSub,
+      newBucket: newBucket,
+      newItem: newItem,
+      canonicalRow: canonicalRow,
+      validatePayload: validatePayload,
+      validatePulledRow: validatePulledRow,
+      watchRegen: watchRegen,
+      watchDisplayTotal: watchDisplayTotal,
+    },
+  };
+})();
+
+  /* ---------- Progress sync v8 wiring ---------- */
+  SY = SyncV8.create({
+    K,
+    st,
+    t: (k, vars) => t(k, vars),
+    esc: (s) => esc(s),
+    load,
+    storeRaw: (k, v) => {
+      try {
+        localStorage.setItem(k, JSON.stringify(v));
+      } catch (_) {}
+    },
+    stopWriters: () => {
+      if (cur) cur.writersOff = true;
+      stopYtPoll();
+    },
+    resumeWriters: () => {
+      if (cur) cur.writersOff = false;
+    },
+    captureFinal: () => saveProgress(),
+    reload: () => location.replace(location.pathname),
+    onSyncUi: () => {
+      // A pull merge or settlement can change what any view shows (a
+      // favorite flipped on another device, a done mark, a resume
+      // position), so re-render the current route from the freshly
+      // synced st. keepStage preserves the lesson player and its
+      // playback session; keepScroll/keepPage avoid scroll jumps and
+      // intro replays. While the visitor is typing in a field, hold
+      // the re-render: the display converges on the next navigation
+      // or sync notification instead of stealing focus mid-keystroke.
+      if (!booted) return;
+      const ae = document.activeElement;
+      if (
+        ae &&
+        (ae.tagName === "INPUT" ||
+          ae.tagName === "TEXTAREA" ||
+          ae.tagName === "SELECT" ||
+          ae.isContentEditable)
+      )
+        return;
+      render({ keepScroll: true, keepStage: true, keepPage: true });
+    },
+    onBootRebind: () => {
+      paintAdminLink();
+      render();
+    },
+    onSignedIn: () => {
+      storeSession(K.entered, {
+        mode: "email",
+        at: new Date().toISOString(),
+      });
+      try {
+        sessionStorage.setItem("archive-v8-verse", "1");
+      } catch (_) {}
+    },
+    lessonTitle: (kind, id) => {
+      const v = byId.get(id);
+      if (v) return dTitle(v);
+      if (kind === "quiz") return t("lv_" + id);
+      if (kind === "days") return t("day_n", { n: nf(+id) });
+      return id;
+    },
+    legacyAcctSession: () => {
+      const a = load(K.acct, null);
+      return a && a.mode === "email" && a.access_token ? a : null;
+    },
+  });
 
   /* ---------- Admin: the admin page is visible only to the owner's account.
      The check is a UI gate only: nothing privileged exists in the browser
      (anon key only), and admin edits land only as a committed data file. ---------- */
   // The stored email session, or null for a guest.
   function acctSession() {
+    if (SY.isSync() && SY.isReady()) return SY.acctSession();
     const a = load(K.acct, null);
     return a && a.mode === "email" && a.access_token ? a : null;
   }
@@ -1385,6 +7212,7 @@ function __archiveApp() {
      lessons stay open, and the Account page keeps an Agree path. */
   let supaCfgShared = null;
   let termsPulledFor = "";
+  let termsPushedFor = "";
   function termsMap(k) {
     const m = load(k, {});
     return m && typeof m === "object" ? m : {};
@@ -1425,18 +7253,53 @@ function __archiveApp() {
     };
     store(K.termsNo, m);
   }
+  // Plain insert on purpose: the ON CONFLICT forms PostgREST
+  // generates for resolution=merge-duplicates are denied by RLS
+  // for non-admin users under the admin-only select policy
+  // (proven on PostgreSQL 16; see the profiles trigger fix), so
+  // an upsert could never write a regular user's row. A plain
+  // insert succeeds when the row is missing and returns 409
+  // when it exists. The database trigger
+  // (on_auth_user_created_create_profile) is the primary writer;
+  // this insert is the backup for a row the trigger missed. A
+  // 409 on a body carrying Terms fields patches those fields
+  // onto the existing row (the update-own policy from
+  // terms-acceptance.sql allows it; before that SQL runs the
+  // patch fails quietly and the device record syncs later).
+  // Resolves true when the row is present with the requested
+  // content (or present at all for a plain body), false when
+  // the write failed and the caller should fall back.
   function postProfileRow(cfg, token, body) {
-    return fetch(String(cfg.url).replace(/\/$/, "") + "/rest/v1/profiles", {
+    const base = String(cfg.url).replace(/\/$/, "");
+    const headers = {
+      apikey: cfg.anonKey,
+      Authorization: "Bearer " + token,
+      "Content-Type": "application/json",
+    };
+    return fetch(base + "/rest/v1/profiles", {
       method: "POST",
-      headers: {
-        apikey: cfg.anonKey,
-        Authorization: "Bearer " + token,
-        "Content-Type": "application/json",
-        Prefer: "resolution=merge-duplicates,return=minimal",
-      },
+      headers: { ...headers, Prefer: "return=minimal" },
       body: JSON.stringify(body),
     })
-      .then((r) => r.ok)
+      .then((r) => {
+        if (r.ok) return true;
+        if (r.status !== 409) return false;
+        if (body.terms_accepted_at == null && body.terms_version == null)
+          return true;
+        return fetch(
+          base + "/rest/v1/profiles?id=eq." + encodeURIComponent(body.id),
+          {
+            method: "PATCH",
+            headers: { ...headers, Prefer: "return=minimal" },
+            body: JSON.stringify({
+              terms_accepted_at: body.terms_accepted_at,
+              terms_version: body.terms_version,
+            }),
+          },
+        )
+          .then((r2) => r2.ok)
+          .catch(() => false);
+      })
       .catch(() => false);
   }
   async function fetchUserId(cfg, a) {
@@ -1480,7 +7343,20 @@ function __archiveApp() {
   }
   async function pullTermsFromServer(email) {
     try {
-      if (!email || termsAgreed(email)) return;
+      if (!email) return;
+      if (termsAgreed(email)) {
+        // The device record is the working store until the
+        // server write lands (the sign-in reload can outrun the
+        // best-effort profile write, and the terms columns may
+        // land after the agreement): push it once per email so
+        // the account record catches up.
+        const key = String(email).toLowerCase();
+        if (termsPushedFor !== key) {
+          termsPushedFor = key;
+          syncTermsToServer(email);
+        }
+        return;
+      }
       const a = acctSession();
       // The first render runs before splash() shares the config
       // loader, so check for it before marking the pull as done.
@@ -2932,14 +8808,13 @@ function __archiveApp() {
     });
     const score = qs.length - wrong.length,
       pass = score / qs.length >= 0.7;
-    const all = load(K.quiz, {});
-    all[l] = {
+    const all = SY.quizAll();
+    SY.commitQuiz(l, {
       score,
       total: qs.length,
       pass: pass || !!(all[l] && all[l].pass), // a later retry never takes a pass away
       at: new Date().toISOString().slice(0, 10),
-    };
-    store(K.quiz, all);
+    });
     renderAccount();
     $("#qzBox").innerHTML =
       `<div class="qz-res" role="status"${L()}><p><b>${esc(t(pass ? "qz_pass" : "qz_fail", { s: nf(score), t: nf(qs.length) }))}</b></p>` +
@@ -2964,7 +8839,11 @@ function __archiveApp() {
       box.innerHTML =
         head("") +
         emptyBox(esc(t("ac_guest")), btnA("?splash=1", t("lg_signin_btn"), true)) +
+        (SY.probeGate("account"), SY.accountHtml()) +
         "</div>";
+      box.onclick = (e) => {
+        SY.handleAccountClick(e);
+      };
       return;
     }
     const acctNow = acctSession();
@@ -2985,7 +8864,7 @@ function __archiveApp() {
     }
     const ids = doneIds(),
       n = ids.length,
-      qz = load(K.quiz, {}),
+      qz = SY.quizAll(),
       lvl = levelNow(n, qz),
       daysDone = DAYS.filter((d) => st.days[d.n]).length;
     const started = new Set();
@@ -3008,7 +8887,7 @@ function __archiveApp() {
       `<div class="ac-stats" id="acStats">` +
       statsRow(
         [
-          [hours(load(K.watch, 0)), t("ac_hours")],
+          [hours(SY.watchTotal()), t("ac_hours")],
           [nf(n), t("ac_videos")],
           [nf(started.size), t("ac_series")],
           [t("ac_of", { d: nf(daysDone), t: nf(DAYS.length) }), t("ac_plan")],
@@ -3016,6 +8895,7 @@ function __archiveApp() {
         ].map(([a, b]) => [esc(a), b]),
       ) +
       `</div><p class="muted"${L()}>${esc(t("ac_hours_note"))}</p>` +
+      (SY.probeGate("account"), SY.accountHtml()) +
       '<section class="block" id="acLevel">' +
       secHead(t("ac_level", { l: t("lv_" + lvl) })) +
       `<p${L()} id="acSummary">${esc(t("ac_summary", { v: nf(n), t: lessonsN(VIDEOS.length), d: nf(daysDone), n: nf(DAYS.length) }))}</p>` +
@@ -3047,6 +8927,7 @@ function __archiveApp() {
       `<button class="btn small" type="submit">${esc(t("rm_add"))}</button></form></section></div>`;
     // property handlers, so a re-render never stacks listeners
     box.onclick = (e) => {
+      if (SY.handleAccountClick(e)) return;
       const q = e.target.closest("[data-quiz]");
       if (q) {
         $("#qzBox").innerHTML = quizForm(q.dataset.quiz);
@@ -3558,16 +9439,14 @@ function __archiveApp() {
     return (cur.video && cur.video.currentTime) || 0;
   }
   function saveProgress() {
-    if (!cur) return;
+    if (!cur || SY.writersOff()) return;
     const tm = Math.floor(curTime() || 0);
-    if (tm > 5) {
-      st.prog[cur.v.id] = tm;
-      store(K.prog, st.prog);
-    }
+    if (tm > 5) SY.commitProg(cur.v.id, tm, cur.epoch || 0, !!cur.replay);
   }
   function leaveLesson() {
     if (!cur) return;
     saveProgress();
+    SY.boundaryFlush();
     stopYtPoll();
     try {
       cur.video.pause();
@@ -3577,8 +9456,7 @@ function __archiveApp() {
     cur = null;
   }
   function markRecent(id) {
-    st.recent = [id].concat(st.recent.filter((x) => x !== id)).slice(0, 40);
-    store(K.recent, st.recent);
+    SY.commitRecent(id);
   }
   function renderLesson(id, q, opts) {
     const v = byId.get(id);
@@ -3607,6 +9485,10 @@ function __archiveApp() {
         cues: [],
         capLang: "",
         lastSave: 0,
+        lastSaveMono: 0,
+        epoch: SY.sessionEpochFor(v.id),
+        replay: SY.isReplayStart(v.id),
+        writersOff: false,
         tx: null,
         txLang: q.get("tx") || "",
         mode: "local",
@@ -3618,16 +9500,36 @@ function __archiveApp() {
       ["playing", "canplay", "pause", "error"].forEach((ev) =>
         video.addEventListener(ev, () => buf.classList.remove("on")),
       );
-      video.addEventListener("play", () => Rec.stop());
+      // Deliberate-replay boundary: cur.replay/cur.epoch are captured
+      // at render, which can precede bucket materialization/pull
+      // learning a remote completion (keepStage re-renders preserve
+      // cur). Capture them at the actual playback boundary: the
+      // play event that starts a playback segment (first play, or
+      // resume after pause/ended). A seek inside a playing segment
+      // is not a boundary (the automatic resume seek must not
+      // upgrade a session), and a completion arriving mid-segment
+      // gets no new boundary, so its saves keep the
+      // pre-completion epoch and stay fenced.
+      const captureReplayBoundary = () => {
+        if (!cur || cur.v.id !== v.id) return;
+        cur.epoch = SY.sessionEpochFor(cur.v.id);
+        cur.replay = SY.isReplayStart(cur.v.id);
+      };
+      video.addEventListener("play", () => {
+        Rec.stop();
+        if (!cur.playing) captureReplayBoundary();
+        cur.playing = true;
+      });
       video.addEventListener("timeupdate", () => {
         paintCap();
         syncTx();
         // Watch-time counter: media seconds actually played; a seek (a big jump) never counts.
         const dt = video.currentTime - (cur.lastT || 0);
         cur.lastT = video.currentTime;
-        if (!video.paused && dt > 0 && dt < 2) store(K.watch, load(K.watch, 0) + dt);
-        const now = Date.now();
-        if (now - cur.lastSave > 4000) {
+        if (!SY.writersOff() && !video.paused && dt > 0 && dt < 2) SY.watchCredit(dt);
+        const now = performance.now();
+        if (now - (cur.lastSaveMono || 0) > 4000) {
+          cur.lastSaveMono = now;
           cur.lastSave = now;
           saveProgress();
         }
@@ -3636,8 +9538,15 @@ function __archiveApp() {
         paintCap();
         syncTx(true);
       });
-      video.addEventListener("pause", saveProgress);
-      video.addEventListener("ended", () => setDone(v.id, true));
+      video.addEventListener("pause", () => {
+        cur.playing = false;
+        saveProgress();
+        SY.boundaryFlush();
+      });
+      video.addEventListener("ended", () => {
+        cur.playing = false;
+        setDone(v.id, true);
+      });
       video.addEventListener("error", () => {
         // the dead player is never shown: the designed empty state takes the player's place at once
         $("#pframe").classList.add("err");
@@ -3760,12 +9669,8 @@ function __archiveApp() {
   const doneBtn = (id) =>
     `<button class="btn small watch" type="button" data-done="${esc(id)}" aria-pressed="${!!st.done[id]}"><span class="ck">${CHECK}</span><span>${esc(t(st.done[id] ? "marked_done" : "mark_done"))}</span></button>`;
   function setDone(id, on) {
-    if (on) {
-      st.done[id] = 1;
-      delete st.prog[id];
-    } else delete st.done[id];
-    store(K.done, st.done);
-    store(K.prog, st.prog);
+    SY.commitDone(id, on, cur && cur.v.id === id ? cur.epoch : undefined);
+    if (on) SY.boundaryFlush();
     $$('[data-done="' + CSS.escape(id) + '"]').forEach(
       (b) => (b.outerHTML = doneBtn(id)),
     );
@@ -4085,6 +9990,11 @@ function __archiveApp() {
       if (!cur || cur.v.id !== lessonId || cur.mode !== "yt") return;
       if (!window.YT || !window.YT.Player) return;
       stopYtPoll();
+      // A new player has no previous state: a stale PLAYING
+      // from an earlier player on this lesson must not
+      // suppress the replay-boundary capture at this
+      // player's first PLAYING transition.
+      cur.ytPrevState = undefined;
       let player = null;
       // Captions on by default. Two paths, because the track list alone
       // is NOT reliable (fix4): on lesson VLKRl6DmzaU the list stayed
@@ -4255,8 +10165,30 @@ function __archiveApp() {
                 capSawPlay = true;
                 pickCaptions();
                 startCapTimer();
+                // Capture the replay boundary at the actual
+                // PLAYING transition, and only when playback
+                // starts a segment (previous segment state
+                // unstarted, ended, paused, or cued). BUFFERING
+                // is not a segment state: a seek passes
+                // PLAYING -> BUFFERING -> PLAYING and must not
+                // recapture, while a deliberate resume passes
+                // PAUSED -> BUFFERING -> PLAYING and must.
+                // ytPrevState therefore tracks the last
+                // non-BUFFERING state. The 4s poll must not
+                // capture either, or a session that started
+                // before a completion arrived would upgrade
+                // on the first poll after it.
+                const prev = cur.ytPrevState;
+                if (prev === undefined || prev === -1 || prev === 0 || prev === 2 || prev === 5) {
+                  cur.epoch = SY.sessionEpochFor(cur.v.id);
+                  cur.replay = SY.isReplayStart(cur.v.id);
+                }
               }
-              if (e.data === YT.PlayerState.PAUSED) saveProgress();
+              if (e.data !== YT.PlayerState.BUFFERING) cur.ytPrevState = e.data;
+              if (e.data === YT.PlayerState.PAUSED) {
+                saveProgress();
+                SY.boundaryFlush();
+              }
               if (e.data === YT.PlayerState.ENDED) {
                 saveProgress();
                 setDone(cur.v.id, true);
@@ -4271,8 +10203,13 @@ function __archiveApp() {
       cur.yt.timer = setInterval(() => {
         if (!cur || cur.v.id !== lessonId || cur.mode !== "yt") return;
         try {
-          if (player.getPlayerState() === YT.PlayerState.PLAYING)
-            saveProgress();
+          const playing = player.getPlayerState() === YT.PlayerState.PLAYING;
+          // The replay boundary is captured in onStateChange
+          // at the actual PLAYING transition; this poll only
+          // saves progress and must never recapture the
+          // epoch (a poll up to 4s late would upgrade a
+          // session that started before a completion).
+          if (playing) saveProgress();
         } catch (_) {}
       }, 4000);
     });
@@ -4289,6 +10226,8 @@ function __archiveApp() {
     saveProgress();
     stopYtPoll();
     cur.mode = mode;
+    cur.epoch = SY.sessionEpochFor(cur.v.id);
+    cur.replay = SY.isReplayStart(cur.v.id);
     if (mode === "yt") {
       video.pause();
       Rec.stop();
@@ -4483,8 +10422,7 @@ function __archiveApp() {
       "</div></div>";
     $$("[data-tick]").forEach((c) =>
       c.addEventListener("change", () => {
-        st.path[c.dataset.tick] = c.checked ? 1 : 0;
-        store(K.path, st.path);
+        SY.commitPath(c.dataset.tick, c.checked);
         c.closest(".step").classList.toggle("done", c.checked);
       }),
     );
@@ -4506,9 +10444,7 @@ function __archiveApp() {
   }
   function onDayTick(c) {
     const n = +c.dataset.day;
-    if (c.checked) st.days[n] = 1;
-    else delete st.days[n];
-    store(K.days, st.days);
+    SY.commitDay(n, c.checked);
     const nd = nextDay().n;
     $$(".dcard").forEach((el) =>
       el.classList.toggle("next", el.dataset.k === "d" + nd),
@@ -4530,8 +10466,7 @@ function __archiveApp() {
     $$(".days-slot").forEach((el) => (el.innerHTML = daysEnd()));
   }
   function resetDays() {
-    st.days = {};
-    store(K.days, st.days);
+    SY.commitResetDays();
     const y = window.scrollY;
     render({ keepScroll: true, keepPage: true });
     window.scrollTo(0, y);
@@ -5282,9 +11217,7 @@ function __archiveApp() {
     const fav = e.target.closest("[data-fav]");
     if (fav) {
       const id = fav.dataset.fav;
-      if (st.fav[id]) delete st.fav[id];
-      else st.fav[id] = true;
-      store(K.fav, st.fav);
+      SY.commitFav(id, !st.fav[id]);
       $$('[data-fav="' + CSS.escape(id) + '"]').forEach((b) => {
         b.setAttribute("aria-pressed", String(!!st.fav[id]));
         b.setAttribute("aria-label", t(st.fav[id] ? "unsave" : "save"));
@@ -5416,7 +11349,10 @@ function __archiveApp() {
   document.addEventListener("pointerup", clearPressed, { passive: true });
   document.addEventListener("pointercancel", clearPressed, { passive: true });
   window.addEventListener("blur", clearPressed);
-  window.addEventListener("pagehide", saveProgress);
+  window.addEventListener("pagehide", () => {
+    saveProgress();
+    SY.boundaryFlush();
+  });
   window.addEventListener("resize", inkTabs);
 
   /* ---------- Opening: The Illuminated Page ---------- */
@@ -5472,6 +11408,12 @@ function __archiveApp() {
     if (sp.hidden && !isRecovery && !oauth) {
       sp.hidden = true;
       resumeSession();
+      try {
+        if (sessionStorage.getItem("archive-v8-verse") === "1") {
+          sessionStorage.removeItem("archive-v8-verse");
+          Rec.enterPlay();
+        }
+      } catch (_) {}
       return;
     }
     const sky = $("#sky");
@@ -5943,6 +11885,7 @@ function __archiveApp() {
     // The config must point at the archive's OWN Supabase project,
     // never SLATE's project URL, tables, or keys.
     async function supaCfg(showFn) {
+      if (SY.supaCfg) return SY.supaCfg(showFn || lgShow);
       const paths = [
         "data:application/json;base64,eyJhbm9uS2V5IjoiZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SnBjM01pT2lKemRYQmhZbUZ6WlNJc0luSmxaaUk2SW1wb2VtVnFkbWgzZG1GdllYZG5ZMk4wYUdGeklpd2ljbTlzWlNJNkltRnViMjRpTENKcFlYUWlPakUzT1RVeU1qZ3lPRGtzSW1WNGNDSTZNakV4TURnd05ESTRPWDAuQURZckpiR2k3aGdXa1RTeURycXI0dWZ4QjMtVDZ0UDBoaEgySV9oZXZ0MCIsInVybCI6Imh0dHBzOi8vamh6ZWp2aHd2YW9hd2djY3RoYXMuc3VwYWJhc2UuY28ifQ==",
         "Preview/assets/supabase-config.json",
@@ -5998,10 +11941,14 @@ function __archiveApp() {
       paintGoogleBtn(await googleEnabled(false));
     }
     // Admin Users list (see src/admin-profiles.sql): the anon key can
-    // never list Auth users, so each sign-up and sign-in writes one
-    // profile row for its own account. Best effort only: a failed
-    // write never blocks the sign-in, and nothing here reads the list.
+    // never list Auth users. The database trigger
+    // (on_auth_user_created_create_profile) writes each profile row
+    // at account creation; this plain insert is only a backup for a
+    // row the trigger missed (see postProfileRow for why plain).
+    // Best effort only: a failed write never blocks the sign-in,
+    // and nothing here reads the list.
     function recordProfile(cfg, d, email, termsRec) {
+      if (SY.recordProfile) return SY.recordProfile(cfg, d, email, termsRec);
       try {
         if (!d || !d.user || !d.user.id || !d.access_token) return;
         const plain = { id: d.user.id, email: email };
@@ -6069,6 +12016,16 @@ function __archiveApp() {
           if (d.access_token) {
             // Confirm-email is off: the sign-up already returned a
             // session, so log straight in exactly like sign-in does.
+            const inst = await SY.installSession(cfg, d, email, undefined, termsRec);
+            if (inst.ok) {
+              Rec.onSignIn();
+              location.replace(location.pathname);
+              return;
+            }
+            if (!inst.local) {
+              lgShow("lg_signup_fail");
+              return;
+            }
             store(K.acct, {
               mode: "email",
               email,
@@ -6194,6 +12151,16 @@ function __archiveApp() {
         if (res.ok) {
           const d = await res.json();
           if (d.access_token) {
+            const inst = await SY.installSession(cfg, d, email, undefined, termsRec(email));
+            if (inst.ok) {
+              Rec.onSignIn();
+              location.replace(location.pathname);
+              return;
+            }
+            if (!inst.local) {
+              lgShow("lg_bad");
+              return;
+            }
             store(K.acct, {
               mode: "email",
               email,
@@ -6312,6 +12279,29 @@ function __archiveApp() {
         }
         return;
       }
+      const inst = await SY.installSession(
+        cfg,
+        {
+          access_token: oauth.access_token,
+          refresh_token: oauth.refresh_token,
+          expires_at: oauth.expires_at,
+          user,
+        },
+        user.email,
+        "google",
+      );
+      if (inst.ok) {
+        Rec.onSignIn();
+        location.replace(location.pathname);
+        return;
+      }
+      if (!inst.local) {
+        if (!entered) {
+          openLgForm(oauth.mode);
+          lgShow("lg_google_fail");
+        }
+        return;
+      }
       store(K.acct, {
         mode: "email",
         provider: "google",
@@ -6343,6 +12333,14 @@ function __archiveApp() {
     // silently with the stored refresh token. A failed renewal continues as
     // a guest (the entered flag stays), and never shows a login error.
     async function resumeSession() {
+      if (SY.isSync()) {
+        await SY.resume();
+        const a = SY.acctSession();
+        if (a) showAcctChip(a.email);
+        paintAdminLink();
+        if (route.name === "admin" || route.name === "account") render();
+        return;
+      }
       const a = acctSession();
       if (!a) return;
       if (a.expires_at && a.expires_at * 1000 <= Date.now()) {
@@ -6388,9 +12386,6 @@ function __archiveApp() {
       // shared; pull again now that it exists.
       if (route.name === "account") pullTermsFromServer(a.email);
     }
-    function syncAccountProgress() {
-      // stub: no-op while no archive Supabase project is configured; no network call.
-    }
     function showAcctChip(email) {
       const tools = $(".tools");
       if (!tools || $(".acct-chip", tools)) return;
@@ -6402,11 +12397,15 @@ function __archiveApp() {
       btn.type = "button";
       btn.className = "btn small";
       btn.textContent = t("lg_signout");
-      btn.addEventListener("click", () => {
+      btn.addEventListener("click", async () => {
         // Signing out brings the opening back at once.
-        try {
-          localStorage.removeItem(K.acct);
-        } catch (_) {}
+        const out = await SY.signOut();
+        if (!out.ok && !out.local) return;
+        if (out.local) {
+          try {
+            localStorage.removeItem(K.acct);
+          } catch (_) {}
+        }
         try {
           sessionStorage.removeItem(K.entered);
         } catch (_) {}
@@ -6441,7 +12440,7 @@ function __archiveApp() {
   }
 
   /* ---------- Boot ---------- */
-  (function boot() {
+  (async function boot() {
     const qs = new URLSearchParams(location.search);
     if (THEMES.includes(qs.get("theme"))) st.theme = qs.get("theme");
     if (qs.get("lang") === "en" || qs.get("lang") === "ar")
@@ -6450,6 +12449,21 @@ function __archiveApp() {
     document.documentElement.dataset.theme = st.theme;
     document.documentElement.classList.toggle("calm", st.calm);
     paintChrome();
+    const gate = await SY.boot();
+    if (gate.blocked) {
+      const sp = $("#splash");
+      if (sp && !$("#syLoading", sp)) {
+        const line = document.createElement("p");
+        line.id = "syLoading";
+        line.className = "sy-loading";
+        line.textContent = t("sy_loading");
+        sp.appendChild(line);
+      }
+      setTimeout(() => location.replace(location.pathname), 2000);
+      return;
+    }
+    const loading = $("#syLoading");
+    if (loading) loading.remove();
     render();
     booted = true;
     splash();
