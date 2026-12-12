@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06",
- "source": "audit classification.tsv (195 works) + Dec 6, 2026 Sifat al-Safwa additions book-201..204 (prophets/companions); Arabic subcategory/tag labels translated from the audit English labels in build_categories.py",
+ "generated": "2026-12-11",
+ "source": "audit classification.tsv (195 works) + Dec 6, 2026 Sifat al-Safwa additions book-201..204 (prophets/companions); Arabic subcategory/tag labels translated from the audit English labels in build_categories.py + Dec 11, 2026 latest-wins batch book-205..421, Kahf book-199 replaced, book-91 retired, quran/tafsir subcategory added",
  "rule": "one primary category per work (audit taxonomy, 12 primaries); subcategory + tags carry form/secondary subjects; all language editions and parts of a work share the primary",
  "categories": [
   {
@@ -8,7 +8,7 @@
    "en": "Qur'an & Tafsir",
    "ar": "القرآن والتفسير",
    "definition_en": "Works whose subject is the Qur'an itself: surah-by-surah reflections, memorization programme, recitation science, grammatical analysis, and Qur'an virtues.",
-   "works": 24,
+   "works": 159,
    "subcategories": [
     {
      "id": "irab-quranic-language",
@@ -34,6 +34,11 @@
      "id": "virtues-of-the-quran",
      "en": "Virtues of the Qur'an",
      "ar": "فضائل القرآن"
+    },
+    {
+     "id": "tafsir",
+     "en": "Tafsir",
+     "ar": "التفسير"
     }
    ]
   },
@@ -100,7 +105,7 @@
    "en": "Fiqh & Usul al-Fiqh",
    "ar": "الفقه وأصول الفقه",
    "definition_en": "Legal works: the PhD on marital separation and its chapter editions, facilitated marriage fiqh, zakat Q&A, usul lessons, and the AMJA marital-problems paper.",
-   "works": 20,
+   "works": 28,
    "subcategories": [
     {
      "id": "family-fiqh-research",
@@ -129,7 +134,7 @@
    "en": "Seerah & the Prophet ﷺ",
    "ar": "السيرة النبوية",
    "definition_en": "The Prophet life and example: seerah sermons and reflections, how he treated people, the Good Example, battles, lineage, and Hijra sermons.",
-   "works": 21,
+   "works": 31,
    "subcategories": [
     {
      "id": "battles-ghazawat",
@@ -163,7 +168,7 @@
    "en": "Prophets, Companions & History",
    "ar": "الأنبياء والصحابة",
    "definition_en": "Prophets stories (including Moses), Companions sermons, those given glad tidings of Paradise, and the ethics of victory in the Companions generation.",
-   "works": 21,
+   "works": 53,
    "subcategories": [
     {
      "id": "companions",
@@ -206,7 +211,7 @@
    "en": "Worship & Sacred Seasons",
    "ar": "العبادات والمواسم",
    "definition_en": "Worship and the sacred calendar: Ramadan books and sermons, Taraweeh, Hajj, Rajab, Sha'ban, general worship sermons, and beginning-of-year sermons.",
-   "works": 33,
+   "works": 35,
    "subcategories": [
     {
      "id": "hajj",
@@ -240,7 +245,7 @@
    "en": "Tazkiya, Manners & Spirituality",
    "ar": "التزكية والأخلاق",
    "definition_en": "Purification, character, supplication, reliance, the means of divine success, and lessons from al-Manfaluti Al-Fadila.",
-   "works": 16,
+   "works": 45,
    "subcategories": [
     {
      "id": "adab-literature-lessons",
@@ -1559,16 +1564,6 @@
    "confidence": "high",
    "work": "b90"
   },
-  "book-91": {
-   "primary": "quran",
-   "subcategory": "surah-reflections",
-   "tags": [
-    "kahf",
-    "khutab"
-   ],
-   "confidence": "high",
-   "work": "b91"
-  },
   "book-92": {
    "primary": "seerah",
    "subcategory": "seerah-sermons-reflections",
@@ -2679,6 +2674,2034 @@
    ],
    "confidence": "high",
    "work": "b204"
+  },
+  "book-205": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b205"
+  },
+  "book-206": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b206"
+  },
+  "book-207": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b207"
+  },
+  "book-208": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b208"
+  },
+  "book-209": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b209"
+  },
+  "book-210": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b210"
+  },
+  "book-211": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b211"
+  },
+  "book-212": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b212"
+  },
+  "book-213": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b213"
+  },
+  "book-214": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b214"
+  },
+  "book-215": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b215"
+  },
+  "book-216": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b216"
+  },
+  "book-217": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b217"
+  },
+  "book-218": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b218"
+  },
+  "book-219": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b219"
+  },
+  "book-220": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b220"
+  },
+  "book-221": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b221"
+  },
+  "book-222": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b222"
+  },
+  "book-223": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b223"
+  },
+  "book-224": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b224"
+  },
+  "book-225": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b225"
+  },
+  "book-226": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b226"
+  },
+  "book-227": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b227"
+  },
+  "book-228": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b228"
+  },
+  "book-229": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b229"
+  },
+  "book-230": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b230"
+  },
+  "book-231": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b231"
+  },
+  "book-232": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b232"
+  },
+  "book-233": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b233"
+  },
+  "book-234": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b234"
+  },
+  "book-235": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b235"
+  },
+  "book-236": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b236"
+  },
+  "book-237": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b237"
+  },
+  "book-238": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b238"
+  },
+  "book-239": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b239"
+  },
+  "book-240": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b240"
+  },
+  "book-241": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b241"
+  },
+  "book-242": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b242"
+  },
+  "book-243": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b243"
+  },
+  "book-244": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b244"
+  },
+  "book-245": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b245"
+  },
+  "book-246": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b246"
+  },
+  "book-247": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b247"
+  },
+  "book-248": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b248"
+  },
+  "book-249": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b249"
+  },
+  "book-250": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b250"
+  },
+  "book-251": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b251"
+  },
+  "book-252": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b252"
+  },
+  "book-253": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b253"
+  },
+  "book-254": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b254"
+  },
+  "book-255": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b255"
+  },
+  "book-256": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b256"
+  },
+  "book-257": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b257"
+  },
+  "book-258": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b258"
+  },
+  "book-259": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b259"
+  },
+  "book-260": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b260"
+  },
+  "book-261": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b261"
+  },
+  "book-262": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b262"
+  },
+  "book-263": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b263"
+  },
+  "book-264": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b264"
+  },
+  "book-265": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b265"
+  },
+  "book-266": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b266"
+  },
+  "book-267": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b267"
+  },
+  "book-268": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b268"
+  },
+  "book-269": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b269"
+  },
+  "book-270": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b270"
+  },
+  "book-271": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b271"
+  },
+  "book-272": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b272"
+  },
+  "book-273": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b273"
+  },
+  "book-274": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b274"
+  },
+  "book-275": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b275"
+  },
+  "book-276": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b276"
+  },
+  "book-277": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b277"
+  },
+  "book-278": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b278"
+  },
+  "book-279": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b279"
+  },
+  "book-280": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b280"
+  },
+  "book-281": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b281"
+  },
+  "book-282": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b282"
+  },
+  "book-283": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b283"
+  },
+  "book-284": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b284"
+  },
+  "book-285": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b285"
+  },
+  "book-286": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b286"
+  },
+  "book-287": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b287"
+  },
+  "book-288": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b288"
+  },
+  "book-289": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b289"
+  },
+  "book-290": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b290"
+  },
+  "book-291": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b291"
+  },
+  "book-292": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b292"
+  },
+  "book-293": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b293"
+  },
+  "book-294": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b294"
+  },
+  "book-295": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b295"
+  },
+  "book-296": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b296"
+  },
+  "book-297": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b297"
+  },
+  "book-298": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b298"
+  },
+  "book-299": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b299"
+  },
+  "book-300": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b300"
+  },
+  "book-301": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b301"
+  },
+  "book-302": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b302"
+  },
+  "book-303": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b303"
+  },
+  "book-304": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b304"
+  },
+  "book-305": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b305"
+  },
+  "book-306": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b306"
+  },
+  "book-307": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b307"
+  },
+  "book-308": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b308"
+  },
+  "book-309": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b309"
+  },
+  "book-310": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b310"
+  },
+  "book-311": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b311"
+  },
+  "book-312": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b312"
+  },
+  "book-313": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b313"
+  },
+  "book-314": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b314"
+  },
+  "book-315": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b315"
+  },
+  "book-316": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b316"
+  },
+  "book-317": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b317"
+  },
+  "book-318": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b318"
+  },
+  "book-319": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b319"
+  },
+  "book-320": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b320"
+  },
+  "book-321": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b321"
+  },
+  "book-322": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b322"
+  },
+  "book-323": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b323"
+  },
+  "book-324": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b324"
+  },
+  "book-325": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b325"
+  },
+  "book-326": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b326"
+  },
+  "book-327": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b327"
+  },
+  "book-328": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b328"
+  },
+  "book-329": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b329"
+  },
+  "book-330": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b330"
+  },
+  "book-331": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b331"
+  },
+  "book-332": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b332"
+  },
+  "book-333": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b333"
+  },
+  "book-334": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b334"
+  },
+  "book-335": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b335"
+  },
+  "book-336": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b336"
+  },
+  "book-337": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b337"
+  },
+  "book-338": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b338"
+  },
+  "book-339": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b339"
+  },
+  "book-340": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b340"
+  },
+  "book-341": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b341"
+  },
+  "book-342": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b342"
+  },
+  "book-343": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b343"
+  },
+  "book-344": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b344"
+  },
+  "book-345": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b345"
+  },
+  "book-346": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b346"
+  },
+  "book-347": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b347"
+  },
+  "book-348": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b348"
+  },
+  "book-349": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b349"
+  },
+  "book-350": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b350"
+  },
+  "book-351": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b351"
+  },
+  "book-352": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b352"
+  },
+  "book-353": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b353"
+  },
+  "book-354": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b354"
+  },
+  "book-355": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b355"
+  },
+  "book-356": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b356"
+  },
+  "book-357": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b357"
+  },
+  "book-358": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b358"
+  },
+  "book-359": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b359"
+  },
+  "book-360": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b360"
+  },
+  "book-361": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b361"
+  },
+  "book-362": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b362"
+  },
+  "book-363": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b363"
+  },
+  "book-364": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b364"
+  },
+  "book-365": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b365"
+  },
+  "book-366": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b366"
+  },
+  "book-368": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b368"
+  },
+  "book-369": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b369"
+  },
+  "book-370": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b370"
+  },
+  "book-371": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b371"
+  },
+  "book-372": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high",
+   "work": "b372"
+  },
+  "book-373": {
+   "primary": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf",
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b373"
+  },
+  "book-374": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b374"
+  },
+  "book-375": {
+   "primary": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high",
+   "work": "b375"
+  },
+  "book-376": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b376"
+  },
+  "book-377": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b377"
+  },
+  "book-378": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b378"
+  },
+  "book-379": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b379"
+  },
+  "book-380": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b380"
+  },
+  "book-381": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b381"
+  },
+  "book-382": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b382"
+  },
+  "book-383": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b383"
+  },
+  "book-384": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b384"
+  },
+  "book-385": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b385"
+  },
+  "book-386": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b386"
+  },
+  "book-387": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b387"
+  },
+  "book-388": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b388"
+  },
+  "book-389": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b389"
+  },
+  "book-390": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b390"
+  },
+  "book-391": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b391"
+  },
+  "book-392": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b392"
+  },
+  "book-393": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b393"
+  },
+  "book-394": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b394"
+  },
+  "book-395": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b395"
+  },
+  "book-396": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b396"
+  },
+  "book-397": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b397"
+  },
+  "book-398": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b398"
+  },
+  "book-399": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b399"
+  },
+  "book-400": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b400"
+  },
+  "book-401": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b401"
+  },
+  "book-402": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b402"
+  },
+  "book-403": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b403"
+  },
+  "book-404": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b404"
+  },
+  "book-405": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b405"
+  },
+  "book-406": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b406"
+  },
+  "book-407": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b407"
+  },
+  "book-408": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b408"
+  },
+  "book-409": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b409"
+  },
+  "book-410": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b410"
+  },
+  "book-411": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b411"
+  },
+  "book-412": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b412"
+  },
+  "book-413": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b413"
+  },
+  "book-414": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b414"
+  },
+  "book-415": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b415"
+  },
+  "book-416": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b416"
+  },
+  "book-417": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b417"
+  },
+  "book-418": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b418"
+  },
+  "book-419": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b419"
+  },
+  "book-367": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b367"
+  },
+  "book-420": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b420"
+  },
+  "book-421": {
+   "primary": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b421"
   }
  },
  "held": {

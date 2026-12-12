@@ -1,10 +1,10 @@
 /* Books data — generated mechanically from books-audit/books-inventory.json.
    Do not hand-edit: regenerate with books-audit/build-books-data.py. */
 window.BOOKS = {
- "generated": "2026-12-07T04:11:02.543132+00:00",
+ "generated": "2026-12-12T00:46:03.287408+00:00",
  "counts": {
-  "files_total": 314,
-  "listed": 204,
+  "files_total": 581,
+  "listed": 420,
   "review_groups": 29,
   "review_files": 107,
   "cover_assets": 2
@@ -2360,32 +2360,6 @@ window.BOOKS = {
    "subcategory": "stories-of-the-prophets",
    "tags": [
     "moses"
-   ],
-   "confidence": "high"
-  },
-  {
-   "id": "book-91",
-   "title_ar": "إضاءات من سورة الكهف الجزء الأول",
-   "title_en": "Friday Sermons: Illuminations from Surah al-Kahf Part One",
-   "author_ar": "د. مصطفى سليمان كامل",
-   "author_en": "Dr. Moustafa Suleiman Kamel",
-   "language": "ar-en",
-   "pages": 282,
-   "format": "pdf",
-   "files": [
-    "books/files/_______-__-____-_____-____-________.pdf"
-   ],
-   "part": 1,
-   "parts": null,
-   "cover": null,
-   "companion": "book-199",
-   "blurb": null,
-   "source_manuscript": null,
-   "category": "quran",
-   "subcategory": "surah-reflections",
-   "tags": [
-    "kahf",
-    "khutab"
    ],
    "confidence": "high"
   },
@@ -5149,20 +5123,20 @@ window.BOOKS = {
   },
   {
    "id": "book-199",
-   "title_ar": "إضاءات من سورة الكهف الجزء الأول",
+   "title_ar": "خطب إضاءات من سورة الكهف الجزء الأول",
    "title_en": null,
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 138,
+   "pages": 422,
    "format": "pdf",
    "files": [
-    "books/files/kahf-khutbas-____.pdf"
+    "books/files/book-199-friday-sermons-illuminations-from-surah-al-kahf-part-one-ar.pdf"
    ],
-   "part": null,
+   "part": 1,
    "parts": null,
    "cover": null,
-   "companion": "book-91",
+   "companion": "book-373",
    "blurb": null,
    "source_manuscript": null,
    "category": "quran",
@@ -5304,6 +5278,5506 @@ window.BOOKS = {
    "tags": [
     "companions-gen",
     "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-205",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الأول",
+   "title_en": "Educational Reflections with the Holy Qur'an Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 416,
+   "format": "pdf",
+   "files": [
+    "books/files/book-205-educational-reflections-with-the-holy-qur-an-part-one-ar-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-206",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 167,
+   "format": "pdf",
+   "files": [
+    "books/files/book-206-educational-reflections-with-the-holy-qur-an-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-207",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الأول",
+   "title_en": "Educational Reflections with the Holy Qur'an Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 249,
+   "format": "pdf",
+   "files": [
+    "books/files/book-207-educational-reflections-with-the-holy-qur-an-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-208",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 500,
+   "format": "pdf",
+   "files": [
+    "books/files/book-208-educational-reflections-with-the-holy-qur-an-part-two-ar-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-209",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 197,
+   "format": "pdf",
+   "files": [
+    "books/files/book-209-educational-reflections-with-the-holy-qur-an-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-210",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 303,
+   "format": "pdf",
+   "files": [
+    "books/files/book-210-educational-reflections-with-the-holy-qur-an-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-211",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 448,
+   "format": "pdf",
+   "files": [
+    "books/files/book-211-educational-reflections-with-the-holy-qur-an-part-three-ar-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-212",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 186,
+   "format": "pdf",
+   "files": [
+    "books/files/book-212-educational-reflections-with-the-holy-qur-an-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-213",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 261,
+   "format": "pdf",
+   "files": [
+    "books/files/book-213-educational-reflections-with-the-holy-qur-an-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-214",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 464,
+   "format": "pdf",
+   "files": [
+    "books/files/book-214-educational-reflections-with-the-holy-qur-an-part-four-ar-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-215",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 194,
+   "format": "pdf",
+   "files": [
+    "books/files/book-215-educational-reflections-with-the-holy-qur-an-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-216",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 270,
+   "format": "pdf",
+   "files": [
+    "books/files/book-216-educational-reflections-with-the-holy-qur-an-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-217",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 518,
+   "format": "pdf",
+   "files": [
+    "books/files/book-217-educational-reflections-with-the-holy-qur-an-part-five-ar-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-218",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 205,
+   "format": "pdf",
+   "files": [
+    "books/files/book-218-educational-reflections-with-the-holy-qur-an-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-219",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 313,
+   "format": "pdf",
+   "files": [
+    "books/files/book-219-educational-reflections-with-the-holy-qur-an-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-220",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 456,
+   "format": "pdf",
+   "files": [
+    "books/files/book-220-educational-reflections-with-the-holy-qur-an-part-six-ar-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-221",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 173,
+   "format": "pdf",
+   "files": [
+    "books/files/book-221-educational-reflections-with-the-holy-qur-an-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-222",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 282,
+   "format": "pdf",
+   "files": [
+    "books/files/book-222-educational-reflections-with-the-holy-qur-an-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-223",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 490,
+   "format": "pdf",
+   "files": [
+    "books/files/book-223-educational-reflections-with-the-holy-qur-an-part-seven-ar-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-224",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 191,
+   "format": "pdf",
+   "files": [
+    "books/files/book-224-educational-reflections-with-the-holy-qur-an-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-225",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 299,
+   "format": "pdf",
+   "files": [
+    "books/files/book-225-educational-reflections-with-the-holy-qur-an-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-226",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 534,
+   "format": "pdf",
+   "files": [
+    "books/files/book-226-educational-reflections-with-the-holy-qur-an-part-eight-ar-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-227",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 221,
+   "format": "pdf",
+   "files": [
+    "books/files/book-227-educational-reflections-with-the-holy-qur-an-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-228",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 313,
+   "format": "pdf",
+   "files": [
+    "books/files/book-228-educational-reflections-with-the-holy-qur-an-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-229",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 488,
+   "format": "pdf",
+   "files": [
+    "books/files/book-229-educational-reflections-with-the-holy-qur-an-part-nine-ar-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-230",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 192,
+   "format": "pdf",
+   "files": [
+    "books/files/book-230-educational-reflections-with-the-holy-qur-an-part-nine-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-231",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 295,
+   "format": "pdf",
+   "files": [
+    "books/files/book-231-educational-reflections-with-the-holy-qur-an-part-nine-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-232",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء العاشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 484,
+   "format": "pdf",
+   "files": [
+    "books/files/book-232-educational-reflections-with-the-holy-qur-an-part-ten-ar-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-233",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء العاشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 191,
+   "format": "pdf",
+   "files": [
+    "books/files/book-233-educational-reflections-with-the-holy-qur-an-part-ten-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-234",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء العاشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 293,
+   "format": "pdf",
+   "files": [
+    "books/files/book-234-educational-reflections-with-the-holy-qur-an-part-ten-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-235",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الحادي عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 538,
+   "format": "pdf",
+   "files": [
+    "books/files/book-235-educational-reflections-with-the-holy-qur-an-part-eleven-ar-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-236",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الحادي عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 223,
+   "format": "pdf",
+   "files": [
+    "books/files/book-236-educational-reflections-with-the-holy-qur-an-part-eleven-ar.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-237",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الحادي عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 314,
+   "format": "pdf",
+   "files": [
+    "books/files/book-237-educational-reflections-with-the-holy-qur-an-part-eleven-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-238",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twelve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 578,
+   "format": "pdf",
+   "files": [
+    "books/files/book-238-educational-reflections-with-the-holy-qur-an-part-twelve-ar-en.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-239",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 245,
+   "format": "pdf",
+   "files": [
+    "books/files/book-239-educational-reflections-with-the-holy-qur-an-part-twelve-ar.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-240",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twelve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 332,
+   "format": "pdf",
+   "files": [
+    "books/files/book-240-educational-reflections-with-the-holy-qur-an-part-twelve-en.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-241",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Thirteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 496,
+   "format": "pdf",
+   "files": [
+    "books/files/book-241-educational-reflections-with-the-holy-qur-an-part-thirteen-ar-en.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-242",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 199,
+   "format": "pdf",
+   "files": [
+    "books/files/book-242-educational-reflections-with-the-holy-qur-an-part-thirteen-ar.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-243",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Thirteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 297,
+   "format": "pdf",
+   "files": [
+    "books/files/book-243-educational-reflections-with-the-holy-qur-an-part-thirteen-en.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-244",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Fourteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 402,
+   "format": "pdf",
+   "files": [
+    "books/files/book-244-educational-reflections-with-the-holy-qur-an-part-fourteen-ar-en.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-245",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 162,
+   "format": "pdf",
+   "files": [
+    "books/files/book-245-educational-reflections-with-the-holy-qur-an-part-fourteen-ar.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-246",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Fourteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 240,
+   "format": "pdf",
+   "files": [
+    "books/files/book-246-educational-reflections-with-the-holy-qur-an-part-fourteen-en.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-247",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Fifteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 438,
+   "format": "pdf",
+   "files": [
+    "books/files/book-247-educational-reflections-with-the-holy-qur-an-part-fifteen-ar-en.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-248",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "books/files/book-248-educational-reflections-with-the-holy-qur-an-part-fifteen-ar.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-249",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Fifteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 273,
+   "format": "pdf",
+   "files": [
+    "books/files/book-249-educational-reflections-with-the-holy-qur-an-part-fifteen-en.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-250",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Sixteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 416,
+   "format": "pdf",
+   "files": [
+    "books/files/book-250-educational-reflections-with-the-holy-qur-an-part-sixteen-ar-en.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-251",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 155,
+   "format": "pdf",
+   "files": [
+    "books/files/book-251-educational-reflections-with-the-holy-qur-an-part-sixteen-ar.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-252",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Sixteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 260,
+   "format": "pdf",
+   "files": [
+    "books/files/book-252-educational-reflections-with-the-holy-qur-an-part-sixteen-en.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-253",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Seventeen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 460,
+   "format": "pdf",
+   "files": [
+    "books/files/book-253-educational-reflections-with-the-holy-qur-an-part-seventeen-ar-en.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-254",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 183,
+   "format": "pdf",
+   "files": [
+    "books/files/book-254-educational-reflections-with-the-holy-qur-an-part-seventeen-ar.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-255",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Seventeen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "books/files/book-255-educational-reflections-with-the-holy-qur-an-part-seventeen-en.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-256",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Eighteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 480,
+   "format": "pdf",
+   "files": [
+    "books/files/book-256-educational-reflections-with-the-holy-qur-an-part-eighteen-ar-en.pdf"
+   ],
+   "part": 18,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-257",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 184,
+   "format": "pdf",
+   "files": [
+    "books/files/book-257-educational-reflections-with-the-holy-qur-an-part-eighteen-ar.pdf"
+   ],
+   "part": 18,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-258",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Eighteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 295,
+   "format": "pdf",
+   "files": [
+    "books/files/book-258-educational-reflections-with-the-holy-qur-an-part-eighteen-en.pdf"
+   ],
+   "part": 18,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-259",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Nineteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 402,
+   "format": "pdf",
+   "files": [
+    "books/files/book-259-educational-reflections-with-the-holy-qur-an-part-nineteen-ar-en.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-260",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 148,
+   "format": "pdf",
+   "files": [
+    "books/files/book-260-educational-reflections-with-the-holy-qur-an-part-nineteen-ar.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-261",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع عشر",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Nineteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 253,
+   "format": "pdf",
+   "files": [
+    "books/files/book-261-educational-reflections-with-the-holy-qur-an-part-nineteen-en.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-262",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء العشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 436,
+   "format": "pdf",
+   "files": [
+    "books/files/book-262-educational-reflections-with-the-holy-qur-an-part-twenty-ar-en.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-263",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء العشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 156,
+   "format": "pdf",
+   "files": [
+    "books/files/book-263-educational-reflections-with-the-holy-qur-an-part-twenty-ar.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-264",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء العشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 280,
+   "format": "pdf",
+   "files": [
+    "books/files/book-264-educational-reflections-with-the-holy-qur-an-part-twenty-en.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-265",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الحادي والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 418,
+   "format": "pdf",
+   "files": [
+    "books/files/book-265-educational-reflections-with-the-holy-qur-an-part-twenty-one-ar-en.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-266",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الحادي والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 156,
+   "format": "pdf",
+   "files": [
+    "books/files/book-266-educational-reflections-with-the-holy-qur-an-part-twenty-one-ar.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-267",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الحادي والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 261,
+   "format": "pdf",
+   "files": [
+    "books/files/book-267-educational-reflections-with-the-holy-qur-an-part-twenty-one-en.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-268",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 464,
+   "format": "pdf",
+   "files": [
+    "books/files/book-268-educational-reflections-with-the-holy-qur-an-part-twenty-two-ar-en.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-269",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 171,
+   "format": "pdf",
+   "files": [
+    "books/files/book-269-educational-reflections-with-the-holy-qur-an-part-twenty-two-ar.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-270",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثاني والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 292,
+   "format": "pdf",
+   "files": [
+    "books/files/book-270-educational-reflections-with-the-holy-qur-an-part-twenty-two-en.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-271",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 536,
+   "format": "pdf",
+   "files": [
+    "books/files/book-271-educational-reflections-with-the-holy-qur-an-part-twenty-three-ar-en.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-272",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 202,
+   "format": "pdf",
+   "files": [
+    "books/files/book-272-educational-reflections-with-the-holy-qur-an-part-twenty-three-ar.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-273",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثالث والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 333,
+   "format": "pdf",
+   "files": [
+    "books/files/book-273-educational-reflections-with-the-holy-qur-an-part-twenty-three-en.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-274",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 440,
+   "format": "pdf",
+   "files": [
+    "books/files/book-274-educational-reflections-with-the-holy-qur-an-part-twenty-four-ar-en.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-275",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "books/files/book-275-educational-reflections-with-the-holy-qur-an-part-twenty-four-ar.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-276",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الرابع والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "books/files/book-276-educational-reflections-with-the-holy-qur-an-part-twenty-four-en.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-277",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 558,
+   "format": "pdf",
+   "files": [
+    "books/files/book-277-educational-reflections-with-the-holy-qur-an-part-twenty-five-ar-en.pdf"
+   ],
+   "part": 25,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-278",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 202,
+   "format": "pdf",
+   "files": [
+    "books/files/book-278-educational-reflections-with-the-holy-qur-an-part-twenty-five-ar.pdf"
+   ],
+   "part": 25,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-279",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الخامس والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 356,
+   "format": "pdf",
+   "files": [
+    "books/files/book-279-educational-reflections-with-the-holy-qur-an-part-twenty-five-en.pdf"
+   ],
+   "part": 25,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-280",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 470,
+   "format": "pdf",
+   "files": [
+    "books/files/book-280-educational-reflections-with-the-holy-qur-an-part-twenty-six-ar-en.pdf"
+   ],
+   "part": 26,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-281",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 190,
+   "format": "pdf",
+   "files": [
+    "books/files/book-281-educational-reflections-with-the-holy-qur-an-part-twenty-six-ar.pdf"
+   ],
+   "part": 26,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-282",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السادس والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 279,
+   "format": "pdf",
+   "files": [
+    "books/files/book-282-educational-reflections-with-the-holy-qur-an-part-twenty-six-en.pdf"
+   ],
+   "part": 26,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-283",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 524,
+   "format": "pdf",
+   "files": [
+    "books/files/book-283-educational-reflections-with-the-holy-qur-an-part-twenty-seven-ar-en.pdf"
+   ],
+   "part": 27,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-284",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 199,
+   "format": "pdf",
+   "files": [
+    "books/files/book-284-educational-reflections-with-the-holy-qur-an-part-twenty-seven-ar.pdf"
+   ],
+   "part": 27,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-285",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء السابع والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 325,
+   "format": "pdf",
+   "files": [
+    "books/files/book-285-educational-reflections-with-the-holy-qur-an-part-twenty-seven-en.pdf"
+   ],
+   "part": 27,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-286",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 602,
+   "format": "pdf",
+   "files": [
+    "books/files/book-286-educational-reflections-with-the-holy-qur-an-part-twenty-eight-ar-en.pdf"
+   ],
+   "part": 28,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-287",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 217,
+   "format": "pdf",
+   "files": [
+    "books/files/book-287-educational-reflections-with-the-holy-qur-an-part-twenty-eight-ar.pdf"
+   ],
+   "part": 28,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-288",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء الثامن والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 384,
+   "format": "pdf",
+   "files": [
+    "books/files/book-288-educational-reflections-with-the-holy-qur-an-part-twenty-eight-en.pdf"
+   ],
+   "part": 28,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-289",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 598,
+   "format": "pdf",
+   "files": [
+    "books/files/book-289-educational-reflections-with-the-holy-qur-an-part-twenty-nine-ar-en.pdf"
+   ],
+   "part": 29,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-290",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 222,
+   "format": "pdf",
+   "files": [
+    "books/files/book-290-educational-reflections-with-the-holy-qur-an-part-twenty-nine-ar.pdf"
+   ],
+   "part": 29,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-291",
+   "title_ar": "وقفات تربوية مع القرآن الكريم الجزء التاسع والعشرون",
+   "title_en": "Educational Reflections with the Holy Qur'an Part Twenty-Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 375,
+   "format": "pdf",
+   "files": [
+    "books/files/book-291-educational-reflections-with-the-holy-qur-an-part-twenty-nine-en.pdf"
+   ],
+   "part": 29,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-292",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الأول",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 188,
+   "format": "pdf",
+   "files": [
+    "books/files/book-292-educational-reflections-on-juz-amma-and-al-fatiha-part-one-ar-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-293",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 69,
+   "format": "pdf",
+   "files": [
+    "books/files/book-293-educational-reflections-on-juz-amma-and-al-fatiha-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-294",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الأول",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 119,
+   "format": "pdf",
+   "files": [
+    "books/files/book-294-educational-reflections-on-juz-amma-and-al-fatiha-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-295",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثاني",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 202,
+   "format": "pdf",
+   "files": [
+    "books/files/book-295-educational-reflections-on-juz-amma-and-al-fatiha-part-two-ar-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-296",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 77,
+   "format": "pdf",
+   "files": [
+    "books/files/book-296-educational-reflections-on-juz-amma-and-al-fatiha-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-297",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثاني",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 125,
+   "format": "pdf",
+   "files": [
+    "books/files/book-297-educational-reflections-on-juz-amma-and-al-fatiha-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-298",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثالث",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 194,
+   "format": "pdf",
+   "files": [
+    "books/files/book-298-educational-reflections-on-juz-amma-and-al-fatiha-part-three-ar-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-299",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 71,
+   "format": "pdf",
+   "files": [
+    "books/files/book-299-educational-reflections-on-juz-amma-and-al-fatiha-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-300",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثالث",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 112,
+   "format": "pdf",
+   "files": [
+    "books/files/book-300-educational-reflections-on-juz-amma-and-al-fatiha-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-301",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الرابع",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 206,
+   "format": "pdf",
+   "files": [
+    "books/files/book-301-educational-reflections-on-juz-amma-and-al-fatiha-part-four-ar-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-302",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 73,
+   "format": "pdf",
+   "files": [
+    "books/files/book-302-educational-reflections-on-juz-amma-and-al-fatiha-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-303",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الرابع",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 116,
+   "format": "pdf",
+   "files": [
+    "books/files/book-303-educational-reflections-on-juz-amma-and-al-fatiha-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-304",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الخامس",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 218,
+   "format": "pdf",
+   "files": [
+    "books/files/book-304-educational-reflections-on-juz-amma-and-al-fatiha-part-five-ar-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-305",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 83,
+   "format": "pdf",
+   "files": [
+    "books/files/book-305-educational-reflections-on-juz-amma-and-al-fatiha-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-306",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الخامس",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 135,
+   "format": "pdf",
+   "files": [
+    "books/files/book-306-educational-reflections-on-juz-amma-and-al-fatiha-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-307",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء السادس",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 210,
+   "format": "pdf",
+   "files": [
+    "books/files/book-307-educational-reflections-on-juz-amma-and-al-fatiha-part-six-ar-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-308",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 81,
+   "format": "pdf",
+   "files": [
+    "books/files/book-308-educational-reflections-on-juz-amma-and-al-fatiha-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-309",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء السادس",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 129,
+   "format": "pdf",
+   "files": [
+    "books/files/book-309-educational-reflections-on-juz-amma-and-al-fatiha-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-310",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء السابع",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 212,
+   "format": "pdf",
+   "files": [
+    "books/files/book-310-educational-reflections-on-juz-amma-and-al-fatiha-part-seven-ar-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-311",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 82,
+   "format": "pdf",
+   "files": [
+    "books/files/book-311-educational-reflections-on-juz-amma-and-al-fatiha-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-312",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء السابع",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 129,
+   "format": "pdf",
+   "files": [
+    "books/files/book-312-educational-reflections-on-juz-amma-and-al-fatiha-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-313",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثامن",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 190,
+   "format": "pdf",
+   "files": [
+    "books/files/book-313-educational-reflections-on-juz-amma-and-al-fatiha-part-eight-ar-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-314",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 73,
+   "format": "pdf",
+   "files": [
+    "books/files/book-314-educational-reflections-on-juz-amma-and-al-fatiha-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-315",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء الثامن",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 117,
+   "format": "pdf",
+   "files": [
+    "books/files/book-315-educational-reflections-on-juz-amma-and-al-fatiha-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-316",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء التاسع",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 204,
+   "format": "pdf",
+   "files": [
+    "books/files/book-316-educational-reflections-on-juz-amma-and-al-fatiha-part-nine-ar-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-317",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء التاسع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 72,
+   "format": "pdf",
+   "files": [
+    "books/files/book-317-educational-reflections-on-juz-amma-and-al-fatiha-part-nine-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-318",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء التاسع",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 118,
+   "format": "pdf",
+   "files": [
+    "books/files/book-318-educational-reflections-on-juz-amma-and-al-fatiha-part-nine-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-319",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء العاشر",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar-en",
+   "pages": 174,
+   "format": "pdf",
+   "files": [
+    "books/files/book-319-educational-reflections-on-juz-amma-and-al-fatiha-part-ten-ar-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-320",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء العاشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 66,
+   "format": "pdf",
+   "files": [
+    "books/files/book-320-educational-reflections-on-juz-amma-and-al-fatiha-part-ten-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-321",
+   "title_ar": "وقفات تربوية مع جزء عم والفاتحة الجزء العاشر",
+   "title_en": "Educational Reflections on Juz' 'Amma and al-Fatiha Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 100,
+   "format": "pdf",
+   "files": [
+    "books/files/book-321-educational-reflections-on-juz-amma-and-al-fatiha-part-ten-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-322",
+   "title_ar": "تفسير القرآن الكريم الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "books/files/book-322-tafsir-of-the-holy-qur-an-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-323",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-323",
+   "title_ar": "تفسير القرآن الكريم الجزء الأول",
+   "title_en": "Tafsir of the Holy Qur'an Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 383,
+   "format": "pdf",
+   "files": [
+    "books/files/book-323-tafsir-of-the-holy-qur-an-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-322",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-324",
+   "title_ar": "تفسير القرآن الكريم الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 130,
+   "format": "pdf",
+   "files": [
+    "books/files/book-324-tafsir-of-the-holy-qur-an-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-325",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-325",
+   "title_ar": "تفسير القرآن الكريم الجزء الثاني",
+   "title_en": "Tafsir of the Holy Qur'an Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 174,
+   "format": "pdf",
+   "files": [
+    "books/files/book-325-tafsir-of-the-holy-qur-an-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-324",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-326",
+   "title_ar": "تفسير القرآن الكريم الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 107,
+   "format": "pdf",
+   "files": [
+    "books/files/book-326-tafsir-of-the-holy-qur-an-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-327",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-327",
+   "title_ar": "تفسير القرآن الكريم الجزء الثالث",
+   "title_en": "Tafsir of the Holy Qur'an Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 152,
+   "format": "pdf",
+   "files": [
+    "books/files/book-327-tafsir-of-the-holy-qur-an-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-326",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-328",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 110,
+   "format": "pdf",
+   "files": [
+    "books/files/book-328-tafsir-of-the-holy-qur-an-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-329",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-329",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع",
+   "title_en": "Tafsir of the Holy Qur'an Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 148,
+   "format": "pdf",
+   "files": [
+    "books/files/book-329-tafsir-of-the-holy-qur-an-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-328",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-330",
+   "title_ar": "تفسير القرآن الكريم الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 202,
+   "format": "pdf",
+   "files": [
+    "books/files/book-330-tafsir-of-the-holy-qur-an-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-331",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-331",
+   "title_ar": "تفسير القرآن الكريم الجزء الخامس",
+   "title_en": "Tafsir of the Holy Qur'an Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 269,
+   "format": "pdf",
+   "files": [
+    "books/files/book-331-tafsir-of-the-holy-qur-an-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-330",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-332",
+   "title_ar": "تفسير القرآن الكريم الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 274,
+   "format": "pdf",
+   "files": [
+    "books/files/book-332-tafsir-of-the-holy-qur-an-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-333",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-333",
+   "title_ar": "تفسير القرآن الكريم الجزء السادس",
+   "title_en": "Tafsir of the Holy Qur'an Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 360,
+   "format": "pdf",
+   "files": [
+    "books/files/book-333-tafsir-of-the-holy-qur-an-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-332",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-334",
+   "title_ar": "تفسير القرآن الكريم الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 248,
+   "format": "pdf",
+   "files": [
+    "books/files/book-334-tafsir-of-the-holy-qur-an-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-335",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-335",
+   "title_ar": "تفسير القرآن الكريم الجزء السابع",
+   "title_en": "Tafsir of the Holy Qur'an Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 328,
+   "format": "pdf",
+   "files": [
+    "books/files/book-335-tafsir-of-the-holy-qur-an-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-334",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-336",
+   "title_ar": "تفسير القرآن الكريم الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 140,
+   "format": "pdf",
+   "files": [
+    "books/files/book-336-tafsir-of-the-holy-qur-an-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-337",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-337",
+   "title_ar": "تفسير القرآن الكريم الجزء الثامن",
+   "title_en": "Tafsir of the Holy Qur'an Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 194,
+   "format": "pdf",
+   "files": [
+    "books/files/book-337-tafsir-of-the-holy-qur-an-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-336",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-338",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الأول (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 538,
+   "format": "pdf",
+   "files": [
+    "books/files/book-338-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-one-verif-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-339",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-339",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الأول (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part One (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 328,
+   "format": "pdf",
+   "files": [
+    "books/files/book-339-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-one-verif-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-338",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-340",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثالث (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 542,
+   "format": "pdf",
+   "files": [
+    "books/files/book-340-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-three-ver-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-341",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-341",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثالث (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Three (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 322,
+   "format": "pdf",
+   "files": [
+    "books/files/book-341-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-three-ver-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-340",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-342",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الرابع (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 330,
+   "format": "pdf",
+   "files": [
+    "books/files/book-342-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-four-veri-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-343",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-343",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الرابع (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Four (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 198,
+   "format": "pdf",
+   "files": [
+    "books/files/book-343-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-four-veri-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-342",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-344",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الخامس (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 436,
+   "format": "pdf",
+   "files": [
+    "books/files/book-344-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-five-veri-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-345",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-345",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الخامس (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Five (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 263,
+   "format": "pdf",
+   "files": [
+    "books/files/book-345-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-five-veri-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-344",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-346",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السادس (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 362,
+   "format": "pdf",
+   "files": [
+    "books/files/book-346-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-six-verif-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-380",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-347",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء العاشر (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 420,
+   "format": "pdf",
+   "files": [
+    "books/files/book-347-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-ten-verif-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-348",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-348",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء العاشر (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Ten (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 249,
+   "format": "pdf",
+   "files": [
+    "books/files/book-348-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-ten-verif-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-347",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-349",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الحادي عشر (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 534,
+   "format": "pdf",
+   "files": [
+    "books/files/book-349-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-eleven-ve-ar.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-350",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-350",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الحادي عشر (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Eleven (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 317,
+   "format": "pdf",
+   "files": [
+    "books/files/book-350-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-eleven-ve-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-349",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-351",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثاني عشر (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 442,
+   "format": "pdf",
+   "files": [
+    "books/files/book-351-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-twelve-ve-ar.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": "book-352",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-352",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثاني عشر (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Twelve (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 272,
+   "format": "pdf",
+   "files": [
+    "books/files/book-352-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-twelve-ve-en.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": "book-351",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-353",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السادس عشر (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 176,
+   "format": "pdf",
+   "files": [
+    "books/files/book-353-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-sixteen-v-ar.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-354",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السابع عشر (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 806,
+   "format": "pdf",
+   "files": [
+    "books/files/book-354-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-seventeen-ar.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": "book-355",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-355",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السابع عشر (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Seventeen (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 499,
+   "format": "pdf",
+   "files": [
+    "books/files/book-355-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-seventeen-en.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": "book-354",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-356",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الأول (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 234,
+   "format": "pdf",
+   "files": [
+    "books/files/book-356-khulafa-al-rasul-by-khaled-muhammad-khaled-part-one-explained-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-357",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-357",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الأول (شرح)",
+   "title_en": "Khulafa' al-Rasul by Khaled Muhammad Khaled Part One (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 140,
+   "format": "pdf",
+   "files": [
+    "books/files/book-357-khulafa-al-rasul-by-khaled-muhammad-khaled-part-one-explained-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-356",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-358",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الثاني (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 266,
+   "format": "pdf",
+   "files": [
+    "books/files/book-358-khulafa-al-rasul-by-khaled-muhammad-khaled-part-two-explained-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-359",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-359",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الثاني (شرح)",
+   "title_en": "Khulafa' al-Rasul by Khaled Muhammad Khaled Part Two (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 160,
+   "format": "pdf",
+   "files": [
+    "books/files/book-359-khulafa-al-rasul-by-khaled-muhammad-khaled-part-two-explained-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-358",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-360",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الثالث (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 236,
+   "format": "pdf",
+   "files": [
+    "books/files/book-360-khulafa-al-rasul-by-khaled-muhammad-khaled-part-three-explained-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-361",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-361",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الثالث (شرح)",
+   "title_en": "Khulafa' al-Rasul by Khaled Muhammad Khaled Part Three (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 140,
+   "format": "pdf",
+   "files": [
+    "books/files/book-361-khulafa-al-rasul-by-khaled-muhammad-khaled-part-three-explained-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-360",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-362",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الرابع (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 238,
+   "format": "pdf",
+   "files": [
+    "books/files/book-362-khulafa-al-rasul-by-khaled-muhammad-khaled-part-four-explained-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-363",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-363",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الرابع (شرح)",
+   "title_en": "Khulafa' al-Rasul by Khaled Muhammad Khaled Part Four (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "books/files/book-363-khulafa-al-rasul-by-khaled-muhammad-khaled-part-four-explained-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-362",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-364",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الخامس (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 338,
+   "format": "pdf",
+   "files": [
+    "books/files/book-364-khulafa-al-rasul-by-khaled-muhammad-khaled-part-five-explained-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-365",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-365",
+   "title_ar": "خلفاء الرسول لخالد محمد خالد الجزء الخامس (شرح)",
+   "title_en": "Khulafa' al-Rasul by Khaled Muhammad Khaled Part Five (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 201,
+   "format": "pdf",
+   "files": [
+    "books/files/book-365-khulafa-al-rasul-by-khaled-muhammad-khaled-part-five-explained-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-364",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-366",
+   "title_ar": "رجال حول الرسول لخالد محمد خالد الجزء الأول (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 344,
+   "format": "pdf",
+   "files": [
+    "books/files/book-366-rijal-hawl-al-rasul-by-khaled-muhammad-khaled-part-one-explained-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-395",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-367",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الثالث (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1824,
+   "format": "pdf",
+   "files": [
+    "books/files/book-367-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-three-explained-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-368",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-368",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الثالث (شرح)",
+   "title_en": "Zad al-Ma'ad fi Hady Khayr al-'Ibad by Ibn Qayyim al-Jawziyya Part Three (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 1102,
+   "format": "pdf",
+   "files": [
+    "books/files/book-368-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-three-explained-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-367",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-369",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الرابع (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1224,
+   "format": "pdf",
+   "files": [
+    "books/files/book-369-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-four-explained-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-370",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-370",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الرابع (شرح)",
+   "title_en": "Zad al-Ma'ad fi Hady Khayr al-'Ibad by Ibn Qayyim al-Jawziyya Part Four (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 715,
+   "format": "pdf",
+   "files": [
+    "books/files/book-370-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-four-explained-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-369",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-371",
+   "title_ar": "وقفات تربوية مع سورة الفاتحة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 118,
+   "format": "pdf",
+   "files": [
+    "books/files/book-371-educational-reflections-with-surah-al-fatiha-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-372",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-372",
+   "title_ar": "وقفات تربوية مع سورة الفاتحة",
+   "title_en": "Educational Reflections with Surah al-Fatiha",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "books/files/book-372-educational-reflections-with-surah-al-fatiha-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-371",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "edu-reflections"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-373",
+   "title_ar": "خطب إضاءات من سورة الكهف الجزء الأول",
+   "title_en": "Friday Sermons: Illuminations from Surah al-Kahf Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 237,
+   "format": "pdf",
+   "files": [
+    "books/files/book-373-friday-sermons-illuminations-from-surah-al-kahf-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-199",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "surah-reflections",
+   "tags": [
+    "kahf",
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-374",
+   "title_ar": "خطبة الجمعة: رجب والاستعداد لرمضان — شهر الزرع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 8,
+   "format": "pdf",
+   "files": [
+    "books/files/book-374-friday-khutba-rajab-and-preparing-for-ramadan-the-month-of-planting-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-375",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-375",
+   "title_ar": "خطبة الجمعة: رجب والاستعداد لرمضان — شهر الزرع",
+   "title_en": "Friday Khutba: Rajab and Preparing for Ramadan — The Month of Planting",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 8,
+   "format": "pdf",
+   "files": [
+    "books/files/book-375-friday-khutba-rajab-and-preparing-for-ramadan-the-month-of-planting-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-374",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "worship",
+   "subcategory": "rajab-shaban",
+   "tags": [
+    "khutab"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-376",
+   "title_ar": "الأتقياء الأخفياء في زمن الشهرة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 6,
+   "format": "pdf",
+   "files": [
+    "books/files/book-376-the-hidden-righteous-in-the-age-of-fame-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-377",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-377",
+   "title_ar": "الأتقياء الأخفياء في زمن الشهرة",
+   "title_en": "The Hidden Righteous in the Age of Fame",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 8,
+   "format": "pdf",
+   "files": [
+    "books/files/book-377-the-hidden-righteous-in-the-age-of-fame-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-376",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-378",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثاني (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 650,
+   "format": "pdf",
+   "files": [
+    "books/files/book-378-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-two-verif-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-379",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-379",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثاني (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Two (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 393,
+   "format": "pdf",
+   "files": [
+    "books/files/book-379-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-two-verif-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-378",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-380",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السادس (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Six (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 220,
+   "format": "pdf",
+   "files": [
+    "books/files/book-380-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-six-verif-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-346",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-381",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السابع (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 440,
+   "format": "pdf",
+   "files": [
+    "books/files/book-381-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-seven-ver-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-382",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-382",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء السابع (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Seven (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 266,
+   "format": "pdf",
+   "files": [
+    "books/files/book-382-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-seven-ver-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-381",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-383",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثامن (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 302,
+   "format": "pdf",
+   "files": [
+    "books/files/book-383-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-eight-ver-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-384",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-384",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء الثامن (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Eight (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 179,
+   "format": "pdf",
+   "files": [
+    "books/files/book-384-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-eight-ver-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-383",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-385",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء التاسع (تحقيق وشرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 398,
+   "format": "pdf",
+   "files": [
+    "books/files/book-385-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-nine-veri-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-386",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-386",
+   "title_ar": "إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي الجزء التاسع (تحقيق وشرح)",
+   "title_en": "Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi Part Nine (Verified and Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 239,
+   "format": "pdf",
+   "files": [
+    "books/files/book-386-ihya-ulum-al-din-by-imam-abu-hamid-muhammad-ibn-muhammad-al-ghazali-al-tusi-part-nine-veri-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-385",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-387",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الثاني (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1378,
+   "format": "pdf",
+   "files": [
+    "books/files/book-387-al-muwafaqat-by-imam-al-shatibi-part-two-explained-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-388",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-388",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الثاني (شرح)",
+   "title_en": "Al-Muwafaqat by Imam al-Shatibi Part Two (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 833,
+   "format": "pdf",
+   "files": [
+    "books/files/book-388-al-muwafaqat-by-imam-al-shatibi-part-two-explained-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-387",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-389",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الثالث (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1280,
+   "format": "pdf",
+   "files": [
+    "books/files/book-389-al-muwafaqat-by-imam-al-shatibi-part-three-explained-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-390",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-390",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الثالث (شرح)",
+   "title_en": "Al-Muwafaqat by Imam al-Shatibi Part Three (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 776,
+   "format": "pdf",
+   "files": [
+    "books/files/book-390-al-muwafaqat-by-imam-al-shatibi-part-three-explained-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-389",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-391",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الرابع (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1094,
+   "format": "pdf",
+   "files": [
+    "books/files/book-391-al-muwafaqat-by-imam-al-shatibi-part-four-explained-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-392",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-392",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الرابع (شرح)",
+   "title_en": "Al-Muwafaqat by Imam al-Shatibi Part Four (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 662,
+   "format": "pdf",
+   "files": [
+    "books/files/book-392-al-muwafaqat-by-imam-al-shatibi-part-four-explained-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-391",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-393",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الخامس (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 992,
+   "format": "pdf",
+   "files": [
+    "books/files/book-393-al-muwafaqat-by-imam-al-shatibi-part-five-explained-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-394",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-394",
+   "title_ar": "الموافقات للإمام الشاطبي الجزء الخامس (شرح)",
+   "title_en": "Al-Muwafaqat by Imam al-Shatibi Part Five (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 604,
+   "format": "pdf",
+   "files": [
+    "books/files/book-394-al-muwafaqat-by-imam-al-shatibi-part-five-explained-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-393",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-395",
+   "title_ar": "رجال حول الرسول لخالد محمد خالد الجزء الأول (شرح)",
+   "title_en": "Rijal Hawl al-Rasul by Khaled Muhammad Khaled Part One (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 210,
+   "format": "pdf",
+   "files": [
+    "books/files/book-395-rijal-hawl-al-rasul-by-khaled-muhammad-khaled-part-one-explained-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-366",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-396",
+   "title_ar": "رجال حول الرسول لخالد محمد خالد الجزء الثاني (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 296,
+   "format": "pdf",
+   "files": [
+    "books/files/book-396-rijal-hawl-al-rasul-by-khaled-muhammad-khaled-part-two-explained-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-397",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-397",
+   "title_ar": "رجال حول الرسول لخالد محمد خالد الجزء الثاني (شرح)",
+   "title_en": "Rijal Hawl al-Rasul by Khaled Muhammad Khaled Part Two (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 180,
+   "format": "pdf",
+   "files": [
+    "books/files/book-397-rijal-hawl-al-rasul-by-khaled-muhammad-khaled-part-two-explained-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-396",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-398",
+   "title_ar": "رجال حول الرسول لخالد محمد خالد الجزء الثالث (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 282,
+   "format": "pdf",
+   "files": [
+    "books/files/book-398-rijal-hawl-al-rasul-by-khaled-muhammad-khaled-part-three-explained-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-399",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-399",
+   "title_ar": "رجال حول الرسول لخالد محمد خالد الجزء الثالث (شرح)",
+   "title_en": "Rijal Hawl al-Rasul by Khaled Muhammad Khaled Part Three (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 169,
+   "format": "pdf",
+   "files": [
+    "books/files/book-399-rijal-hawl-al-rasul-by-khaled-muhammad-khaled-part-three-explained-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-398",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-400",
+   "title_ar": "موسوعة حياة الصحابيات لمحمد سعيد مبيض الجزء الأول (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1248,
+   "format": "pdf",
+   "files": [
+    "books/files/book-400-encyclopedia-of-the-lives-of-the-female-companions-by-muhammad-sa-id-mubayyid-part-one-exp-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-401",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-401",
+   "title_ar": "موسوعة حياة الصحابيات لمحمد سعيد مبيض الجزء الأول (شرح)",
+   "title_en": "Encyclopedia of the Lives of the Female Companions by Muhammad Sa'id Mubayyid Part One (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 722,
+   "format": "pdf",
+   "files": [
+    "books/files/book-401-encyclopedia-of-the-lives-of-the-female-companions-by-muhammad-sa-id-mubayyid-part-one-exp-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-400",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-402",
+   "title_ar": "موسوعة حياة الصحابيات لمحمد سعيد مبيض الجزء الثاني (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 984,
+   "format": "pdf",
+   "files": [
+    "books/files/book-402-encyclopedia-of-the-lives-of-the-female-companions-by-muhammad-sa-id-mubayyid-part-two-exp-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-403",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-403",
+   "title_ar": "موسوعة حياة الصحابيات لمحمد سعيد مبيض الجزء الثاني (شرح)",
+   "title_en": "Encyclopedia of the Lives of the Female Companions by Muhammad Sa'id Mubayyid Part Two (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 580,
+   "format": "pdf",
+   "files": [
+    "books/files/book-403-encyclopedia-of-the-lives-of-the-female-companions-by-muhammad-sa-id-mubayyid-part-two-exp-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-402",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-404",
+   "title_ar": "موسوعة حياة الصحابيات لمحمد سعيد مبيض الجزء الثالث (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 988,
+   "format": "pdf",
+   "files": [
+    "books/files/book-404-encyclopedia-of-the-lives-of-the-female-companions-by-muhammad-sa-id-mubayyid-part-three-e-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-405",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-405",
+   "title_ar": "موسوعة حياة الصحابيات لمحمد سعيد مبيض الجزء الثالث (شرح)",
+   "title_en": "Encyclopedia of the Lives of the Female Companions by Muhammad Sa'id Mubayyid Part Three (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 586,
+   "format": "pdf",
+   "files": [
+    "books/files/book-405-encyclopedia-of-the-lives-of-the-female-companions-by-muhammad-sa-id-mubayyid-part-three-e-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-404",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-406",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الأول (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 552,
+   "format": "pdf",
+   "files": [
+    "books/files/book-406-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-407",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-407",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الأول (شرح)",
+   "title_en": "Suwar min Hayat al-Sahaba: Pictures from the Lives of the Companions by Dr. Abd al-Rahman Ra'fat al-Basha Part One (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 331,
+   "format": "pdf",
+   "files": [
+    "books/files/book-407-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-406",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-408",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الثاني (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 280,
+   "format": "pdf",
+   "files": [
+    "books/files/book-408-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-409",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-409",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الثاني (شرح)",
+   "title_en": "Suwar min Hayat al-Sahaba: Pictures from the Lives of the Companions by Dr. Abd al-Rahman Ra'fat al-Basha Part Two (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 169,
+   "format": "pdf",
+   "files": [
+    "books/files/book-409-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-408",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-410",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الثالث (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 394,
+   "format": "pdf",
+   "files": [
+    "books/files/book-410-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-411",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-411",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الثالث (شرح)",
+   "title_en": "Suwar min Hayat al-Sahaba: Pictures from the Lives of the Companions by Dr. Abd al-Rahman Ra'fat al-Basha Part Three (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 239,
+   "format": "pdf",
+   "files": [
+    "books/files/book-411-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-410",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-412",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الرابع (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 356,
+   "format": "pdf",
+   "files": [
+    "books/files/book-412-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-413",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-413",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الرابع (شرح)",
+   "title_en": "Suwar min Hayat al-Sahaba: Pictures from the Lives of the Companions by Dr. Abd al-Rahman Ra'fat al-Basha Part Four (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 213,
+   "format": "pdf",
+   "files": [
+    "books/files/book-413-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-412",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-414",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الخامس (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 350,
+   "format": "pdf",
+   "files": [
+    "books/files/book-414-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-415",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-415",
+   "title_ar": "صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا الجزء الخامس (شرح)",
+   "title_en": "Suwar min Hayat al-Sahaba: Pictures from the Lives of the Companions by Dr. Abd al-Rahman Ra'fat al-Basha Part Five (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 211,
+   "format": "pdf",
+   "files": [
+    "books/files/book-415-suwar-min-hayat-al-sahaba-pictures-from-the-lives-of-the-companions-by-dr-abd-al-rahman-ra-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-414",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "companions-gen",
+    "history",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-416",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الأول (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 994,
+   "format": "pdf",
+   "files": [
+    "books/files/book-416-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-one-explained-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-417",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-417",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الأول (شرح)",
+   "title_en": "Zad al-Ma'ad fi Hady Khayr al-'Ibad by Ibn Qayyim al-Jawziyya Part One (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 599,
+   "format": "pdf",
+   "files": [
+    "books/files/book-417-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-one-explained-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-416",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-418",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الثاني (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 986,
+   "format": "pdf",
+   "files": [
+    "books/files/book-418-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-two-explained-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-419",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-419",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الثاني (شرح)",
+   "title_en": "Zad al-Ma'ad fi Hady Khayr al-'Ibad by Ibn Qayyim al-Jawziyya Part Two (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 588,
+   "format": "pdf",
+   "files": [
+    "books/files/book-419-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-two-explained-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-418",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-420",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الخامس (شرح)",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 1990,
+   "format": "pdf",
+   "files": [
+    "books/files/book-420-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-five-explained-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-421",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-421",
+   "title_ar": "زاد المعاد في هدي خير العباد لابن قيم الجوزية الجزء الخامس (شرح)",
+   "title_en": "Zad al-Ma'ad fi Hady Khayr al-'Ibad by Ibn Qayyim al-Jawziyya Part Five (Explained)",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 1212,
+   "format": "pdf",
+   "files": [
+    "books/files/book-421-zad-al-ma-ad-fi-hady-khayr-al-ibad-by-ibn-qayyim-al-jawziyya-part-five-explained-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-420",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "prophetic-conduct-example",
+   "tags": [
+    "example",
     "commentary"
    ],
    "confidence": "high"
