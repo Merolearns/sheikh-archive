@@ -9536,7 +9536,7 @@ window.BOOKS = {
   },
   {
    "id": "book-374",
-   "title_ar": "خطبة الجمعة: رجب والاستعداد لرمضان — شهر الزرع",
+   "title_ar": "خطبة الجمعة: رجب والاستعداد لرمضان: شهر الزرع",
    "title_en": null,
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
@@ -9561,8 +9561,8 @@ window.BOOKS = {
   },
   {
    "id": "book-375",
-   "title_ar": "خطبة الجمعة: رجب والاستعداد لرمضان — شهر الزرع",
-   "title_en": "Friday Khutba: Rajab and Preparing for Ramadan — The Month of Planting",
+   "title_ar": "خطبة الجمعة: رجب والاستعداد لرمضان: شهر الزرع",
+   "title_en": "Friday Khutba: Rajab and Preparing for Ramadan: The Month of Planting",
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "en",
