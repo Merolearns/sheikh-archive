@@ -1244,7 +1244,7 @@ const G = "http://archive.test";
   await pg.goto(G + "/?splash=0#/books");
   await pg.waitForTimeout(1500);
   // The grid paints the first 100 cards; the rest load behind "Show more"
-  // (chunked renderer). 199 works now, so click through before counting.
+  // (chunked renderer). 415 works now, so click through before counting.
   await pg.evaluate(() => {
     let btn;
     while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
@@ -1265,13 +1265,13 @@ const G = "http://archive.test";
     side: null,
   }));
   check(
-    "books: 199 works listed, no title+pages twice",
-    bl.cards === 199 && new Set(bl.titles).size === bl.titles.length,
+    "books: 415 works listed, no title+pages twice",
+    bl.cards === 415 && new Set(bl.titles).size === bl.titles.length,
     `cards=${bl.cards} unique=${new Set(bl.titles).size}`,
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
   await pg.waitForTimeout(800);
-  // Same chunked first paint as above: 135 English cards now, so click
+  // Same chunked first paint as above: 262 English cards now, so click
   // through before counting.
   await pg.evaluate(() => {
     let btn;
@@ -1284,7 +1284,7 @@ const G = "http://archive.test";
   );
   // English tab: 55 English books + 78 bilingual (ar-en) editions.
   // (Nov 29, 2026: +38 English and +26 bilingual from the daily fetch.)
-  check("books: language filter English", en === 135, "cards=" + en);
+  check("books: language filter English", en === 262, "cards=" + en);
 
   // Subjects (Dec 4, 2026 taxonomy): chip counts sum to the works total,
   // each subject filters to exactly its books, deep links combine with
@@ -1306,14 +1306,14 @@ const G = "http://archive.test";
   });
   check(
     "books subjects: 13 chips (all + 12), counts sum to works total",
-    cats.chipCount === 13 && cats.chipSum === cats.total && cats.total === 199,
+    cats.chipCount === 13 && cats.chipSum === cats.total && cats.total === 415,
     `chips=${cats.chipCount} sum=${cats.chipSum} total=${cats.total}`,
   );
   check(
     "books subjects: category counts match the audit exactly",
-    cats.data.worship === 33 && cats.data.quran === 24 && cats.data.seerah === 21 &&
-      cats.data.fiqh === 20 && cats.data.dawa === 19 && cats.data.hadith === 18 &&
-      cats.data.prophets === 21 && cats.data.tazkiya === 16 && cats.data.aqidah === 15 &&
+    cats.data.worship === 35 && cats.data.quran === 159 && cats.data.seerah === 31 &&
+      cats.data.fiqh === 28 && cats.data.dawa === 19 && cats.data.hadith === 18 &&
+      cats.data.prophets === 53 && cats.data.tazkiya === 45 && cats.data.aqidah === 15 &&
       cats.data.death === 6 && cats.data.family === 5 && cats.data.qa === 1,
     JSON.stringify(cats.data),
   );
@@ -1434,8 +1434,8 @@ const G = "http://archive.test";
     };
   });
   check(
-    "books: replaced books carry latest page counts (Manners 131, Shaaban 155, Taraweeh 270, Kahf 138, Betrayal 17)",
-    pages.b05 === 131 && pages.b18 === 155 && pages.b64 === 270 && pages.b199 === 138 && pages.b200 === 17 &&
+    "books: replaced books carry latest page counts (Manners 131, Shaaban 155, Taraweeh 270, Kahf 422, Betrayal 17)",
+    pages.b05 === 131 && pages.b18 === 155 && pages.b64 === 270 && pages.b199 === 422 && pages.b200 === 17 &&
       pages.b201 === 727 && pages.b202 === 1097 && pages.b203 === 909 && pages.b204 === 2256 &&
       pages.b201cat === "prophets" && pages.b204lang === "ar-en" &&
       pages.b09title === "خطب الإيمان والتوحيد والقدر" && pages.b01ms === 819 && pages.b64file.endsWith("-2.pdf"),
@@ -1736,7 +1736,7 @@ const G = "http://archive.test";
   );
   await pg.goto(G + "/?splash=0#/books?lang=en");
   await pg.waitForTimeout(1000);
-  // Same chunked first paint: 135 English cards now, click through first.
+  // Same chunked first paint: 262 English cards now, click through first.
   await pg.evaluate(() => {
     let btn;
     while ((btn = document.querySelector("#bkGrid + .more-row .btn")))
@@ -1748,7 +1748,7 @@ const G = "http://archive.test";
   );
   check(
     "EN books: English tab lists the bilingual books",
-    enBkTab === 135,
+    enBkTab === 262,
     "cards=" + enBkTab,
   );
   await pg.context().close();

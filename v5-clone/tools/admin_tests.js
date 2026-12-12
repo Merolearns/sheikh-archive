@@ -139,8 +139,8 @@ const G = "http://archive.test";
     };
   });
   check(
-    "admin: link present, page renders, 199 books listed",
-    a1.link && a1.adminOn && a1.books === 199,
+    "admin: link present, page renders, 415 books listed",
+    a1.link && a1.adminOn && a1.books === 415,
     `link=${a1.link} books=${a1.books}`,
   );
   // The page-count cell, not the whole row: the row also shows the committed
@@ -669,6 +669,163 @@ const G = "http://archive.test";
     sk.lower && sk.caps && sk.capsInList && sk.owner && !sk.unlisted,
     JSON.stringify(sk),
   );
+
+  // Universal drop (Dec 6, 2026): analysis, merge/compress suggestions,
+  // staging + audit, duplicate park, >100 MiB hard guard.
+  pg = await page(browser, ADMIN);
+  await pg.goto(G + "/?splash=0#/admin");
+  await pg.waitForTimeout(1000);
+  const mkPdf = (label, padBytes) => {
+    const body =
+      "%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n" +
+      "2 0 obj<</Type/Pages/Kids[3 0 R 4 0 R]/Count 2>>endobj\n" +
+      "3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Contents 5 0 R/Resources<</Font<</F1 6 0 R>>>>>>endobj\n" +
+      "4 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Contents 5 0 R/Resources<</Font<</F1 6 0 R>>>>>>endobj\n" +
+      "5 0 obj<</Length 60>>stream\nBT /F1 24 Tf (" + label + " sample text for analysis) Tj ET\nendstream endobj\n" +
+      "6 0 obj<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>endobj\n";
+    const pad = padBytes ? "%" + "x".repeat(padBytes) + "\n" : "";
+    return Buffer.from(body + pad + "%%EOF\n");
+  };
+  const crc32 = (buf) => {
+    let table = crc32.t;
+    if (!table) {
+      table = crc32.t = [];
+      for (let n = 0; n < 256; n++) {
+        let c = n;
+        for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+        table[n] = c >>> 0;
+      }
+    }
+    let c = 0xffffffff;
+    for (const b of buf) c = table[(c ^ b) & 0xff] ^ (c >>> 8);
+    return (c ^ 0xffffffff) >>> 0;
+  };
+  const mkDocx = () => {
+    const files = [
+      ["word/document.xml", '<?xml version="1.0"?><w:document xmlns:w="x"><w:body><w:p><w:r><w:t>English sample text for the drop analysis test</w:t></w:r></w:p></w:body></w:document>'],
+      ["docProps/app.xml", '<?xml version="1.0"?><Properties><Pages>7</Pages></Properties>'],
+    ];
+    const chunks = [], central = [];
+    let offset = 0;
+    for (const [name, text] of files) {
+      const data = Buffer.from(text), nb = Buffer.from(name), crc = crc32(data);
+      const lh = Buffer.alloc(30);
+      lh.writeUInt32LE(0x04034b50, 0); lh.writeUInt32LE(crc, 14);
+      lh.writeUInt32LE(data.length, 18); lh.writeUInt32LE(data.length, 22);
+      lh.writeUInt16LE(nb.length, 26);
+      chunks.push(lh, nb, data);
+      const ch = Buffer.alloc(46);
+      ch.writeUInt32LE(0x02014b50, 0); ch.writeUInt32LE(crc, 16);
+      ch.writeUInt32LE(data.length, 20); ch.writeUInt32LE(data.length, 24);
+      ch.writeUInt16LE(nb.length, 28); ch.writeUInt32LE(offset, 42);
+      central.push(ch, nb);
+      offset += 30 + nb.length + data.length;
+    }
+    const cd = Buffer.concat(central);
+    const eo = Buffer.alloc(22);
+    eo.writeUInt32LE(0x06054b50, 0);
+    eo.writeUInt16LE(files.length, 8); eo.writeUInt16LE(files.length, 10);
+    eo.writeUInt32LE(cd.length, 12); eo.writeUInt32LE(offset, 16);
+    return Buffer.concat([...chunks, cd, eo]);
+  };
+  const dropInput = await pg.$("#adm-drop-files");
+  check("drop: zone present in Books tab with PDF/DOCX input", !!dropInput, "input=" + !!dropInput);
+  await dropInput.setInputFiles([
+    { name: "drop-test-book-part1.pdf", mimeType: "application/pdf", buffer: mkPdf("Part one") },
+    { name: "drop-test-book-part2.pdf", mimeType: "application/pdf", buffer: mkPdf("Part two") },
+    { name: "drop-test-notes.docx", mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", buffer: mkDocx() },
+  ]);
+  await pg.waitForTimeout(2500);
+  const d1 = await pg.evaluate(() =>
+    window.__adminDrop.items().map((x) => ({
+      name: x.name, pages: x.pages, textLayer: x.textLayer, lang: x.langGuess,
+      sha: x.sha256.length, sug: window.__adminDrop.suggestions(x),
+      can: window.__adminDrop.canStage(x), dup: !!x.duplicate, err: x.error,
+    })));
+  check(
+    "drop: PDF+DOCX analysed (pages, text layer, language, SHA-256), same-stem merge suggested",
+    d1.length === 3 && d1[0].pages === 2 && d1[0].textLayer && d1[0].sha === 64 &&
+      d1[0].sug.includes("merge") && d1[2].pages === 7 && d1[2].lang === "en" &&
+      d1.every((x) => x.can && !x.dup && !x.err),
+    JSON.stringify(d1),
+  );
+  const stageBtns = await pg.$$("[data-adm-drop-stage]");
+  await stageBtns[0].click(); // merge lead stages both parts
+  await pg.waitForTimeout(600);
+  const d2 = await pg.evaluate(() => {
+    const el = document.querySelector("#adm-staged-json");
+    return el ? JSON.parse(el.textContent) : {};
+  });
+  const dropEntry = Object.values(d2.drops || {})[0] || {};
+  check(
+    "drop: merge stages into overrides drops+audit with before/after SHA, sizes, pages",
+    dropEntry.actions && dropEntry.actions.includes("merge") &&
+      dropEntry.files && dropEntry.files.length === 2 && dropEntry.pages === 4 &&
+      (d2.audit || []).length === 1 && d2.audit[0].before.length === 2 &&
+      d2.audit[0].before[0].sha256.length === 64 && d2.audit[0].after.pages === 4,
+    JSON.stringify({ dropEntry, audit: d2.audit }).slice(0, 400),
+  );
+  // Oversized >25 MiB: compress suggestion + sample preview + before/after.
+  await (await pg.$("#adm-drop-files")).setInputFiles([
+    { name: "drop-oversized.pdf", mimeType: "application/pdf", buffer: mkPdf("Oversized", 26 * 1024 * 1024) },
+  ]);
+  await pg.waitForTimeout(4000);
+  const d3 = await pg.evaluate(() => {
+    const it = window.__adminDrop.items().find((x) => x.name === "drop-oversized.pdf");
+    return {
+      sug: it && window.__adminDrop.suggestions(it), can: it && window.__adminDrop.canStage(it),
+      sample: !!document.querySelector(".adm-drop-sample"),
+      text: document.querySelector("[data-adm-dropzone]").innerText.includes("26"),
+    };
+  });
+  check(
+    "drop: >25 MB suggests compress with sample-page preview and before/after",
+    d3.sug && d3.sug.includes("compress") && d3.can && d3.sample,
+    JSON.stringify(d3),
+  );
+  // Hard guard >100 MiB: never stages.
+  const hugePath = path.join(os.tmpdir(), "drop-huge.pdf");
+  fs.writeFileSync(hugePath, mkPdf("Huge", 101 * 1024 * 1024));
+  await (await pg.$("#adm-drop-files")).setInputFiles([hugePath]);
+  await pg.waitForFunction(
+    () => window.__adminDrop.items().some((x) => x.name === "drop-huge.pdf"),
+    null, { timeout: 120000 },
+  );
+  fs.rmSync(hugePath, { force: true });
+  const d4 = await pg.evaluate(() => {
+    const it = window.__adminDrop.items().find((x) => x.name === "drop-huge.pdf");
+    const btn = it && document.querySelector('[data-adm-drop-stage="' + it.id + '"]');
+    const el = document.querySelector("#adm-staged-json");
+    const staged = el ? JSON.parse(el.textContent) : {};
+    return {
+      size: it && it.size, can: it && window.__adminDrop.canStage(it),
+      sug: it && window.__adminDrop.suggestions(it),
+      btnDisabled: btn ? btn.disabled : null,
+      inStaged: Object.values(staged.drops || {}).some((d) => d.size > 100 * 1024 * 1024),
+    };
+  });
+  check(
+    "drop: >100 MB hard block, compress preselected, stage disabled, never in staged JSON",
+    d4.size > 100 * 1024 * 1024 && d4.can === false && d4.sug.includes("compress") &&
+      d4.btnDisabled === true && !d4.inStaged,
+    JSON.stringify(d4),
+  );
+  // Exact duplicate against the catalog SHA-256 index (real catalog file).
+  const dupPath = "/home/hatch/workspace/archive-rebuild/v5/books-from-sheikh/books/Arabic.pdf";
+  if (fs.existsSync(dupPath)) {
+    await (await pg.$("#adm-drop-files")).setInputFiles([dupPath]);
+    await pg.waitForTimeout(3000);
+    const d5 = await pg.evaluate(() => {
+      const it = window.__adminDrop.items().find((x) => x.name === "Arabic.pdf");
+      return { dup: it && it.duplicate, can: it && window.__adminDrop.canStage(it), pages: it && it.pages };
+    });
+    check(
+      "drop: exact duplicate of a catalog file is parked by SHA-256",
+      !!(d5.dup && d5.dup.file === "Arabic.pdf") && d5.can === false,
+      JSON.stringify(d5),
+    );
+  }
+  await pg.context().close();
 
   await browser.close();
   console.log("FAILURES:", fails);
