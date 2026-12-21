@@ -1387,7 +1387,7 @@ function __archiveApp() {
     navigator.locks && typeof navigator.locks.request === "function"
   );
   const st = {
-    lang: load(K.lang, "ar") === "en" ? "en" : "ar",
+    lang: load(K.lang, "en") === "en" ? "en" : "ar",
     theme: THEMES.includes(load(K.theme, "")) ? load(K.theme, "") : "emerald",
     fav: SYNC_MODE ? {} : load(K.fav, {}),
     prog: SYNC_MODE ? {} : load(K.prog, {}),
