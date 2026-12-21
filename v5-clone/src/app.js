@@ -7959,29 +7959,6 @@ var SyncV8 = (function () {
       el.classList.add("pend");
       lineIO.observe(el);
     });
-    // Safety net (2026-12-21): a divider already in view while the opening
-    // page covers the screen gets its intersection event vetoed by the
-    // splash guard above, and IntersectionObserver never re-fires without
-    // a new threshold crossing, so without a net it would stay hidden
-    // forever (drawVisibleLines only rescues on the interactive-dismiss
-    // path). Recheck a few times, mirroring enterEach's safety net: only
-    // dividers already in the viewport are rescued, and only once
-    // the opening page is gone; below-fold dividers still wait for their
-    // scroll-in event.
-    const batch = els.slice();
-    [600, 1200, 1800, 3000].forEach((ms) =>
-      setTimeout(() => {
-        if (splashUp()) return;
-        batch.forEach((el) => {
-          if (!el.classList.contains("pend")) return;
-          const r = el.getBoundingClientRect();
-          if (r.bottom > 0 && r.top < innerHeight) {
-            if (lineIO) lineIO.unobserve(el);
-            el.classList.replace("pend", "drawing");
-          }
-        });
-      }, ms),
-    );
   }
   // Called when the opening page closes: dividers already on screen were
   // held by the splash guard and get no new intersection event, so any
@@ -7989,7 +7966,8 @@ var SyncV8 = (function () {
   function drawVisibleLines() {
     $$(".medal.pend").forEach((el) => {
       const r = el.getBoundingClientRect();
-      if (r.bottom > 0 && r.top < innerHeight) {
+      const visible = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
+      if (r.height > 0 && visible >= 0.6 * r.height) {
         if (lineIO) lineIO.unobserve(el);
         el.classList.replace("pend", "drawing");
       }
@@ -11431,6 +11409,9 @@ var SyncV8 = (function () {
     if (sp.hidden && !isRecovery && !oauth) {
       sp.hidden = true;
       resumeSession();
+      // This skip path never runs enter(), so release any divider
+      // already on screen here instead (same strict standard).
+      drawVisibleLines();
       try {
         if (sessionStorage.getItem("archive-v8-verse") === "1") {
           sessionStorage.removeItem("archive-v8-verse");
@@ -11601,6 +11582,9 @@ var SyncV8 = (function () {
         },
         calm() ? 0 : 520,
       );
+      // One more recheck, in case a late font load shifted the layout
+      // after the first one: same strict visibility standard.
+      setTimeout(() => drawVisibleLines(), 1500);
       if (withVerse) Rec.enterPlay();
       else Rec.stop();
       paintTermsBar();
