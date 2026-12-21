@@ -128,7 +128,8 @@
     try { localStorage.removeItem("archive-v5-entered"); } catch (_) {} // drop the old forever flag
     try { e = JSON.parse(sessionStorage.getItem("archive-v5-entered")); } catch (_) {}
     try { oc = JSON.parse(sessionStorage.getItem("archive-v5-oauth-return")); } catch (_) {}
-    var skip = qs.get("splash") === "0" || (!!e && qs.get("splash") !== "1");
+    // The opening page shows on every visit (Dec 21, 2026 owner order); only ?splash=0 hides it.
+    var skip = qs.get("splash") === "0";
     var ocAge = oc && oc.at ? Date.now() - Date.parse(oc.at) : NaN;
     var ocFresh = ocAge >= -60000 && ocAge < 600000;
     var oauth = !!oc && ((h.get("access_token") && h.get("refresh_token") && h.get("type") !== "recovery") || (h.get("error") && ocFresh));

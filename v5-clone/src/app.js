@@ -7965,7 +7965,7 @@ var SyncV8 = (function () {
     // a new threshold crossing, so without a net it would stay hidden
     // forever (drawVisibleLines only rescues on the interactive-dismiss
     // path). Recheck a few times, mirroring enterEach's safety net: only
-    // dividers already in or near the viewport are rescued, and only once
+    // dividers already in the viewport are rescued, and only once
     // the opening page is gone; below-fold dividers still wait for their
     // scroll-in event.
     const batch = els.slice();
@@ -7975,7 +7975,7 @@ var SyncV8 = (function () {
         batch.forEach((el) => {
           if (!el.classList.contains("pend")) return;
           const r = el.getBoundingClientRect();
-          if (r.bottom > 0 && r.top < innerHeight * 1.2) {
+          if (r.bottom > 0 && r.top < innerHeight) {
             if (lineIO) lineIO.unobserve(el);
             el.classList.replace("pend", "drawing");
           }
