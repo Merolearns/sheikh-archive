@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="emerald">
+<html lang="en" dir="ltr" data-theme="emerald">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1237,7 +1237,7 @@ a.bk-cat:hover{border-color:var(--gold);color:var(--ink)}
      with a small Create account link beside it. It is visible from the first paint so the library never
      shows before it; "pre" keeps its contents out of sight until splash() has set every element to its
      entrance start. -->
-<div id="splash" class="pre" lang="ar" dir="rtl">
+<div id="splash" class="pre" lang="en" dir="ltr">
 <script>!function(){var e=null,t=null,a=new URLSearchParams(location.search),r=new URLSearchParams(location.hash.slice(1));try{localStorage.removeItem("archive-v5-entered")}catch(e){}try{e=JSON.parse(sessionStorage.getItem("archive-v5-entered"))}catch(e){}try{t=JSON.parse(sessionStorage.getItem("archive-v5-oauth-return"))}catch(e){}var s="0"===a.get("splash"),c=t&&t.at?Date.now()-Date.parse(t.at):NaN,o=c>=-6e4&&c<6e5,n=!!t&&(r.get("access_token")&&r.get("refresh_token")&&"recovery"!==r.get("type")||r.get("error")&&o),h=document.getElementById("splash");!s||n||"recovery"===r.get("type")&&r.get("access_token")||(h.hidden=!0)}();</script>
   <img class="art" src="assets/img/sunset.svg" alt="">
   <div class="sky" id="sky" aria-hidden="true"></div>
@@ -1272,16 +1272,16 @@ a.bk-cat:hover{border-color:var(--gold);color:var(--ink)}
         <div class="sp-orn" id="spOrn" aria-hidden="true"><svg class="kh"><use href="#khatam"/></svg></div>
         <p class="sp-name" id="spName" lang="ar" dir="rtl">فضيلة الشيخ الدكتور مصطفى كامل</p>
         <div class="sp-lang" id="spLang" role="group" aria-label="Language / اللغة">
-          <button type="button" lang="en" dir="ltr" data-lang="en" aria-pressed="false">English</button>
-          <button type="button" lang="ar" dir="rtl" data-lang="ar" aria-pressed="true">العربية</button>
+          <button type="button" lang="en" dir="ltr" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" lang="ar" dir="rtl" data-lang="ar" aria-pressed="false">العربية</button>
         </div>
         <button class="sp-enter sp-guest-main" id="enterBtn" type="button">
           <svg class="sp-bf" aria-hidden="true"><rect class="d" pathLength="100" width="100%" height="100%" rx="26"/></svg>
           <span class="sp-fill" aria-hidden="true"></span>
-          <span class="sp-lbl" data-t="lg_guest_main">المتابعة كضيف</span>
+          <span class="sp-lbl" data-t="lg_guest_main">Continue as a guest</span>
         </button>
         <div class="sp-side sp-fade-late" id="spSide">
-          <button type="button" id="signupLink" data-t="lg_signup_link">إنشاء حساب</button>
+          <button type="button" id="signupLink" data-t="lg_signup_link">Create account</button>
         </div>
         <div id="lgForm" hidden>
           <p id="lgTitle" data-t="lg_signin_title" style="color:#F3DFA8;font-family:var(--font-head);font-weight:700;font-size:19px;line-height:1.6;margin:0;text-align:center">تسجيل الدخول</p>
@@ -1334,7 +1334,7 @@ a.bk-cat:hover{border-color:var(--gold);color:var(--ink)}
   </div>
 </div>
 
-<script>!function(){var e=document.getElementById("splash");if(e&&!e.hidden){var t="1"===new URLSearchParams(location.search).get("calm");try{t=t||!0===JSON.parse(localStorage.getItem("archive-v3-calm"))}catch(e){}try{t=t||matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){}e.classList.remove("pre"),e.classList.add("ready"),t&&e.classList.add("calm-early"),window.__spReadyAt=performance.now(),window.__spQueue=[],setTimeout(function(){e.classList.add("go")},4e3);var a="ar";try{var s=new URLSearchParams(location.search).get("lang"),n=JSON.parse(localStorage.getItem("archive-v2-lang"));a="en"===s||"ar"===s?s:"en"===n?"en":"ar"}catch(e){}if("en"===a){var r={lg_guest_main:"Continue as a guest",lg_signup_link:"Create account",lg_signin_title:"Sign In",lg_google:"Continue with Google",lg_or:"or",lg_email_l:"Email Address",lg_pass_l:"Password",lg_confirm_l:"Confirm Password",lg_terms_a:"I agree to the",tm_title:"Terms of Use",lg_terms_b:" and the",pv_title:"Privacy",lg_terms_c:" page.",lg_submit:"Sign In",lg_to_signup:"No account yet? Create one",lg_forgot:"Forgot your password?",lg_back:"Back",lg_resend:"Resend confirmation email",lg_reset_title:"Set a new password",lg_new_pass_l:"New password",lg_new_pass_c_l:"Confirm new password",lg_reset_submit:"Set New Password"};e.querySelectorAll("[data-t]").forEach(function(e){r[e.dataset.t]&&(e.textContent=r[e.dataset.t],e.setAttribute("lang","en"),e.setAttribute("dir","ltr"))}),e.lang="en",e.dir="ltr"}e.querySelectorAll("#spLang button").forEach(function(e){e.setAttribute("aria-pressed",String(e.dataset.lang===a))}),e.addEventListener("click",function(e){if(!window.__spAdopted){var t=e.target;t.closest("#enterBtn")?window.__spQueue.push("guest"):t.closest("#signupLink")?window.__spQueue.push("signup"):t.closest("#spLang button")&&window.__spQueue.push("lang:"+t.closest("#spLang button").dataset.lang)}}),document.addEventListener("keydown",function(t){window.__spAdopted||"Escape"!==t.key||e.hidden||window.__spQueue.push("escape")});var o=function(){document.querySelectorAll(".pressed").forEach(function(e){e.classList.remove("pressed")})};document.addEventListener("pointerdown",function(e){var t=e.target.closest&&e.target.closest('button,a,[role="button"],.lcard,.scard,.card,.bk-card');t&&!t.disabled&&"true"!==t.getAttribute("aria-disabled")&&t.classList.add("pressed")},{passive:!0}),document.addEventListener("pointerup",o,{passive:!0}),document.addEventListener("pointercancel",o,{passive:!0}),window.addEventListener("blur",o)}}();</script>
+<script>!function(){var e=document.getElementById("splash");if(e&&!e.hidden){var t="1"===new URLSearchParams(location.search).get("calm");try{t=t||!0===JSON.parse(localStorage.getItem("archive-v3-calm"))}catch(e){}try{t=t||matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){}e.classList.remove("pre"),e.classList.add("ready"),t&&e.classList.add("calm-early"),window.__spReadyAt=performance.now(),window.__spQueue=[],setTimeout(function(){e.classList.add("go")},4e3);var a="ar";try{var s=new URLSearchParams(location.search).get("lang"),n=JSON.parse(localStorage.getItem("archive-v2-lang"));a="en"===s||"ar"===s?s:"ar"===n?"ar":"en"}catch(e){}if("en"===a){var r={lg_guest_main:"Continue as a guest",lg_signup_link:"Create account",lg_signin_title:"Sign In",lg_google:"Continue with Google",lg_or:"or",lg_email_l:"Email Address",lg_pass_l:"Password",lg_confirm_l:"Confirm Password",lg_terms_a:"I agree to the",tm_title:"Terms of Use",lg_terms_b:" and the",pv_title:"Privacy",lg_terms_c:" page.",lg_submit:"Sign In",lg_to_signup:"No account yet? Create one",lg_forgot:"Forgot your password?",lg_back:"Back",lg_resend:"Resend confirmation email",lg_reset_title:"Set a new password",lg_new_pass_l:"New password",lg_new_pass_c_l:"Confirm new password",lg_reset_submit:"Set New Password"};e.querySelectorAll("[data-t]").forEach(function(e){r[e.dataset.t]&&(e.textContent=r[e.dataset.t],e.setAttribute("lang","en"),e.setAttribute("dir","ltr"))}),e.lang="en",e.dir="ltr"}e.querySelectorAll("#spLang button").forEach(function(e){e.setAttribute("aria-pressed",String(e.dataset.lang===a))}),e.addEventListener("click",function(e){if(!window.__spAdopted){var t=e.target;t.closest("#enterBtn")?window.__spQueue.push("guest"):t.closest("#signupLink")?window.__spQueue.push("signup"):t.closest("#spLang button")&&window.__spQueue.push("lang:"+t.closest("#spLang button").dataset.lang)}}),document.addEventListener("keydown",function(t){window.__spAdopted||"Escape"!==t.key||e.hidden||window.__spQueue.push("escape")});var o=function(){document.querySelectorAll(".pressed").forEach(function(e){e.classList.remove("pressed")})};document.addEventListener("pointerdown",function(e){var t=e.target.closest&&e.target.closest('button,a,[role="button"],.lcard,.scard,.card,.bk-card');t&&!t.disabled&&"true"!==t.getAttribute("aria-disabled")&&t.classList.add("pressed")},{passive:!0}),document.addEventListener("pointerup",o,{passive:!0}),document.addEventListener("pointercancel",o,{passive:!0}),window.addEventListener("blur",o)}}();</script>
 <audio id="recAudio" preload="none"></audio>
 <link rel="preload" as="script" href="assets/catalog.js?v=e17ebd4ea07c">
 <script>(function(){var done=false;function go(){if(done)return;if(window.__spGoAt&&performance.now()<window.__spGoAt+3400){setTimeout(go,window.__spGoAt+3400-performance.now());return;}done=true;var s=document.createElement("script");s.src="assets/catalog.js?v=e17ebd4ea07c";s.onload=function(){document.dispatchEvent(new Event("archive-catalog"));};document.head.appendChild(s);}var wait=window.__spReadyAt?Math.max(0,window.__spReadyAt+3400-performance.now()):0;setTimeout(go,wait);setTimeout(go,8000);})();</script>
