@@ -594,7 +594,7 @@ def shell(head_extra, data_script, hosted=False, forms_v=""):
         separators=(",", ":"),
     )
     return (
-        '<!DOCTYPE html>\n<html lang="ar" dir="rtl" data-theme="emerald">\n<head>\n'
+        '<!DOCTYPE html>\n<html lang="en" dir="ltr" data-theme="emerald">\n<head>\n'
         '<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         '<meta name="color-scheme" content="dark light">\n'
         "<title>مكتبة فضيلة الشيخ الدكتور مصطفى كامل</title>\n"
