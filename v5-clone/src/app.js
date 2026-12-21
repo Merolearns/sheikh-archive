@@ -7959,6 +7959,29 @@ var SyncV8 = (function () {
       el.classList.add("pend");
       lineIO.observe(el);
     });
+    // Safety net (2026-12-21): a divider already in view while the opening
+    // page covers the screen gets its intersection event vetoed by the
+    // splash guard above, and IntersectionObserver never re-fires without
+    // a new threshold crossing, so without a net it would stay hidden
+    // forever (drawVisibleLines only rescues on the interactive-dismiss
+    // path). Recheck a few times, mirroring enterEach's safety net: only
+    // dividers already in or near the viewport are rescued, and only once
+    // the opening page is gone; below-fold dividers still wait for their
+    // scroll-in event.
+    const batch = els.slice();
+    [600, 1200, 1800, 3000].forEach((ms) =>
+      setTimeout(() => {
+        if (splashUp()) return;
+        batch.forEach((el) => {
+          if (!el.classList.contains("pend")) return;
+          const r = el.getBoundingClientRect();
+          if (r.bottom > 0 && r.top < innerHeight * 1.2) {
+            if (lineIO) lineIO.unobserve(el);
+            el.classList.replace("pend", "drawing");
+          }
+        });
+      }, ms),
+    );
   }
   // Called when the opening page closes: dividers already on screen were
   // held by the splash guard and get no new intersection event, so any
