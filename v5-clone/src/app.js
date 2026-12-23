@@ -672,6 +672,8 @@ function __archiveApp() {
       bk_show_all: "عرض كل الكتب",
       bk_more_cat: "المزيد في هذا الموضوع",
       bk_src_ms: "المخطوطة المصدر (Word)",
+      bk_grp_line: "{g} عمل · {b} كتاب",
+      bk_open_group: "عرض الأجزاء والنسخ",
       sv_empty: "لم تحفظ أي درس بعد. اضغط النجمة على أي درس ليظهر هنا.",
     },
     en: {
@@ -1151,6 +1153,8 @@ function __archiveApp() {
       bk_show_all: "Show all books",
       bk_more_cat: "More in this subject",
       bk_src_ms: "Source manuscript (Word)",
+      bk_grp_line: "{g} works · {b} books",
+      bk_open_group: "View parts & versions",
       sv_empty:
         "You have not saved a lesson yet. Press the star on any lesson and it will appear here.",
     },
@@ -10494,6 +10498,56 @@ var SyncV8 = (function () {
   // the browser either way, and a part whose file is not there shows the
   // installed-app note on the hosted site instead of a dead button.
   const bookById = new Map(BOOKS.map((b) => [b.id, b]));
+  // Book grouping (Dec 22, 2026 owner order): multi-part and multi-version
+  // works collapse into one group card in the Books list. BOOK_GROUPS is
+  // derived offline from the catalog's own work identity (identified_work /
+  // part / language in the latest-wins mapping, cross-checked against the
+  // Dec 4 dedupe clusters): the key is the real work, members are ordered
+  // by part, then language edition (bilingual, Arabic, English). Language
+  // editions and format versions of the same work+part are members of the
+  // one group, never separate groups. Entries absent from BOOK_GROUPS are
+  // single works and keep their normal card. Grouping is display-only:
+  // every book keeps its own id, detail page, progress and admin state.
+const BOOK_GROUPS = {"g2":{"a":"إضاءات من سورة الفاتحة","e":"Illuminations from Surah al-Fatiha (Dinner Reflections)","m":["b02","b37"]},"g5":{"a":"خطب الأخلاق","e":"Friday Sermons on Manners","m":["b162","b05","b163"]},"g6":{"a":"خطب الأسرة والتربية","e":"Friday Sermons on Family and Upbringing","m":["b72","b06","b165"]},"g7":{"a":"خطب الأنبياء","e":"Friday Sermons on the Prophets","m":["b100","b07","b166"]},"g8":{"a":"خطب أول العام","e":"Friday Sermons on the Beginning of the Year","m":["b156","b08","b157"]},"g10":{"a":"خطب تزكية النفوس","e":"Friday Sermons on Purification of the Soul","m":["b96","b10","b164"]},"g11":{"a":"خطب الحج","e":"Friday Sermons on Hajj","m":["b170","b11","b171"]},"g12":{"a":"خطب الحديث القدسي","e":"Sermons on the Qudsi Hadith: O My Servants, I Have Forbidden Injustice for Myself","m":["b93","b12","b186"]},"g13":{"a":"خطب الدعوة والإصلاح","e":"Friday Sermons on Da'wa and Reform","m":["b103","b13","b181"]},"g14":{"a":"خطب رجب","e":"Friday Sermons on Rajab","m":["b172","b14","b173"]},"g15":{"a":"خطب رمضان","e":"Friday Sermons on Ramadan","m":["b176","b15","b177"]},"g16":{"a":"خطب سبعة يظلهم الله","e":"Friday Sermons on the Seven Shaded by Allah","m":["b184","b16","b185"]},"g17":{"a":"خطب السيرة النبوية","e":"Friday Sermons on the Prophet's Biography","m":["b98","b17","b167"]},"g18":{"a":"خطب شعبان","e":"Friday Sermons on Sha'ban","m":["b174","b18","b175"]},"g19":{"a":"خطب الصحابة","e":"Friday Sermons on the Companions","m":["b101","b19","b168"]},"g20":{"a":"خطب العبادات","e":"Friday Sermons on Worship","m":["b160","b20","b161"]},"g21":{"a":"خطب قضايا الأمة","e":"Friday Sermons on Issues of the Ummah","m":["b102","b21","b182"]},"g22":{"a":"خطب المجتمع والمسلم في الغرب","e":"Friday Sermons on Society and the Muslim in the West","m":["b97","b22","b183"]},"g23":{"a":"خطب الموت والآخرة","e":"Friday Sermons on Death and the Hereafter","m":["b179","b23","b180"]},"g24":{"a":"خطب الهجرة","e":"Friday Sermons on the Hijra","m":["b99","b24","b169"]},"g25":{"a":"دروس أصول الفقه للمبتدئين","e":"Lessons in Usul al-Fiqh for Beginners","m":["b87","b25"]},"g26":{"a":"دروس مؤتمر MAS LA","e":"Lessons of the MAS LA Convention","m":["b89","b26","b178"]},"g27":{"a":"دروس من كتاب الفضيلة","e":"Lessons from the Book Al-Fadila","m":["b88","b27","b143"]},"g28":{"a":"فقه الزواج الميسر","e":"The Facilitated Fiqh of Marriage","m":["b28","b85","b86"]},"g30":{"a":"قصة موسى عليه السلام","e":"The Story of Moses","m":["b90","b30"]},"g33":{"a":"وقفات من السيرة النبوية","e":"Educational Reflections on the Seerah","m":["b33","b35","b73","b92"]},"g39":{"a":"شهر رمضان 2024","e":"Ramadan 2024","m":["b58","b39","b40"]},"g41":{"a":"القدوة الطيبة","e":"The Good Example","m":["b59","b41","b42"]},"g43":{"a":"المبشرون بالجنة من غير العشرة","e":"Those Given Glad Tidings of Paradise Besides the Ten","m":["b60","b43","b44"]},"g45":{"a":"من أخلاق النصر في جيل الصحابة","e":"The Ethics of Victory in the Generation of the Companions","m":["b63","b45","b46"]},"g47":{"a":"شرح شمائل المصطفى","e":"Explanation of the Prophet's Characteristics","m":["b57","b47","b48","b61","b49","b50"]},"g51":{"a":"خواطر التراويح 2025","e":"Taraweeh Reflections 2025","m":["b64","b51","b52"]},"g53":{"a":"الرسول يتحدث عن نفسه","e":"The Messenger Speaks About Himself","m":["b62","b53","b54"]},"g55":{"a":"رمضان كما عاشه رسول الله محمد","e":"Ramadan as the Messenger of Allah Lived It","m":["b65","b55","b56"]},"g69":{"a":"قصص الأنبياء","e":"Stories of the Prophets","m":["b69","b70","b29"]},"g95":{"a":"الخيانة الزوجية وسبل التعامل معها","e":"Marital Betrayal and Ways of Dealing with It","m":["b95","b200"]},"g106":{"a":"العزم والتوكل","e":"Resolve and Reliance","m":["b106","b107","b108"]},"g109":{"a":"قيادة تلهم... وفرق تنجز","e":"Leadership That Inspires... and Teams That Achieve","m":["b110","b109"]},"g111":{"a":"القيادة الملهمة والعمل الجماعي الناجح","e":"Inspiring Leadership, Successful Teamwork","m":["b111","b112"]},"g113":{"a":"التجويد دروس في علم التجويد","e":"Tajwid","m":["b113","b114","b115","b116","b117","b118"]},"g119":{"a":"برنامج تيسير حفظ القرآن الكريم مع التجويد والمعاني جزء النبأ","e":"Programme for Facilitating the Memorization of the Noble Qur'an","m":["b119","b120","b121","b122","b123","b124"]},"g125":{"a":"إعراب بعض سور القرآن الكريم","e":"I'rab - Grammatical Analysis of Some Surahs of the Noble Qur'an","m":["b125","b126","b127"]},"g128":{"a":"أسماء الله الحسنى","e":"The Names of Allah","m":["b128","b129","b130","b131","b132","b133"]},"g134":{"a":"الدعاء","e":"Du'a - Supplication","m":["b134","b135","b136"]},"g137":{"a":"معالم السنة النبوية الشريفة","e":"Landmarks of the Noble Prophetic Sunna","m":["b137","b138","b139"]},"g140":{"a":"شرح المنظومة البيقونية","e":"Commentary on al-Bayquniyya","m":["b140","b141","b142"]},"g144":{"a":"كيف عاملهم رسول الله ﷺ في البيت النبوي","e":"How the Prophet Treated Them","m":["b144","b145","b146","b147","b148","b149"]},"g150":{"a":"شرح كتاب موسوعة الفقه الإسلامي","e":"Commentary on Mawsu'at al-Fiqh al-Islami","m":["b150","b151","b152","b153","b154","b155"]},"g158":{"a":"خطب الإيمان والتوحيد والقدر","e":"Friday Sermons on Faith","m":["b158","b09","b159"]},"g187":{"a":"خطب الجمعة","e":"Friday Sermons","m":["b187","b188","b189"]},"g190":{"a":"القرآن هدى للناس","e":"The Quran: Guidance for Humanity","m":["b190","b191","b192"]},"g193":{"a":"رمضان 2022 1443هـ","e":"Ramadan 2022 1443H","m":["b193","b194","b195","b196","b197","b198"]},"g199":{"a":"خطب إضاءات من سورة الكهف","e":"Friday Sermons: Illuminations from Surah al-Kahf","m":["b199","b373"]},"g201":{"a":"صفة الصفوة للإمام ابن الجوزي (تحقيق وشرح)","e":"Sifat al-Safwa by Imam Ibn al-Jawzi","m":["b201","b202","b204","b203"]},"g205":{"a":"وقفات تربوية مع القرآن الكريم","e":"Educational Reflections with the Holy Qur'an","m":["b205","b206","b207","b208","b209","b210","b211","b212","b213","b214","b215","b216","b217","b218","b219","b220","b221","b222","b223","b224","b225","b226","b227","b228","b229","b230","b231","b232","b233","b234","b235","b236","b237","b238","b239","b240","b241","b242","b243","b244","b245","b246","b247","b248","b249","b250","b251","b252","b253","b254","b255","b256","b257","b258","b259","b260","b261","b262","b263","b264","b265","b266","b267","b268","b269","b270","b271","b272","b273","b274","b275","b276","b277","b278","b279","b280","b281","b282","b283","b284","b285","b286","b287","b288","b289","b290","b291"]},"g292":{"a":"وقفات تربوية مع جزء عم والفاتحة","e":"Educational Reflections on Juz' 'Amma and al-Fatiha","m":["b292","b293","b294","b295","b296","b297","b298","b299","b300","b301","b302","b303","b304","b305","b306","b307","b308","b309","b310","b311","b312","b313","b314","b315","b316","b317","b318","b319","b320","b321"]},"g322":{"a":"تفسير القرآن الكريم","e":"Tafsir of the Holy Qur'an","m":["b322","b323","b324","b325","b326","b327","b328","b329","b330","b331","b332","b333","b334","b335","b336","b337"]},"g338":{"a":"إحياء علوم الدين للإمام أبي حامد محمد بن محمد الغزالي الطوسي (تحقيق وشرح)","e":"Ihya' 'Ulum al-Din by Imam Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Tusi","m":["b338","b339","b378","b379","b340","b341","b342","b343","b344","b345","b346","b380","b381","b382","b383","b384","b385","b386","b347","b348","b349","b350","b351","b352","b353","b354","b355"]},"g356":{"a":"خلفاء الرسول لخالد محمد خالد (شرح)","e":"Khulafa' al-Rasul by Khaled Muhammad Khaled","m":["b356","b357","b358","b359","b360","b361","b362","b363","b364","b365"]},"g366":{"a":"رجال حول الرسول لخالد محمد خالد (شرح)","e":"Rijal Hawl al-Rasul by Khaled Muhammad Khaled","m":["b366","b395","b396","b397","b398","b399"]},"g367":{"a":"زاد المعاد في هدي خير العباد لابن قيم الجوزية (شرح)","e":"Zad al-Ma'ad fi Hady Khayr al-'Ibad by Ibn Qayyim al-Jawziyya","m":["b416","b417","b418","b419","b367","b368","b369","b370","b420","b421"]},"g371":{"a":"وقفات تربوية مع سورة الفاتحة","e":"Educational Reflections with Surah al-Fatiha","m":["b371","b372"]},"g374":{"a":"خطبة الجمعة: رجب والاستعداد لرمضان: شهر الزرع","e":"Friday Khutba: Rajab and Preparing for Ramadan: The Month of Planting","m":["b374","b375"]},"g376":{"a":"الأتقياء الأخفياء في زمن الشهرة","e":"The Hidden Righteous in the Age of Fame","m":["b376","b377"]},"g387":{"a":"الموافقات للإمام الشاطبي (شرح)","e":"Al-Muwafaqat by Imam al-Shatibi","m":["b387","b388","b389","b390","b391","b392","b393","b394"]},"g400":{"a":"موسوعة حياة الصحابيات لمحمد سعيد مبيض (شرح)","e":"Encyclopedia of the Lives of the Female Companions by Muhammad Sa'id Mubayyid","m":["b400","b401","b402","b403","b404","b405"]},"g406":{"a":"صور من حياة الصحابة للدكتور عبد الرحمن رأفت الباشا (شرح)","e":"Suwar min Hayat al-Sahaba: Pictures from the Lives of the Companions by Dr. Abd al-Rahman Ra'fat al-Basha","m":["b406","b407","b408","b409","b410","b411","b412","b413","b414","b415"]},"g71":{"a":"الفرقة بين الزوجين","e":"Separation Between Spouses","m":["b71","b74","b75","b76","b77","b78","b79","b80","b81","b82","b83","b84","b01"]}};
+const BOOK_GROUP_OF = {};
+Object.entries(BOOK_GROUPS).forEach(([g, x]) => x.m.forEach((id) => { BOOK_GROUP_OF[id] = g; }));
+  const groupMembers = (g) => BOOK_GROUPS[g].m.map((id) => bookById.get(id)).filter(Boolean);
+  const groupRep = (g) => {
+    const x = BOOK_GROUPS[g];
+    const first = groupMembers(g)[0];
+    return { ...first, ar: x.a || first.ar, en: x.e, lang: "ar-en" };
+  };
+  const groupTitle = (g) => bookTitle(groupRep(g));
+  const groupPages = (g) => groupMembers(g).reduce((s, b) => s + (b.pages || 0), 0);
+  function bookGroupCard(g) {
+    const members = groupMembers(g);
+    const rep = groupRep(g);
+    const href = "#/books?g=" + g;
+    return (
+      `<article class="scard bk-card bk-group" data-k="${g}">` +
+      `<a class="arch" href="${href}" tabindex="-1" aria-hidden="true">${rep.cover ? imgTag(rep.cover) : bookCoverArt(rep)}</a>` +
+      `<div class="sbody"><span class="eyebrow"${L()}>${esc(count("page", groupPages(g)))} · ${esc(count("book", members.length))}</span>` +
+      `<a class="stitle" href="${href}">${groupTitle(g)}</a>` +
+      `<div class="lmeta"${L()}><span>${esc(bookAuthor(rep))}</span>${bookCatPill(rep)}</div>` +
+      `<div class="lacts"${L()}><a class="btn" href="${href}">${esc(t("bk_open_group"))}</a></div>` +
+      "</div></article>"
+    );
+  }
+  function renderBookGroup(g) {
+    const members = groupMembers(g);
+    const rep = groupRep(g);
+    $("#v-books").innerHTML =
+      '<div class="wrap" style="padding:40px 24px 50px">' +
+      `<p${L()}><a class="btn small" href="#/books">${esc(t("bk_back"))}</a></p>` +
+      `<header class="page-h bk-h"><h1>${groupTitle(g)}</h1>` +
+      bookArSub(rep) +
+      `<p${L()}>${esc(bookAuthor(rep))}</p>` +
+      `<div class="facts"${L()}>${bookCatPill(rep)}<span class="pill">${esc(count("book", members.length))}</span><span class="pill">${esc(count("page", groupPages(g)))}</span></div></header>` +
+      medal("bkg-" + g) +
+      '<div class="grid" id="bkGrid"></div></div>';
+    drawLines($("#v-books"));
+    mountList($("#bkGrid"), members, bookCard, 1500);
+  }
   // Book subjects (Dec 4, 2026 taxonomy): BOOK_CATS is emitted by build.py
   // from book-categories.json; every work carries one primary subject in
   // b.cat plus subject/form tags in b.tags. Labels follow the site
@@ -10569,6 +10623,9 @@ var SyncV8 = (function () {
   }
   function renderBooks(_, q) {
     const lang = ["ar", "en"].includes(q.get("lang")) ? q.get("lang") : "";
+    // Group detail (Dec 22, 2026): #/books?g=<group> lists every part and
+    // version of one work, in order; each card keeps its own book page.
+    if (q.get("g") && BOOK_GROUPS[q.get("g")]) return renderBookGroup(q.get("g"));
     const catObj = BOOK_CATS.find((c) => c.id === q.get("cat"));
     const cat = catObj ? catObj.id : "";
     // Books list in alphabetical order, so the order is plain to see.
@@ -10598,7 +10655,21 @@ var SyncV8 = (function () {
       `<a class="chipf${k === lang ? " on" : ""}" data-bk-lang="${k}" href="${href(k, cat, q.get("q") || "")}"${k === lang ? ' aria-current="true"' : ""}>${label}</a>`;
     // Subject counts are computed under the current language filter, so a
     // chip never promises books the language tab would hide.
-    const catCount = (id) => BOOKS.filter((b) => inLang(b) && b.cat === id).length;
+    // Counts are per work (group), not per entry: a group counts once in
+    // its subject when any of its versions passes the language filter.
+    const allUnits = (() => {
+      const seen = new Set();
+      const units = [];
+      BOOKS.forEach((b) => {
+        const g = BOOK_GROUP_OF[b.id];
+        if (g) {
+          if (!seen.has(g)) { seen.add(g); units.push({ gid: g, members: groupMembers(g) }); }
+        } else units.push({ gid: null, members: [b] });
+      });
+      return units;
+    })();
+    const catCount = (id) =>
+      allUnits.filter((u) => u.members[0].cat === id && u.members.some(inLang)).length;
     const catChip = (id, label, n) =>
       `<a class="chipf${id === cat ? " on" : ""}" data-bk-cat="${id}" href="${href(lang, id, q.get("q") || "")}"${id === cat ? ' aria-current="true"' : ""}><span${L()}>${esc(label)}</span><span class="bk-n">${nf(n)}</span></a>`;
     $("#v-books").innerHTML =
@@ -10610,7 +10681,7 @@ var SyncV8 = (function () {
       chip("ar", '<span lang="ar">العربية</span>') +
       chip("en", '<span lang="en" dir="ltr">English</span>') +
       `</div><div class="chips bk-chips bk-cats" role="group" aria-label="${esc(t("bk_cat_all"))}">` +
-      catChip("", t("bk_cat_all"), BOOKS.filter(inLang).length) +
+      catChip("", t("bk_cat_all"), allUnits.filter((u) => u.members.some(inLang)).length) +
       BOOK_CATS.map((c) => catChip(c.id, bookCatLabel(c), catCount(c.id))).join("") +
       `</div><p class="muted cnt" id="bkCnt"${L()}></p>` +
       '<div id="bkResults"></div></div>';
@@ -10619,27 +10690,65 @@ var SyncV8 = (function () {
       const qq = canon(input.value);
       const qTokens = qTokensOf(qq);
       if (qq) loadForms();
-      const list = BOOKS.filter(
-        (b) => inLang(b) && (!cat || b.cat === cat) && (!qq || matchBook(b, qq, qTokens)),
+      const matched = BOOKS.filter(
+        (b) => (!cat || b.cat === cat) && (!qq || matchBook(b, qq, qTokens)),
       ).sort((a, b) =>
         // Sort by the title actually shown on the card, so a translated book
         // sits with the other books in its own language, not beside its twin.
         bcol.compare(bookShown(a) || "", bookShown(b) || ""),
       );
+      // Collapse the matched entries into works: a multi-part/version work
+      // shows one group card (or, while searching, its matching parts), a
+      // single work shows its normal card. A group is listed when any of
+      // its versions passes the language filter.
+      const units = [];
+      const seenG = new Set();
+      matched.forEach((b) => {
+        const g = BOOK_GROUP_OF[b.id];
+        if (g) {
+          if (seenG.has(g)) return;
+          seenG.add(g);
+          const members = groupMembers(g).filter(
+            (x) => (!cat || x.cat === cat) && (!qq || matchBook(x, qq, qTokens)),
+          );
+          if (members.some(inLang)) units.push({ gid: g, members });
+        } else if (inLang(b)) units.push({ gid: null, members: [b] });
+      });
+      const totalBooks = units.reduce(
+        (s, u) => s + (u.gid ? groupMembers(u.gid).length : u.members.length),
+        0,
+      );
       $("#bkCnt").textContent =
-        count("book", list.length) + (catObj ? " · " + bookCatLabel(catObj) : "");
+        t("bk_grp_line", { g: nf(units.length), b: nf(totalBooks) }) +
+        (catObj ? " · " + bookCatLabel(catObj) : "");
       const box = $("#bkResults");
       const oldGrid = $("#bkGrid", box);
       if (oldGrid && oldGrid._stop) oldGrid._stop();
-      if (!list.length) {
+      if (!units.length) {
         box.innerHTML = emptyBox(
           esc(t("bk_none")),
           btnA("#/books", t("bk_show_all"), true),
           "books",
         );
+      } else if (qq) {
+        // Search lands on the work with the matching parts visible: each
+        // group is a heading plus the cards of its matching parts/versions.
+        box.innerHTML = units
+          .map((u) =>
+            u.gid
+              ? `<h2 class="bk-gh">${groupTitle(u.gid)}<span class="muted"> · ${esc(count("book", u.members.length))}</span></h2><div class="grid">${u.members.map(bookCard).join("")}</div>`
+              : `<div class="grid">${bookCard(u.members[0])}</div>`,
+          )
+          .join("");
       } else {
         box.innerHTML = '<div class="grid" id="bkGrid"></div>';
-        mountList($("#bkGrid", box), list, bookCard, 1500, quiet);
+        mountList(
+          $("#bkGrid", box),
+          units,
+          (u) => (u.gid ? bookGroupCard(u.gid) : bookCard(u.members[0])),
+          1500,
+          quiet,
+        );
       }
     };
     searchRepaint = () => paint(true);
