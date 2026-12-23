@@ -8,7 +8,7 @@
    "en": "Qur'an & Tafsir",
    "ar": "القرآن والتفسير",
    "definition_en": "Works whose subject is the Qur'an itself: surah-by-surah reflections, memorization programme, recitation science, grammatical analysis, and Qur'an virtues.",
-   "works": 159,
+   "works": 194,
    "subcategories": [
     {
      "id": "irab-quranic-language",
@@ -47,7 +47,7 @@
    "en": "Hadith & Sunna",
    "ar": "الحديث والسنة",
    "definition_en": "Hadith collections and sciences: the Qudsi hadith sermons, Shamail commentary, the Messenger Speaks narrations, Sunna landmarks, and the Bayquniyya hadith-science poem.",
-   "works": 18,
+   "works": 52,
    "subcategories": [
     {
      "id": "hadith-sciences",
@@ -81,7 +81,7 @@
    "en": "Aqidah & Iman",
    "ar": "العقيدة والإيمان",
    "definition_en": "Creed and faith: the Names of Allah, faith sermons, and the Tawhid/Iman parts of the Mawsu'at commentary (classified by content; the series title names the fiqh encyclopedia it comments on).",
-   "works": 15,
+   "works": 127,
    "subcategories": [
     {
      "id": "creed-commentaries",
@@ -105,7 +105,7 @@
    "en": "Fiqh & Usul al-Fiqh",
    "ar": "الفقه وأصول الفقه",
    "definition_en": "Legal works: the PhD on marital separation and its chapter editions, facilitated marriage fiqh, zakat Q&A, usul lessons, and the AMJA marital-problems paper.",
-   "works": 28,
+   "works": 45,
    "subcategories": [
     {
      "id": "family-fiqh-research",
@@ -126,6 +126,11 @@
      "id": "zakat",
      "en": "Zakat",
      "ar": "الزكاة"
+    },
+    {
+     "id": "fiqh-texts",
+     "en": "Fiqh texts & commentaries",
+     "ar": "متون الفقه وشروحها"
     }
    ]
   },
@@ -134,7 +139,7 @@
    "en": "Seerah & the Prophet ﷺ",
    "ar": "السيرة النبوية",
    "definition_en": "The Prophet life and example: seerah sermons and reflections, how he treated people, the Good Example, battles, lineage, and Hijra sermons.",
-   "works": 31,
+   "works": 39,
    "subcategories": [
     {
      "id": "battles-ghazawat",
@@ -168,7 +173,7 @@
    "en": "Prophets, Companions & History",
    "ar": "الأنبياء والصحابة",
    "definition_en": "Prophets stories (including Moses), Companions sermons, those given glad tidings of Paradise, and the ethics of victory in the Companions generation.",
-   "works": 53,
+   "works": 57,
    "subcategories": [
     {
      "id": "companions",
@@ -245,7 +250,7 @@
    "en": "Tazkiya, Manners & Spirituality",
    "ar": "التزكية والأخلاق",
    "definition_en": "Purification, character, supplication, reliance, the means of divine success, and lessons from al-Manfaluti Al-Fadila.",
-   "works": 45,
+   "works": 65,
    "subcategories": [
     {
      "id": "adab-literature-lessons",
@@ -284,7 +289,7 @@
    "en": "Da'wa, Society & the Ummah",
    "ar": "الدعوة والمجتمع",
    "definition_en": "Da'wa and reform sermons, Ummah issues, society and the Muslim in the West, the MAS LA convention lessons and leadership talks, and the general Friday sermons (contents verified: Ummah, Aqsa, Egypt, Muslim in the West, death).",
-   "works": 19,
+   "works": 23,
    "subcategories": [
     {
      "id": "dawa-reform",
@@ -313,7 +318,7 @@
    "en": "Death & the Hereafter",
    "ar": "الموت والآخرة",
    "definition_en": "Death and afterlife sermons and the seven-shaded hadith sermons.",
-   "works": 6,
+   "works": 12,
    "subcategories": [
     {
      "id": "death-the-hereafter-sermons",
@@ -324,6 +329,11 @@
      "id": "seven-shaded-by-allah",
      "en": "Seven shaded by Allah",
      "ar": "سبعة يظلهم الله"
+    },
+    {
+     "id": "the-hereafter",
+     "en": "The Hereafter",
+     "ar": "الآخرة"
     }
    ]
   },
@@ -332,26 +342,106 @@
    "en": "Q&A & Reference",
    "ar": "الأسئلة والمراجع",
    "definition_en": "The compiled question-and-answer reference (807 questions in 15 chapters). Subject Q&A such as Zakat sits in its subject category with a Q&A tag.",
-   "works": 1,
+   "works": 23,
    "subcategories": [
     {
      "id": "fatwa-q-a-807-questions",
      "en": "Fatwa Q&A (807 questions)",
      "ar": "أسئلة وفتاوى (٨٠٧ مسائل)"
+    },
+    {
+     "id": "fatwa-collections",
+     "en": "Fatwa collections",
+     "ar": "مجموعات الفتاوى"
+    }
+   ]
+  },
+  {
+   "id": "arabic",
+   "en": "Arabic Language & Grammar",
+   "ar": "اللغة العربية والنحو",
+   "definition_en": "Works whose subject is the Arabic language itself, such as commentaries on classical grammar texts.",
+   "definition_ar": "كتب موضوعها اللغة العربية نفسها، مثل شروح متون النحو.",
+   "works": 76,
+   "subcategories": [
+    {
+     "id": "grammar",
+     "en": "Grammar (Nahw)",
+     "ar": "النحو"
+    }
+   ]
+  },
+  {
+   "id": "curriculum",
+   "en": "Teaching Islam Curriculum",
+   "ar": "منهج تعليم الإسلام",
+   "definition_en": "The volumes of a staged curriculum for teaching Islam to children and young people aged 3 to 18.",
+   "definition_ar": "مجلدات منهج متدرج لتعليم الإسلام للأطفال والناشئة من سن الثالثة إلى الثامنة عشرة.",
+   "works": 68,
+   "subcategories": [
+    {
+     "id": "early-stage",
+     "en": "The Early Stage",
+     "ar": "المرحلة المبكرة"
+    },
+    {
+     "id": "stage-one",
+     "en": "Stage One",
+     "ar": "المرحلة الأولى"
+    },
+    {
+     "id": "stage-two",
+     "en": "Stage Two",
+     "ar": "المرحلة الثانية"
+    },
+    {
+     "id": "stage-three",
+     "en": "Stage Three",
+     "ar": "المرحلة الثالثة"
+    },
+    {
+     "id": "stage-four",
+     "en": "Stage Four",
+     "ar": "المرحلة الرابعة"
     }
    ]
   }
  ],
  "tags": [
   {
+   "id": "abatil-wa-asmar",
+   "en": "Abatil wa Asmar",
+   "ar": "أباطيل وأسمار"
+  },
+  {
+   "id": "alfiyya",
+   "en": "Sharh of Ibn Malik's Alfiyya",
+   "ar": "شرح ألفية ابن مالك"
+  },
+  {
    "id": "amja",
    "en": "AMJA paper",
    "ar": "بحث مجمع فقهاء الشريعة"
   },
   {
+   "id": "amrad-al-qulub",
+   "en": "Amrad al-Qulub wa-Shifa'uha",
+   "ar": "أمراض القلوب وشفاؤها"
+  },
+  {
    "id": "aqsa",
    "en": "Aqsa",
    "ar": "الأقصى"
+  },
+  {
+   "id": "asfahaniyya",
+   "en": "Sharh al-Aqida al-Asfahaniyya",
+   "ar": "شرح العقيدة الأصفهانية"
+  },
+  {
+   "id": "ashqar-hereafter",
+   "en": "Al-Ashqar's Hereafter series",
+   "ar": "سلسلة الآخرة للأشقر"
   },
   {
    "id": "ashura",
@@ -362,6 +452,11 @@
    "id": "badr",
    "en": "Badr",
    "ar": "بدر"
+  },
+  {
+   "id": "bayan-talbis",
+   "en": "Bayan Talbis al-Jahmiyya",
+   "ar": "بيان تلبيس الجهمية"
   },
   {
    "id": "bayquniyya",
@@ -377,6 +472,11 @@
    "id": "betrayal",
    "en": "marital betrayal",
    "ar": "الخيانة الزوجية"
+  },
+  {
+   "id": "bughyat-al-murtad",
+   "en": "Bughyat al-Murtad",
+   "ar": "بغية المرتاد"
   },
   {
    "id": "channel-35",
@@ -399,6 +499,11 @@
    "ar": "جيل الصحابة"
   },
   {
+   "id": "companionship-of-light",
+   "en": "The Company of Light… and the Freedom of Hearts",
+   "ar": "صحبة النور… وحرية القلوب"
+  },
+  {
    "id": "compiled-amr",
    "en": "compiled by Amr Mahmoud",
    "ar": "جمع وإعداد عمرو محمود"
@@ -412,6 +517,11 @@
    "id": "convention",
    "en": "convention collection",
    "ar": "دروس المؤتمر"
+  },
+  {
+   "id": "dar-taarud",
+   "en": "Dar' Ta'arud al-'Aql wa-n-Naql",
+   "ar": "درء تعارض العقل والنقل"
   },
   {
    "id": "death",
@@ -469,6 +579,16 @@
    "ar": "الفقه"
   },
   {
+   "id": "furqan",
+   "en": "Al-Furqan bayna al-Haqq wa-l-Batil",
+   "ar": "الفرقان بين الحق والباطل"
+  },
+  {
+   "id": "furqan-awliya",
+   "en": "Al-Furqan Between the Allies of the Most Merciful and the Allies of Satan",
+   "ar": "الفرقان بين أولياء الرحمن وأولياء الشيطان"
+  },
+  {
    "id": "general-khutab",
    "en": "general Friday sermons",
    "ar": "خطب جمعة عامة"
@@ -484,14 +604,29 @@
    "ar": "الحديث"
   },
   {
+   "id": "hamawiyya",
+   "en": "Al-'Aqida al-Hamawiyya al-Kubra",
+   "ar": "العقيدة الحموية الكبرى"
+  },
+  {
    "id": "hamra",
    "en": "Hamra al-Asad",
    "ar": "حمراء الأسد"
   },
   {
+   "id": "hamza",
+   "en": "Hamza ibn 'Abd al-Muttalib… The Lion of Allah and the Master of the Martyrs",
+   "ar": "حمزة بن عبد المطلب… أسد الله وسيد الشهداء"
+  },
+  {
    "id": "happy-family",
    "en": "towards a happy Muslim family",
    "ar": "نحو أسرة مسلمة سعيدة"
+  },
+  {
+   "id": "hasana-sayyia",
+   "en": "Al-Hasana wa-s-Sayyi'a",
+   "ar": "الحسنة والسيئة"
   },
   {
    "id": "history",
@@ -509,9 +644,34 @@
    "ar": "سورة الإخلاص"
   },
   {
+   "id": "iklil",
+   "en": "Al-Iklil fi al-Mutashabih wa-t-Ta'wil",
+   "ar": "الإكليل في المتشابه والتأويل"
+  },
+  {
    "id": "iman",
    "en": "Iman",
    "ar": "الإيمان"
+  },
+  {
+   "id": "iman-awsat",
+   "en": "Al-Iman al-Awsat",
+   "ar": "الإيمان الأوسط"
+  },
+  {
+   "id": "iqtida",
+   "en": "Iqtida' al-Sirat al-Mustaqim",
+   "ar": "اقتضاء الصراط المستقيم"
+  },
+  {
+   "id": "istiqama",
+   "en": "Al-Istiqama",
+   "ar": "الاستقامة"
+  },
+  {
+   "id": "jawab-as-sahih",
+   "en": "Al-Jawab as-Sahih",
+   "ar": "الجواب الصحيح"
   },
   {
    "id": "juz-mulk",
@@ -574,6 +734,11 @@
    "ar": "الفترة المكية"
   },
   {
+   "id": "maridiniyya",
+   "en": "Al-Masa'il al-Maridiniyya",
+   "ar": "المسائل الماردينية"
+  },
+  {
    "id": "masla-one",
    "en": "MAS LA Lecture One",
    "ar": "محاضرة MAS LA الأولى"
@@ -587,6 +752,11 @@
    "id": "meanings",
    "en": "meanings",
    "ar": "المعاني"
+  },
+  {
+   "id": "minhaj-as-sunna",
+   "en": "Minhaj as-Sunna an-Nabawiyya",
+   "ar": "منهاج السنة النبوية"
   },
   {
    "id": "mixed",
@@ -604,14 +774,29 @@
    "ar": "محرم"
   },
   {
+   "id": "mukhtasar-al-fatawa",
+   "en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya",
+   "ar": "مختصر فتاوى شيخ الإسلام ابن تيمية"
+  },
+  {
    "id": "munajjid",
    "en": "commentary on al-Munajjid",
    "ar": "شرح على كتاب المنجد"
   },
   {
+   "id": "muwatta",
+   "en": "Sharh al-Muwatta'",
+   "ar": "شرح الموطأ"
+  },
+  {
    "id": "nas",
    "en": "an-Nas",
    "ar": "سورة الناس"
+  },
+  {
+   "id": "nuzul",
+   "en": "Sharh Hadith an-Nuzul",
+   "ar": "شرح حديث النزول"
   },
   {
    "id": "paradise",
@@ -654,14 +839,49 @@
    "ar": "أسئلة وأجوبة"
   },
   {
+   "id": "qada-qadar",
+   "en": "Al-Qada' wa-l-Qadar",
+   "ar": "القضاء والقدر"
+  },
+  {
    "id": "qadar",
    "en": "qadar",
    "ar": "القدر"
   },
   {
+   "id": "qaida-fi-al-mahabba",
+   "en": "Qa'ida fi al-Mahabba",
+   "ar": "قاعدة في المحبة"
+  },
+  {
+   "id": "qaida-jalila",
+   "en": "Qa'ida Jalila fi at-Tawassul wa-l-Wasila",
+   "ar": "قاعدة جليلة في التوسل والوسيلة"
+  },
+  {
+   "id": "qawaid-nuraniyya",
+   "en": "Al-Qawa'id an-Nuraniyya al-Fiqhiyya",
+   "ar": "القواعد النورانية الفقهية"
+  },
+  {
    "id": "rabi",
    "en": "Rabi al-Awwal lessons",
    "ar": "دروس ربيع الأول"
+  },
+  {
+   "id": "radd-akhnai",
+   "en": "Ar-Radd ala al-Akhna'i",
+   "ar": "الرد على الأخنائي"
+  },
+  {
+   "id": "radd-bakri",
+   "en": "Ar-Radd ala al-Bakri",
+   "ar": "الرد على البكري"
+  },
+  {
+   "id": "radd-mantiqiyyin",
+   "en": "Ar-Radd ala al-Mantiqiyyin",
+   "ar": "الرد على المنطقيين"
   },
   {
    "id": "ramadan-2022",
@@ -674,6 +894,21 @@
    "ar": "رمضان ٢٠٢٤ / ١٤٤٥هـ"
   },
   {
+   "id": "rusul-risalat",
+   "en": "Ar-Rusul wa-r-Risalat",
+   "ar": "الرسل والرسالات"
+  },
+  {
+   "id": "safadiyya",
+   "en": "As-Safadiyya",
+   "ar": "الصفدية"
+  },
+  {
+   "id": "sarim-al-maslul",
+   "en": "As-Sarim al-Maslul 'ala Shatim ar-Rasul",
+   "ar": "الصارم المسلول على شاتم الرسول"
+  },
+  {
    "id": "seerah",
    "en": "Seerah",
    "ar": "السيرة"
@@ -684,9 +919,19 @@
    "ar": "خطبة جمعة واحدة"
   },
   {
+   "id": "sirat-ibn-hisham",
+   "en": "Al-Sirah al-Nabawiyyah by Ibn Hisham",
+   "ar": "السيرة النبوية لابن هشام"
+  },
+  {
    "id": "society",
    "en": "society",
    "ar": "المجتمع"
+  },
+  {
+   "id": "tahawiyya",
+   "en": "Al-Aqida al-Tahawiyya",
+   "ar": "العقيدة الطحاوية"
   },
   {
    "id": "tajwid",
@@ -704,9 +949,19 @@
    "ar": "التوحيد"
   },
   {
+   "id": "teaching-islam-curriculum",
+   "en": "Teaching Islam curriculum",
+   "ar": "منهج تعليم الإسلام"
+  },
+  {
    "id": "three-lessons",
    "en": "3 lessons",
    "ar": "ثلاثة دروس"
+  },
+  {
+   "id": "tisiniyya",
+   "en": "At-Tis'iniyya",
+   "ar": "التسعينية"
   },
   {
    "id": "treatment",
@@ -714,9 +969,49 @@
    "ar": "العلاج"
   },
   {
+   "id": "tuhfa-iraqiyya",
+   "en": "Al-Tuhfa al-Iraqiyya",
+   "ar": "التحفة العراقية"
+  },
+  {
+   "id": "tuhfat-al-atfal",
+   "en": "Sharh of Tuhfat al-Atfal",
+   "ar": "شرح تحفة الأطفال"
+  },
+  {
+   "id": "ubudiyya",
+   "en": "Al-'Ubudiyya",
+   "ar": "العبودية"
+  },
+  {
    "id": "uhud",
    "en": "Uhud",
    "ar": "أحد"
+  },
+  {
+   "id": "umda",
+   "en": "Sharh al-'Umda",
+   "ar": "شرح العمدة"
+  },
+  {
+   "id": "usul-at-tafsir",
+   "en": "Muqaddima fi Usul at-Tafsir",
+   "ar": "مقدمة في أصول التفسير"
+  },
+  {
+   "id": "wasitiyya",
+   "en": "Al-'Aqida al-Wasitiyya",
+   "ar": "العقيدة الواسطية"
+  },
+  {
+   "id": "wasiyya-kubra",
+   "en": "Al-Wasiyya al-Kubra",
+   "ar": "الوصية الكبرى"
+  },
+  {
+   "id": "wasiyya-sughra",
+   "en": "Al-Wasiyya as-Sughra",
+   "ar": "الوصية الصغرى"
   }
  ],
  "assignments": {
@@ -4702,6 +4997,3660 @@
    ],
    "confidence": "high",
    "work": "b421"
+  },
+  "book-422": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b422"
+  },
+  "book-423": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b423"
+  },
+  "book-424": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b424"
+  },
+  "book-425": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b425"
+  },
+  "book-426": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b426"
+  },
+  "book-427": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b427"
+  },
+  "book-428": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b428"
+  },
+  "book-429": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b429"
+  },
+  "book-430": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b430"
+  },
+  "book-431": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b431"
+  },
+  "book-432": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b432"
+  },
+  "book-433": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b433"
+  },
+  "book-434": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b434"
+  },
+  "book-435": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b435"
+  },
+  "book-436": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b436"
+  },
+  "book-437": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b437"
+  },
+  "book-438": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b438"
+  },
+  "book-439": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b439"
+  },
+  "book-440": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b440"
+  },
+  "book-441": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b441"
+  },
+  "book-442": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b442"
+  },
+  "book-443": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b443"
+  },
+  "book-444": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b444"
+  },
+  "book-445": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b445"
+  },
+  "book-446": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b446"
+  },
+  "book-447": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b447"
+  },
+  "book-448": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b448"
+  },
+  "book-449": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b449"
+  },
+  "book-450": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b450"
+  },
+  "book-451": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b451"
+  },
+  "book-452": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b452"
+  },
+  "book-453": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b453"
+  },
+  "book-454": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b454"
+  },
+  "book-455": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b455"
+  },
+  "book-456": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b456"
+  },
+  "book-457": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b457"
+  },
+  "book-458": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b458"
+  },
+  "book-459": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b459"
+  },
+  "book-460": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b460"
+  },
+  "book-461": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b461"
+  },
+  "book-462": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b462"
+  },
+  "book-463": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b463"
+  },
+  "book-464": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b464"
+  },
+  "book-465": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b465"
+  },
+  "book-466": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b466"
+  },
+  "book-467": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b467"
+  },
+  "book-468": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b468"
+  },
+  "book-469": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b469"
+  },
+  "book-470": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b470"
+  },
+  "book-471": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b471"
+  },
+  "book-472": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b472"
+  },
+  "book-473": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b473"
+  },
+  "book-474": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b474"
+  },
+  "book-475": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b475"
+  },
+  "book-476": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b476"
+  },
+  "book-477": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b477"
+  },
+  "book-478": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b478"
+  },
+  "book-479": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b479"
+  },
+  "book-480": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b480"
+  },
+  "book-481": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b481"
+  },
+  "book-482": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b482"
+  },
+  "book-483": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b483"
+  },
+  "book-484": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b484"
+  },
+  "book-485": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b485"
+  },
+  "book-486": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b486"
+  },
+  "book-487": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b487"
+  },
+  "book-488": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b488"
+  },
+  "book-489": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b489"
+  },
+  "book-490": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b490"
+  },
+  "book-491": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b491"
+  },
+  "book-492": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b492"
+  },
+  "book-493": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b493"
+  },
+  "book-494": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b494"
+  },
+  "book-495": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b495"
+  },
+  "book-496": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b496"
+  },
+  "book-497": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b497"
+  },
+  "book-498": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b498"
+  },
+  "book-499": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b499"
+  },
+  "book-500": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b500"
+  },
+  "book-501": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b501"
+  },
+  "book-502": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b502"
+  },
+  "book-503": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b503"
+  },
+  "book-504": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b504"
+  },
+  "book-505": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b505"
+  },
+  "book-506": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b506"
+  },
+  "book-507": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b507"
+  },
+  "book-508": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b508"
+  },
+  "book-509": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b509"
+  },
+  "book-510": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b510"
+  },
+  "book-511": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b511"
+  },
+  "book-512": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b512"
+  },
+  "book-513": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b513"
+  },
+  "book-514": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b514"
+  },
+  "book-515": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b515"
+  },
+  "book-516": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b516"
+  },
+  "book-517": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b517"
+  },
+  "book-518": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b518"
+  },
+  "book-519": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b519"
+  },
+  "book-520": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b520"
+  },
+  "book-521": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b521"
+  },
+  "book-522": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b522"
+  },
+  "book-523": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b523"
+  },
+  "book-524": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high",
+   "work": "b524"
+  },
+  "book-525": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high",
+   "work": "b525"
+  },
+  "book-526": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high",
+   "work": "b526"
+  },
+  "book-527": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high",
+   "work": "b527"
+  },
+  "book-528": {
+   "primary": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high",
+   "work": "b528"
+  },
+  "book-529": {
+   "primary": "curriculum",
+   "subcategory": null,
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b529"
+  },
+  "book-530": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b530"
+  },
+  "book-531": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b531"
+  },
+  "book-532": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b532"
+  },
+  "book-533": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b533"
+  },
+  "book-534": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b534"
+  },
+  "book-535": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b535"
+  },
+  "book-536": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b536"
+  },
+  "book-537": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b537"
+  },
+  "book-538": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b538"
+  },
+  "book-539": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b539"
+  },
+  "book-540": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b540"
+  },
+  "book-541": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b541"
+  },
+  "book-542": {
+   "primary": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "companionship-of-light"
+   ],
+   "confidence": "high",
+   "work": "b542"
+  },
+  "book-543": {
+   "primary": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "companionship-of-light"
+   ],
+   "confidence": "high",
+   "work": "b543"
+  },
+  "book-544": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "hamza"
+   ],
+   "confidence": "high",
+   "work": "b544"
+  },
+  "book-545": {
+   "primary": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "hamza"
+   ],
+   "confidence": "high",
+   "work": "b545"
+  },
+  "book-546": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b546"
+  },
+  "book-547": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b547"
+  },
+  "book-548": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b548"
+  },
+  "book-549": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b549"
+  },
+  "book-550": {
+   "primary": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high",
+   "work": "b550"
+  },
+  "book-551": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b551"
+  },
+  "book-552": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b552"
+  },
+  "book-553": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b553"
+  },
+  "book-554": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b554"
+  },
+  "book-555": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b555"
+  },
+  "book-556": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b556"
+  },
+  "book-557": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b557"
+  },
+  "book-558": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b558"
+  },
+  "book-559": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b559"
+  },
+  "book-560": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b560"
+  },
+  "book-561": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b561"
+  },
+  "book-562": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b562"
+  },
+  "book-563": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b563"
+  },
+  "book-564": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b564"
+  },
+  "book-565": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b565"
+  },
+  "book-566": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b566"
+  },
+  "book-567": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b567"
+  },
+  "book-568": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b568"
+  },
+  "book-569": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b569"
+  },
+  "book-570": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b570"
+  },
+  "book-571": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b571"
+  },
+  "book-572": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b572"
+  },
+  "book-573": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b573"
+  },
+  "book-574": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b574"
+  },
+  "book-575": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b575"
+  },
+  "book-576": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b576"
+  },
+  "book-577": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b577"
+  },
+  "book-578": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b578"
+  },
+  "book-579": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b579"
+  },
+  "book-580": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b580"
+  },
+  "book-581": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b581"
+  },
+  "book-582": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b582"
+  },
+  "book-583": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b583"
+  },
+  "book-584": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b584"
+  },
+  "book-585": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b585"
+  },
+  "book-586": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b586"
+  },
+  "book-587": {
+   "primary": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b587"
+  },
+  "book-588": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b588"
+  },
+  "book-589": {
+   "primary": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b589"
+  },
+  "book-590": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b590"
+  },
+  "book-591": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b591"
+  },
+  "book-592": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b592"
+  },
+  "book-593": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b593"
+  },
+  "book-594": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b594"
+  },
+  "book-595": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b595"
+  },
+  "book-596": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b596"
+  },
+  "book-597": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b597"
+  },
+  "book-598": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b598"
+  },
+  "book-599": {
+   "primary": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b599"
+  },
+  "book-600": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b600"
+  },
+  "book-601": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b601"
+  },
+  "book-602": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b602"
+  },
+  "book-603": {
+   "primary": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b603"
+  },
+  "book-604": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b604"
+  },
+  "book-605": {
+   "primary": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high",
+   "work": "b605"
+  },
+  "book-606": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high",
+   "work": "b606"
+  },
+  "book-607": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high",
+   "work": "b607"
+  },
+  "book-608": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high",
+   "work": "b608"
+  },
+  "book-609": {
+   "primary": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high",
+   "work": "b609"
+  },
+  "book-610": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "furqan"
+   ],
+   "confidence": "high",
+   "work": "b610"
+  },
+  "book-611": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "furqan"
+   ],
+   "confidence": "high",
+   "work": "b611"
+  },
+  "book-612": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b612"
+  },
+  "book-613": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b613"
+  },
+  "book-614": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b614"
+  },
+  "book-615": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b615"
+  },
+  "book-616": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b616"
+  },
+  "book-617": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b617"
+  },
+  "book-618": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b618"
+  },
+  "book-619": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b619"
+  },
+  "book-620": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b620"
+  },
+  "book-621": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b621"
+  },
+  "book-622": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b622"
+  },
+  "book-623": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b623"
+  },
+  "book-624": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b624"
+  },
+  "book-625": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b625"
+  },
+  "book-626": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b626"
+  },
+  "book-627": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b627"
+  },
+  "book-628": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b628"
+  },
+  "book-629": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b629"
+  },
+  "book-630": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b630"
+  },
+  "book-631": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b631"
+  },
+  "book-632": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b632"
+  },
+  "book-633": {
+   "primary": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high",
+   "work": "b633"
+  },
+  "book-634": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b634"
+  },
+  "book-635": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b635"
+  },
+  "book-636": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b636"
+  },
+  "book-637": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b637"
+  },
+  "book-638": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b638"
+  },
+  "book-639": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b639"
+  },
+  "book-640": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b640"
+  },
+  "book-641": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b641"
+  },
+  "book-642": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b642"
+  },
+  "book-643": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b643"
+  },
+  "book-644": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high",
+   "work": "b644"
+  },
+  "book-645": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high",
+   "work": "b645"
+  },
+  "book-646": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high",
+   "work": "b646"
+  },
+  "book-647": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high",
+   "work": "b647"
+  },
+  "book-648": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high",
+   "work": "b648"
+  },
+  "book-649": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high",
+   "work": "b649"
+  },
+  "book-650": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high",
+   "work": "b650"
+  },
+  "book-651": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high",
+   "work": "b651"
+  },
+  "book-652": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high",
+   "work": "b652"
+  },
+  "book-653": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high",
+   "work": "b653"
+  },
+  "book-654": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high",
+   "work": "b654"
+  },
+  "book-655": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high",
+   "work": "b655"
+  },
+  "book-656": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high",
+   "work": "b656"
+  },
+  "book-657": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high",
+   "work": "b657"
+  },
+  "book-658": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high",
+   "work": "b658"
+  },
+  "book-659": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high",
+   "work": "b659"
+  },
+  "book-660": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high",
+   "work": "b660"
+  },
+  "book-661": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high",
+   "work": "b661"
+  },
+  "book-662": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-bakri"
+   ],
+   "confidence": "high",
+   "work": "b662"
+  },
+  "book-663": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-bakri"
+   ],
+   "confidence": "high",
+   "work": "b663"
+  },
+  "book-664": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "iman-awsat"
+   ],
+   "confidence": "high",
+   "work": "b664"
+  },
+  "book-665": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "iman-awsat"
+   ],
+   "confidence": "high",
+   "work": "b665"
+  },
+  "book-666": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "nuzul"
+   ],
+   "confidence": "high",
+   "work": "b666"
+  },
+  "book-667": {
+   "primary": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "nuzul"
+   ],
+   "confidence": "high",
+   "work": "b667"
+  },
+  "book-668": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "usul-at-tafsir"
+   ],
+   "confidence": "high",
+   "work": "b668"
+  },
+  "book-669": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "usul-at-tafsir"
+   ],
+   "confidence": "high",
+   "work": "b669"
+  },
+  "book-670": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-akhnai"
+   ],
+   "confidence": "high",
+   "work": "b670"
+  },
+  "book-671": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-akhnai"
+   ],
+   "confidence": "high",
+   "work": "b671"
+  },
+  "book-672": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high",
+   "work": "b672"
+  },
+  "book-673": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high",
+   "work": "b673"
+  },
+  "book-674": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high",
+   "work": "b674"
+  },
+  "book-675": {
+   "primary": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high",
+   "work": "b675"
+  },
+  "book-676": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "maridiniyya"
+   ],
+   "confidence": "high",
+   "work": "b676"
+  },
+  "book-677": {
+   "primary": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "maridiniyya"
+   ],
+   "confidence": "high",
+   "work": "b677"
+  },
+  "book-678": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iklil"
+   ],
+   "confidence": "high",
+   "work": "b678"
+  },
+  "book-679": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasiyya-kubra"
+   ],
+   "confidence": "high",
+   "work": "b679"
+  },
+  "book-680": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasiyya-kubra"
+   ],
+   "confidence": "high",
+   "work": "b680"
+  },
+  "book-681": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "wasiyya-sughra"
+   ],
+   "confidence": "high",
+   "work": "b681"
+  },
+  "book-682": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "wasiyya-sughra"
+   ],
+   "confidence": "high",
+   "work": "b682"
+  },
+  "book-683": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b683"
+  },
+  "book-684": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b684"
+  },
+  "book-685": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b685"
+  },
+  "book-686": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b686"
+  },
+  "book-687": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b687"
+  },
+  "book-688": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b688"
+  },
+  "book-689": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b689"
+  },
+  "book-690": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b690"
+  },
+  "book-691": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b691"
+  },
+  "book-692": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b692"
+  },
+  "book-693": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b693"
+  },
+  "book-694": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b694"
+  },
+  "book-695": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b695"
+  },
+  "book-696": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b696"
+  },
+  "book-697": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b697"
+  },
+  "book-698": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b698"
+  },
+  "book-699": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b699"
+  },
+  "book-700": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b700"
+  },
+  "book-701": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b701"
+  },
+  "book-702": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b702"
+  },
+  "book-703": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b703"
+  },
+  "book-704": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b704"
+  },
+  "book-705": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b705"
+  },
+  "book-706": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b706"
+  },
+  "book-707": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b707"
+  },
+  "book-708": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b708"
+  },
+  "book-709": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b709"
+  },
+  "book-710": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b710"
+  },
+  "book-711": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b711"
+  },
+  "book-712": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b712"
+  },
+  "book-713": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b713"
+  },
+  "book-714": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b714"
+  },
+  "book-715": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b715"
+  },
+  "book-716": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b716"
+  },
+  "book-717": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b717"
+  },
+  "book-718": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b718"
+  },
+  "book-719": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b719"
+  },
+  "book-720": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b720"
+  },
+  "book-721": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b721"
+  },
+  "book-722": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b722"
+  },
+  "book-723": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b723"
+  },
+  "book-724": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high",
+   "work": "b724"
+  },
+  "book-725": {
+   "primary": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high",
+   "work": "b725"
+  },
+  "book-726": {
+   "primary": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high",
+   "work": "b726"
+  },
+  "book-727": {
+   "primary": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high",
+   "work": "b727"
+  },
+  "book-728": {
+   "primary": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high",
+   "work": "b728"
+  },
+  "book-729": {
+   "primary": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high",
+   "work": "b729"
+  },
+  "book-730": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "qada-qadar"
+   ],
+   "confidence": "high",
+   "work": "b730"
+  },
+  "book-731": {
+   "primary": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "qada-qadar"
+   ],
+   "confidence": "high",
+   "work": "b731"
+  },
+  "book-732": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "rusul-risalat"
+   ],
+   "confidence": "high",
+   "work": "b732"
+  },
+  "book-733": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasitiyya"
+   ],
+   "confidence": "high",
+   "work": "b733"
+  },
+  "book-734": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasitiyya"
+   ],
+   "confidence": "high",
+   "work": "b734"
+  },
+  "book-735": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tahawiyya"
+   ],
+   "confidence": "high",
+   "work": "b735"
+  },
+  "book-736": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tahawiyya"
+   ],
+   "confidence": "high",
+   "work": "b736"
+  },
+  "book-737": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "hamawiyya"
+   ],
+   "confidence": "high",
+   "work": "b737"
+  },
+  "book-738": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "hamawiyya"
+   ],
+   "confidence": "high",
+   "work": "b738"
+  },
+  "book-739": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "asfahaniyya"
+   ],
+   "confidence": "high",
+   "work": "b739"
+  },
+  "book-740": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "asfahaniyya"
+   ],
+   "confidence": "high",
+   "work": "b740"
+  },
+  "book-741": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "tuhfa-iraqiyya"
+   ],
+   "confidence": "high",
+   "work": "b741"
+  },
+  "book-742": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "tuhfa-iraqiyya"
+   ],
+   "confidence": "high",
+   "work": "b742"
+  },
+  "book-743": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "amrad-al-qulub"
+   ],
+   "confidence": "high",
+   "work": "b743"
+  },
+  "book-744": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "amrad-al-qulub"
+   ],
+   "confidence": "high",
+   "work": "b744"
+  },
+  "book-745": {
+   "primary": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "hasana-sayyia"
+   ],
+   "confidence": "high",
+   "work": "b745"
+  },
+  "book-746": {
+   "primary": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "hasana-sayyia"
+   ],
+   "confidence": "high",
+   "work": "b746"
+  },
+  "book-747": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "qaida-jalila"
+   ],
+   "confidence": "high",
+   "work": "b747"
+  },
+  "book-748": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "qaida-jalila"
+   ],
+   "confidence": "high",
+   "work": "b748"
+  },
+  "book-749": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "qaida-fi-al-mahabba"
+   ],
+   "confidence": "high",
+   "work": "b749"
+  },
+  "book-750": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "qaida-fi-al-mahabba"
+   ],
+   "confidence": "high",
+   "work": "b750"
+  },
+  "book-751": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "ubudiyya"
+   ],
+   "confidence": "high",
+   "work": "b751"
+  },
+  "book-752": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "ubudiyya"
+   ],
+   "confidence": "high",
+   "work": "b752"
+  },
+  "book-753": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "furqan-awliya"
+   ],
+   "confidence": "high",
+   "work": "b753"
+  },
+  "book-754": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "furqan-awliya"
+   ],
+   "confidence": "high",
+   "work": "b754"
+  },
+  "book-755": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high",
+   "work": "b755"
+  },
+  "book-756": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high",
+   "work": "b756"
+  },
+  "book-757": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high",
+   "work": "b757"
+  },
+  "book-758": {
+   "primary": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high",
+   "work": "b758"
+  },
+  "book-759": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high",
+   "work": "b759"
+  },
+  "book-760": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high",
+   "work": "b760"
+  },
+  "book-761": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high",
+   "work": "b761"
+  },
+  "book-762": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high",
+   "work": "b762"
+  },
+  "book-763": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high",
+   "work": "b763"
+  },
+  "book-764": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b764"
+  },
+  "book-765": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b765"
+  },
+  "book-766": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b766"
+  },
+  "book-767": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b767"
+  },
+  "book-768": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b768"
+  },
+  "book-769": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b769"
+  },
+  "book-770": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b770"
+  },
+  "book-771": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b771"
+  },
+  "book-772": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b772"
+  },
+  "book-773": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b773"
+  },
+  "book-774": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b774"
+  },
+  "book-775": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b775"
+  },
+  "book-776": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b776"
+  },
+  "book-777": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b777"
+  },
+  "book-778": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b778"
+  },
+  "book-779": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b779"
+  },
+  "book-780": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b780"
+  },
+  "book-781": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b781"
+  },
+  "book-782": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b782"
+  },
+  "book-783": {
+   "primary": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high",
+   "work": "b783"
+  },
+  "book-784": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b784"
+  },
+  "book-785": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b785"
+  },
+  "book-786": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b786"
+  },
+  "book-787": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high",
+   "work": "b787"
+  },
+  "book-788": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b788"
+  },
+  "book-789": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high",
+   "work": "b789"
+  },
+  "book-790": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b790"
+  },
+  "book-791": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b791"
+  },
+  "book-792": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b792"
+  },
+  "book-793": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b793"
+  },
+  "book-794": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b794"
+  },
+  "book-795": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b795"
+  },
+  "book-796": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b796"
+  },
+  "book-797": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b797"
+  },
+  "book-798": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b798"
+  },
+  "book-799": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b799"
+  },
+  "book-800": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b800"
+  },
+  "book-801": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b801"
+  },
+  "book-802": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b802"
+  },
+  "book-803": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b803"
+  },
+  "book-804": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high",
+   "work": "b804"
+  },
+  "book-805": {
+   "primary": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "rusul-risalat"
+   ],
+   "confidence": "high",
+   "work": "b805"
+  },
+  "book-806": {
+   "primary": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high",
+   "work": "b806"
+  },
+  "book-807": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high",
+   "work": "b807"
+  },
+  "book-808": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high",
+   "work": "b808"
+  },
+  "book-809": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high",
+   "work": "b809"
+  },
+  "book-810": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b810"
+  },
+  "book-811": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b811"
+  },
+  "book-812": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b812"
+  },
+  "book-813": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b813"
+  },
+  "book-814": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b814"
+  },
+  "book-815": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b815"
+  },
+  "book-816": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b816"
+  },
+  "book-817": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b817"
+  },
+  "book-818": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b818"
+  },
+  "book-819": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b819"
+  },
+  "book-820": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b820"
+  },
+  "book-821": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b821"
+  },
+  "book-822": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b822"
+  },
+  "book-823": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b823"
+  },
+  "book-824": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b824"
+  },
+  "book-825": {
+   "primary": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high",
+   "work": "b825"
+  },
+  "book-826": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b826"
+  },
+  "book-827": {
+   "primary": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high",
+   "work": "b827"
   }
  },
  "held": {

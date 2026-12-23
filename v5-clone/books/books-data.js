@@ -3,8 +3,8 @@
 window.BOOKS = {
  "generated": "2026-12-12T00:46:03.287408+00:00",
  "counts": {
-  "files_total": 581,
-  "listed": 420,
+  "files_total": 988,
+  "listed": 826,
   "review_groups": 29,
   "review_files": 107,
   "cover_assets": 2
@@ -727,7 +727,7 @@ window.BOOKS = {
    "author_ar": "د. مصطفى سليمان كامل",
    "author_en": "Dr. Moustafa Suleiman Kamel",
    "language": "ar",
-   "pages": 54,
+   "pages": 51,
    "format": "pdf",
    "files": [
     "books/files/____-__-____-_______-____.pdf"
@@ -10778,6 +10778,10160 @@ window.BOOKS = {
    "subcategory": "prophetic-conduct-example",
    "tags": [
     "example",
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-422",
+   "title_ar": "شرح ألفية ابن مالك الجزء النموذجي الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 49,
+   "format": "pdf",
+   "files": [
+    "books/files/book-422-sharh-of-ibn-malik-s-alfiyya-model-part-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-423",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-423",
+   "title_ar": "شرح ألفية ابن مالك الجزء النموذجي الأول",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Model Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 81,
+   "format": "pdf",
+   "files": [
+    "books/files/book-423-sharh-of-ibn-malik-s-alfiyya-model-part-one-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-422",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-424",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 41,
+   "format": "pdf",
+   "files": [
+    "books/files/book-424-sharh-of-ibn-malik-s-alfiyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-425",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-425",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثاني",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 67,
+   "format": "pdf",
+   "files": [
+    "books/files/book-425-sharh-of-ibn-malik-s-alfiyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-424",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-426",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 39,
+   "format": "pdf",
+   "files": [
+    "books/files/book-426-sharh-of-ibn-malik-s-alfiyya-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-427",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-427",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثالث",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "books/files/book-427-sharh-of-ibn-malik-s-alfiyya-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-426",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-428",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 42,
+   "format": "pdf",
+   "files": [
+    "books/files/book-428-sharh-of-ibn-malik-s-alfiyya-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-429",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-429",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 65,
+   "format": "pdf",
+   "files": [
+    "books/files/book-429-sharh-of-ibn-malik-s-alfiyya-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-428",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-430",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 49,
+   "format": "pdf",
+   "files": [
+    "books/files/book-430-sharh-of-ibn-malik-s-alfiyya-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-431",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-431",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 73,
+   "format": "pdf",
+   "files": [
+    "books/files/book-431-sharh-of-ibn-malik-s-alfiyya-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-430",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-432",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 48,
+   "format": "pdf",
+   "files": [
+    "books/files/book-432-sharh-of-ibn-malik-s-alfiyya-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-433",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-433",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 71,
+   "format": "pdf",
+   "files": [
+    "books/files/book-433-sharh-of-ibn-malik-s-alfiyya-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-432",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-434",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 39,
+   "format": "pdf",
+   "files": [
+    "books/files/book-434-sharh-of-ibn-malik-s-alfiyya-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-435",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-435",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "books/files/book-435-sharh-of-ibn-malik-s-alfiyya-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-434",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-436",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 60,
+   "format": "pdf",
+   "files": [
+    "books/files/book-436-sharh-of-ibn-malik-s-alfiyya-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-437",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-437",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 88,
+   "format": "pdf",
+   "files": [
+    "books/files/book-437-sharh-of-ibn-malik-s-alfiyya-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-436",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-438",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 71,
+   "format": "pdf",
+   "files": [
+    "books/files/book-438-sharh-of-ibn-malik-s-alfiyya-part-nine-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-439",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-439",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 104,
+   "format": "pdf",
+   "files": [
+    "books/files/book-439-sharh-of-ibn-malik-s-alfiyya-part-nine-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-438",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-440",
+   "title_ar": "شرح ألفية ابن مالك الجزء العاشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 54,
+   "format": "pdf",
+   "files": [
+    "books/files/book-440-sharh-of-ibn-malik-s-alfiyya-part-ten-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-441",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-441",
+   "title_ar": "شرح ألفية ابن مالك الجزء العاشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 73,
+   "format": "pdf",
+   "files": [
+    "books/files/book-441-sharh-of-ibn-malik-s-alfiyya-part-ten-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-440",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-442",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 76,
+   "format": "pdf",
+   "files": [
+    "books/files/book-442-sharh-of-ibn-malik-s-alfiyya-part-eleven-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-546",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-443",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 43,
+   "format": "pdf",
+   "files": [
+    "books/files/book-443-sharh-of-ibn-malik-s-alfiyya-part-fourteen-ar.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": "book-444",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-444",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Fourteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 43,
+   "format": "pdf",
+   "files": [
+    "books/files/book-444-sharh-of-ibn-malik-s-alfiyya-part-fourteen-en.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": "book-443",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-445",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 59,
+   "format": "pdf",
+   "files": [
+    "books/files/book-445-sharh-of-ibn-malik-s-alfiyya-part-fifteen-ar.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": "book-446",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-446",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Fifteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 84,
+   "format": "pdf",
+   "files": [
+    "books/files/book-446-sharh-of-ibn-malik-s-alfiyya-part-fifteen-en.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": "book-445",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-447",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Sixteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 57,
+   "format": "pdf",
+   "files": [
+    "books/files/book-447-sharh-of-ibn-malik-s-alfiyya-part-sixteen-en.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-448",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 58,
+   "format": "pdf",
+   "files": [
+    "books/files/book-448-sharh-of-ibn-malik-s-alfiyya-part-seventeen-ar.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": "book-449",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-449",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Seventeen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 84,
+   "format": "pdf",
+   "files": [
+    "books/files/book-449-sharh-of-ibn-malik-s-alfiyya-part-seventeen-en.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": "book-448",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-450",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Eighteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 63,
+   "format": "pdf",
+   "files": [
+    "books/files/book-450-sharh-of-ibn-malik-s-alfiyya-part-eighteen-en.pdf"
+   ],
+   "part": 18,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-451",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 54,
+   "format": "pdf",
+   "files": [
+    "books/files/book-451-sharh-of-ibn-malik-s-alfiyya-part-nineteen-ar.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": "book-452",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-452",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع عشر",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Nineteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 74,
+   "format": "pdf",
+   "files": [
+    "books/files/book-452-sharh-of-ibn-malik-s-alfiyya-part-nineteen-en.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": "book-451",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-453",
+   "title_ar": "شرح ألفية ابن مالك الجزء العشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 52,
+   "format": "pdf",
+   "files": [
+    "books/files/book-453-sharh-of-ibn-malik-s-alfiyya-part-twenty-ar.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": "book-454",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-454",
+   "title_ar": "شرح ألفية ابن مالك الجزء العشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 72,
+   "format": "pdf",
+   "files": [
+    "books/files/book-454-sharh-of-ibn-malik-s-alfiyya-part-twenty-en.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": "book-453",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-455",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "books/files/book-455-sharh-of-ibn-malik-s-alfiyya-part-twenty-one-ar.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": "book-456",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-456",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 82,
+   "format": "pdf",
+   "files": [
+    "books/files/book-456-sharh-of-ibn-malik-s-alfiyya-part-twenty-one-en.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": "book-455",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-457",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثاني والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 49,
+   "format": "pdf",
+   "files": [
+    "books/files/book-457-sharh-of-ibn-malik-s-alfiyya-part-twenty-two-ar.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": "book-458",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-458",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثاني والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 72,
+   "format": "pdf",
+   "files": [
+    "books/files/book-458-sharh-of-ibn-malik-s-alfiyya-part-twenty-two-en.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": "book-457",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-459",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثالث والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 48,
+   "format": "pdf",
+   "files": [
+    "books/files/book-459-sharh-of-ibn-malik-s-alfiyya-part-twenty-three-ar.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": "book-460",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-460",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثالث والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 71,
+   "format": "pdf",
+   "files": [
+    "books/files/book-460-sharh-of-ibn-malik-s-alfiyya-part-twenty-three-en.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": "book-459",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-461",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-461-sharh-of-ibn-malik-s-alfiyya-part-twenty-four-ar.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": "book-462",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-462",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 76,
+   "format": "pdf",
+   "files": [
+    "books/files/book-462-sharh-of-ibn-malik-s-alfiyya-part-twenty-four-en.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": "book-461",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-463",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 45,
+   "format": "pdf",
+   "files": [
+    "books/files/book-463-sharh-of-ibn-malik-s-alfiyya-part-twenty-five-ar.pdf"
+   ],
+   "part": 25,
+   "parts": null,
+   "cover": null,
+   "companion": "book-464",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-464",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 69,
+   "format": "pdf",
+   "files": [
+    "books/files/book-464-sharh-of-ibn-malik-s-alfiyya-part-twenty-five-en.pdf"
+   ],
+   "part": 25,
+   "parts": null,
+   "cover": null,
+   "companion": "book-463",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-465",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 48,
+   "format": "pdf",
+   "files": [
+    "books/files/book-465-sharh-of-ibn-malik-s-alfiyya-part-twenty-six-ar.pdf"
+   ],
+   "part": 26,
+   "parts": null,
+   "cover": null,
+   "companion": "book-466",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-466",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 72,
+   "format": "pdf",
+   "files": [
+    "books/files/book-466-sharh-of-ibn-malik-s-alfiyya-part-twenty-six-en.pdf"
+   ],
+   "part": 26,
+   "parts": null,
+   "cover": null,
+   "companion": "book-465",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-467",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "books/files/book-467-sharh-of-ibn-malik-s-alfiyya-part-twenty-seven-ar.pdf"
+   ],
+   "part": 27,
+   "parts": null,
+   "cover": null,
+   "companion": "book-468",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-468",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 83,
+   "format": "pdf",
+   "files": [
+    "books/files/book-468-sharh-of-ibn-malik-s-alfiyya-part-twenty-seven-en.pdf"
+   ],
+   "part": 27,
+   "parts": null,
+   "cover": null,
+   "companion": "book-467",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-469",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 53,
+   "format": "pdf",
+   "files": [
+    "books/files/book-469-sharh-of-ibn-malik-s-alfiyya-part-twenty-eight-ar.pdf"
+   ],
+   "part": 28,
+   "parts": null,
+   "cover": null,
+   "companion": "book-470",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-470",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 79,
+   "format": "pdf",
+   "files": [
+    "books/files/book-470-sharh-of-ibn-malik-s-alfiyya-part-twenty-eight-en.pdf"
+   ],
+   "part": 28,
+   "parts": null,
+   "cover": null,
+   "companion": "book-469",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-471",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 45,
+   "format": "pdf",
+   "files": [
+    "books/files/book-471-sharh-of-ibn-malik-s-alfiyya-part-twenty-nine-ar.pdf"
+   ],
+   "part": 29,
+   "parts": null,
+   "cover": null,
+   "companion": "book-472",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-472",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع والعشرون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Twenty-Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 62,
+   "format": "pdf",
+   "files": [
+    "books/files/book-472-sharh-of-ibn-malik-s-alfiyya-part-twenty-nine-en.pdf"
+   ],
+   "part": 29,
+   "parts": null,
+   "cover": null,
+   "companion": "book-471",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-473",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 46,
+   "format": "pdf",
+   "files": [
+    "books/files/book-473-sharh-of-ibn-malik-s-alfiyya-part-thirty-ar.pdf"
+   ],
+   "part": 30,
+   "parts": null,
+   "cover": null,
+   "companion": "book-474",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-474",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 61,
+   "format": "pdf",
+   "files": [
+    "books/files/book-474-sharh-of-ibn-malik-s-alfiyya-part-thirty-en.pdf"
+   ],
+   "part": 30,
+   "parts": null,
+   "cover": null,
+   "companion": "book-473",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-475",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-475-sharh-of-ibn-malik-s-alfiyya-part-thirty-one-ar.pdf"
+   ],
+   "part": 31,
+   "parts": null,
+   "cover": null,
+   "companion": "book-476",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-476",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 55,
+   "format": "pdf",
+   "files": [
+    "books/files/book-476-sharh-of-ibn-malik-s-alfiyya-part-thirty-one-en.pdf"
+   ],
+   "part": 31,
+   "parts": null,
+   "cover": null,
+   "companion": "book-475",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-477",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثاني والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-477-sharh-of-ibn-malik-s-alfiyya-part-thirty-two-ar.pdf"
+   ],
+   "part": 32,
+   "parts": null,
+   "cover": null,
+   "companion": "book-478",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-478",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثاني والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 57,
+   "format": "pdf",
+   "files": [
+    "books/files/book-478-sharh-of-ibn-malik-s-alfiyya-part-thirty-two-en.pdf"
+   ],
+   "part": 32,
+   "parts": null,
+   "cover": null,
+   "companion": "book-477",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-479",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثالث والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 49,
+   "format": "pdf",
+   "files": [
+    "books/files/book-479-sharh-of-ibn-malik-s-alfiyya-part-thirty-three-ar.pdf"
+   ],
+   "part": 33,
+   "parts": null,
+   "cover": null,
+   "companion": "book-480",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-480",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثالث والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "books/files/book-480-sharh-of-ibn-malik-s-alfiyya-part-thirty-three-en.pdf"
+   ],
+   "part": 33,
+   "parts": null,
+   "cover": null,
+   "companion": "book-479",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-481",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 43,
+   "format": "pdf",
+   "files": [
+    "books/files/book-481-sharh-of-ibn-malik-s-alfiyya-part-thirty-four-ar.pdf"
+   ],
+   "part": 34,
+   "parts": null,
+   "cover": null,
+   "companion": "book-482",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-482",
+   "title_ar": "شرح ألفية ابن مالك الجزء الرابع والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 49,
+   "format": "pdf",
+   "files": [
+    "books/files/book-482-sharh-of-ibn-malik-s-alfiyya-part-thirty-four-en.pdf"
+   ],
+   "part": 34,
+   "parts": null,
+   "cover": null,
+   "companion": "book-481",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-483",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 49,
+   "format": "pdf",
+   "files": [
+    "books/files/book-483-sharh-of-ibn-malik-s-alfiyya-part-thirty-five-ar.pdf"
+   ],
+   "part": 35,
+   "parts": null,
+   "cover": null,
+   "companion": "book-484",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-484",
+   "title_ar": "شرح ألفية ابن مالك الجزء الخامس والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 60,
+   "format": "pdf",
+   "files": [
+    "books/files/book-484-sharh-of-ibn-malik-s-alfiyya-part-thirty-five-en.pdf"
+   ],
+   "part": 35,
+   "parts": null,
+   "cover": null,
+   "companion": "book-483",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-485",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 41,
+   "format": "pdf",
+   "files": [
+    "books/files/book-485-sharh-of-ibn-malik-s-alfiyya-part-thirty-eight-ar.pdf"
+   ],
+   "part": 38,
+   "parts": null,
+   "cover": null,
+   "companion": "book-486",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-486",
+   "title_ar": "شرح ألفية ابن مالك الجزء الثامن والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-486-sharh-of-ibn-malik-s-alfiyya-part-thirty-eight-en.pdf"
+   ],
+   "part": 38,
+   "parts": null,
+   "cover": null,
+   "companion": "book-485",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-487",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 54,
+   "format": "pdf",
+   "files": [
+    "books/files/book-487-sharh-of-ibn-malik-s-alfiyya-part-thirty-nine-ar.pdf"
+   ],
+   "part": 39,
+   "parts": null,
+   "cover": null,
+   "companion": "book-488",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-488",
+   "title_ar": "شرح ألفية ابن مالك الجزء التاسع والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 66,
+   "format": "pdf",
+   "files": [
+    "books/files/book-488-sharh-of-ibn-malik-s-alfiyya-part-thirty-nine-en.pdf"
+   ],
+   "part": 39,
+   "parts": null,
+   "cover": null,
+   "companion": "book-487",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-489",
+   "title_ar": "شرح ألفية ابن مالك الجزء الأربعون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-489-sharh-of-ibn-malik-s-alfiyya-part-forty-ar.pdf"
+   ],
+   "part": 40,
+   "parts": null,
+   "cover": null,
+   "companion": "book-490",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-490",
+   "title_ar": "شرح ألفية ابن مالك الجزء الأربعون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Forty",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 60,
+   "format": "pdf",
+   "files": [
+    "books/files/book-490-sharh-of-ibn-malik-s-alfiyya-part-forty-en.pdf"
+   ],
+   "part": 40,
+   "parts": null,
+   "cover": null,
+   "companion": "book-489",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-491",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي والأربعون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 19,
+   "format": "pdf",
+   "files": [
+    "books/files/book-491-sharh-of-ibn-malik-s-alfiyya-part-forty-one-ar.pdf"
+   ],
+   "part": 41,
+   "parts": null,
+   "cover": null,
+   "companion": "book-492",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-492",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي والأربعون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Forty-One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 24,
+   "format": "pdf",
+   "files": [
+    "books/files/book-492-sharh-of-ibn-malik-s-alfiyya-part-forty-one-en.pdf"
+   ],
+   "part": 41,
+   "parts": null,
+   "cover": null,
+   "companion": "book-491",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-493",
+   "title_ar": "شرح الموطأ الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 37,
+   "format": "pdf",
+   "files": [
+    "books/files/book-493-sharh-al-muwatta-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-494",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-494",
+   "title_ar": "شرح الموطأ الجزء الأول",
+   "title_en": "Sharh al-Muwatta' Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 56,
+   "format": "pdf",
+   "files": [
+    "books/files/book-494-sharh-al-muwatta-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-493",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-495",
+   "title_ar": "شرح الموطأ الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 97,
+   "format": "pdf",
+   "files": [
+    "books/files/book-495-sharh-al-muwatta-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-496",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-496",
+   "title_ar": "شرح الموطأ الجزء الثاني",
+   "title_en": "Sharh al-Muwatta' Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 147,
+   "format": "pdf",
+   "files": [
+    "books/files/book-496-sharh-al-muwatta-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-495",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-497",
+   "title_ar": "شرح الموطأ الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 113,
+   "format": "pdf",
+   "files": [
+    "books/files/book-497-sharh-al-muwatta-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-498",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-498",
+   "title_ar": "شرح الموطأ الجزء الثالث",
+   "title_en": "Sharh al-Muwatta' Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 176,
+   "format": "pdf",
+   "files": [
+    "books/files/book-498-sharh-al-muwatta-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-497",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-499",
+   "title_ar": "شرح الموطأ الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 112,
+   "format": "pdf",
+   "files": [
+    "books/files/book-499-sharh-al-muwatta-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-500",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-500",
+   "title_ar": "شرح الموطأ الجزء الرابع",
+   "title_en": "Sharh al-Muwatta' Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 173,
+   "format": "pdf",
+   "files": [
+    "books/files/book-500-sharh-al-muwatta-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-499",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-501",
+   "title_ar": "شرح الموطأ الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 90,
+   "format": "pdf",
+   "files": [
+    "books/files/book-501-sharh-al-muwatta-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-502",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-502",
+   "title_ar": "شرح الموطأ الجزء الخامس",
+   "title_en": "Sharh al-Muwatta' Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 143,
+   "format": "pdf",
+   "files": [
+    "books/files/book-502-sharh-al-muwatta-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-501",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-503",
+   "title_ar": "شرح الموطأ الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 123,
+   "format": "pdf",
+   "files": [
+    "books/files/book-503-sharh-al-muwatta-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-504",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-504",
+   "title_ar": "شرح الموطأ الجزء السادس",
+   "title_en": "Sharh al-Muwatta' Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 194,
+   "format": "pdf",
+   "files": [
+    "books/files/book-504-sharh-al-muwatta-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-503",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-505",
+   "title_ar": "شرح الموطأ الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 108,
+   "format": "pdf",
+   "files": [
+    "books/files/book-505-sharh-al-muwatta-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-506",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-506",
+   "title_ar": "شرح الموطأ الجزء السابع",
+   "title_en": "Sharh al-Muwatta' Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 173,
+   "format": "pdf",
+   "files": [
+    "books/files/book-506-sharh-al-muwatta-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-505",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-507",
+   "title_ar": "شرح الموطأ الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 106,
+   "format": "pdf",
+   "files": [
+    "books/files/book-507-sharh-al-muwatta-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-508",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-508",
+   "title_ar": "شرح الموطأ الجزء الثامن",
+   "title_en": "Sharh al-Muwatta' Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 165,
+   "format": "pdf",
+   "files": [
+    "books/files/book-508-sharh-al-muwatta-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-507",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-509",
+   "title_ar": "شرح الموطأ الجزء التاسع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 136,
+   "format": "pdf",
+   "files": [
+    "books/files/book-509-sharh-al-muwatta-part-nine-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-510",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-510",
+   "title_ar": "شرح الموطأ الجزء التاسع",
+   "title_en": "Sharh al-Muwatta' Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 223,
+   "format": "pdf",
+   "files": [
+    "books/files/book-510-sharh-al-muwatta-part-nine-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-509",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-511",
+   "title_ar": "شرح الموطأ الجزء العاشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 60,
+   "format": "pdf",
+   "files": [
+    "books/files/book-511-sharh-al-muwatta-part-ten-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-512",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-512",
+   "title_ar": "شرح الموطأ الجزء العاشر",
+   "title_en": "Sharh al-Muwatta' Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 99,
+   "format": "pdf",
+   "files": [
+    "books/files/book-512-sharh-al-muwatta-part-ten-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-511",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-513",
+   "title_ar": "شرح الموطأ الجزء الحادي عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 127,
+   "format": "pdf",
+   "files": [
+    "books/files/book-513-sharh-al-muwatta-part-eleven-ar.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-514",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-514",
+   "title_ar": "شرح الموطأ الجزء الحادي عشر",
+   "title_en": "Sharh al-Muwatta' Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 212,
+   "format": "pdf",
+   "files": [
+    "books/files/book-514-sharh-al-muwatta-part-eleven-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-513",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-515",
+   "title_ar": "شرح الموطأ الجزء الثاني عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 171,
+   "format": "pdf",
+   "files": [
+    "books/files/book-515-sharh-al-muwatta-part-twelve-ar.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": "book-516",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-516",
+   "title_ar": "شرح الموطأ الجزء الثاني عشر",
+   "title_en": "Sharh al-Muwatta' Part Twelve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 294,
+   "format": "pdf",
+   "files": [
+    "books/files/book-516-sharh-al-muwatta-part-twelve-en.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": "book-515",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-517",
+   "title_ar": "شرح الموطأ الجزء الثالث عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 181,
+   "format": "pdf",
+   "files": [
+    "books/files/book-517-sharh-al-muwatta-part-thirteen-ar.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": "book-518",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-518",
+   "title_ar": "شرح الموطأ الجزء الثالث عشر",
+   "title_en": "Sharh al-Muwatta' Part Thirteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 317,
+   "format": "pdf",
+   "files": [
+    "books/files/book-518-sharh-al-muwatta-part-thirteen-en.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": "book-517",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-519",
+   "title_ar": "شرح الموطأ الجزء الرابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 141,
+   "format": "pdf",
+   "files": [
+    "books/files/book-519-sharh-al-muwatta-part-fourteen-ar.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": "book-520",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-520",
+   "title_ar": "شرح الموطأ الجزء الرابع عشر",
+   "title_en": "Sharh al-Muwatta' Part Fourteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 243,
+   "format": "pdf",
+   "files": [
+    "books/files/book-520-sharh-al-muwatta-part-fourteen-en.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": "book-519",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-521",
+   "title_ar": "شرح الموطأ الجزء الخامس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 112,
+   "format": "pdf",
+   "files": [
+    "books/files/book-521-sharh-al-muwatta-part-fifteen-ar.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": "book-522",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-522",
+   "title_ar": "شرح الموطأ الجزء الخامس عشر",
+   "title_en": "Sharh al-Muwatta' Part Fifteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 178,
+   "format": "pdf",
+   "files": [
+    "books/files/book-522-sharh-al-muwatta-part-fifteen-en.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": "book-521",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-523",
+   "title_ar": "شرح الموطأ الجزء السادس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 91,
+   "format": "pdf",
+   "files": [
+    "books/files/book-523-sharh-al-muwatta-part-sixteen-ar.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": "book-524",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-524",
+   "title_ar": "شرح الموطأ الجزء السادس عشر",
+   "title_en": "Sharh al-Muwatta' Part Sixteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 146,
+   "format": "pdf",
+   "files": [
+    "books/files/book-524-sharh-al-muwatta-part-sixteen-en.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": "book-523",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "muwatta"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-525",
+   "title_ar": "شرح تحفة الأطفال الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 96,
+   "format": "pdf",
+   "files": [
+    "books/files/book-525-sharh-of-tuhfat-al-atfal-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-526",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-526",
+   "title_ar": "شرح تحفة الأطفال الجزء الأول",
+   "title_en": "Sharh of Tuhfat al-Atfal Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 133,
+   "format": "pdf",
+   "files": [
+    "books/files/book-526-sharh-of-tuhfat-al-atfal-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-525",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-527",
+   "title_ar": "شرح تحفة الأطفال الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 95,
+   "format": "pdf",
+   "files": [
+    "books/files/book-527-sharh-of-tuhfat-al-atfal-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-528",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-528",
+   "title_ar": "شرح تحفة الأطفال الجزء الثاني",
+   "title_en": "Sharh of Tuhfat al-Atfal Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 137,
+   "format": "pdf",
+   "files": [
+    "books/files/book-528-sharh-of-tuhfat-al-atfal-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-527",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tajwid",
+   "tags": [
+    "tuhfat-al-atfal"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-529",
+   "title_ar": "منهج مقترح لتعليم الإسلام من سن الخامسة إلى الثامنة عشرة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 20,
+   "format": "pdf",
+   "files": [
+    "books/files/book-529-manhaj-muqtarah-li-ta-lim-al-islam-min-sinn-al-khamisa-ila-ath-thamina-ashra-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": null,
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-530",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 129,
+   "format": "pdf",
+   "files": [
+    "books/files/book-530-a-formative-curriculum-for-teaching-islam-stage-one-teacher-book-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-579",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-531",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الخامسة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 139,
+   "format": "pdf",
+   "files": [
+    "books/files/book-531-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-five-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-532",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-532",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الخامسة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - Teacher Lesson Book, Year Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 190,
+   "format": "pdf",
+   "files": [
+    "books/files/book-532-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-five-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-531",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-533",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كراس أنشطة الطالب، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 118,
+   "format": "pdf",
+   "files": [
+    "books/files/book-533-a-formative-curriculum-for-teaching-islam-stage-two-student-activity-workbook-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-534",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كراس أنشطة الطالب، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 118,
+   "format": "pdf",
+   "files": [
+    "books/files/book-534-a-formative-curriculum-for-teaching-islam-stage-two-student-activity-workbook-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-535",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كراس أنشطة الطالب، السنة الثالثة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 120,
+   "format": "pdf",
+   "files": [
+    "books/files/book-535-a-formative-curriculum-for-teaching-islam-stage-two-student-activity-workbook-year-three-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-536",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كراس أنشطة الطالب، السنة الرابعة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 121,
+   "format": "pdf",
+   "files": [
+    "books/files/book-536-a-formative-curriculum-for-teaching-islam-stage-two-student-activity-workbook-year-four-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-537",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كراس أنشطة الطالب، السنة الخامسة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 114,
+   "format": "pdf",
+   "files": [
+    "books/files/book-537-a-formative-curriculum-for-teaching-islam-stage-two-student-activity-workbook-year-five-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-538",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - دليل الوالدين",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 39,
+   "format": "pdf",
+   "files": [
+    "books/files/book-538-a-formative-curriculum-for-teaching-islam-stage-two-parents-guide-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-539",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-539",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - دليل الوالدين",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - Parents' Guide",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 58,
+   "format": "pdf",
+   "files": [
+    "books/files/book-539-a-formative-curriculum-for-teaching-islam-stage-two-parents-guide-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-538",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-540",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الحلقة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 787,
+   "format": "pdf",
+   "files": [
+    "books/files/book-540-a-formative-curriculum-for-teaching-islam-stage-two-halaqa-book-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-541",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-541",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الحلقة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - The Halaqa Book",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 1074,
+   "format": "pdf",
+   "files": [
+    "books/files/book-541-a-formative-curriculum-for-teaching-islam-stage-two-halaqa-book-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-540",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-542",
+   "title_ar": "صحبة النور… وحرية القلوب",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 14,
+   "format": "pdf",
+   "files": [
+    "books/files/book-542-the-company-of-light-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-543",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "companionship-of-light"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-543",
+   "title_ar": "صحبة النور… وحرية القلوب",
+   "title_en": "The Company of Light… and the Freedom of Hearts",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 15,
+   "format": "pdf",
+   "files": [
+    "books/files/book-543-the-company-of-light-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-542",
+   "blurb": null,
+   "source_manuscript": {
+    "file": "book-543-the-company-of-light-en.docx",
+    "pages": 22,
+    "format": "docx"
+   },
+   "category": "tazkiya",
+   "subcategory": "resolve-reliance",
+   "tags": [
+    "companionship-of-light"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-544",
+   "title_ar": "حمزة بن عبد المطلب… أسد الله وسيد الشهداء",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 15,
+   "format": "pdf",
+   "files": [
+    "books/files/book-544-hamza-ibn-abd-al-muttalib-the-lion-of-allah-and-the-master-of-the-martyrs-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-545",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "hamza"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-545",
+   "title_ar": "حمزة بن عبد المطلب… أسد الله وسيد الشهداء",
+   "title_en": "Hamza ibn 'Abd al-Muttalib… The Lion of Allah and the Master of the Martyrs",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 26,
+   "format": "pdf",
+   "files": [
+    "books/files/book-545-hamza-ibn-abd-al-muttalib-the-lion-of-allah-and-the-master-of-the-martyrs-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-544",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "companions",
+   "tags": [
+    "hamza"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-546",
+   "title_ar": "شرح ألفية ابن مالك الجزء الحادي عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 54,
+   "format": "pdf",
+   "files": [
+    "books/files/book-546-sharh-of-ibn-malik-s-alfiyya-part-eleven-ar.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-442",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-547",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 43,
+   "format": "pdf",
+   "files": [
+    "books/files/book-547-sharh-of-ibn-malik-s-alfiyya-part-thirty-six-ar.pdf"
+   ],
+   "part": 36,
+   "parts": null,
+   "cover": null,
+   "companion": "book-548",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-548",
+   "title_ar": "شرح ألفية ابن مالك الجزء السادس والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-548-sharh-of-ibn-malik-s-alfiyya-part-thirty-six-en.pdf"
+   ],
+   "part": 36,
+   "parts": null,
+   "cover": null,
+   "companion": "book-547",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-549",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع والثلاثون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 48,
+   "format": "pdf",
+   "files": [
+    "books/files/book-549-sharh-of-ibn-malik-s-alfiyya-part-thirty-seven-ar.pdf"
+   ],
+   "part": 37,
+   "parts": null,
+   "cover": null,
+   "companion": "book-550",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-550",
+   "title_ar": "شرح ألفية ابن مالك الجزء السابع والثلاثون",
+   "title_en": "Sharh of Ibn Malik's Alfiyya Part Thirty-Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 59,
+   "format": "pdf",
+   "files": [
+    "books/files/book-550-sharh-of-ibn-malik-s-alfiyya-part-thirty-seven-en.pdf"
+   ],
+   "part": 37,
+   "parts": null,
+   "cover": null,
+   "companion": "book-549",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "arabic",
+   "subcategory": "grammar",
+   "tags": [
+    "alfiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-551",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كراس أنشطة الطفل، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 88,
+   "format": "pdf",
+   "files": [
+    "books/files/book-551-a-formative-curriculum-for-teaching-islam-early-stage-child-s-activity-workbook-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-552",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كراس أنشطة الطفل، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 87,
+   "format": "pdf",
+   "files": [
+    "books/files/book-552-a-formative-curriculum-for-teaching-islam-stage-one-child-s-activity-workbook-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-553",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كراس أنشطة الطفل، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 88,
+   "format": "pdf",
+   "files": [
+    "books/files/book-553-a-formative-curriculum-for-teaching-islam-early-stage-child-s-activity-workbook-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-554",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كتاب الحلقة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 149,
+   "format": "pdf",
+   "files": [
+    "books/files/book-554-a-formative-curriculum-for-teaching-islam-early-stage-halaqa-book-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-555",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-555",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كتاب الحلقة",
+   "title_en": "A Formative Curriculum for Teaching Islam - The Early Stage - The Halaqa Book",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 205,
+   "format": "pdf",
+   "files": [
+    "books/files/book-555-a-formative-curriculum-for-teaching-islam-early-stage-halaqa-book-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-554",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-556",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كتاب الحلقة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 242,
+   "format": "pdf",
+   "files": [
+    "books/files/book-556-a-formative-curriculum-for-teaching-islam-stage-one-halaqa-book-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-557",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-557",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كتاب الحلقة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage One: The Preparatory Stage - The Halaqa Book",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 289,
+   "format": "pdf",
+   "files": [
+    "books/files/book-557-a-formative-curriculum-for-teaching-islam-stage-one-halaqa-book-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-556",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-558",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الحلقة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 385,
+   "format": "pdf",
+   "files": [
+    "books/files/book-558-a-formative-curriculum-for-teaching-islam-stage-three-halaqa-book-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-559",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-559",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الحلقة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Three: The Middle Stage - The Halaqa Book",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 538,
+   "format": "pdf",
+   "files": [
+    "books/files/book-559-a-formative-curriculum-for-teaching-islam-stage-three-halaqa-book-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-558",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-560",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الحلقة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 639,
+   "format": "pdf",
+   "files": [
+    "books/files/book-560-a-formative-curriculum-for-teaching-islam-stage-four-halaqa-book-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-561",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-561",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الحلقة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Four: The Secondary Stage - The Halaqa Book",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 915,
+   "format": "pdf",
+   "files": [
+    "books/files/book-561-a-formative-curriculum-for-teaching-islam-stage-four-halaqa-book-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-560",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-562",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - دليل الوالدين",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 17,
+   "format": "pdf",
+   "files": [
+    "books/files/book-562-a-formative-curriculum-for-teaching-islam-early-stage-parents-guide-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-563",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-563",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - دليل الوالدين",
+   "title_en": "A Formative Curriculum for Teaching Islam - The Early Stage - Parents' Guide",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 24,
+   "format": "pdf",
+   "files": [
+    "books/files/book-563-a-formative-curriculum-for-teaching-islam-early-stage-parents-guide-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-562",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-564",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - دليل الوالدين",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 17,
+   "format": "pdf",
+   "files": [
+    "books/files/book-564-a-formative-curriculum-for-teaching-islam-stage-one-parents-guide-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-565",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-565",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - دليل الوالدين",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage One: The Preparatory Stage - Parents' Guide",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 22,
+   "format": "pdf",
+   "files": [
+    "books/files/book-565-a-formative-curriculum-for-teaching-islam-stage-one-parents-guide-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-564",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-566",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - دليل الوالدين والأسرة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 39,
+   "format": "pdf",
+   "files": [
+    "books/files/book-566-a-formative-curriculum-for-teaching-islam-stage-three-parents-and-family-guide-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-567",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-567",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - دليل الوالدين والأسرة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Three: The Middle Stage - Parents' and Family Guide",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 59,
+   "format": "pdf",
+   "files": [
+    "books/files/book-567-a-formative-curriculum-for-teaching-islam-stage-three-parents-and-family-guide-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-566",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-568",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - دليل الوالدين والأسرة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 46,
+   "format": "pdf",
+   "files": [
+    "books/files/book-568-a-formative-curriculum-for-teaching-islam-stage-four-parents-and-family-guide-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-569",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-569",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - دليل الوالدين والأسرة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Four: The Secondary Stage - Parents' and Family Guide",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 99,
+   "format": "pdf",
+   "files": [
+    "books/files/book-569-a-formative-curriculum-for-teaching-islam-stage-four-parents-and-family-guide-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-568",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-570",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كراس أنشطة الطالب، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 120,
+   "format": "pdf",
+   "files": [
+    "books/files/book-570-a-formative-curriculum-for-teaching-islam-stage-three-student-activity-workbook-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-571",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كراس أنشطة الطالب، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 145,
+   "format": "pdf",
+   "files": [
+    "books/files/book-571-a-formative-curriculum-for-teaching-islam-stage-four-student-activity-workbook-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-572",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كراس أنشطة الطالب، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 120,
+   "format": "pdf",
+   "files": [
+    "books/files/book-572-a-formative-curriculum-for-teaching-islam-stage-three-student-activity-workbook-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-573",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كراس أنشطة الطالب، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 123,
+   "format": "pdf",
+   "files": [
+    "books/files/book-573-a-formative-curriculum-for-teaching-islam-stage-four-student-activity-workbook-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-574",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كراس أنشطة الطالب، السنة الثالثة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 122,
+   "format": "pdf",
+   "files": [
+    "books/files/book-574-a-formative-curriculum-for-teaching-islam-stage-three-student-activity-workbook-year-three-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-575",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كراس أنشطة الطالب، السنة الثالثة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 168,
+   "format": "pdf",
+   "files": [
+    "books/files/book-575-a-formative-curriculum-for-teaching-islam-stage-four-student-activity-workbook-year-three-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-576",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كراس أنشطة الطالب، السنة الرابعة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 147,
+   "format": "pdf",
+   "files": [
+    "books/files/book-576-a-formative-curriculum-for-teaching-islam-stage-four-student-activity-workbook-year-four-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-577",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 106,
+   "format": "pdf",
+   "files": [
+    "books/files/book-577-a-formative-curriculum-for-teaching-islam-early-stage-teacher-book-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-578",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-578",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": "A Formative Curriculum for Teaching Islam - The Early Stage - Teacher Lesson Book, Year One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 137,
+   "format": "pdf",
+   "files": [
+    "books/files/book-578-a-formative-curriculum-for-teaching-islam-early-stage-teacher-book-year-one-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-577",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-579",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage One: The Preparatory Stage - Teacher Lesson Book, Year One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 155,
+   "format": "pdf",
+   "files": [
+    "books/files/book-579-a-formative-curriculum-for-teaching-islam-stage-one-teacher-book-year-one-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-530",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-580",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 148,
+   "format": "pdf",
+   "files": [
+    "books/files/book-580-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-581",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-581",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - Teacher Lesson Book, Year One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 198,
+   "format": "pdf",
+   "files": [
+    "books/files/book-581-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-one-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-580",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-582",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 157,
+   "format": "pdf",
+   "files": [
+    "books/files/book-582-a-formative-curriculum-for-teaching-islam-stage-three-teacher-book-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-583",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-583",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Three: The Middle Stage - Teacher Lesson Book, Year One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 187,
+   "format": "pdf",
+   "files": [
+    "books/files/book-583-a-formative-curriculum-for-teaching-islam-stage-three-teacher-book-year-one-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-582",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-584",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 172,
+   "format": "pdf",
+   "files": [
+    "books/files/book-584-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-one-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-585",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-585",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الأولى",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Four: The Secondary Stage - Teacher Lesson Book, Year One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 250,
+   "format": "pdf",
+   "files": [
+    "books/files/book-585-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-one-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-584",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-586",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 107,
+   "format": "pdf",
+   "files": [
+    "books/files/book-586-a-formative-curriculum-for-teaching-islam-early-stage-teacher-book-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-587",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-587",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة المبكرة - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": "A Formative Curriculum for Teaching Islam - The Early Stage - Teacher Lesson Book, Year Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "books/files/book-587-a-formative-curriculum-for-teaching-islam-early-stage-teacher-book-year-two-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-586",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "early-stage",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-588",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 109,
+   "format": "pdf",
+   "files": [
+    "books/files/book-588-a-formative-curriculum-for-teaching-islam-stage-one-teacher-book-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-589",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-589",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الأولى: التمهيدية - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage One: The Preparatory Stage - Teacher Lesson Book, Year Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 137,
+   "format": "pdf",
+   "files": [
+    "books/files/book-589-a-formative-curriculum-for-teaching-islam-stage-one-teacher-book-year-two-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-588",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-one",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-590",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 128,
+   "format": "pdf",
+   "files": [
+    "books/files/book-590-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-591",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-591",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - Teacher Lesson Book, Year Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 181,
+   "format": "pdf",
+   "files": [
+    "books/files/book-591-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-two-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-590",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-592",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 158,
+   "format": "pdf",
+   "files": [
+    "books/files/book-592-a-formative-curriculum-for-teaching-islam-stage-three-teacher-book-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-593",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-593",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Three: The Middle Stage - Teacher Lesson Book, Year Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 187,
+   "format": "pdf",
+   "files": [
+    "books/files/book-593-a-formative-curriculum-for-teaching-islam-stage-three-teacher-book-year-two-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-592",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-594",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 164,
+   "format": "pdf",
+   "files": [
+    "books/files/book-594-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-two-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-595",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-595",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الثانية",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Four: The Secondary Stage - Teacher Lesson Book, Year Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 235,
+   "format": "pdf",
+   "files": [
+    "books/files/book-595-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-two-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-594",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-596",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الثالثة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 129,
+   "format": "pdf",
+   "files": [
+    "books/files/book-596-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-three-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-597",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-597",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الثالثة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - Teacher Lesson Book, Year Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 178,
+   "format": "pdf",
+   "files": [
+    "books/files/book-597-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-three-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-596",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-598",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الدروس للمعلم، السنة الثالثة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 158,
+   "format": "pdf",
+   "files": [
+    "books/files/book-598-a-formative-curriculum-for-teaching-islam-stage-three-teacher-book-year-three-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-599",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-599",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثالثة: المتوسطة - كتاب الدروس للمعلم، السنة الثالثة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Three: The Middle Stage - Teacher Lesson Book, Year Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 186,
+   "format": "pdf",
+   "files": [
+    "books/files/book-599-a-formative-curriculum-for-teaching-islam-stage-three-teacher-book-year-three-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-598",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-three",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-600",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الثالثة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 166,
+   "format": "pdf",
+   "files": [
+    "books/files/book-600-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-three-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-601",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-601",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الثالثة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Four: The Secondary Stage - Teacher Lesson Book, Year Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 235,
+   "format": "pdf",
+   "files": [
+    "books/files/book-601-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-three-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-600",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-602",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الرابعة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 134,
+   "format": "pdf",
+   "files": [
+    "books/files/book-602-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-four-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-603",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-603",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الثانية: الابتدائية - كتاب الدروس للمعلم، السنة الرابعة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Two: The Elementary Stage - Teacher Lesson Book, Year Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 187,
+   "format": "pdf",
+   "files": [
+    "books/files/book-603-a-formative-curriculum-for-teaching-islam-stage-two-teacher-book-year-four-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-602",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-two",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-604",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الرابعة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 153,
+   "format": "pdf",
+   "files": [
+    "books/files/book-604-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-four-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-605",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-605",
+   "title_ar": "منهج تربوي لتعليم الإسلام - المرحلة الرابعة: الثانوية - كتاب الدروس للمعلم، السنة الرابعة",
+   "title_en": "A Formative Curriculum for Teaching Islam - Stage Four: The Secondary Stage - Teacher Lesson Book, Year Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 217,
+   "format": "pdf",
+   "files": [
+    "books/files/book-605-a-formative-curriculum-for-teaching-islam-stage-four-teacher-book-year-four-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-604",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "curriculum",
+   "subcategory": "stage-four",
+   "tags": [
+    "teaching-islam-curriculum"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-606",
+   "title_ar": "أباطيل وأسمار الشرح الكامل",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 526,
+   "format": "pdf",
+   "files": [
+    "books/files/book-606-abatil-wa-asmar-the-complete-explanation-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-607",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-607",
+   "title_ar": "أباطيل وأسمار الشرح الكامل",
+   "title_en": "Abatil wa Asmar The Complete Explanation",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 690,
+   "format": "pdf",
+   "files": [
+    "books/files/book-607-abatil-wa-asmar-the-complete-explanation-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-606",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-608",
+   "title_ar": "أباطيل وأسمار نموذج من الشرح",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 28,
+   "format": "pdf",
+   "files": [
+    "books/files/book-608-abatil-wa-asmar-a-model-of-the-explanation-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-609",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-609",
+   "title_ar": "أباطيل وأسمار نموذج من الشرح",
+   "title_en": "Abatil wa Asmar A Model of the Explanation",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 33,
+   "format": "pdf",
+   "files": [
+    "books/files/book-609-abatil-wa-asmar-a-model-of-the-explanation-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-608",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "dawa",
+   "subcategory": "issues-of-the-ummah",
+   "tags": [
+    "abatil-wa-asmar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-610",
+   "title_ar": "الفرقان بين الحق والباطل",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 253,
+   "format": "pdf",
+   "files": [
+    "books/files/book-610-al-furqan-bayna-al-haqq-wa-l-batil-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-611",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "furqan"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-611",
+   "title_ar": "الفرقان بين الحق والباطل",
+   "title_en": "Al-Furqan bayna al-Haqq wa-l-Batil",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 428,
+   "format": "pdf",
+   "files": [
+    "books/files/book-611-al-furqan-bayna-al-haqq-wa-l-batil-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-610",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "furqan"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-612",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 24,
+   "format": "pdf",
+   "files": [
+    "books/files/book-612-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-613",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-613",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الأول",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 36,
+   "format": "pdf",
+   "files": [
+    "books/files/book-613-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-612",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-614",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 61,
+   "format": "pdf",
+   "files": [
+    "books/files/book-614-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-615",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-615",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الثاني",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 99,
+   "format": "pdf",
+   "files": [
+    "books/files/book-615-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-614",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-616",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 32,
+   "format": "pdf",
+   "files": [
+    "books/files/book-616-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-617",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-617",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الثالث",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 50,
+   "format": "pdf",
+   "files": [
+    "books/files/book-617-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-616",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-618",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 45,
+   "format": "pdf",
+   "files": [
+    "books/files/book-618-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-619",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-619",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الرابع",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 72,
+   "format": "pdf",
+   "files": [
+    "books/files/book-619-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-618",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-620",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 81,
+   "format": "pdf",
+   "files": [
+    "books/files/book-620-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-621",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-621",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الخامس",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 132,
+   "format": "pdf",
+   "files": [
+    "books/files/book-621-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-620",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-622",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 37,
+   "format": "pdf",
+   "files": [
+    "books/files/book-622-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-623",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-623",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء السادس",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 59,
+   "format": "pdf",
+   "files": [
+    "books/files/book-623-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-622",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-624",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 144,
+   "format": "pdf",
+   "files": [
+    "books/files/book-624-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-625",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-625",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء السابع",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 219,
+   "format": "pdf",
+   "files": [
+    "books/files/book-625-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-624",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-626",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 81,
+   "format": "pdf",
+   "files": [
+    "books/files/book-626-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-627",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-627",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الثامن",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 128,
+   "format": "pdf",
+   "files": [
+    "books/files/book-627-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-626",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-628",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء التاسع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 163,
+   "format": "pdf",
+   "files": [
+    "books/files/book-628-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-nine-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-629",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-629",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء التاسع",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 230,
+   "format": "pdf",
+   "files": [
+    "books/files/book-629-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-nine-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-628",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-630",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء العاشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 108,
+   "format": "pdf",
+   "files": [
+    "books/files/book-630-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-ten-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-631",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-631",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء العاشر",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 158,
+   "format": "pdf",
+   "files": [
+    "books/files/book-631-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-ten-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-630",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-632",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الحادي عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 25,
+   "format": "pdf",
+   "files": [
+    "books/files/book-632-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-eleven-ar.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-633",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-633",
+   "title_ar": "مختصر فتاوى شيخ الإسلام ابن تيمية الجزء الحادي عشر",
+   "title_en": "An Abridgement of the Fatwas of Shaykh al-Islam Ibn Taymiyya Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 35,
+   "format": "pdf",
+   "files": [
+    "books/files/book-633-an-abridgement-of-the-fatwas-of-shaykh-al-islam-ibn-taymiyya-part-eleven-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": "book-632",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "qa",
+   "subcategory": "fatwa-collections",
+   "tags": [
+    "mukhtasar-al-fatawa"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-634",
+   "title_ar": "شرح العمدة الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 343,
+   "format": "pdf",
+   "files": [
+    "books/files/book-634-sharh-al-umda-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-635",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-635",
+   "title_ar": "شرح العمدة الجزء الأول",
+   "title_en": "Sharh al-'Umda Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 569,
+   "format": "pdf",
+   "files": [
+    "books/files/book-635-sharh-al-umda-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-634",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-636",
+   "title_ar": "شرح العمدة الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 212,
+   "format": "pdf",
+   "files": [
+    "books/files/book-636-sharh-al-umda-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-637",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-637",
+   "title_ar": "شرح العمدة الجزء الثاني",
+   "title_en": "Sharh al-'Umda Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 355,
+   "format": "pdf",
+   "files": [
+    "books/files/book-637-sharh-al-umda-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-636",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-638",
+   "title_ar": "شرح العمدة الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 259,
+   "format": "pdf",
+   "files": [
+    "books/files/book-638-sharh-al-umda-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-639",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-639",
+   "title_ar": "شرح العمدة الجزء الثالث",
+   "title_en": "Sharh al-'Umda Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 426,
+   "format": "pdf",
+   "files": [
+    "books/files/book-639-sharh-al-umda-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-638",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-640",
+   "title_ar": "شرح العمدة الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 408,
+   "format": "pdf",
+   "files": [
+    "books/files/book-640-sharh-al-umda-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-641",
+   "title_ar": "شرح العمدة الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 427,
+   "format": "pdf",
+   "files": [
+    "books/files/book-641-sharh-al-umda-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-642",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-642",
+   "title_ar": "شرح العمدة الجزء الخامس",
+   "title_en": "Sharh al-'Umda Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 716,
+   "format": "pdf",
+   "files": [
+    "books/files/book-642-sharh-al-umda-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-641",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-643",
+   "title_ar": "شرح العمدة الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 259,
+   "format": "pdf",
+   "files": [
+    "books/files/book-643-sharh-al-umda-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-644",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-644",
+   "title_ar": "شرح العمدة الجزء السادس",
+   "title_en": "Sharh al-'Umda Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 417,
+   "format": "pdf",
+   "files": [
+    "books/files/book-644-sharh-al-umda-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-643",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "umda"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-645",
+   "title_ar": "الرد على المنطقيين الجزء الأول",
+   "title_en": "Ar-Radd ala al-Mantiqiyyin Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 575,
+   "format": "pdf",
+   "files": [
+    "books/files/book-645-ar-radd-ala-al-mantiqiyyin-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-825",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-646",
+   "title_ar": "الرد على المنطقيين الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 321,
+   "format": "pdf",
+   "files": [
+    "books/files/book-646-ar-radd-ala-al-mantiqiyyin-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-647",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-647",
+   "title_ar": "الرد على المنطقيين الجزء الثاني",
+   "title_en": "Ar-Radd ala al-Mantiqiyyin Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 553,
+   "format": "pdf",
+   "files": [
+    "books/files/book-647-ar-radd-ala-al-mantiqiyyin-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-646",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-648",
+   "title_ar": "بغية المرتاد الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 123,
+   "format": "pdf",
+   "files": [
+    "books/files/book-648-bughyat-al-murtad-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-649",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-649",
+   "title_ar": "بغية المرتاد الجزء الأول",
+   "title_en": "Bughyat al-Murtad Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 199,
+   "format": "pdf",
+   "files": [
+    "books/files/book-649-bughyat-al-murtad-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-648",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-650",
+   "title_ar": "بغية المرتاد الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "books/files/book-650-bughyat-al-murtad-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-651",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-651",
+   "title_ar": "بغية المرتاد الجزء الثاني",
+   "title_en": "Bughyat al-Murtad Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 234,
+   "format": "pdf",
+   "files": [
+    "books/files/book-651-bughyat-al-murtad-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-650",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bughyat-al-murtad"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-652",
+   "title_ar": "التسعينية الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 132,
+   "format": "pdf",
+   "files": [
+    "books/files/book-652-at-tis-iniyya-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-653",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-653",
+   "title_ar": "التسعينية الجزء الأول",
+   "title_en": "At-Tis'iniyya Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 213,
+   "format": "pdf",
+   "files": [
+    "books/files/book-653-at-tis-iniyya-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-652",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-654",
+   "title_ar": "التسعينية الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 261,
+   "format": "pdf",
+   "files": [
+    "books/files/book-654-at-tis-iniyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-655",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-655",
+   "title_ar": "التسعينية الجزء الثاني",
+   "title_en": "At-Tis'iniyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 432,
+   "format": "pdf",
+   "files": [
+    "books/files/book-655-at-tis-iniyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-654",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-656",
+   "title_ar": "التسعينية الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 201,
+   "format": "pdf",
+   "files": [
+    "books/files/book-656-at-tis-iniyya-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-657",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-657",
+   "title_ar": "التسعينية الجزء الثالث",
+   "title_en": "At-Tis'iniyya Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 346,
+   "format": "pdf",
+   "files": [
+    "books/files/book-657-at-tis-iniyya-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-656",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tisiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-658",
+   "title_ar": "الصفدية الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 262,
+   "format": "pdf",
+   "files": [
+    "books/files/book-658-as-safadiyya-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-659",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-659",
+   "title_ar": "الصفدية الجزء الأول",
+   "title_en": "As-Safadiyya Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 448,
+   "format": "pdf",
+   "files": [
+    "books/files/book-659-as-safadiyya-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-658",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-660",
+   "title_ar": "الصفدية الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 325,
+   "format": "pdf",
+   "files": [
+    "books/files/book-660-as-safadiyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-661",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-661",
+   "title_ar": "الصفدية الجزء الثاني",
+   "title_en": "As-Safadiyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 560,
+   "format": "pdf",
+   "files": [
+    "books/files/book-661-as-safadiyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-660",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "safadiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-662",
+   "title_ar": "الرد على البكري",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 241,
+   "format": "pdf",
+   "files": [
+    "books/files/book-662-ar-radd-ala-al-bakri-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-663",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-bakri"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-663",
+   "title_ar": "الرد على البكري",
+   "title_en": "Ar-Radd ala al-Bakri",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 409,
+   "format": "pdf",
+   "files": [
+    "books/files/book-663-ar-radd-ala-al-bakri-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-662",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-bakri"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-664",
+   "title_ar": "الإيمان الأوسط",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 239,
+   "format": "pdf",
+   "files": [
+    "books/files/book-664-al-iman-al-awsat-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-665",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "iman-awsat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-665",
+   "title_ar": "الإيمان الأوسط",
+   "title_en": "Al-Iman al-Awsat",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 373,
+   "format": "pdf",
+   "files": [
+    "books/files/book-665-al-iman-al-awsat-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-664",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "iman-awsat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-666",
+   "title_ar": "شرح حديث النزول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 241,
+   "format": "pdf",
+   "files": [
+    "books/files/book-666-sharh-hadith-an-nuzul-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-667",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "nuzul"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-667",
+   "title_ar": "شرح حديث النزول",
+   "title_en": "Sharh Hadith an-Nuzul",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 395,
+   "format": "pdf",
+   "files": [
+    "books/files/book-667-sharh-hadith-an-nuzul-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-666",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "hadith",
+   "subcategory": "hadith-sciences",
+   "tags": [
+    "nuzul"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-668",
+   "title_ar": "مقدمة في أصول التفسير",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 63,
+   "format": "pdf",
+   "files": [
+    "books/files/book-668-muqaddima-fi-usul-at-tafsir-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-669",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "usul-at-tafsir"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-669",
+   "title_ar": "مقدمة في أصول التفسير",
+   "title_en": "Muqaddima fi Usul at-Tafsir",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 101,
+   "format": "pdf",
+   "files": [
+    "books/files/book-669-muqaddima-fi-usul-at-tafsir-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-668",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "usul-at-tafsir"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-670",
+   "title_ar": "الرد على الأخنائي",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 314,
+   "format": "pdf",
+   "files": [
+    "books/files/book-670-ar-radd-ala-al-akhna-i-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-671",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-akhnai"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-671",
+   "title_ar": "الرد على الأخنائي",
+   "title_en": "Ar-Radd ala al-Akhna'i",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 514,
+   "format": "pdf",
+   "files": [
+    "books/files/book-671-ar-radd-ala-al-akhna-i-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-670",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-akhnai"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-672",
+   "title_ar": "القواعد النورانية الفقهية الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 113,
+   "format": "pdf",
+   "files": [
+    "books/files/book-672-al-qawa-id-an-nuraniyya-al-fiqhiyya-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-673",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-673",
+   "title_ar": "القواعد النورانية الفقهية الجزء الأول",
+   "title_en": "Al-Qawa'id an-Nuraniyya al-Fiqhiyya Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 182,
+   "format": "pdf",
+   "files": [
+    "books/files/book-673-al-qawa-id-an-nuraniyya-al-fiqhiyya-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-672",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-674",
+   "title_ar": "القواعد النورانية الفقهية الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 181,
+   "format": "pdf",
+   "files": [
+    "books/files/book-674-al-qawa-id-an-nuraniyya-al-fiqhiyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-675",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-675",
+   "title_ar": "القواعد النورانية الفقهية الجزء الثاني",
+   "title_en": "Al-Qawa'id an-Nuraniyya al-Fiqhiyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 298,
+   "format": "pdf",
+   "files": [
+    "books/files/book-675-al-qawa-id-an-nuraniyya-al-fiqhiyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-674",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "usul-al-fiqh",
+   "tags": [
+    "qawaid-nuraniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-676",
+   "title_ar": "المسائل الماردينية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 126,
+   "format": "pdf",
+   "files": [
+    "books/files/book-676-al-masa-il-al-maridiniyya-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-677",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "maridiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-677",
+   "title_ar": "المسائل الماردينية",
+   "title_en": "Al-Masa'il al-Maridiniyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 199,
+   "format": "pdf",
+   "files": [
+    "books/files/book-677-al-masa-il-al-maridiniyya-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-676",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "fiqh",
+   "subcategory": "fiqh-texts",
+   "tags": [
+    "maridiniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-678",
+   "title_ar": "الإكليل في المتشابه والتأويل",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 70,
+   "format": "pdf",
+   "files": [
+    "books/files/book-678-al-iklil-fi-al-mutashabih-wa-t-ta-wil-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iklil"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-679",
+   "title_ar": "الوصية الكبرى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 86,
+   "format": "pdf",
+   "files": [
+    "books/files/book-679-al-wasiyya-al-kubra-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-680",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasiyya-kubra"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-680",
+   "title_ar": "الوصية الكبرى",
+   "title_en": "Al-Wasiyya al-Kubra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "books/files/book-680-al-wasiyya-al-kubra-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-679",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasiyya-kubra"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-681",
+   "title_ar": "الوصية الصغرى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 32,
+   "format": "pdf",
+   "files": [
+    "books/files/book-681-al-wasiyya-as-sughra-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-682",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "wasiyya-sughra"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-682",
+   "title_ar": "الوصية الصغرى",
+   "title_en": "Al-Wasiyya as-Sughra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 48,
+   "format": "pdf",
+   "files": [
+    "books/files/book-682-al-wasiyya-as-sughra-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-681",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "wasiyya-sughra"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-683",
+   "title_ar": "بيان تلبيس الجهمية الجزء الثالث",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 411,
+   "format": "pdf",
+   "files": [
+    "books/files/book-683-bayan-talbis-al-jahmiyya-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-794",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-684",
+   "title_ar": "منهاج السنة النبوية الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 315,
+   "format": "pdf",
+   "files": [
+    "books/files/book-684-minhaj-as-sunna-an-nabawiyya-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-685",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-685",
+   "title_ar": "منهاج السنة النبوية الجزء الأول",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 502,
+   "format": "pdf",
+   "files": [
+    "books/files/book-685-minhaj-as-sunna-an-nabawiyya-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-684",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-686",
+   "title_ar": "منهاج السنة النبوية الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 329,
+   "format": "pdf",
+   "files": [
+    "books/files/book-686-minhaj-as-sunna-an-nabawiyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-687",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-687",
+   "title_ar": "منهاج السنة النبوية الجزء الثاني",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 523,
+   "format": "pdf",
+   "files": [
+    "books/files/book-687-minhaj-as-sunna-an-nabawiyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-686",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-688",
+   "title_ar": "منهاج السنة النبوية الجزء الثالث",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 408,
+   "format": "pdf",
+   "files": [
+    "books/files/book-688-minhaj-as-sunna-an-nabawiyya-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-784",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-689",
+   "title_ar": "منهاج السنة النبوية الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 324,
+   "format": "pdf",
+   "files": [
+    "books/files/book-689-minhaj-as-sunna-an-nabawiyya-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-690",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-690",
+   "title_ar": "منهاج السنة النبوية الجزء الرابع",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 525,
+   "format": "pdf",
+   "files": [
+    "books/files/book-690-minhaj-as-sunna-an-nabawiyya-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-689",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-691",
+   "title_ar": "منهاج السنة النبوية الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 301,
+   "format": "pdf",
+   "files": [
+    "books/files/book-691-minhaj-as-sunna-an-nabawiyya-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-692",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-692",
+   "title_ar": "منهاج السنة النبوية الجزء الخامس",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 481,
+   "format": "pdf",
+   "files": [
+    "books/files/book-692-minhaj-as-sunna-an-nabawiyya-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-691",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-693",
+   "title_ar": "منهاج السنة النبوية الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 285,
+   "format": "pdf",
+   "files": [
+    "books/files/book-693-minhaj-as-sunna-an-nabawiyya-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-694",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-694",
+   "title_ar": "منهاج السنة النبوية الجزء السادس",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 454,
+   "format": "pdf",
+   "files": [
+    "books/files/book-694-minhaj-as-sunna-an-nabawiyya-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-693",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-695",
+   "title_ar": "منهاج السنة النبوية الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 313,
+   "format": "pdf",
+   "files": [
+    "books/files/book-695-minhaj-as-sunna-an-nabawiyya-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-785",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-696",
+   "title_ar": "الجواب الصحيح الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 208,
+   "format": "pdf",
+   "files": [
+    "books/files/book-696-al-jawab-as-sahih-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-697",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-697",
+   "title_ar": "الجواب الصحيح الجزء الثاني",
+   "title_en": "Al-Jawab as-Sahih Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 353,
+   "format": "pdf",
+   "files": [
+    "books/files/book-697-al-jawab-as-sahih-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-696",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-698",
+   "title_ar": "الجواب الصحيح الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 282,
+   "format": "pdf",
+   "files": [
+    "books/files/book-698-al-jawab-as-sahih-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-699",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-699",
+   "title_ar": "الجواب الصحيح الجزء الثالث",
+   "title_en": "Al-Jawab as-Sahih Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 435,
+   "format": "pdf",
+   "files": [
+    "books/files/book-699-al-jawab-as-sahih-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-698",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-700",
+   "title_ar": "الجواب الصحيح الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 280,
+   "format": "pdf",
+   "files": [
+    "books/files/book-700-al-jawab-as-sahih-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-701",
+   "title_ar": "الجواب الصحيح الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 216,
+   "format": "pdf",
+   "files": [
+    "books/files/book-701-al-jawab-as-sahih-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-702",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-702",
+   "title_ar": "الجواب الصحيح الجزء الخامس",
+   "title_en": "Al-Jawab as-Sahih Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 339,
+   "format": "pdf",
+   "files": [
+    "books/files/book-702-al-jawab-as-sahih-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-701",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-703",
+   "title_ar": "الجواب الصحيح الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 210,
+   "format": "pdf",
+   "files": [
+    "books/files/book-703-al-jawab-as-sahih-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-704",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-704",
+   "title_ar": "الجواب الصحيح الجزء السادس",
+   "title_en": "Al-Jawab as-Sahih Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 339,
+   "format": "pdf",
+   "files": [
+    "books/files/book-704-al-jawab-as-sahih-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-703",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-705",
+   "title_ar": "درء تعارض العقل والنقل الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 282,
+   "format": "pdf",
+   "files": [
+    "books/files/book-705-dar-ta-arud-al-aql-wa-n-naql-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-706",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-706",
+   "title_ar": "درء تعارض العقل والنقل الجزء الأول",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 463,
+   "format": "pdf",
+   "files": [
+    "books/files/book-706-dar-ta-arud-al-aql-wa-n-naql-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-705",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-707",
+   "title_ar": "درء تعارض العقل والنقل الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 234,
+   "format": "pdf",
+   "files": [
+    "books/files/book-707-dar-ta-arud-al-aql-wa-n-naql-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-708",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-708",
+   "title_ar": "درء تعارض العقل والنقل الجزء الثاني",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 375,
+   "format": "pdf",
+   "files": [
+    "books/files/book-708-dar-ta-arud-al-aql-wa-n-naql-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-707",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-709",
+   "title_ar": "درء تعارض العقل والنقل الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 297,
+   "format": "pdf",
+   "files": [
+    "books/files/book-709-dar-ta-arud-al-aql-wa-n-naql-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-710",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-710",
+   "title_ar": "درء تعارض العقل والنقل الجزء الثالث",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 480,
+   "format": "pdf",
+   "files": [
+    "books/files/book-710-dar-ta-arud-al-aql-wa-n-naql-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-709",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-711",
+   "title_ar": "درء تعارض العقل والنقل الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 179,
+   "format": "pdf",
+   "files": [
+    "books/files/book-711-dar-ta-arud-al-aql-wa-n-naql-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-712",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-712",
+   "title_ar": "درء تعارض العقل والنقل الجزء الرابع",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 287,
+   "format": "pdf",
+   "files": [
+    "books/files/book-712-dar-ta-arud-al-aql-wa-n-naql-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-711",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-713",
+   "title_ar": "درء تعارض العقل والنقل الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 251,
+   "format": "pdf",
+   "files": [
+    "books/files/book-713-dar-ta-arud-al-aql-wa-n-naql-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-714",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-714",
+   "title_ar": "درء تعارض العقل والنقل الجزء الخامس",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 427,
+   "format": "pdf",
+   "files": [
+    "books/files/book-714-dar-ta-arud-al-aql-wa-n-naql-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-713",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-715",
+   "title_ar": "درء تعارض العقل والنقل الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 246,
+   "format": "pdf",
+   "files": [
+    "books/files/book-715-dar-ta-arud-al-aql-wa-n-naql-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-716",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-716",
+   "title_ar": "درء تعارض العقل والنقل الجزء السادس",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 401,
+   "format": "pdf",
+   "files": [
+    "books/files/book-716-dar-ta-arud-al-aql-wa-n-naql-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-715",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-717",
+   "title_ar": "درء تعارض العقل والنقل الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 288,
+   "format": "pdf",
+   "files": [
+    "books/files/book-717-dar-ta-arud-al-aql-wa-n-naql-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-718",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-718",
+   "title_ar": "درء تعارض العقل والنقل الجزء السابع",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 478,
+   "format": "pdf",
+   "files": [
+    "books/files/book-718-dar-ta-arud-al-aql-wa-n-naql-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-717",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-719",
+   "title_ar": "درء تعارض العقل والنقل الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 346,
+   "format": "pdf",
+   "files": [
+    "books/files/book-719-dar-ta-arud-al-aql-wa-n-naql-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-720",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-720",
+   "title_ar": "درء تعارض العقل والنقل الجزء الثامن",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 565,
+   "format": "pdf",
+   "files": [
+    "books/files/book-720-dar-ta-arud-al-aql-wa-n-naql-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-719",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-721",
+   "title_ar": "درء تعارض العقل والنقل الجزء التاسع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 325,
+   "format": "pdf",
+   "files": [
+    "books/files/book-721-dar-ta-arud-al-aql-wa-n-naql-part-nine-ar.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-722",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-722",
+   "title_ar": "درء تعارض العقل والنقل الجزء التاسع",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Nine",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 522,
+   "format": "pdf",
+   "files": [
+    "books/files/book-722-dar-ta-arud-al-aql-wa-n-naql-part-nine-en.pdf"
+   ],
+   "part": 9,
+   "parts": null,
+   "cover": null,
+   "companion": "book-721",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-723",
+   "title_ar": "درء تعارض العقل والنقل الجزء العاشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 229,
+   "format": "pdf",
+   "files": [
+    "books/files/book-723-dar-ta-arud-al-aql-wa-n-naql-part-ten-ar.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-724",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-724",
+   "title_ar": "درء تعارض العقل والنقل الجزء العاشر",
+   "title_en": "Dar' Ta'arud al-'Aql wa-n-Naql Part Ten",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 370,
+   "format": "pdf",
+   "files": [
+    "books/files/book-724-dar-ta-arud-al-aql-wa-n-naql-part-ten-en.pdf"
+   ],
+   "part": 10,
+   "parts": null,
+   "cover": null,
+   "companion": "book-723",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "dar-taarud"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-725",
+   "title_ar": "القيامة الصغرى",
+   "title_en": "Al-Qiyama as-Sughra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 375,
+   "format": "pdf",
+   "files": [
+    "books/files/book-725-al-qiyama-as-sughra-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-806",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-726",
+   "title_ar": "القيامة الكبرى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 184,
+   "format": "pdf",
+   "files": [
+    "books/files/book-726-al-qiyama-al-kubra-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-727",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-727",
+   "title_ar": "القيامة الكبرى",
+   "title_en": "Al-Qiyama al-Kubra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 298,
+   "format": "pdf",
+   "files": [
+    "books/files/book-727-al-qiyama-al-kubra-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-726",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-728",
+   "title_ar": "الجنة والنار",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 218,
+   "format": "pdf",
+   "files": [
+    "books/files/book-728-al-janna-wa-n-nar-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-729",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-729",
+   "title_ar": "الجنة والنار",
+   "title_en": "Al-Janna wa-n-Nar",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 328,
+   "format": "pdf",
+   "files": [
+    "books/files/book-729-al-janna-wa-n-nar-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-728",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-730",
+   "title_ar": "القضاء والقدر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 88,
+   "format": "pdf",
+   "files": [
+    "books/files/book-730-al-qada-wa-l-qadar-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-731",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "qada-qadar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-731",
+   "title_ar": "القضاء والقدر",
+   "title_en": "Al-Qada' wa-l-Qadar",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 141,
+   "format": "pdf",
+   "files": [
+    "books/files/book-731-al-qada-wa-l-qadar-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-730",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "faith-tawhid",
+   "tags": [
+    "qada-qadar"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-732",
+   "title_ar": "الرسل والرسالات",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 180,
+   "format": "pdf",
+   "files": [
+    "books/files/book-732-ar-rusul-wa-r-risalat-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-805",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "rusul-risalat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-733",
+   "title_ar": "العقيدة الواسطية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 89,
+   "format": "pdf",
+   "files": [
+    "books/files/book-733-al-aqida-al-wasitiyya-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-734",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasitiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-734",
+   "title_ar": "العقيدة الواسطية",
+   "title_en": "Al-'Aqida al-Wasitiyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 142,
+   "format": "pdf",
+   "files": [
+    "books/files/book-734-al-aqida-al-wasitiyya-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-733",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "wasitiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-735",
+   "title_ar": "العقيدة الطحاوية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 85,
+   "format": "pdf",
+   "files": [
+    "books/files/book-735-al-aqida-al-tahawiyya-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-736",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tahawiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-736",
+   "title_ar": "العقيدة الطحاوية",
+   "title_en": "Al-Aqida al-Tahawiyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 130,
+   "format": "pdf",
+   "files": [
+    "books/files/book-736-al-aqida-al-tahawiyya-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-735",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "tahawiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-737",
+   "title_ar": "العقيدة الحموية الكبرى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 134,
+   "format": "pdf",
+   "files": [
+    "books/files/book-737-al-aqida-al-hamawiyya-al-kubra-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-738",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "hamawiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-738",
+   "title_ar": "العقيدة الحموية الكبرى",
+   "title_en": "Al-'Aqida al-Hamawiyya al-Kubra",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 215,
+   "format": "pdf",
+   "files": [
+    "books/files/book-738-al-aqida-al-hamawiyya-al-kubra-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-737",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "hamawiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-739",
+   "title_ar": "شرح العقيدة الأصفهانية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "books/files/book-739-sharh-al-aqida-al-asfahaniyya-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-740",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "asfahaniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-740",
+   "title_ar": "شرح العقيدة الأصفهانية",
+   "title_en": "Sharh al-Aqida al-Asfahaniyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 387,
+   "format": "pdf",
+   "files": [
+    "books/files/book-740-sharh-al-aqida-al-asfahaniyya-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-739",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "asfahaniyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-741",
+   "title_ar": "التحفة العراقية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 131,
+   "format": "pdf",
+   "files": [
+    "books/files/book-741-al-tuhfa-al-iraqiyya-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-742",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "tuhfa-iraqiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-742",
+   "title_ar": "التحفة العراقية",
+   "title_en": "Al-Tuhfa al-Iraqiyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 209,
+   "format": "pdf",
+   "files": [
+    "books/files/book-742-al-tuhfa-al-iraqiyya-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-741",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "tuhfa-iraqiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-743",
+   "title_ar": "أمراض القلوب وشفاؤها",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 118,
+   "format": "pdf",
+   "files": [
+    "books/files/book-743-amrad-al-qulub-wa-shifa-uha-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-744",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "amrad-al-qulub"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-744",
+   "title_ar": "أمراض القلوب وشفاؤها",
+   "title_en": "Amrad al-Qulub wa-Shifa'uha",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 183,
+   "format": "pdf",
+   "files": [
+    "books/files/book-744-amrad-al-qulub-wa-shifa-uha-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-743",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "amrad-al-qulub"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-745",
+   "title_ar": "الحسنة والسيئة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 178,
+   "format": "pdf",
+   "files": [
+    "books/files/book-745-al-hasana-wa-s-sayyi-a-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-746",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "hasana-sayyia"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-746",
+   "title_ar": "الحسنة والسيئة",
+   "title_en": "Al-Hasana wa-s-Sayyi'a",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 286,
+   "format": "pdf",
+   "files": [
+    "books/files/book-746-al-hasana-wa-s-sayyi-a-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-745",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "manners",
+   "tags": [
+    "hasana-sayyia"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-747",
+   "title_ar": "قاعدة جليلة في التوسل والوسيلة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 318,
+   "format": "pdf",
+   "files": [
+    "books/files/book-747-qa-ida-jalila-fi-at-tawassul-wa-l-wasila-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-748",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "qaida-jalila"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-748",
+   "title_ar": "قاعدة جليلة في التوسل والوسيلة",
+   "title_en": "Qa'ida Jalila fi at-Tawassul wa-l-Wasila",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 521,
+   "format": "pdf",
+   "files": [
+    "books/files/book-748-qa-ida-jalila-fi-at-tawassul-wa-l-wasila-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-747",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "qaida-jalila"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-749",
+   "title_ar": "قاعدة في المحبة",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 170,
+   "format": "pdf",
+   "files": [
+    "books/files/book-749-qa-ida-fi-al-mahabba-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-750",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "qaida-fi-al-mahabba"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-750",
+   "title_ar": "قاعدة في المحبة",
+   "title_en": "Qa'ida fi al-Mahabba",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 278,
+   "format": "pdf",
+   "files": [
+    "books/files/book-750-qa-ida-fi-al-mahabba-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-749",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "qaida-fi-al-mahabba"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-751",
+   "title_ar": "العبودية",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 133,
+   "format": "pdf",
+   "files": [
+    "books/files/book-751-al-ubudiyya-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-752",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "ubudiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-752",
+   "title_ar": "العبودية",
+   "title_en": "Al-'Ubudiyya",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 218,
+   "format": "pdf",
+   "files": [
+    "books/files/book-752-al-ubudiyya-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-751",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "ubudiyya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-753",
+   "title_ar": "الفرقان بين أولياء الرحمن وأولياء الشيطان",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 159,
+   "format": "pdf",
+   "files": [
+    "books/files/book-753-al-furqan-between-the-allies-of-the-most-merciful-and-the-allies-of-satan-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-754",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "furqan-awliya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-754",
+   "title_ar": "الفرقان بين أولياء الرحمن وأولياء الشيطان",
+   "title_en": "Al-Furqan Between the Allies of the Most Merciful and the Allies of Satan",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 270,
+   "format": "pdf",
+   "files": [
+    "books/files/book-754-al-furqan-between-the-allies-of-the-most-merciful-and-the-allies-of-satan-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-753",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "furqan-awliya"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-755",
+   "title_ar": "الاستقامة الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 309,
+   "format": "pdf",
+   "files": [
+    "books/files/book-755-al-istiqama-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-756",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-756",
+   "title_ar": "الاستقامة الجزء الأول",
+   "title_en": "Al-Istiqama Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 494,
+   "format": "pdf",
+   "files": [
+    "books/files/book-756-al-istiqama-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-755",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-757",
+   "title_ar": "الاستقامة الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 191,
+   "format": "pdf",
+   "files": [
+    "books/files/book-757-al-istiqama-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-758",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-758",
+   "title_ar": "الاستقامة الجزء الثاني",
+   "title_en": "Al-Istiqama Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 312,
+   "format": "pdf",
+   "files": [
+    "books/files/book-758-al-istiqama-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-757",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "tazkiya",
+   "subcategory": "purification-of-the-soul",
+   "tags": [
+    "istiqama"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-759",
+   "title_ar": "الصارم المسلول على شاتم الرسول الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 269,
+   "format": "pdf",
+   "files": [
+    "books/files/book-759-as-sarim-al-maslul-ala-shatim-ar-rasul-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-807",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-760",
+   "title_ar": "اقتضاء الصراط المستقيم الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 298,
+   "format": "pdf",
+   "files": [
+    "books/files/book-760-iqtida-al-sirat-al-mustaqim-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-761",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-761",
+   "title_ar": "اقتضاء الصراط المستقيم الجزء الأول",
+   "title_en": "Iqtida' al-Sirat al-Mustaqim Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 461,
+   "format": "pdf",
+   "files": [
+    "books/files/book-761-iqtida-al-sirat-al-mustaqim-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-760",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-762",
+   "title_ar": "اقتضاء الصراط المستقيم الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 323,
+   "format": "pdf",
+   "files": [
+    "books/files/book-762-iqtida-al-sirat-al-mustaqim-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-763",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-763",
+   "title_ar": "اقتضاء الصراط المستقيم الجزء الثاني",
+   "title_en": "Iqtida' al-Sirat al-Mustaqim Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 509,
+   "format": "pdf",
+   "files": [
+    "books/files/book-763-iqtida-al-sirat-al-mustaqim-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-762",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "iqtida"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-764",
+   "title_ar": "تفسير القرآن الكريم الجزء الحادي عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Eleven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 239,
+   "format": "pdf",
+   "files": [
+    "books/files/book-764-tafsir-of-the-holy-qur-an-part-eleven-en.pdf"
+   ],
+   "part": 11,
+   "parts": null,
+   "cover": null,
+   "companion": null,
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-765",
+   "title_ar": "تفسير القرآن الكريم الجزء الثاني عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 197,
+   "format": "pdf",
+   "files": [
+    "books/files/book-765-tafsir-of-the-holy-qur-an-part-twelve-ar.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": "book-766",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-766",
+   "title_ar": "تفسير القرآن الكريم الجزء الثاني عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Twelve",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 258,
+   "format": "pdf",
+   "files": [
+    "books/files/book-766-tafsir-of-the-holy-qur-an-part-twelve-en.pdf"
+   ],
+   "part": 12,
+   "parts": null,
+   "cover": null,
+   "companion": "book-765",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-767",
+   "title_ar": "تفسير القرآن الكريم الجزء الثالث عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 157,
+   "format": "pdf",
+   "files": [
+    "books/files/book-767-tafsir-of-the-holy-qur-an-part-thirteen-ar.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": "book-810",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-768",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 234,
+   "format": "pdf",
+   "files": [
+    "books/files/book-768-tafsir-of-the-holy-qur-an-part-fourteen-ar.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": "book-769",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-769",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Fourteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 320,
+   "format": "pdf",
+   "files": [
+    "books/files/book-769-tafsir-of-the-holy-qur-an-part-fourteen-en.pdf"
+   ],
+   "part": 14,
+   "parts": null,
+   "cover": null,
+   "companion": "book-768",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-770",
+   "title_ar": "تفسير القرآن الكريم الجزء الخامس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 218,
+   "format": "pdf",
+   "files": [
+    "books/files/book-770-tafsir-of-the-holy-qur-an-part-fifteen-ar.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": "book-771",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-771",
+   "title_ar": "تفسير القرآن الكريم الجزء الخامس عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Fifteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 293,
+   "format": "pdf",
+   "files": [
+    "books/files/book-771-tafsir-of-the-holy-qur-an-part-fifteen-en.pdf"
+   ],
+   "part": 15,
+   "parts": null,
+   "cover": null,
+   "companion": "book-770",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-772",
+   "title_ar": "تفسير القرآن الكريم الجزء السادس عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 292,
+   "format": "pdf",
+   "files": [
+    "books/files/book-772-tafsir-of-the-holy-qur-an-part-sixteen-ar.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": "book-773",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-773",
+   "title_ar": "تفسير القرآن الكريم الجزء السادس عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Sixteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 411,
+   "format": "pdf",
+   "files": [
+    "books/files/book-773-tafsir-of-the-holy-qur-an-part-sixteen-en.pdf"
+   ],
+   "part": 16,
+   "parts": null,
+   "cover": null,
+   "companion": "book-772",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-774",
+   "title_ar": "تفسير القرآن الكريم الجزء السابع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 245,
+   "format": "pdf",
+   "files": [
+    "books/files/book-774-tafsir-of-the-holy-qur-an-part-seventeen-ar.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": "book-775",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-775",
+   "title_ar": "تفسير القرآن الكريم الجزء السابع عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Seventeen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 331,
+   "format": "pdf",
+   "files": [
+    "books/files/book-775-tafsir-of-the-holy-qur-an-part-seventeen-en.pdf"
+   ],
+   "part": 17,
+   "parts": null,
+   "cover": null,
+   "companion": "book-774",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-776",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 427,
+   "format": "pdf",
+   "files": [
+    "books/files/book-776-al-sirah-al-nabawiyyah-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-777",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-777",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الأول",
+   "title_en": "Al-Sirah al-Nabawiyyah by Ibn Hisham Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 413,
+   "format": "pdf",
+   "files": [
+    "books/files/book-777-al-sirah-al-nabawiyyah-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-776",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-778",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 376,
+   "format": "pdf",
+   "files": [
+    "books/files/book-778-al-sirah-al-nabawiyyah-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-779",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-779",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الثاني",
+   "title_en": "Al-Sirah al-Nabawiyyah by Ibn Hisham Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 462,
+   "format": "pdf",
+   "files": [
+    "books/files/book-779-al-sirah-al-nabawiyyah-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-778",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-780",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 315,
+   "format": "pdf",
+   "files": [
+    "books/files/book-780-al-sirah-al-nabawiyyah-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-781",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-781",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الثالث",
+   "title_en": "Al-Sirah al-Nabawiyyah by Ibn Hisham Part Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 419,
+   "format": "pdf",
+   "files": [
+    "books/files/book-781-al-sirah-al-nabawiyyah-part-three-en.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-780",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-782",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 332,
+   "format": "pdf",
+   "files": [
+    "books/files/book-782-al-sirah-al-nabawiyyah-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-783",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-783",
+   "title_ar": "السيرة النبوية لابن هشام الجزء الرابع",
+   "title_en": "Al-Sirah al-Nabawiyyah by Ibn Hisham Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 430,
+   "format": "pdf",
+   "files": [
+    "books/files/book-783-al-sirah-al-nabawiyyah-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-782",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "seerah",
+   "subcategory": "seerah-sermons-reflections",
+   "tags": [
+    "sirat-ibn-hisham"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-784",
+   "title_ar": "منهاج السنة النبوية الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 254,
+   "format": "pdf",
+   "files": [
+    "books/files/book-784-minhaj-as-sunna-an-nabawiyya-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-688",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-785",
+   "title_ar": "منهاج السنة النبوية الجزء السابع",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 507,
+   "format": "pdf",
+   "files": [
+    "books/files/book-785-minhaj-as-sunna-an-nabawiyya-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-695",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-786",
+   "title_ar": "منهاج السنة النبوية الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 345,
+   "format": "pdf",
+   "files": [
+    "books/files/book-786-minhaj-as-sunna-an-nabawiyya-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-787",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-787",
+   "title_ar": "منهاج السنة النبوية الجزء الثامن",
+   "title_en": "Minhaj as-Sunna an-Nabawiyya Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 556,
+   "format": "pdf",
+   "files": [
+    "books/files/book-787-minhaj-as-sunna-an-nabawiyya-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-786",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "minhaj-as-sunna"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-788",
+   "title_ar": "الجواب الصحيح الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 170,
+   "format": "pdf",
+   "files": [
+    "books/files/book-788-al-jawab-as-sahih-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-789",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-789",
+   "title_ar": "الجواب الصحيح الجزء الأول",
+   "title_en": "Al-Jawab as-Sahih Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 276,
+   "format": "pdf",
+   "files": [
+    "books/files/book-789-al-jawab-as-sahih-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-788",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "jawab-as-sahih"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-790",
+   "title_ar": "بيان تلبيس الجهمية الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 283,
+   "format": "pdf",
+   "files": [
+    "books/files/book-790-bayan-talbis-al-jahmiyya-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-791",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-791",
+   "title_ar": "بيان تلبيس الجهمية الجزء الأول",
+   "title_en": "Bayan Talbis al-Jahmiyya Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 455,
+   "format": "pdf",
+   "files": [
+    "books/files/book-791-bayan-talbis-al-jahmiyya-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-790",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-792",
+   "title_ar": "بيان تلبيس الجهمية الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 195,
+   "format": "pdf",
+   "files": [
+    "books/files/book-792-bayan-talbis-al-jahmiyya-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-793",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-793",
+   "title_ar": "بيان تلبيس الجهمية الجزء الثاني",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 332,
+   "format": "pdf",
+   "files": [
+    "books/files/book-793-bayan-talbis-al-jahmiyya-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-792",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-794",
+   "title_ar": "بيان تلبيس الجهمية الجزء الثالث",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 256,
+   "format": "pdf",
+   "files": [
+    "books/files/book-794-bayan-talbis-al-jahmiyya-part-three-ar.pdf"
+   ],
+   "part": 3,
+   "parts": null,
+   "cover": null,
+   "companion": "book-683",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-795",
+   "title_ar": "بيان تلبيس الجهمية الجزء الرابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 267,
+   "format": "pdf",
+   "files": [
+    "books/files/book-795-bayan-talbis-al-jahmiyya-part-four-ar.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-796",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-796",
+   "title_ar": "بيان تلبيس الجهمية الجزء الرابع",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Four",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 426,
+   "format": "pdf",
+   "files": [
+    "books/files/book-796-bayan-talbis-al-jahmiyya-part-four-en.pdf"
+   ],
+   "part": 4,
+   "parts": null,
+   "cover": null,
+   "companion": "book-795",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-797",
+   "title_ar": "بيان تلبيس الجهمية الجزء الخامس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 229,
+   "format": "pdf",
+   "files": [
+    "books/files/book-797-bayan-talbis-al-jahmiyya-part-five-ar.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-798",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-798",
+   "title_ar": "بيان تلبيس الجهمية الجزء الخامس",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Five",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 385,
+   "format": "pdf",
+   "files": [
+    "books/files/book-798-bayan-talbis-al-jahmiyya-part-five-en.pdf"
+   ],
+   "part": 5,
+   "parts": null,
+   "cover": null,
+   "companion": "book-797",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-799",
+   "title_ar": "بيان تلبيس الجهمية الجزء السادس",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 195,
+   "format": "pdf",
+   "files": [
+    "books/files/book-799-bayan-talbis-al-jahmiyya-part-six-ar.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-800",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-800",
+   "title_ar": "بيان تلبيس الجهمية الجزء السادس",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Six",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 328,
+   "format": "pdf",
+   "files": [
+    "books/files/book-800-bayan-talbis-al-jahmiyya-part-six-en.pdf"
+   ],
+   "part": 6,
+   "parts": null,
+   "cover": null,
+   "companion": "book-799",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-801",
+   "title_ar": "بيان تلبيس الجهمية الجزء السابع",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 207,
+   "format": "pdf",
+   "files": [
+    "books/files/book-801-bayan-talbis-al-jahmiyya-part-seven-ar.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-802",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-802",
+   "title_ar": "بيان تلبيس الجهمية الجزء السابع",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Seven",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 351,
+   "format": "pdf",
+   "files": [
+    "books/files/book-802-bayan-talbis-al-jahmiyya-part-seven-en.pdf"
+   ],
+   "part": 7,
+   "parts": null,
+   "cover": null,
+   "companion": "book-801",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-803",
+   "title_ar": "بيان تلبيس الجهمية الجزء الثامن",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 194,
+   "format": "pdf",
+   "files": [
+    "books/files/book-803-bayan-talbis-al-jahmiyya-part-eight-ar.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-804",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-804",
+   "title_ar": "بيان تلبيس الجهمية الجزء الثامن",
+   "title_en": "Bayan Talbis al-Jahmiyya Part Eight",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 331,
+   "format": "pdf",
+   "files": [
+    "books/files/book-804-bayan-talbis-al-jahmiyya-part-eight-en.pdf"
+   ],
+   "part": 8,
+   "parts": null,
+   "cover": null,
+   "companion": "book-803",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "bayan-talbis"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-805",
+   "title_ar": "الرسل والرسالات",
+   "title_en": "Ar-Rusul wa-r-Risalat",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 272,
+   "format": "pdf",
+   "files": [
+    "books/files/book-805-ar-rusul-wa-r-risalat-en.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-732",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "prophets",
+   "subcategory": "stories-of-the-prophets",
+   "tags": [
+    "rusul-risalat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-806",
+   "title_ar": "القيامة الصغرى",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 248,
+   "format": "pdf",
+   "files": [
+    "books/files/book-806-al-qiyama-as-sughra-ar.pdf"
+   ],
+   "part": null,
+   "parts": null,
+   "cover": null,
+   "companion": "book-725",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "death",
+   "subcategory": "the-hereafter",
+   "tags": [
+    "ashqar-hereafter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-807",
+   "title_ar": "الصارم المسلول على شاتم الرسول الجزء الأول",
+   "title_en": "As-Sarim al-Maslul 'ala Shatim ar-Rasul Part One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 453,
+   "format": "pdf",
+   "files": [
+    "books/files/book-807-as-sarim-al-maslul-ala-shatim-ar-rasul-part-one-en.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-759",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-808",
+   "title_ar": "الصارم المسلول على شاتم الرسول الجزء الثاني",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 269,
+   "format": "pdf",
+   "files": [
+    "books/files/book-808-as-sarim-al-maslul-ala-shatim-ar-rasul-part-two-ar.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-809",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-809",
+   "title_ar": "الصارم المسلول على شاتم الرسول الجزء الثاني",
+   "title_en": "As-Sarim al-Maslul 'ala Shatim ar-Rasul Part Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 466,
+   "format": "pdf",
+   "files": [
+    "books/files/book-809-as-sarim-al-maslul-ala-shatim-ar-rasul-part-two-en.pdf"
+   ],
+   "part": 2,
+   "parts": null,
+   "cover": null,
+   "companion": "book-808",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "sarim-al-maslul"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-810",
+   "title_ar": "تفسير القرآن الكريم الجزء الثالث عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Thirteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 209,
+   "format": "pdf",
+   "files": [
+    "books/files/book-810-tafsir-of-the-holy-qur-an-part-thirteen-en.pdf"
+   ],
+   "part": 13,
+   "parts": null,
+   "cover": null,
+   "companion": "book-767",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-811",
+   "title_ar": "تفسير القرآن الكريم الجزء الثامن عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 235,
+   "format": "pdf",
+   "files": [
+    "books/files/book-811-tafsir-of-the-holy-qur-an-part-eighteen-ar.pdf"
+   ],
+   "part": 18,
+   "parts": null,
+   "cover": null,
+   "companion": "book-812",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-812",
+   "title_ar": "تفسير القرآن الكريم الجزء الثامن عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Eighteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 322,
+   "format": "pdf",
+   "files": [
+    "books/files/book-812-tafsir-of-the-holy-qur-an-part-eighteen-en.pdf"
+   ],
+   "part": 18,
+   "parts": null,
+   "cover": null,
+   "companion": "book-811",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-813",
+   "title_ar": "تفسير القرآن الكريم الجزء التاسع عشر",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 332,
+   "format": "pdf",
+   "files": [
+    "books/files/book-813-tafsir-of-the-holy-qur-an-part-nineteen-ar.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": "book-814",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-814",
+   "title_ar": "تفسير القرآن الكريم الجزء التاسع عشر",
+   "title_en": "Tafsir of the Holy Qur'an Part Nineteen",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 456,
+   "format": "pdf",
+   "files": [
+    "books/files/book-814-tafsir-of-the-holy-qur-an-part-nineteen-en.pdf"
+   ],
+   "part": 19,
+   "parts": null,
+   "cover": null,
+   "companion": "book-813",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-815",
+   "title_ar": "تفسير القرآن الكريم الجزء العشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 220,
+   "format": "pdf",
+   "files": [
+    "books/files/book-815-tafsir-of-the-holy-qur-an-part-twenty-ar.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": "book-816",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-816",
+   "title_ar": "تفسير القرآن الكريم الجزء العشرون",
+   "title_en": "Tafsir of the Holy Qur'an Part Twenty",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 303,
+   "format": "pdf",
+   "files": [
+    "books/files/book-816-tafsir-of-the-holy-qur-an-part-twenty-en.pdf"
+   ],
+   "part": 20,
+   "parts": null,
+   "cover": null,
+   "companion": "book-815",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-817",
+   "title_ar": "تفسير القرآن الكريم الجزء الحادي والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 224,
+   "format": "pdf",
+   "files": [
+    "books/files/book-817-tafsir-of-the-holy-qur-an-part-twenty-one-ar.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": "book-818",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-818",
+   "title_ar": "تفسير القرآن الكريم الجزء الحادي والعشرون",
+   "title_en": "Tafsir of the Holy Qur'an Part Twenty-One",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 289,
+   "format": "pdf",
+   "files": [
+    "books/files/book-818-tafsir-of-the-holy-qur-an-part-twenty-one-en.pdf"
+   ],
+   "part": 21,
+   "parts": null,
+   "cover": null,
+   "companion": "book-817",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-819",
+   "title_ar": "تفسير القرآن الكريم الجزء الثاني والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 255,
+   "format": "pdf",
+   "files": [
+    "books/files/book-819-tafsir-of-the-holy-qur-an-part-twenty-two-ar.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": "book-820",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-820",
+   "title_ar": "تفسير القرآن الكريم الجزء الثاني والعشرون",
+   "title_en": "Tafsir of the Holy Qur'an Part Twenty-Two",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 344,
+   "format": "pdf",
+   "files": [
+    "books/files/book-820-tafsir-of-the-holy-qur-an-part-twenty-two-en.pdf"
+   ],
+   "part": 22,
+   "parts": null,
+   "cover": null,
+   "companion": "book-819",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-821",
+   "title_ar": "تفسير القرآن الكريم الجزء الثالث والعشرون",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 213,
+   "format": "pdf",
+   "files": [
+    "books/files/book-821-tafsir-of-the-holy-qur-an-part-twenty-three-ar.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": "book-822",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-822",
+   "title_ar": "تفسير القرآن الكريم الجزء الثالث والعشرون",
+   "title_en": "Tafsir of the Holy Qur'an Part Twenty-Three",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 287,
+   "format": "pdf",
+   "files": [
+    "books/files/book-822-tafsir-of-the-holy-qur-an-part-twenty-three-en.pdf"
+   ],
+   "part": 23,
+   "parts": null,
+   "cover": null,
+   "companion": "book-821",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-823",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع والعشرون - سورة الصافات ١٤٥–١٨٢ وسورة ص وسورة الزمر ١–٣١",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 154,
+   "format": "pdf",
+   "files": [
+    "books/files/book-823-tafsir-of-the-holy-qur-an-part-twenty-four-as-saffat-145-182-sad-and-az-zumar-1-31-ar.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": "book-824",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-824",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع والعشرون - سورة الصافات ١٤٥–١٨٢ وسورة ص وسورة الزمر ١–٣١",
+   "title_en": "Tafsir of the Holy Qur'an Part Twenty-Four - As-Saffat 145–182, Sad and Az-Zumar 1–31",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 215,
+   "format": "pdf",
+   "files": [
+    "books/files/book-824-tafsir-of-the-holy-qur-an-part-twenty-four-as-saffat-145-182-sad-and-az-zumar-1-31-en.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": "book-823",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-825",
+   "title_ar": "الرد على المنطقيين الجزء الأول",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 346,
+   "format": "pdf",
+   "files": [
+    "books/files/book-825-ar-radd-ala-al-mantiqiyyin-part-one-ar.pdf"
+   ],
+   "part": 1,
+   "parts": null,
+   "cover": null,
+   "companion": "book-645",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "aqidah",
+   "subcategory": "creed-commentaries",
+   "tags": [
+    "radd-mantiqiyyin"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-826",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع والعشرون - سورة الزمر ٣٢–٧٥ وسورة غافر كاملة وسورة فصلت ١–٤٦",
+   "title_en": null,
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "ar",
+   "pages": 191,
+   "format": "pdf",
+   "files": [
+    "books/files/book-826-tafsir-of-the-holy-qur-an-part-twenty-four-az-zumar-32-75-ghafir-and-fussilat-1-46-ar.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": "book-827",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
+    "commentary"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "book-827",
+   "title_ar": "تفسير القرآن الكريم الجزء الرابع والعشرون - سورة الزمر ٣٢–٧٥ وسورة غافر كاملة وسورة فصلت ١–٤٦",
+   "title_en": "Tafsir of the Holy Qur'an Part Twenty-Four - Az-Zumar 32–75, Ghafir (Complete) and Fussilat 1–46",
+   "author_ar": "د. مصطفى سليمان كامل",
+   "author_en": "Dr. Moustafa Suleiman Kamel",
+   "language": "en",
+   "pages": 256,
+   "format": "pdf",
+   "files": [
+    "books/files/book-827-tafsir-of-the-holy-qur-an-part-twenty-four-az-zumar-32-75-ghafir-and-fussilat-1-46-en.pdf"
+   ],
+   "part": 24,
+   "parts": null,
+   "cover": null,
+   "companion": "book-826",
+   "blurb": null,
+   "source_manuscript": null,
+   "category": "quran",
+   "subcategory": "tafsir",
+   "tags": [
     "commentary"
    ],
    "confidence": "high"
