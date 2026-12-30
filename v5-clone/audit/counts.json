@@ -95,17 +95,17 @@
     "source": "catalog-reconciled.json item IDs for PLXKSrZvHoN9cf7lGMyZjw0cndaCk004f0"
   },
   "reconciled_playlists": {
-    "value": 71,
+    "value": 72,
     "unit": "playlists",
     "source": "catalog-reconciled.json DATA.playlists IDs"
   },
   "reconciled_video_ids": {
-    "value": 4037,
+    "value": 4042,
     "unit": "unique video IDs",
     "source": "catalog-reconciled.json DATA.videos IDs"
   },
   "reconciled_entries": {
-    "value": 4404,
+    "value": 4409,
     "unit": "playlist occurrences",
     "source": "catalog-reconciled.json DATA.playlists item lists and count fields"
   }
